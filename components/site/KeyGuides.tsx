@@ -3,7 +3,7 @@ import Link from "next/link";
 // Maillage interne : chaque page de contenu renvoie vers les pages « piliers » qu'on veut faire monter sur Google.
 const GUIDES = [
   ["/boutique-shopify-cle-en-main", "Boutique Shopify clé en main", "Ce qu'elle contient, son prix, agence ou IA"],
-  ["/blog/combien-coute-shopify", "Prix Shopify : combien ça coûte ?", "Abonnement, frais, applications, domaine"],
+  ["/blog/combien-coute-boutique-shopify", "Prix Shopify : combien ça coûte ?", "Abonnement, frais, applications, domaine"],
   ["/blog/creer-boutique-en-ligne-debutant", "Créer sa boutique en ligne", "La méthode pas à pas pour débuter"],
   ["/blog/dropshipping-c-est-quoi", "Le dropshipping, c'est quoi ?", "Le fonctionnement, les avantages, les pièges"],
   ["/idees-produits", "Idées de produits à vendre", "12 univers, avec à qui vendre et à quel prix"],

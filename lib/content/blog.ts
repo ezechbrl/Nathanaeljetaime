@@ -10,42 +10,46 @@ export type BlogPost = {
 
 export const POSTS: BlogPost[] = [
   {
-    slug: "combien-coute-shopify",
-    title: "Prix Shopify : combien coûte vraiment une boutique Shopify ? Tous les frais",
-    excerpt: "Prix Shopify : le coût d'une boutique ne se résume pas à l'abonnement. Abonnement, frais de paiement, applications, thème, domaine : la liste complète des frais à prévoir, et comment garder un budget de départ raisonnable.",
-    category: "Shopify",
+    slug: "choisir-niche-ecommerce",
+    title: "Choisir sa niche en e-commerce : la méthode simple pour débutant",
+    excerpt: "Comment choisir sa niche en e-commerce quand on débute : la méthode en 5 étapes, des exemples de niches, les erreurs à éviter et comment vérifier qu'une niche peut vendre avant de te lancer.",
+    category: "Guide",
     date: "2026-11-28",
-    readingMinutes: 5,
+    readingMinutes: 7,
     sections: [
       { paragraphs: [
-        "Quand on cherche « Shopify prix », on tombe d'abord sur le prix de l'abonnement. Mais pour connaître le vrai budget d'une boutique, il faut compter tous les frais. Voici la liste complète, sans chiffres inventés : les tarifs de Shopify changent selon les pays et les périodes, donc vérifie toujours les montants à jour sur le site officiel de Shopify.",
+        "Choisir sa niche en e-commerce, c'est décider à qui tu vends et quel problème tu règles. C'est souvent l'étape qui bloque le plus les débutants : trop de choix, peur de se tromper, envie de tout vendre. Bonne nouvelle : il existe une méthode simple pour choisir une niche, la tester rapidement et changer si elle ne marche pas.",
+        "Dans ce guide, tu vas voir ce qu'est vraiment une niche, comment en trouver une qui te correspond, comment vérifier qu'il y a des acheteurs, et les erreurs qui font perdre du temps.",
       ] },
-      { heading: "1. L'abonnement Shopify", paragraphs: [
-        "Shopify fonctionne avec un abonnement mensuel ou annuel, avec plusieurs formules. Plus la formule est élevée, plus tu as de fonctions et de comptes collaborateurs. Pour débuter seul, la formule de base suffit en général. Shopify propose souvent une période d'essai ou un premier mois à prix réduit : regarde les offres du moment avant de t'inscrire.",
+      { heading: "C'est quoi une niche en e-commerce ?", paragraphs: [
+        "Une niche, c'est un public précis avec un besoin précis. « La maison », c'est trop large. « Les personnes qui vivent dans un petit appartement et manquent de rangement », c'est une niche. Plus ton public est clair, plus il est facile d'écrire tes textes, de choisir tes photos et de faire des vidéos qui lui parlent.",
+        "Une boutique de niche paraît aussi plus sérieuse qu'une boutique qui vend de tout : le visiteur comprend tout de suite que la boutique est faite pour lui.",
       ] },
-      { heading: "2. Les frais sur les paiements", paragraphs: [
-        "À chaque vente, une petite part du paiement est prise par la solution de paiement. Le pourcentage dépend de ta formule et du moyen de paiement utilisé. Ces frais comptent dans ta marge : intègre-les dans ton calcul de prix.",
+      { heading: "Pourquoi choisir une niche plutôt qu'une boutique généraliste ?", paragraphs: [
+        "Une boutique généraliste permet de tester beaucoup de produits, mais elle inspire souvent moins confiance et elle est difficile à faire connaître : à qui parles-tu dans tes vidéos ? Une boutique de niche, elle, a une identité claire. Elle peut proposer des produits complémentaires, ce qui fait monter le panier moyen, et fidéliser ses clients.",
+      ], list: ["Des textes et des visuels qui parlent à un public précis", "Des vidéos plus faciles à imaginer", "Des produits complémentaires logiques", "Une marque plus facile à retenir"] },
+      { heading: "Comment choisir sa niche : la méthode en 5 étapes", paragraphs: [
+        "Voici une méthode que tu peux suivre en une soirée, avec une feuille et ton téléphone.",
+      ], list: ["1. Liste ce que tu connais : tes passions, ton quotidien, les problèmes de ton entourage (animaux, sport, bébé, cuisine, voyage, gaming…)", "2. Pour chaque idée, écris le public précis et son problème (ex. « propriétaires de chats en appartement qui s'ennuient »)", "3. Cherche 3 produits qui règlent ce problème et qui se montrent bien en vidéo", "4. Vérifie la demande : vidéos récentes avec beaucoup de commentaires, recherches Google, produits déjà vendus par d'autres", "5. Calcule la marge possible sur ton produit principal, avec tous les frais"] },
+      { heading: "Comment savoir si une niche est rentable ?", paragraphs: [
+        "Personne ne peut te le garantir à l'avance, mais quelques signes aident. Si d'autres vendent déjà dans cette niche, c'est plutôt une bonne nouvelle : cela prouve qu'il y a des acheteurs. Ce qu'il faut ensuite, c'est une façon de te différencier : un meilleur produit, une meilleure présentation, un service plus rassurant ou un public encore plus précis.",
+        "Vérifie aussi que tu peux vendre avec une vraie marge : prix de vente moins le produit, la livraison, les frais de paiement, la TVA et le coût pour trouver un client. S'il ne reste presque rien, la niche n'est pas forcément mauvaise, mais ce produit-là l'est.",
       ] },
-      { heading: "3. Les applications", paragraphs: [
-        "Beaucoup d'applications Shopify sont gratuites ou ont une version gratuite, d'autres sont payantes chaque mois. Elles s'additionnent vite. Au début, n'installe que ce dont tu as vraiment besoin : avis clients, e-mails, et éventuellement une application de dropshipping.",
+      { heading: "Des exemples de niches pour débuter", paragraphs: [
+        "Voici des exemples de niches précises, pour t'inspirer. Ce ne sont pas des garanties de ventes, juste des pistes à vérifier avec la méthode ci-dessus.",
+      ], list: ["Accessoires pour chats d'appartement", "Rangement pour petits espaces", "Sport à la maison sans matériel encombrant", "Accessoires de voyage pour les longs trajets", "Déco cocooning pour l'hiver", "Accessoires de bureau pour gamers", "Premiers mois de bébé : sommeil et bain", "Cuisine rapide pour étudiants"] },
+      { heading: "Les erreurs à éviter quand on choisit sa niche", paragraphs: [
+        "La première erreur, c'est de chercher la niche parfaite pendant des semaines : une niche se valide en la testant, pas en y réfléchissant. La deuxième, c'est de choisir une niche réglementée (compléments alimentaires, cosmétiques, produits pour enfants très encadrés) sans connaître les règles. La troisième, c'est de vendre des produits de marque ou sous licence : ce sont souvent des contrefaçons, et c'est interdit.",
+      ], list: ["Chercher la niche parfaite au lieu de tester", "Choisir un public trop large (« tout le monde »)", "Ignorer la marge", "Choisir une niche très réglementée pour commencer", "Vendre des produits de marque ou sous licence"] },
+      { heading: "Tester ta niche rapidement", paragraphs: [
+        "Une fois ta niche choisie, crée une boutique simple centrée sur un produit phare, publie quelques vidéos courtes et regarde les réactions : commentaires, clics, ajouts au panier. Si rien ne bouge après plusieurs vidéos, change d'abord d'accroche, puis de produit, et seulement ensuite de niche.",
+        "Avec Vigenia, tu peux tester plusieurs idées très vite : le quiz te propose des niches et des produits selon ton profil, puis l'IA crée l'aperçu complet de ta boutique Shopify en quelques minutes, gratuitement. Tu peux comparer deux niches avant de choisir. Tu trouveras aussi des idées classées par univers sur notre page Idées de produits.",
       ] },
-      { heading: "4. Le thème", paragraphs: [
-        "Shopify propose des thèmes gratuits, largement suffisants pour démarrer. Les thèmes payants s'achètent en une fois. Un thème payant ne fait pas vendre à lui seul : la clarté de ta fiche produit compte bien plus.",
-      ] },
-      { heading: "5. Le nom de domaine", paragraphs: [
-        "Un nom de domaine à toi (par exemple taboutique.fr) se paie chaque année. Tu peux l'acheter directement dans Shopify ou ailleurs puis le connecter. C'est un petit budget qui rend ta boutique bien plus crédible.",
-      ] },
-      { heading: "6. Ce qui n'est pas Shopify mais qu'il faut prévoir", paragraphs: [
-      ], list: ["Un ou deux échantillons de ton produit, pour vérifier la qualité et le délai", "Un petit budget pour te faire connaître, si tu choisis la publicité", "La création de la boutique elle-même, si tu ne la fais pas seul", "Une petite réserve pour les imprévus : colis perdu, remboursement"] },
-      { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
-        "Shopify a-t-il une version gratuite ? Shopify propose en général une période d'essai, puis un abonnement payant. Il n'y a pas de formule gratuite pour vendre durablement : vérifie les offres du moment sur le site officiel.",
-        "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis. Le domaine se paie une fois par an. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
-        "Pourquoi le prix change selon les pays ? Shopify affiche ses tarifs selon la devise et les taxes de chaque pays. En France, la TVA s'ajoute aux prix hors taxes : regarde toujours le prix TTC sur la page officielle.",
-        "Combien coûte une agence pour créer une boutique Shopify ? Ça dépend du travail demandé : une agence ou un freelance fait un devis selon le nombre de pages, les textes, les photos et les réglages. Demande plusieurs devis. Avec Vigenia, l'aperçu est gratuit et la boutique se débloque dès 39 €.",
-      ] },
-      { heading: "Comment garder un budget de départ raisonnable", paragraphs: [
-        "Commence avec la formule de base, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos courtes gratuites avant de payer de la publicité. Et calcule ta marge avec tous ces frais avant de fixer ton prix.",
-        "Pour gagner du temps sur la création, Vigenia crée l'aperçu de ta boutique Shopify gratuitement en quelques minutes. Tu ne paies que si tu veux la débloquer : 39 € une fois avec « Ma boutique », ou un abonnement si tu veux plusieurs boutiques. L'abonnement Shopify, lui, se paie directement à Shopify.",
+      { heading: "Questions fréquentes sur le choix d'une niche", paragraphs: [
+        "Peut-on changer de niche après le lancement ? Oui. Beaucoup de vendeurs changent de produit ou de public après les premiers tests. Garde ce qui a marché (photos, textes, méthode) et adapte-le.",
+        "Faut-il être passionné par sa niche ? Ce n'est pas obligatoire, mais comprendre son public aide énormément à écrire de bons textes et à faire de bonnes vidéos.",
+        "Une niche saturée, c'est forcément mauvais ? Non. Beaucoup de concurrence prouve une demande. Il faut simplement un angle différent ou un public plus précis.",
+        "Combien de produits pour une boutique de niche ? Un produit phare et deux ou trois produits complémentaires suffisent pour commencer.",
       ] },
     ],
   },
@@ -1197,21 +1201,43 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "combien-coute-boutique-shopify",
-    title: "Combien coûte une boutique Shopify ? Le vrai budget pour démarrer",
-    excerpt: "Abonnement, nom de domaine, applications, produit, publicité : tous les coûts d'une boutique Shopify, et ceux que tu peux éviter au début.",
-    category: "Guide",
-    date: "2026-11-05",
-    readingMinutes: 6,
+    title: "Prix Shopify : combien coûte vraiment une boutique Shopify ? Tous les frais",
+    excerpt: "Prix Shopify : le coût d'une boutique ne se résume pas à l'abonnement. Abonnement, frais de paiement, applications, thème, domaine : la liste complète des frais à prévoir, et comment garder un budget de départ raisonnable.",
+    category: "Shopify",
+    date: "2026-11-28",
+    readingMinutes: 7,
     sections: [
-      { paragraphs: ["« Combien faut-il pour lancer une boutique Shopify ? » La réponse dépend surtout d'un poste que beaucoup oublient : la publicité. Voici tous les coûts, du plus fixe au plus variable. Les prix exacts changent régulièrement : vérifie-les toujours sur les sites officiels avant de te lancer."] },
-      { heading: "1. L'abonnement Shopify", paragraphs: ["C'est le seul coût vraiment obligatoire. Shopify propose plusieurs formules ; la plus simple suffit largement pour démarrer. Shopify propose aussi régulièrement une période d'essai ou des premiers mois à prix réduit. Consulte la page des tarifs sur shopify.com pour le prix actuel dans ton pays."] },
-      { heading: "2. Les frais sur chaque vente", paragraphs: ["En plus de l'abonnement, chaque paiement par carte entraîne des frais de transaction (un petit pourcentage du montant). Intègre-les dans ton calcul de marge dès le départ."] },
-      { heading: "3. Le nom de domaine", paragraphs: ["Une adresse comme tamarque.com coûte en général une dizaine à une vingtaine d'euros par an. Ce n'est pas obligatoire le premier jour, mais ça rend ta boutique beaucoup plus crédible."] },
-      { heading: "4. Le thème et les applications", paragraphs: ["Les thèmes gratuits de Shopify suffisent pour commencer. Pour les applications, installe seulement celles dont tu as vraiment besoin : beaucoup sont payantes chaque mois, et trop d'applications ralentissent ta boutique."] },
-      { heading: "5. Le produit et les échantillons", paragraphs: ["Commande toujours ton produit avant de le vendre, pour vérifier la qualité et les délais de livraison. Compte le prix de quelques échantillons dans ton budget de départ."] },
-      { heading: "6. La publicité : le vrai poste", paragraphs: ["C'est souvent la plus grosse dépense. Tu peux commencer gratuitement avec du contenu sur TikTok ou Instagram, puis tester la publicité avec un petit budget quand ta fiche produit est prête. Ne mets jamais en pub une boutique que tu n'as pas testée."] },
-      { heading: "Le budget minimum réaliste", paragraphs: ["En démarrant avec du contenu gratuit plutôt que de la publicité, ton budget se résume à :"], list: ["L'abonnement Shopify", "Un nom de domaine", "Quelques échantillons du produit", "Éventuellement un outil pour créer la boutique plus vite"] },
-      { heading: "Où Vigenia intervient", paragraphs: ["Faire créer une boutique par un freelance coûte souvent plusieurs centaines d'euros. Vigenia crée le design, les textes, les photos et les pages à partir du lien de ton produit, pour un abonnement mensuel sans engagement. Tu gardes ton budget pour ce qui fait vraiment vendre : le produit et la visibilité."] },
+      { paragraphs: [
+        "Quand on cherche « Shopify prix », on tombe d'abord sur le prix de l'abonnement. Mais pour connaître le vrai budget d'une boutique, il faut compter tous les frais. Voici la liste complète, sans chiffres inventés : les tarifs de Shopify changent selon les pays et les périodes, donc vérifie toujours les montants à jour sur le site officiel de Shopify.",
+      ] },
+      { heading: "1. L'abonnement Shopify", paragraphs: [
+        "Shopify fonctionne avec un abonnement mensuel ou annuel, avec plusieurs formules. Plus la formule est élevée, plus tu as de fonctions et de comptes collaborateurs. Pour débuter seul, la formule de base suffit en général. Shopify propose souvent une période d'essai ou un premier mois à prix réduit : regarde les offres du moment avant de t'inscrire.",
+      ] },
+      { heading: "2. Les frais sur les paiements", paragraphs: [
+        "À chaque vente, une petite part du paiement est prise par la solution de paiement. Le pourcentage dépend de ta formule et du moyen de paiement utilisé. Ces frais comptent dans ta marge : intègre-les dans ton calcul de prix.",
+      ] },
+      { heading: "3. Les applications", paragraphs: [
+        "Beaucoup d'applications Shopify sont gratuites ou ont une version gratuite, d'autres sont payantes chaque mois. Elles s'additionnent vite. Au début, n'installe que ce dont tu as vraiment besoin : avis clients, e-mails, et éventuellement une application de dropshipping.",
+      ] },
+      { heading: "4. Le thème", paragraphs: [
+        "Shopify propose des thèmes gratuits, largement suffisants pour démarrer. Les thèmes payants s'achètent en une fois. Un thème payant ne fait pas vendre à lui seul : la clarté de ta fiche produit compte bien plus.",
+      ] },
+      { heading: "5. Le nom de domaine", paragraphs: [
+        "Un nom de domaine à toi (par exemple taboutique.fr) se paie chaque année. Tu peux l'acheter directement dans Shopify ou ailleurs puis le connecter. C'est un petit budget qui rend ta boutique bien plus crédible.",
+      ] },
+      { heading: "6. Ce qui n'est pas Shopify mais qu'il faut prévoir", paragraphs: [
+      ], list: ["Un ou deux échantillons de ton produit, pour vérifier la qualité et le délai", "Un petit budget pour te faire connaître, si tu choisis la publicité", "La création de la boutique elle-même, si tu ne la fais pas seul", "Une petite réserve pour les imprévus : colis perdu, remboursement"] },
+      { heading: "7. La publicité : le vrai poste", paragraphs: ["C'est souvent la plus grosse dépense. Tu peux commencer gratuitement avec du contenu sur TikTok ou Instagram, puis tester la publicité avec un petit budget quand ta fiche produit est prête. Ne mets jamais en pub une boutique que tu n'as pas testée."] },
+      { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
+        "Shopify a-t-il une version gratuite ? Shopify propose en général une période d'essai, puis un abonnement payant. Il n'y a pas de formule gratuite pour vendre durablement : vérifie les offres du moment sur le site officiel.",
+        "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis. Le domaine se paie une fois par an. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
+        "Pourquoi le prix change selon les pays ? Shopify affiche ses tarifs selon la devise et les taxes de chaque pays. En France, la TVA s'ajoute aux prix hors taxes : regarde toujours le prix TTC sur la page officielle.",
+        "Combien coûte une agence pour créer une boutique Shopify ? Ça dépend du travail demandé : une agence ou un freelance fait un devis selon le nombre de pages, les textes, les photos et les réglages. Demande plusieurs devis. Avec Vigenia, l'aperçu est gratuit et la boutique se débloque dès 39 €.",
+      ] },
+      { heading: "Comment garder un budget de départ raisonnable", paragraphs: [
+        "Commence avec la formule de base, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos courtes gratuites avant de payer de la publicité. Et calcule ta marge avec tous ces frais avant de fixer ton prix.",
+        "Pour gagner du temps sur la création, Vigenia crée l'aperçu de ta boutique Shopify gratuitement en quelques minutes. Tu ne paies que si tu veux la débloquer : 39 € une fois avec « Ma boutique », ou un abonnement si tu veux plusieurs boutiques. L'abonnement Shopify, lui, se paie directement à Shopify.",
+      ] },
     ],
   },
   {
