@@ -1,7 +1,8 @@
 // Pages « questions » : une vraie question que les gens tapent sur Google (Shopify, AliExpress, dropshipping,
 // création de boutique, paiement, légal, marketing), avec une réponse courte, des étapes et des conseils.
 // Règle : réponses générales et vérifiables, aucun prix précis de Shopify ni chiffre inventé.
-export type Question = { q: string; cat: string; a: string; steps?: string[]; tips?: string[] };
+export type Question = { q: string; cat: string; a: string; steps?: string[]; tips?: string[]; details?: { h: string; p: string }[] };
+// details : paragraphes « en détail » ajoutés quand une page est renforcée (sous-titre = vraie recherche).
 
 export const QUESTION_CATS = ["Shopify", "AliExpress", "Dropshipping", "Créer sa boutique", "Vendre et trouver des clients", "Paiement et livraison", "Légal et administratif"] as const;
 

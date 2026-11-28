@@ -25,13 +25,23 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
   const x = find(slug);
   if (!x) notFound();
   const same = QUESTIONS.filter((o) => o.cat === x.cat && o.q !== x.q).slice(0, 8);
-  const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: [x.a, ...(x.steps ?? []), ...(x.tips ?? [])].join(" ") } }] };
+  const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: [x.a, ...(x.details ?? []).map((d) => d.p), ...(x.steps ?? []), ...(x.tips ?? [])].join(" ") } }] };
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <PageHero eyebrow={`Questions · ${x.cat}`} title={x.q} />
       <Container className="max-w-[760px]">
         <div className="rounded-[18px] border border-[#3dff9a]/30 bg-[#3dff9a]/[0.05] p-5 text-[17px] leading-relaxed"><b>La réponse : </b>{x.a}</div>
+        {x.details && x.details.length > 0 && (
+          <section className="mt-8 space-y-6 text-[16px] leading-relaxed text-fg-muted">
+            {x.details.map((d) => (
+              <div key={d.h}>
+                <h2 className="mb-2 text-xl font-semibold text-fg">{d.h}</h2>
+                <p>{d.p}</p>
+              </div>
+            ))}
+          </section>
+        )}
         {x.steps && (
           <section className="mt-8">
             <h2 className="text-xl font-semibold">Étape par étape</h2>
