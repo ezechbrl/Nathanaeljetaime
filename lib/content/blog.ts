@@ -144,6 +144,10 @@ export const POSTS: BlogPost[] = [
         "Une niche saturée, c'est forcément mauvais ? Non. Beaucoup de concurrence prouve une demande. Il faut simplement un angle différent ou un public plus précis.",
         "Combien de produits pour une boutique de niche ? Un produit phare et deux ou trois produits complémentaires suffisent pour commencer.",
       ] },
+      { heading: "Exemple : choisir une niche en 30 minutes", paragraphs: [
+        "Imaginons que tu aimes les animaux. Tu notes trois publics : propriétaires de chats en appartement, chiens qui tirent en laisse, animaux âgés. Pour chacun, tu cherches un problème et un produit : jouet d'occupation, harnais anti-traction, coussin orthopédique.",
+        "Tu regardes ensuite les vidéos et commentaires pour chaque produit, tu calcules la marge, et tu gardes celui qui réunit demande, marge et facilité à montrer en vidéo. Tu as ta niche de départ : il ne reste qu'à la tester.",
+      ] },
     ],
   },
   {
@@ -183,6 +187,12 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Vigenia ne crée jamais de faux avis. Ta boutique est prête à accueillir les vrais avis de tes clients, et l'IA t'indique quoi collecter pour prouver ce que tu avances. Aperçu gratuit de ta boutique sur vigenia.com.",
+      ] },
+      { heading: "Questions fréquentes sur les avis clients", paragraphs: [
+        "Peut-on demander un avis contre une réduction ? C'est possible, mais il faut l'indiquer clairement à côté de l'avis, et ne jamais demander un avis positif en échange.",
+        "Faut-il afficher les avis négatifs ? Oui. Une réponse calme et une solution rassurent souvent plus qu'une page remplie uniquement d'avis parfaits.",
+        "Quand demander un avis ? Quelques jours après la réception, quand le client a eu le temps d'utiliser le produit.",
+        "Que faire sans aucun avis au début ? Rassure autrement : contact visible, délais clairs, politique de retour, vraies photos et vidéos du produit.",
       ] },
     ],
   },
@@ -225,6 +235,12 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Vigenia crée des photos de ton produit pour ta boutique, à partir de tes photos ou de celles du lien fournisseur, avec des fonds naturels et des mises en scène. Tu peux les mélanger avec tes propres photos. Aperçu gratuit sur vigenia.com.",
+      ] },
+      { heading: "Questions fréquentes sur les photos produit", paragraphs: [
+        "Combien de photos par produit ? Assez pour répondre aux questions : produit seul, en situation, en détail, à l'échelle et contenu de la boîte.",
+        "Quel fond utiliser ? Un fond simple et uni pour la photo principale, puis des photos en situation pour donner envie.",
+        "Peut-on utiliser l'IA pour les photos ? Oui pour des mises en situation, à condition que le produit reste fidèle à la réalité.",
+        "Faut-il un appareil photo ? Non, un téléphone récent avec une bonne lumière naturelle suffit largement.",
       ] },
     ],
   },
@@ -896,6 +912,12 @@ export const POSTS: BlogPost[] = [
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "La création de la boutique est l'étape qui prend souvent le plus de temps aux débutants. Avec Vigenia, tu réponds à quelques questions (ou tu colles le lien de ton produit) et l'IA crée l'aperçu de ta boutique Shopify : nom, design, textes et photos. L'aperçu est gratuit, sur vigenia.com.",
         "Tu restes le vendeur : c'est toi qui choisis ton produit, ton fournisseur et tes prix. Vigenia te fait gagner du temps sur la boutique pour que tu puisses te concentrer sur tes clients.",
+      ] },
+      { heading: "Questions fréquentes sur le dropshipping", paragraphs: [
+        "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
+        "Faut-il beaucoup d'argent pour commencer ? Moins qu'avec du stock : un abonnement de boutique, un échantillon, un domaine. La publicité est facultative au début.",
+        "Quel est le plus gros risque ? Les délais et la qualité, que tu contrôles moins. D'où l'importance de l'échantillon et d'un fournisseur fiable.",
+        "Peut-on créer une boutique de dropshipping avec l'IA ? Oui : Vigenia crée l'aperçu complet de ta boutique Shopify à partir d'un lien produit, gratuitement.",
       ] },
     ],
   },
