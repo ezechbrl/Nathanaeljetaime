@@ -10,6 +10,51 @@ export type BlogPost = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "vendre-sur-instagram-boutique",
+    title: "Vendre sur Instagram : faire connaître sa boutique en ligne pas à pas",
+    excerpt: "Comment vendre sur Instagram avec ta boutique en ligne : préparer ton compte, quoi publier en Reels et en stories, comment amener les gens vers ta boutique et les erreurs à éviter quand on débute.",
+    category: "Conversion",
+    date: "2026-11-28",
+    readingMinutes: 7,
+    sections: [
+      { paragraphs: [
+        "Vendre sur Instagram, c'est surtout donner envie : les gens n'y vont pas pour acheter, ils y vont pour regarder. Ton rôle est de montrer ton produit dans la vraie vie, de façon assez intéressante pour qu'on ait envie d'en savoir plus, puis de rendre le passage vers ta boutique en ligne le plus simple possible.",
+        "Dans ce guide, tu vas voir comment préparer ton compte, quoi publier, comment utiliser les Reels et les stories, comment amener les visiteurs vers ta boutique et les erreurs qui font perdre du temps.",
+      ] },
+      { heading: "Comment préparer son compte Instagram pour vendre ?", paragraphs: [
+        "Avant de publier, prépare un compte clair. Un visiteur doit comprendre en trois secondes ce que tu vends et pour qui.",
+      ], list: ["Passe en compte professionnel (gratuit) pour avoir les statistiques", "Un nom de compte proche du nom de ta boutique", "Une photo de profil simple : ton logo ou ton produit", "Une bio en une phrase : ce que tu vends, pour qui, et ce qui te rend différent", "Le lien de ta boutique dans la bio", "Quelques stories à la une : livraison, avis réels, questions fréquentes"] },
+      { heading: "Quoi publier sur Instagram pour vendre ses produits ?", paragraphs: [
+        "Le plus efficace pour une jeune boutique, ce sont les Reels : des vidéos courtes qui montrent le produit en action. Ils peuvent être vus par des personnes qui ne te suivent pas encore, ce qui est idéal pour se faire connaître.",
+        "Voici des idées de contenus qui marchent bien pour une boutique : le produit qui règle un problème (avant, après), le déballage d'une commande, un tutoriel rapide, trois façons d'utiliser le produit, les coulisses de la préparation des colis, ou la réponse en vidéo à une question reçue en commentaire.",
+      ] },
+      { heading: "Comment faire un bon Reel pour sa boutique ?", paragraphs: [
+        "Un bon Reel accroche dès la première seconde. Commence par le résultat ou le problème, pas par ton logo. Montre ensuite le produit en gros plan, avec un texte court à l'écran pour ceux qui regardent sans le son, et termine en disant où le trouver.",
+      ], list: ["Filme en vertical, à la lumière du jour", "Première seconde : le problème ou le résultat", "Gros plans sur le produit utilisé", "Texte court à l'écran", "Fin : « lien dans la bio »", "Une musique autorisée pour un usage professionnel"] },
+      { heading: "Comment utiliser les stories pour vendre ?", paragraphs: [
+        "Les stories sont vues surtout par tes abonnés : elles servent à créer de la confiance et à répondre aux doutes. Utilise les sondages et les questions pour savoir ce que ton public pense, montre les commandes que tu prépares, et ajoute un lien vers ton produit quand c'est pertinent. Range les meilleures dans les stories à la une pour que les nouveaux visiteurs les voient.",
+      ] },
+      { heading: "Comment amener les gens d'Instagram vers sa boutique ?", paragraphs: [
+        "Le passage d'Instagram à la boutique doit être simple. Le lien de la bio doit mener directement à la bonne page, pas à une page d'accueil confuse. Avec un compte professionnel, tu peux aussi relier ton catalogue de produits pour identifier tes produits dans tes publications, quand cette fonction est disponible pour ton compte.",
+        "Et surtout : réponds vite aux messages privés. Beaucoup de ventes commencent par une simple question (« vous livrez en Belgique ? »). Une réponse rapide et sympa peut faire la différence.",
+      ] },
+      { heading: "À quelle fréquence publier ?", paragraphs: [
+        "Il vaut mieux publier régulièrement et longtemps que beaucoup pendant une semaine puis plus rien. Fixe-toi un rythme que tu peux tenir, par exemple trois Reels par semaine et quelques stories par jour, et regarde tes statistiques chaque semaine pour garder ce qui marche.",
+      ] },
+      { heading: "Les erreurs à éviter sur Instagram", paragraphs: [
+      ], list: ["Publier seulement des photos de catalogue sans montrer le produit utilisé", "Acheter des abonnés : ils n'achètent jamais et faussent tes statistiques", "Inventer des avis ou des chiffres : c'est interdit et ça se voit", "Envoyer des messages en masse à des inconnus", "Changer de style à chaque publication", "Oublier de mettre à jour le lien de la bio"] },
+      { heading: "Comment Vigenia peut t'aider", paragraphs: [
+        "Pour vendre sur Instagram, il faut d'abord une boutique prête à recevoir les visiteurs. Avec Vigenia, tu décris ton produit ou tu colles un lien, et l'IA crée l'aperçu complet de ta boutique Shopify en quelques minutes : nom, design, textes, photos et fiche produit. L'aperçu est gratuit, sans carte bancaire. Tu peux ensuite te concentrer sur tes Reels.",
+      ] },
+      { heading: "Questions fréquentes sur la vente sur Instagram", paragraphs: [
+        "Faut-il beaucoup d'abonnés pour vendre sur Instagram ? Non. Un petit compte avec des abonnés intéressés par ton univers vend mieux qu'un gros compte qui te suit par hasard.",
+        "Faut-il payer de la publicité sur Instagram ? Pas au début. Commence par des Reels gratuits ; la publicité devient utile quand tu sais quelles vidéos marchent et que ta marge le permet.",
+        "Instagram ou TikTok pour vendre ? Les deux marchent. Beaucoup publient la même vidéo sur les deux et regardent où elle fonctionne le mieux.",
+        "Combien de temps avant les premières ventes ? Il n'y a pas de délai garanti : ça dépend du produit, de tes vidéos et de ta régularité.",
+      ] },
+    ],
+  },
+  {
     slug: "choisir-niche-ecommerce",
     title: "Choisir sa niche en e-commerce : la méthode simple pour débutant",
     excerpt: "Comment choisir sa niche en e-commerce quand on débute : la méthode en 5 étapes, des exemples de niches, les erreurs à éviter et comment vérifier qu'une niche peut vendre avant de te lancer.",
