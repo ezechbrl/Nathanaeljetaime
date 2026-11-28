@@ -276,6 +276,15 @@ export const POSTS: BlogPost[] = [
         "Un logo trop détaillé, illisible en petit",
         "Changer de logo tous les mois : la cohérence aide à être reconnu",
       ] },
+      { heading: "Quelle taille et quel format pour un logo Shopify ?", paragraphs: [
+        "Prépare ton logo en PNG avec un fond transparent, assez grand pour rester net (par exemple quelques centaines de pixels de large), et une version carrée pour l'icône d'onglet et les réseaux sociaux. Dans Shopify, le logo s'ajoute depuis l'éditeur de thème, dans l'en-tête, où tu règles aussi sa largeur.",
+        "Teste toujours le rendu sur téléphone : un logo trop large écrase le menu, un logo trop fin devient illisible.",
+      ] },
+      { heading: "Questions fréquentes sur le logo d'une boutique", paragraphs: [
+        "Faut-il déposer son logo ? Ce n'est pas obligatoire pour démarrer, mais vérifie que personne n'utilise déjà un nom ou un logo proche. Les démarches de dépôt sont expliquées sur le site de l'INPI.",
+        "Peut-on créer son logo avec l'IA ? Oui, des outils génèrent des propositions ; vérifie les conditions d'utilisation et retouche le résultat pour qu'il reste simple et lisible.",
+        "Logo ou nom de marque : par quoi commencer ? Par le nom : le logo texte se construit ensuite autour de lui.",
+      ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Quand Vigenia crée ta boutique, l'IA propose un nom de marque, des couleurs et une typographie cohérents avec ton produit. C'est une bonne base pour ton logo texte. Aperçu gratuit sur vigenia.com.",
       ] },
@@ -329,6 +338,11 @@ export const POSTS: BlogPost[] = [
       { heading: "Le lien avec les remboursements et les retours", paragraphs: [
         "Un retard non expliqué se transforme souvent en demande de remboursement, voire en litige avec la banque du client. Une communication claire réduit beaucoup ces situations. Prévois quand même une petite réserve d'argent pour les colis perdus ou très en retard : ça arrive à tous les vendeurs. Pour les règles de base sur les retours, lis notre article sur la politique de retour d'une boutique en ligne.",
       ] },
+      { heading: "Questions fréquentes sur les délais en dropshipping", paragraphs: [
+        "Combien de temps prend une livraison depuis la Chine ? Ça dépend du fournisseur et du mode d'envoi : regarde le délai réel reçu sur ton échantillon plutôt que celui annoncé.",
+        "Faut-il cacher que le produit vient de loin ? Non : annonce un délai honnête. Un délai clair déçoit beaucoup moins qu'une promesse non tenue.",
+        "Comment livrer plus vite ? Cherche un fournisseur qui a un entrepôt en Europe, ou garde un petit stock de ton produit principal une fois qu'il se vend bien.",
+      ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Quand Vigenia crée ta boutique Shopify, les textes de livraison sont pensés pour le dropshipping : délais annoncés honnêtement, page et FAQ qui rassurent. Tu indiques tes vrais délais et tu peux tout ajuster en discutant avec l'IA. L'aperçu de ta boutique est gratuit sur vigenia.com.",
         "Tu cherches encore ton produit ? Les 72 idées de produits par univers sont sur vigenia.com/idees-produits.",
@@ -361,6 +375,14 @@ export const POSTS: BlogPost[] = [
         "Indique les frais (ou la gratuité) dès la fiche produit, pas seulement au paiement",
         "Annonce un délai de livraison réaliste, surtout en dropshipping",
         "Crée une page « Livraison » simple : délais, prix, pays livrés, suivi du colis",
+      ] },
+      { heading: "Comment activer la livraison gratuite sur Shopify ?", paragraphs: [
+        "Dans les paramètres de Shopify, partie Expédition et livraison, crée un tarif à 0 € pour ta zone, ou un tarif gratuit à partir d'un montant de commande. Tu peux aussi créer une remise « livraison gratuite » avec un code, pour une offre limitée ou un créateur.",
+      ] },
+      { heading: "Questions fréquentes sur la livraison gratuite", paragraphs: [
+        "La livraison gratuite fait-elle vendre plus ? Les frais de livraison découverts au dernier moment font abandonner beaucoup de paniers ; les afficher clairement, ou les inclure dans le prix, aide à rassurer.",
+        "Quel seuil choisir pour la livraison offerte ? Un montant un peu au-dessus de ton panier moyen, pour donner envie d'ajouter un produit.",
+        "Doit-on l'offrir à l'international ? Pas forcément : commence par ton pays principal et calcule le coût réel ailleurs.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Les boutiques créées par Vigenia affichent clairement la livraison et les délais, et proposent des offres par lot qui augmentent le panier moyen. De quoi offrir la livraison à partir de 2 produits sans y perdre. Aperçu gratuit sur vigenia.com.",
@@ -402,6 +424,14 @@ export const POSTS: BlogPost[] = [
         "Le délai et le moyen de remboursement",
         "Les produits exclus, s'il y en a",
       ] },
+      { heading: "Exemple de politique de retour simple", paragraphs: [
+        "« Tu as 14 jours après réception pour changer d'avis. Écris-nous à [ton e-mail] avec ton numéro de commande : on t'explique comment renvoyer le produit. Le remboursement est fait dès réception, avec le même moyen de paiement. Produit abîmé ou défectueux ? Envoie-nous une photo, on trouve une solution. » Adapte chaque point à ta boutique et vérifie les règles sur service-public.fr.",
+      ] },
+      { heading: "Questions fréquentes sur les retours", paragraphs: [
+        "Peut-on refuser un retour ? Le droit de rétractation s'applique à la plupart des ventes en ligne, avec quelques exceptions (produits personnalisés, par exemple) détaillées sur service-public.fr.",
+        "Où afficher sa politique de retour ? Dans le pied de page, sur une page dédiée, et en résumé sur chaque fiche produit.",
+        "Comment réduire les retours ? Des photos fidèles, un guide des tailles et une description précise évitent la plupart des déceptions.",
+      ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Vigenia propose des modèles de pages (dont la politique de retour) à adapter à ta boutique, avec les champs à compléter. Relis-les toujours et adapte-les à ta situation réelle.",
       ] },
@@ -437,6 +467,14 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Présenter ton produit comme un cadeau", paragraphs: [
         "Montre-le emballé, dans une ambiance de fête, et dis pour qui c'est un bon cadeau (« pour ta sœur qui adore… »). Les offres par lot (2 achetés, le 3e à prix doux) marchent bien quand on a plusieurs cadeaux à faire.",
+      ] },
+      { heading: "Quelle date limite de commande afficher pour Noël ?", paragraphs: [
+        "Calcule ta date limite à partir du délai réel de livraison de ton fournisseur, puis ajoute quelques jours de marge. Affiche-la dans la barre d'annonce et sur les fiches produit : « Commande avant le [date] pour recevoir avant Noël ». Après cette date, propose plutôt une carte cadeau.",
+      ] },
+      { heading: "Questions fréquentes sur les ventes de Noël", paragraphs: [
+        "Quand commencer à vendre pour Noël ? Prépare tes vidéos et tes fiches dès octobre ou début novembre : les recherches de cadeaux commencent tôt.",
+        "Quels produits éviter à Noël ? Ceux qui arrivent trop tard, les produits fragiles et les produits sous licence ou de marque.",
+        "Faut-il faire des promotions ? Seulement si ta marge le permet, et avec de vraies dates : les fausses urgences font perdre la confiance.",
       ] },
       { heading: "Aller plus loin", paragraphs: [
         "Retrouve 72 idées de produits par univers sur vigenia.com/idees-produits, et notre checklist pour préparer ta boutique en ligne pour Noël sur le blog. Avec Vigenia, tu peux aussi créer l'aperçu de ta boutique gratuitement en quelques minutes.",

@@ -14,6 +14,17 @@ const nextConfig: NextConfig = {
       { source: "/outils", destination: "/app/outils", permanent: false },
       // L'article en double a été fusionné dans la page pilier.
       { source: "/blog/boutique-shopify-cle-en-main", destination: "/boutique-shopify-cle-en-main", permanent: true },
+      // Questions en double avec une page existante : redirigées vers l'originale.
+      { source: "/questions/comment-trouver-un-fournisseur-fiable-sur-aliexpress", destination: "/questions/comment-trouver-un-bon-fournisseur-sur-aliexpress", permanent: true },
+      { source: "/questions/combien-de-produits-mettre-dans-sa-boutique-de-dropshipping", destination: "/questions/combien-de-produits-mettre-sur-sa-boutique-de-dropshipping", permanent: true },
+      { source: "/questions/combien-de-temps-pour-faire-sa-premiere-vente-en-ligne", destination: "/questions/combien-de-temps-pour-avoir-sa-premiere-vente-en-dropshipping", permanent: true },
+      { source: "/questions/peut-on-creer-une-boutique-shopify-avec-l-ia", destination: "/blog/creer-boutique-shopify-avec-ia", permanent: true },
+      { source: "/questions/comment-savoir-si-un-produit-est-sature", destination: "/questions/comment-savoir-si-une-niche-est-saturee", permanent: true },
+      { source: "/questions/comment-trouver-une-niche-rentable-en-e-commerce", destination: "/questions/comment-trouver-sa-niche", permanent: true },
+      { source: "/questions/comment-ajouter-un-avis-client-sur-shopify", destination: "/questions/comment-ajouter-des-avis-clients-sur-shopify", permanent: true },
+      { source: "/vendre/support-de-gobelet-extensible-pour-voiture", destination: "/vendre/support-gobelet", permanent: true },
+      { source: "/vendre/brosse-vapeur-pour-chat", destination: "/vendre/brosse-vapeur-anti-poils", permanent: true },
+      { source: "/vendre/bandes-de-resistance-en-tissu", destination: "/vendre/bandes-elastiques", permanent: true },
       // Deux articles sur le prix de Shopify : fusionnés dans l'ancien (déjà connu de Google).
       { source: "/blog/combien-coute-shopify", destination: "/blog/combien-coute-boutique-shopify", permanent: true },
       // Ouverture de l'app depuis Shopify (installation ou admin) : l'adresse de l'app reçoit ?shop=…&hmac=…
