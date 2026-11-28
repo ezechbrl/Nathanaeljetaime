@@ -10,6 +10,54 @@ export type BlogPost = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "relancer-paniers-abandonnes",
+    title: "Paniers abandonnés : relancer ses clients par e-mail (avec exemples)",
+    excerpt: "Comment relancer un panier abandonné par e-mail sur ta boutique en ligne : quand envoyer les relances, quoi écrire, faut-il offrir une réduction, et comment réduire les abandons avant même qu'ils arrivent.",
+    category: "Conversion",
+    date: "2026-11-28",
+    readingMinutes: 7,
+    sections: [
+      { paragraphs: [
+        "Un panier abandonné, c'est un visiteur qui a ajouté un produit à son panier, parfois même commencé à payer, puis qui est parti sans acheter. Relancer un panier abandonné par e-mail est l'une des actions les plus simples pour récupérer des ventes : la personne a déjà montré de l'intérêt, il faut juste l'aider à finir.",
+        "Dans ce guide, tu vas voir pourquoi les gens abandonnent leur panier, quand et comment les relancer, des exemples d'e-mails à adapter, et comment réduire les abandons à la source.",
+      ] },
+      { heading: "Pourquoi les clients abandonnent leur panier ?", paragraphs: [
+        "Les raisons sont souvent les mêmes. Le plus souvent, ce n'est pas un refus du produit, mais un doute ou un obstacle au moment de payer.",
+      ], list: ["Des frais de livraison découverts au dernier moment", "Un délai de livraison trop long ou pas clair", "Un doute sur la boutique (pas de contact, pas d'avis, site peu clair)", "Un moyen de paiement préféré absent", "Une distraction : le client voulait juste réfléchir ou comparer", "Un paiement trop long sur téléphone"] },
+      { heading: "Quand envoyer un e-mail de panier abandonné ?", paragraphs: [
+        "Un bon rythme pour débuter : un premier e-mail quelques heures après l'abandon, quand le produit est encore en tête, puis éventuellement un deuxième le lendemain ou le surlendemain. Au-delà de deux ou trois e-mails, tu risques d'agacer plus que de convaincre.",
+        "Sur Shopify, les relances de paniers abandonnés s'activent dans les paramètres des notifications et du checkout. Tu peux régler le délai d'envoi et personnaliser le texte.",
+      ] },
+      { heading: "Que mettre dans un e-mail de relance ?", paragraphs: [
+        "Un bon e-mail de relance est court et rassurant. Il rappelle le produit, répond aux doutes les plus fréquents et donne un lien direct vers le panier.",
+      ], list: ["Un objet simple et personnel (« Tu as oublié quelque chose ? »)", "Une photo et le nom du produit", "Une phrase qui rassure : livraison, retours, paiement sécurisé", "Un bouton qui ramène directement au panier", "Une façon de te contacter si la personne a une question"] },
+      { heading: "Exemple d'e-mail de panier abandonné", paragraphs: [
+        "Voici un exemple à adapter à ta boutique et à ton ton :",
+        "Objet : Ton panier t'attend 🙂 — « Salut ! Tu as laissé [nom du produit] dans ton panier. Pas de souci, on l'a gardé pour toi. Pour rappel : livraison suivie en [délai réel], retours possibles selon nos conditions, paiement sécurisé. Une question avant de commander ? Réponds simplement à cet e-mail. [Bouton : Reprendre ma commande] »",
+        "Le deuxième e-mail peut répondre à une question fréquente (taille, entretien, délai) ou montrer le produit utilisé, avec de vrais avis s'il y en a.",
+      ] },
+      { heading: "Faut-il offrir une réduction dans la relance ?", paragraphs: [
+        "Pas forcément dans le premier e-mail : beaucoup de clients reviennent juste parce qu'on les a rassurés. Une petite réduction ou la livraison offerte peut être utile dans le deuxième e-mail, mais vérifie toujours ta marge. Attention aussi à ne pas habituer tes clients à abandonner leur panier pour obtenir une remise.",
+        "La réduction doit être réelle et ses conditions claires (durée, produits concernés).",
+      ] },
+      { heading: "Comment réduire les paniers abandonnés avant même de relancer ?", paragraphs: [
+        "La meilleure relance, c'est celle dont tu n'as pas besoin. Quelques changements réduisent les abandons :",
+      ], list: ["Affiche les frais et le délai de livraison dès la fiche produit", "Propose plusieurs moyens de paiement (carte, Apple Pay, PayPal…)", "Rends le paiement rapide sur téléphone", "Ajoute une FAQ et un contact visibles", "Montre de vrais avis quand tu en as", "Teste toi-même tout le parcours d'achat"] },
+      { heading: "Les règles à respecter", paragraphs: [
+        "Les e-mails de panier abandonné sont liés à une commande commencée, mais ils restent des e-mails commerciaux : respecte les règles de consentement et de désinscription, et explique dans ta politique de confidentialité comment tu utilises les e-mails. Les explications sont sur le site de la CNIL.",
+      ] },
+      { heading: "Comment Vigenia peut t'aider", paragraphs: [
+        "Une boutique claire et rassurante réduit déjà les abandons. Avec Vigenia, l'IA crée l'aperçu complet de ta boutique Shopify : fiche produit qui répond aux questions, FAQ, pages livraison et contact. Tu le vois gratuitement sur vigenia.com, puis tu actives les relances dans Shopify.",
+      ] },
+      { heading: "Questions fréquentes sur les paniers abandonnés", paragraphs: [
+        "Combien d'e-mails de relance envoyer ? Deux, parfois trois, suffisent. Plus, c'est souvent trop.",
+        "Peut-on relancer par SMS ? Certaines applications le permettent, mais il faut le consentement du client et respecter les règles des messages commerciaux.",
+        "Pourquoi mes relances ne marchent pas ? Souvent parce que le problème vient de la boutique elle-même : frais cachés, délai flou, manque de confiance. Corrige d'abord ces points.",
+        "La relance est-elle automatique sur Shopify ? Oui, une fois activée dans les paramètres, Shopify envoie l'e-mail tout seul aux clients qui ont laissé leur e-mail au paiement.",
+      ] },
+    ],
+  },
+  {
     slug: "vendre-sur-instagram-boutique",
     title: "Vendre sur Instagram : faire connaître sa boutique en ligne pas à pas",
     excerpt: "Comment vendre sur Instagram avec ta boutique en ligne : préparer ton compte, quoi publier en Reels et en stories, comment amener les gens vers ta boutique et les erreurs à éviter quand on débute.",
