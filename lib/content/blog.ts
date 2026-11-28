@@ -742,6 +742,12 @@ export const POSTS: BlogPost[] = [
       { heading: "Aller plus vite avec Vigenia", paragraphs: [
         "Les étapes 3 et 4 sont souvent celles qui prennent le plus de temps. Avec Vigenia, tu réponds à quelques questions ou tu colles le lien de ton produit, et l'IA crée ta boutique Shopify : nom, design, textes, photos et pages. L'aperçu est gratuit sur vigenia.com, et tu peux ensuite tout modifier.",
       ] },
+      { heading: "Questions fréquentes pour créer sa boutique en ligne", paragraphs: [
+        "Peut-on créer une boutique en ligne sans savoir coder ? Oui. Les plateformes comme Shopify se règlent avec des menus et des boutons, et un outil comme Vigenia prépare même les textes, le design et les photos.",
+        "Combien de temps pour créer sa boutique ? Une boutique simple peut être prête en une journée si ton produit, tes photos et tes textes sont prêts. Avec l'IA, l'aperçu complet est prêt en quelques minutes.",
+        "Faut-il un statut pour vendre ? Pour vendre régulièrement, oui : renseigne-toi sur les démarches officielles (service-public.fr) avant tes premières ventes.",
+        "Combien de produits pour commencer ? Un produit phare bien présenté suffit souvent pour débuter.",
+      ] },
     ],
   },
   {
@@ -1273,6 +1279,10 @@ export const POSTS: BlogPost[] = [
       { heading: "6. Ce qui n'est pas Shopify mais qu'il faut prévoir", paragraphs: [
       ], list: ["Un ou deux échantillons de ton produit, pour vérifier la qualité et le délai", "Un petit budget pour te faire connaître, si tu choisis la publicité", "La création de la boutique elle-même, si tu ne la fais pas seul", "Une petite réserve pour les imprévus : colis perdu, remboursement"] },
       { heading: "7. La publicité : le vrai poste", paragraphs: ["C'est souvent la plus grosse dépense. Tu peux commencer gratuitement avec du contenu sur TikTok ou Instagram, puis tester la publicité avec un petit budget quand ta fiche produit est prête. Ne mets jamais en pub une boutique que tu n'as pas testée."] },
+      { heading: "Comment estimer ton budget Shopify par mois ?", paragraphs: [
+        "Fais un petit tableau avec deux colonnes : les frais fixes (qui reviennent chaque mois) et les frais variables (qui dépendent de tes ventes). Ça te donne un budget réaliste avant même d'ouvrir ta boutique.",
+        "Mets à jour ce tableau chaque mois avec tes vrais chiffres : tu verras vite ce qui coûte trop cher par rapport à ce que ça t'apporte.",
+      ], list: ["Frais fixes : abonnement Shopify, applications payantes, domaine divisé par 12", "Frais variables : frais de paiement, livraison, publicité", "Coût par vente : produit + livraison + frais de paiement", "Ce qui reste : ta marge réelle"] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
         "Shopify a-t-il une version gratuite ? Shopify propose en général une période d'essai, puis un abonnement payant. Il n'y a pas de formule gratuite pour vendre durablement : vérifie les offres du moment sur le site officiel.",
         "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis. Le domaine se paie une fois par an. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",

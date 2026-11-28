@@ -31,6 +31,7 @@ export default function HomePage() {
             { "@type": "Offer", name: "Ma boutique (paiement unique)", price: String(SINGLE.price), priceCurrency: "EUR" },
             ...PAID_PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} (par mois)`, price: String(p.monthly), priceCurrency: "EUR" })),
           ] },
+        { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HOME_FAQ.slice(0, 5).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       ]) }} />
       <Hero />
       <BeforeAfterSlider />

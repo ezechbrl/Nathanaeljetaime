@@ -1,6 +1,6 @@
 {
  "note": "Pages les plus proches de l'offre Vigenia (créer une boutique Shopify avec l'IA). Elles sont renforcées en boucle, 5 par passage SEO, pour viser le top 10 Google. next = prochaine page à renforcer ; round = nombre de tours.",
- "next": 0,
+ "next": 5,
  "round": 1,
  "pages": [
   "/boutique-shopify-cle-en-main",
@@ -150,6 +150,9 @@
   "/questions/pourquoi-un-paiement-est-refuse-sur-ma-boutique",
   "/questions/faut-il-un-mediateur-de-la-consommation-pour-une-boutique-en-ligne",
   "/questions/peut-on-vendre-des-jouets-en-dropshipping",
-  "/questions/comment-trouver-un-slogan-pour-sa-boutique"
+  "/questions/comment-trouver-un-slogan-pour-sa-boutique",
+  "/questions/comment-publier-sa-boutique-shopify",
+  "/questions/comment-creer-un-compte-shopify",
+  "/questions/quel-budget-pour-creer-une-boutique-en-ligne-avec-l-ia"
  ]
 }

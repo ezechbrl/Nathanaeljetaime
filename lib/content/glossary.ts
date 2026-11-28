@@ -187,6 +187,9 @@ export const GLOSSARY: Term[] = [
   // Passage SEO du 28 novembre
   { term: "Produits liés", def: "Produits proposés à côté d'un produit, parce qu'ils vont bien ensemble ou intéressent les mêmes clients.", example: "Sous une lampe, la boutique propose l'ampoule de rechange et un abat-jour.", tip: "Propose 2 à 4 produits vraiment utiles avec le produit principal.", related: ["Cross-sell", "Panier moyen"] },
   { term: "Saisonnier", def: "Se dit d'un produit dont les ventes montent fortement à une période de l'année puis retombent.", example: "Une guirlande de Noël se vend surtout de novembre à décembre.", tip: "Prépare tes contenus avant le pic et ne stocke pas trop.", related: ["Saisonnalité", "Stock"] },
+  // Passage SEO du 28 novembre
+  { term: "Mise en ligne", def: "Moment où la boutique est ouverte au public : le mot de passe est retiré et les clients peuvent acheter.", example: "Après la commande test, tu retires le mot de passe et ta boutique est en ligne.", tip: "Prépare tes premières vidéos avant le jour de la mise en ligne.", related: ["Boutique en ligne", "Shopify"] },
+  { term: "Niche saturée", def: "Niche où beaucoup de vendeurs proposent le même produit, au même prix, avec les mêmes visuels.", example: "Des dizaines de boutiques vendent la même lampe avec les mêmes photos.", tip: "Cherche un public plus précis ou un angle différent plutôt que d'abandonner.", related: ["Niche", "Positionnement"] },
 ];
 
 export const termSlug = (t: string) =>

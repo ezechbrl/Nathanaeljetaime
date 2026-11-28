@@ -15,6 +15,8 @@ const PRICING_FAQ = [
   { q: "Starter ou Pro ?", a: "Starter est fait pour débuter : 1 boutique Shopify, avec un produit que tu peux changer quand tu veux. Pro est fait pour les vendeurs déjà lancés : jusqu'à 3 boutiques pour tester plusieurs produits en même temps, et 2× plus de crédit IA. Tu peux changer d'offre à tout moment." },
   { q: "Puis-je arrêter à tout moment ?", a: "Oui. Si tu arrêtes, ta boutique et tout son contenu restent sur ton compte Shopify." },
   { q: "Que se passe-t-il si j'utilise beaucoup l'IA ?", a: "L'IA fonctionne avec un crédit qui se recharge toutes les 5 heures, et une limite par semaine. Tu vois ton crédit restant en permanence dans ton espace, et on te prévient avant la limite. Si tu l'atteins, l'IA se met en pause quelques heures (24 h pour la limite de la semaine), puis repart. Un usage normal ne l'atteint pas. Tu as un besoin plus important (agence, nombreuses boutiques) ? Écris-nous." },
+  { q: "Ma boutique ou abonnement : que choisir ?", a: "« Ma boutique » (39 € une fois) te donne une boutique complète, sans abonnement, avec 7 jours de retouches. L'abonnement Starter (29 € par mois) ou Pro (59 € par mois) est fait pour créer plusieurs boutiques ou continuer à les améliorer avec l'IA." },
+  { q: "Combien coûte une boutique Shopify au total avec Vigenia ?", a: "Il y a deux coûts : Vigenia pour créer la boutique (aperçu gratuit, puis 39 € une fois ou un abonnement dès 29 € par mois) et l'abonnement Shopify, payé à Shopify, dont les tarifs à jour sont sur son site officiel." },
   { q: "L'abonnement Shopify est-il inclus ?", a: "Non. Shopify facture son propre abonnement pour héberger ta boutique. Notre offre couvre la création, l'édition et l'optimisation par l'IA." },
 ];
 
@@ -30,6 +32,7 @@ export default function PricingPage() {
       </PageHero>
       <Container><PricingCards /></Container>
       <FaqSection title="Questions sur les tarifs" items={PRICING_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: PRICING_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <FinalCta />
     </>
   );
