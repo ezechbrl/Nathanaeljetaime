@@ -184,6 +184,9 @@ export const GLOSSARY: Term[] = [
   // Passage SEO du 28 novembre
   { term: "MOQ", def: "Quantité minimum de commande exigée par un fournisseur, surtout chez les fabricants sur Alibaba.", example: "Un fabricant accepte de vendre ton produit à partir de 100 unités.", tip: "Demande toujours si le MOQ peut être plus bas pour une première commande.", related: ["Fournisseur", "Grossiste", "Stock"] },
   { term: "OEM", def: "Fabrication d'un produit existant avec ta marque, ton logo ou ton emballage, par le fabricant d'origine.", example: "Une gourde fabriquée par un fournisseur, mais avec ton logo gravé.", tip: "Valide toujours un échantillon personnalisé avant la grosse commande.", related: ["Marque blanche", "Packaging", "Sourcing"] },
+  // Passage SEO du 28 novembre
+  { term: "Produits liés", def: "Produits proposés à côté d'un produit, parce qu'ils vont bien ensemble ou intéressent les mêmes clients.", example: "Sous une lampe, la boutique propose l'ampoule de rechange et un abat-jour.", tip: "Propose 2 à 4 produits vraiment utiles avec le produit principal.", related: ["Cross-sell", "Panier moyen"] },
+  { term: "Saisonnier", def: "Se dit d'un produit dont les ventes montent fortement à une période de l'année puis retombent.", example: "Une guirlande de Noël se vend surtout de novembre à décembre.", tip: "Prépare tes contenus avant le pic et ne stocke pas trop.", related: ["Saisonnalité", "Stock"] },
 ];
 
 export const termSlug = (t: string) =>

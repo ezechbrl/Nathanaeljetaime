@@ -621,4 +621,10 @@ export const EXTRA_PRODUCTS: ExtraProduct[] = [
   { niche: "voyage", name: "Organiseur de chargeurs", brief: "Pochette pour ranger chargeurs, câbles et batterie", why: "Retrouver tout de suite ses câbles en voyage.", video: "Ouvrir la pochette et montrer chaque câble à sa place.", watch: "Montre les dimensions avec une batterie à côté." },
   // Passage SEO du 28 novembre
 
+  // Passage SEO du 28 novembre
+  { niche: "tech", name: "Lampe de bureau sans fil rechargeable", brief: "Lampe LED sans fil à poser ou à accrocher, rechargeable", why: "Éclairer un bureau ou une étagère sans câble qui traîne.", video: "Poser la lampe sur un bureau en désordre de câbles, puis la déplacer d'un geste.", watch: "Annonce l'autonomie mesurée et vérifie le marquage CE." },
+  { niche: "maison", name: "Organiseur de tiroir modulable", brief: "Séparateurs ajustables pour ranger les tiroirs", why: "Les tiroirs fourre-tout sont un agacement quotidien.", video: "Un tiroir en vrac, puis rangé en 30 secondes.", watch: "Donne les dimensions et vérifie la solidité des clips." },
+  { niche: "cuisine", name: "Boîte à pain en bois", brief: "Boîte à pain avec couvercle qui sert aussi de planche", why: "Garder le pain frais plus longtemps et désencombrer le plan de travail.", video: "Ranger la baguette, puis retourner le couvercle pour couper.", watch: "Indique le type de bois et comment l'entretenir." },
+  { niche: "animaux", name: "Brosse à dents doigt pour chien", brief: "Doigtier en silicone pour brosser les dents du chien", why: "Les maîtres cherchent un moyen simple de prendre soin des dents de leur chien.", video: "Montrer le geste doux sur un chien calme.", watch: "Pas de promesse vétérinaire ; vérifie la matière." },
+  { niche: "voyage", name: "Porte-passeport tour de cou", brief: "Pochette plate à porter sous les vêtements", why: "Garder passeport et cartes en sécurité dans les foules.", video: "Glisser les papiers dans la pochette et la cacher sous un t-shirt.", watch: "Précise les dimensions et si la pochette bloque le RFID ou non." },
 ];
