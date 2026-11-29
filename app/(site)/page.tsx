@@ -1,9 +1,6 @@
-import { PhoneNotifications } from "@/components/site/PhoneNotifications";
-import { BuyerReviews } from "@/components/site/BuyerReviews";
-import { BeforeAfterSlider } from "@/components/site/BeforeAfterSlider";
 import { FaqSection } from "@/components/site/Faq";
-import { FinalCta } from "@/components/site/FinalCta";
 import { Hero } from "@/components/site/Hero";
+import { LpSteps } from "@/components/site/LpSteps";
 import { ShowcaseGrid } from "@/components/site/ShowcaseGrid";
 import { Reviews } from "@/components/site/Reviews";
 import { StickyCta } from "@/components/site/StickyCta";
@@ -33,13 +30,11 @@ export default function HomePage() {
           ] },
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HOME_FAQ.slice(0, 5).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       ]) }} />
+      {/* Accueil raccourci (30 nov.) : titre et création, démo, 3 étapes, boutiques, avis réels, questions. */}
       <Hero />
-      <BeforeAfterSlider />
+      <LpSteps />
       <ShowcaseGrid />
-      <PhoneNotifications />
-      <BuyerReviews />
       <Reviews />
-      <div className="hidden sm:block"><FinalCta /></div>
       <FaqSection
         title={<>Les questions qu'on nous <span className="serif-white">pose vraiment</span></>}
         subtitle="Prix, Shopify, résultat : on répond franchement."

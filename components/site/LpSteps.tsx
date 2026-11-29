@@ -1,0 +1,55 @@
+import { Check, MessageSquare, ShoppingBag } from "lucide-react";
+import { LogoMark } from "@/components/ui/Logo";
+
+// Accueil : comment ça marche, en 3 blocs (un visuel, l'étape, le titre, une phrase). Visuels faits avec de vraies boutiques Vigenia.
+const card = "overflow-hidden rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgb(20_60_46/0.55),rgb(8_22_17/0.8))] p-5 sm:p-8";
+const pill = "inline-flex rounded-[12px] border border-[#3dff9a]/35 bg-[#3dff9a]/10 px-3.5 py-1.5 text-[14px] font-semibold text-[#3dff9a]";
+
+function Step({ n, title, text, children }: { n: number; title: string; text: string; children: React.ReactNode }) {
+  return (
+    <article className={card}>
+      <div className="rounded-[20px] border border-white/[0.07] bg-black/25 p-4 sm:p-6">{children}</div>
+      <div className="mt-7 px-1 sm:px-2">
+        <span className={pill}>Étape {n}</span>
+        <h3 className="mt-4 text-[clamp(1.6rem,1.2rem+1.2vw,2.2rem)] font-semibold leading-tight tracking-[-0.03em]">{title}</h3>
+        <p className="mt-3 max-w-[60ch] text-[16px] leading-relaxed text-fg-muted sm:text-[17px]">{text}</p>
+      </div>
+    </article>
+  );
+}
+
+export function LpSteps() {
+  return (
+    <section className="px-4 py-20 sm:px-6 sm:py-28">
+      <h2 className="mx-auto max-w-3xl text-center text-[clamp(2.2rem,1.4rem+3vw,3.6rem)] font-semibold leading-[1.05] tracking-[-0.04em]">Ta boutique Shopify <span className="serif-accent accent-line">en 3 étapes</span></h2>
+      <div className="mx-auto mt-12 grid max-w-[1000px] gap-6">
+        <Step n={1} title="Décris ton produit ou colle un lien" text="Une phrase suffit, ou le lien de ton produit chez ton fournisseur (AliExpress, CJ…). Pas d'idée ? Choisis dans nos idées de produits.">
+          <div className="ml-auto max-w-[88%] rounded-[16px] rounded-br-[4px] border border-white/10 bg-[#0f2a20] px-4 py-3">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#3dff9a]">Ton idée</p>
+            <p className="mt-1 text-[15px] text-white/90">Un blender nomade pour faire ses smoothies partout.</p>
+          </div>
+          <div className="mt-3 flex items-center gap-2 text-[13px] text-fg-muted"><span className="h-2 w-2 animate-pulse rounded-full bg-[#3dff9a]" />Vigenia analyse ton marché, ta cible et tes concurrents…</div>
+        </Step>
+        <Step n={2} title="L'IA crée toute ta boutique" text="Nom, couleurs, textes qui donnent envie d'acheter, photos pro, vrais avis clients et offres par lot. Tu regardes tout avant de payer : l'aperçu est gratuit.">
+          <div className="grid grid-cols-[1.6fr_1fr] gap-3">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/showcase/ouate-store.jpg" alt="Accueil d'une boutique créée avec Vigenia" loading="lazy" className="h-full w-full rounded-[12px] object-cover object-left-top" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/showcase/pulpe-product.png" alt="Fiche produit d'une boutique créée avec Vigenia" loading="lazy" className="aspect-[9/16] h-full w-full rounded-[12px] object-cover object-top" />
+          </div>
+        </Step>
+        <Step n={3} title="Publie sur Shopify, puis améliore en parlant à l'IA" text="Ta boutique s'installe sur ton propre compte Shopify, guidé pas à pas. Ensuite, tu changes ce que tu veux en une phrase : un texte, une photo, une section.">
+          <div className="flex items-center justify-between gap-3">
+            <span className="grid justify-items-center gap-2 text-[13px] text-fg-muted"><span className="grid h-16 w-16 place-items-center rounded-[18px] bg-white text-[#5e8e3e] shadow-lg"><ShoppingBag className="h-8 w-8" /></span>Shopify</span>
+            <span aria-hidden className="h-[2px] flex-1 bg-[repeating-linear-gradient(90deg,#3dff9a_0_10px,transparent_10px_18px)]" />
+            <span className="grid justify-items-center gap-2 text-[13px] text-fg-muted"><span className="grid h-16 w-16 place-items-center rounded-[18px] border border-[#3dff9a]/30 bg-[#0f2a20]"><LogoMark className="h-10 w-10" /></span>Vigenia</span>
+          </div>
+          <div className="mt-5 grid gap-2">
+            <p className="flex items-center gap-2 rounded-[12px] border border-white/10 bg-black/30 px-3.5 py-2.5 text-[14px]"><MessageSquare className="h-4 w-4 text-fg-muted" />Ajoute une section avis clients sur l'accueil</p>
+            <p className="flex w-fit items-center gap-2 rounded-full border border-[#3dff9a]/30 bg-[#3dff9a]/10 px-3.5 py-2 text-[14px] text-white">Section ajoutée <Check className="h-4 w-4 text-[#3dff9a]" /></p>
+          </div>
+        </Step>
+      </div>
+    </section>
+  );
+}
