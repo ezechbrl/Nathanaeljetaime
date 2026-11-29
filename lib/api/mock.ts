@@ -260,7 +260,12 @@ function tick(job: State["jobs"][number]): Job {
       store.plan = { ...base, brand: { ...base.brand, ...o?.brand, colors: store.theme.colors }, homepage: { ...base.homepage, ...o?.homepage }, product: { ...base.product, ...o?.product }, ...(o?.reviews ? { reviews: o.reviews as unknown as StorePlan["reviews"] } : {}) } as StorePlan;
       store.updatedAt = iso();
       s.versions.push({ id: uid("ver"), storeId: store.id, label: "Version initiale", createdAt: iso(), snapshot: { theme: store.theme, plan: store.plan } });
-      s.assets.push(...seedAssets(store.id));
+      // Vidéo de démo : une vraie boutique complète (plan, thème, photos) peut être imposée telle quelle.
+      const full = (o as { full?: { theme: Store["theme"]; plan: StorePlan; assets: { kind: string; url: string; w: number; h: number }[] } } | null)?.full;
+      if (full) {
+        store.theme = full.theme; store.plan = full.plan; store.name = full.plan.brand.name;
+        s.assets.push(...full.assets.map((a, i) => ({ id: `${store.id}_r${i}`, storeId: store.id, kind: a.kind, slot: a.url.split("/").pop()!.split("-")[0], url: a.url, width: a.w, height: a.h, prompt: null, createdAt: iso() }) as unknown as Asset));
+      } else s.assets.push(...seedAssets(store.id));
       s.recommendations.push(...seedRecommendations(store.id));
     }
     if (store && job.kind === "publish") {
