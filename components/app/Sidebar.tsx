@@ -86,7 +86,7 @@ function SidebarBody() {
   }
 
   return (
-    <div className="flex h-full flex-col gap-1 p-3">
+    <div className="flex min-h-full flex-col gap-1 p-3">
       {/* Le logo est déjà dans la barre du haut sur téléphone. */}
       <div className="hidden px-1.5 pb-4 pt-1 lg:block"><Logo href="/app" /></div>
       <NavLink href="/app" icon={Home} exact tint="green">Accueil</NavLink>
@@ -159,7 +159,7 @@ export function Sidebar() {
       {open && (
         <div className="fixed inset-0 top-14 z-40 overflow-y-auto bg-bg lg:hidden"><SidebarBody /></div>
       )}
-      <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 border-r border-white/[0.06] bg-black/10 backdrop-blur-sm lg:block">
+      <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 overflow-y-auto overscroll-contain border-r border-white/[0.06] bg-black/10 backdrop-blur-sm lg:block">
         <SidebarBody />
       </aside>
     </>
