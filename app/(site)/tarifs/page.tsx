@@ -7,7 +7,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PricingCards } from "@/components/site/Pricing";
 
-export const metadata: Metadata = { title: "Prix : ta boutique Shopify créée par l'IA dès 39 €", alternates: { canonical: "/tarifs" }, description: "Vigenia : ta boutique en paiement unique à 39 €, ou un abonnement Starter à 29 € par mois et Pro à 59 € par mois (249 € et 499 € par an). Sans engagement." };
+export const metadata: Metadata = { title: { absolute: "Vigenia : tarifs et aperçu gratuit de ta boutique Shopify IA" }, alternates: { canonical: "/tarifs" }, description: "Teste Vigenia gratuitement : l'aperçu de ta boutique Shopify est offert. Ensuite, choisis la formule qui te va : une boutique unique ou un abonnement sans engagement." };
 
 const PRICING_FAQ = [
   { q: "Comment je paie ?", a: "Par carte bancaire, sur une page de paiement sécurisée (Stripe). Tes factures sont disponibles dans ton espace Abonnement, et tu peux arrêter quand tu veux." },

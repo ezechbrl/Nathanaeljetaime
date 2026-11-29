@@ -43,7 +43,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Fiche « organisation » pour Google et Bing : nom, site et logo affichés dans les résultats. */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: site.name, url: "https://vigenia.com", logo: "https://vigenia.com/brand/icon-512.png" }) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify([
+            { "@context": "https://schema.org", "@type": "Organization", "@id": "https://vigenia.com/#org", name: site.name, alternateName: ["Vigenia.com", "Vigenia IA"], url: "https://vigenia.com", logo: "https://vigenia.com/brand/icon-512.png", image: "https://vigenia.com/brand/icon-512.png" },
+            { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://vigenia.com/#site", name: site.name, alternateName: "Vigenia.com", url: "https://vigenia.com", inLanguage: "fr-FR", publisher: { "@id": "https://vigenia.com/#org" } },
+          ]) }}
         />
         <noscript>
           <style>{`[data-reveal]{opacity:1!important;transform:none!important;filter:none!important}`}</style>

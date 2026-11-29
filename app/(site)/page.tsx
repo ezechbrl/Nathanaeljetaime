@@ -12,7 +12,7 @@ import { HOME_FAQ } from "@/lib/content/faq";
 import { PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 
 export const metadata: Metadata = {
-  title: { absolute: "Créer une boutique Shopify avec l'IA en 3 minutes · Vigenia" },
+  title: { absolute: "Vigenia : créer une boutique Shopify avec l'IA en 3 minutes" },
   alternates: { canonical: "/" },
 };
 
