@@ -261,17 +261,20 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
         ) : null}
       </div>
       <div>
-        <h2 className={cn("text-[2rem] leading-[1.05] tracking-[-0.02em]", H, mobile && "text-[1.7rem]")}>{prod.title}</h2>
-        {reviews && reviews.average >= 1 && <p className="mt-2 flex items-center gap-2 text-sm"><Stars rating={reviews.average} /><strong>{reviews.average.toFixed(1).replace(".", ",")}</strong>{reviews.total > 0 && <span className="underline underline-offset-2 opacity-70">({reviews.total.toLocaleString("fr-FR")} avis)</span>}</p>}
+        {/* Modèle « fiche produit qui vend » : note d'abord, petit nom de marque, puis le titre en grand. */}
+        {reviews && reviews.average >= 1 && <p className="flex items-center gap-2 text-sm"><Stars rating={reviews.average} /><span>Noté <strong>{reviews.average.toFixed(1).replace(".", ",")}/5</strong>{reviews.total > 0 && <span className="opacity-70"> · {reviews.total.toLocaleString("fr-FR")} avis</span>}</span></p>}
+        <p className="mt-3 text-[12px] font-bold uppercase tracking-[0.14em]" style={{ color: accent }}>{plan.brand.name}</p>
+        <h2 className={cn("mt-1 text-[2rem] leading-[1.05] tracking-[-0.02em]", H, mobile && "text-[1.7rem]")}>{prod.title}</h2>
         <p className="mt-2 text-[15px] opacity-70">{prod.subtitle}</p>
         <p className="mt-4 flex items-center gap-3 text-2xl font-bold">
           {eur(bundles.length ? price * bundles[bundle].quantity * (1 - bundles[bundle].discountPercent / 100) : price)}
           {!bundles.length && cmp > price && <><s className="text-base font-normal opacity-50">{eur(cmp)}</s><span className="rounded-full px-2.5 py-1 text-[11px] font-bold" style={{ background: accent, color: onAccent }}>-{Math.round((1 - price / cmp) * 100)} %</span></>}
         </p>
         <hr className="my-5" style={{ borderColor: `${primary}24` }} />
-        <ul className="space-y-2.5 text-[15px]">{prod.bulletPoints.map((b) => <li key={b} className="flex gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: accent }} />{b}</li>)}</ul>
+        <ul className="space-y-3 text-[15px]">{prod.bulletPoints.map((b) => <li key={b} className="flex gap-2.5"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full" style={{ background: accent, color: onAccent }}><Check className="h-3 w-3" strokeWidth={3.5} /></span>{b}</li>)}</ul>
         {bundles.length > 0 && (
           <div className="mt-6 space-y-3.5">
+            <p className={cn("text-[1.15rem]", H)}>Choisis ton offre</p>
             {bundles.map((b, i) => {
               const total = price * b.quantity * (1 - b.discountPercent / 100);
               const full = (cmp > price ? cmp : price) * b.quantity;
@@ -280,20 +283,21 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
                 <button type="button" key={b.quantity} onClick={() => setBundle(i)} className="relative grid w-full grid-cols-[auto_1fr_auto] items-center gap-3 rounded-[16px] border-[1.5px] p-3 text-left transition-all" style={{ borderColor: on ? accent : `${primary}29`, background: on ? mix(background, accent, 0.09) : "transparent", boxShadow: on ? `0 0 0 1px ${accent}` : undefined }}>
                   {b.badge && <span className="absolute -top-2.5 left-4 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider" style={{ background: primary, color: background }}>{b.badge}</span>}
                   <span className="relative h-12 w-12 overflow-hidden rounded-[10px]"><Img a={imgs.gallery[0]} className="h-full rounded-none" /><span className="absolute bottom-0.5 right-0.5 rounded-full bg-white px-1.5 text-[10px] font-bold text-black">×{b.quantity}</span></span>
-                  <span><span className="block text-[15px] font-bold">{b.label}</span><span className="text-sm"><strong>{eur(total)}</strong>{full > total + 0.01 && <s className="ml-2 opacity-50">{eur(full)}</s>}</span>{full > total + 0.01 && <span className="block text-xs font-semibold" style={{ color: accent }}>Économise {eur(full - total)}</span>}</span>
-                  <span className="grid h-5 w-5 place-items-center rounded-full border-2" style={{ borderColor: on ? accent : `${primary}4d` }}>{on && <span className="h-2.5 w-2.5 rounded-full" style={{ background: accent }} />}</span>
+                  <span><span className="block text-[15px] font-bold">{b.label}</span>{full > total + 0.01 ? <span className="block text-xs font-semibold" style={{ color: accent }}>Tu économises {eur(full - total)}</span> : <span className="block text-xs opacity-60">{b.quantity > 1 ? `${eur(total / b.quantity)} l'unité` : "Pour essayer"}</span>}</span>
+                  <span className="text-right"><strong className="block text-[16px]">{eur(total)}</strong>{full > total + 0.01 && <s className="text-xs opacity-50">{eur(full)}</s>}</span>
                 </button>
               );
             })}
           </div>
         )}
-        <button type="button" onClick={() => { const b = bundles[bundle]; setCart({ qty: b?.quantity ?? 1, unit: b ? price * (1 - b.discountPercent / 100) : price, label: b ? b.label : prod.title }); setCartOpen(true); }} className="mt-5 flex w-full items-center justify-center rounded-full py-4 text-sm font-semibold shadow-lg transition-transform hover:scale-[1.01]" style={{ background: accent, color: onAccent }}>
+        {shipOffer && <p className="mt-5 flex items-center justify-center gap-2 text-[13px]"><span className="h-2 w-2 rounded-full bg-[#22c55e]" />{shipOffer}</p>}
+        <button type="button" onClick={() => { const b = bundles[bundle]; setCart({ qty: b?.quantity ?? 1, unit: b ? price * (1 - b.discountPercent / 100) : price, label: b ? b.label : prod.title }); setCartOpen(true); }} className="mt-3 flex w-full items-center justify-center rounded-[14px] py-[18px] text-[15px] font-bold uppercase tracking-[0.06em] shadow-lg transition-transform hover:scale-[1.01]" style={{ background: accent, color: onAccent }}>
           Ajouter au panier{bundles.length ? ` — ${eur(price * bundles[bundle].quantity * (1 - bundles[bundle].discountPercent / 100))}` : ""}
         </button>
         <PayBadges />
-        {prod.guarantee && <p className="mt-4 flex gap-2 border-t pt-4 text-sm" style={{ borderColor: `${primary}1f` }}><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" style={{ color: accent }} />{prod.guarantee}</p>}
+        {/* Garantie en grand, comme une bannière (texte réel de la boutique). */}
+        {prod.guarantee && <div className="mt-5 flex items-center gap-3 rounded-[16px] p-4" style={{ background: accent, color: onAccent }}><ShieldCheck className="h-7 w-7 shrink-0" /><p className="text-[14px] font-semibold leading-snug">{prod.guarantee}</p></div>}
         <div className="mt-4 space-y-2.5 rounded-[18px] border p-4 text-[13px]" style={{ borderColor: `${primary}14`, background: `${primary}08` }}>
-          {shipOffer && <p className="flex items-center gap-2.5"><Truck className="h-4 w-4 opacity-70" />{shipOffer}</p>}
           {returnOffer && <p className="flex items-center gap-2.5"><RotateCcw className="h-4 w-4 opacity-70" />{returnOffer}</p>}
           <p className="flex items-center gap-2.5"><Lock className="h-4 w-4 opacity-70" />Paiement sécurisé</p>
         </div>
