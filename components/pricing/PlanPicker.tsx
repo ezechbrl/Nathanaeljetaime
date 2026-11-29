@@ -40,8 +40,8 @@ const perDay = (amount: number, interval: Interval) => (amount / (interval === "
 
 // Choix de l'offre, version minimaliste : une liste à cocher, le prix par jour à droite,
 // et une barre en bas (collée à l'écran sur téléphone) avec le prix choisi et « Continuer ».
-export function PlanPicker({ interval, left, offer = false, waitlist = false, withSingle = false, percent = 0, cta }: {
-  interval: Interval; left?: Left | null; offer?: boolean; waitlist?: boolean; withSingle?: boolean; percent?: number;
+export function PlanPicker({ interval, onInterval, left, offer = false, waitlist = false, withSingle = false, percent = 0, cta }: {
+  interval: Interval; onInterval?: (v: Interval) => void; left?: Left | null; offer?: boolean; waitlist?: boolean; withSingle?: boolean; percent?: number;
   cta: (choice: Choice, interval: Interval) => ReactNode;
 }) {
   const [choice, setChoice] = useState<Choice>("pro");
@@ -69,38 +69,83 @@ export function PlanPicker({ interval, left, offer = false, waitlist = false, wi
   });
 
   const current = rows.find((r) => r.id === choice) ?? rows[0];
+  const subs = rows.filter((r) => r.id !== "single");
+  const single = rows.find((r) => r.id === "single");
+  // Dernière offre d'abonnement choisie (Starter par défaut), gardée quand on passe par « Ma boutique ».
+  const [subPick, setSubPick] = useState<Choice>("pro");
+  const sub = subs.find((r) => r.id === subPick) ?? subs[0];
+  const subOn = current.id !== "single";
+  const pickSub = (id: Choice) => { setSubPick(id); setChoice(id); };
+  const dot = (on: boolean, tone: "green" | "yellow") => (
+    <span className={cn("grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 transition-colors", on ? (tone === "green" ? "border-[#14b886] bg-[#14b886]" : "border-[#facc15] bg-[#facc15]") : "border-white/30")}>
+      {on && <Check className={cn("h-4 w-4", tone === "green" ? "text-white" : "text-[#1f1d0c]")} strokeWidth={3.5} />}
+    </span>
+  );
 
   return (
     <div>
-      <div role="radiogroup" aria-label="Choisis ton offre" className="space-y-4">
-        {rows.map((r) => {
-          const on = r.id === current.id;
-          return (
-            <button key={r.id} type="button" role="radio" aria-checked={on} onClick={() => setChoice(r.id)}
-              className={cn("relative block w-full rounded-[22px] border p-5 text-left transition-all sm:p-6",
-                on ? "border-[1.5px] border-[#14b886] bg-[#0f1a17] shadow-[0_0_34px_-8px_rgb(20_184_134/0.75),inset_0_0_24px_-12px_rgb(20_184_134/0.5)]" : "border-white/10 bg-black/25 hover:border-white/20")}>
-              {r.badge && (
-                <span className={cn("absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.08em]",
-                  r.badge.tone === "green" ? "bg-[linear-gradient(180deg,#14b886,#00876a)] glow-hover text-white" : "border border-[#fde047]/40 bg-[#1f1d0c] text-[#fef08a]")}>
-                  {r.badge.tone === "green" && <Sparkles className="h-3.5 w-3.5" />}{r.badge.text}
-                </span>
-              )}
-              <span className="flex items-center gap-4">
-              <span className={cn("grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 transition-colors", on ? "border-[#14b886] bg-[#14b886]" : "border-white/30")}>
-                {on && <Check className="h-4 w-4 text-white" strokeWidth={3.5} />}
-              </span>
+      <div role="radiogroup" aria-label="Choisis ton offre" className="space-y-5">
+        {/* Abonnement : Starter et Pro regroupés, au mois ou à l'année. */}
+        <div role="radio" aria-checked={subOn} tabIndex={0} onClick={() => !subOn && setChoice(sub.id)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") setChoice(sub.id); }}
+          className={cn("relative block w-full cursor-pointer rounded-[22px] border p-5 text-left transition-all sm:p-6",
+            subOn ? "border-[1.5px] border-[#14b886] bg-[#0f1a17] shadow-[0_0_34px_-8px_rgb(20_184_134/0.75),inset_0_0_24px_-12px_rgb(20_184_134/0.5)]" : "border-white/10 bg-black/25 hover:border-white/20")}>
+          <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.08em] text-white"><Sparkles className="h-3.5 w-3.5" />Le plus avantageux</span>
+          <span className="flex items-center gap-4">
+            {dot(subOn, "green")}
+            <span className="min-w-0 flex-1">
+              <span className="block text-[1.25rem] font-semibold tracking-[-0.02em] text-white">Abonnement</span>
+              <span className="mt-1 block text-[15px] text-fg-muted">{sub.price}</span>
+            </span>
+            <span className="shrink-0 text-right">{sub.right}</span>
+          </span>
+          {/* Deux gros boutons : Starter d'abord, Pro à côté. */}
+          <span role="radiogroup" aria-label="Starter ou Pro" className="mt-4 grid grid-cols-2 gap-2 sm:ml-11">
+            {subs.map((r) => {
+              const on = subOn && r.id === sub.id;
+              return (
+                <button key={r.id} type="button" role="radio" aria-checked={on} onClick={(e) => { e.stopPropagation(); pickSub(r.id); }}
+                  className={cn("rounded-[14px] border px-3 py-3 text-center transition-all",
+                    on ? "border-[#14b886] bg-[#14b886]/15 text-white" : r.id === sub.id ? "border-white/25 bg-white/[0.04] text-white" : "border-white/10 bg-black/20 text-fg-muted hover:border-white/25 hover:text-white")}>
+                  <span className="block text-[17px] font-semibold">{r.name}</span>
+                  <span className="mt-0.5 block text-[12.5px] text-fg-muted">{r.short}</span>
+                </button>
+              );
+            })}
+          </span>
+          {onInterval && (
+            <span role="radiogroup" aria-label="Période" className="mt-2 grid grid-cols-2 gap-2 sm:ml-11">
+              {(["month", "year"] as const).map((v) => (
+                <button key={v} type="button" role="radio" aria-checked={interval === v} onClick={(e) => { e.stopPropagation(); onInterval(v); setChoice(sub.id); }}
+                  className={cn("rounded-full border px-3 py-1.5 text-[13px] font-semibold transition-colors", interval === v ? "border-white bg-white text-[#03140d]" : "border-white/10 text-fg-muted hover:text-white")}>
+                  {v === "month" ? "Mensuel" : <>Annuel <span className={interval === v ? "text-[#00876a]" : "text-[#3dff9a]"}>−{Math.round((1 - PAID_PLANS[0].yearly / (PAID_PLANS[0].monthly * 12)) * 100)} %</span></>}
+                </button>
+              ))}
+            </span>
+          )}
+          <span className="mt-3.5 block space-y-1.5 rounded-[14px] border border-white/10 bg-black/20 px-3.5 py-3 sm:ml-11">
+            {POINTS[sub.id].map((t) => <span key={t} className="flex gap-2 text-[13.5px] leading-snug text-fg"><Check className={cn("mt-0.5 h-3.5 w-3.5 shrink-0", TONE[sub.id])} strokeWidth={3} />{t}</span>)}
+          </span>
+        </div>
+
+        {/* Ma boutique : paiement unique, dans une autre couleur (jaune doux). */}
+        {single && (
+          <button type="button" role="radio" aria-checked={!subOn} onClick={() => setChoice("single")}
+            className={cn("relative block w-full rounded-[22px] border p-5 text-left transition-all sm:p-6",
+              !subOn ? "border-[1.5px] border-[#facc15]/80 bg-[#1a180c] shadow-[0_0_30px_-10px_rgb(250_204_21/0.55)]" : "border-[#fde047]/20 bg-[#fde047]/[0.03] hover:border-[#fde047]/35")}>
+            <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full border border-[#fde047]/40 bg-[#1f1d0c] px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.08em] text-[#fef08a]">Sans abonnement</span>
+            <span className="flex items-center gap-4">
+              {dot(!subOn, "yellow")}
               <span className="min-w-0 flex-1">
-                <span className="block text-[1.25rem] font-semibold tracking-[-0.02em] text-white">{r.name}</span>
-                <span className="mt-1 block text-[15px] text-fg-muted">{r.price}</span>
+                <span className="block text-[1.25rem] font-semibold tracking-[-0.02em] text-white">{single.name}</span>
+                <span className="mt-1 block text-[15px] text-fg-muted">{single.price}</span>
               </span>
-              <span className="shrink-0 text-right">{r.right}</span>
-              </span>
-              <span className="mt-3.5 block space-y-1.5 rounded-[14px] border border-white/10 bg-black/20 px-3.5 py-3 sm:ml-11">
-                {POINTS[r.id].map((t) => <span key={t} className="flex gap-2 text-[13.5px] leading-snug text-fg"><Check className={cn("mt-0.5 h-3.5 w-3.5 shrink-0", TONE[r.id])} strokeWidth={3} />{t}</span>)}
-              </span>
-            </button>
-          );
-        })}
+              <span className="shrink-0 text-right">{single.right}</span>
+            </span>
+            <span className="mt-3.5 block space-y-1.5 rounded-[14px] border border-white/10 bg-black/20 px-3.5 py-3 sm:ml-11">
+              {POINTS.single.map((t) => <span key={t} className="flex gap-2 text-[13.5px] leading-snug text-fg"><Check className={cn("mt-0.5 h-3.5 w-3.5 shrink-0", TONE.single)} strokeWidth={3} />{t}</span>)}
+            </span>
+          </button>
+        )}
       </div>
 
       {/* Barre du bas : collée en bas de l'écran pendant qu'on choisit. */}

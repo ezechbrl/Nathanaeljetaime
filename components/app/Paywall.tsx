@@ -7,7 +7,7 @@ import { Spinner } from "@/components/ui/Button";
 import { useToast } from "@/components/ui/Toast";
 import * as api from "@/lib/api/client";
 import type { GenerateStoreInput } from "@/lib/api/types";
-import { AuroraBackground, IntervalToggle, OfferBanner, TrustRow, useCountdown, type Interval } from "@/components/pricing/PlanCards";
+import { AuroraBackground, OfferBanner, TrustRow, useCountdown, type Interval } from "@/components/pricing/PlanCards";
 import { useApi } from "@/lib/api/hooks";
 import { PAID_PLANS, type Plan } from "@/lib/content/pricing";
 import { PlanPicker, pickerButtonClass } from "@/components/pricing/PlanPicker";
@@ -133,10 +133,10 @@ export function Paywall({ brief, draft, unlockStoreId, initialInterval = "month"
           </li>
         ))}
       </ul>
-      <div className="mt-6"><IntervalToggle value={interval} onChange={setPeriod} /></div>
       <div className="mx-auto mt-9 max-w-[640px]">
         <PlanPicker
           interval={interval}
+          onInterval={setPeriod}
           left={left}
           waitlist={waitlist}
           withSingle

@@ -3,7 +3,7 @@
 import { ArrowRight, Check } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import { AuroraBackground, IntervalToggle, TrustRow, type Interval } from "@/components/pricing/PlanCards";
+import { AuroraBackground, TrustRow, type Interval } from "@/components/pricing/PlanCards";
 import { PlanPicker, pickerButtonClass } from "@/components/pricing/PlanPicker";
 import { CTA } from "@/lib/launch";
 import { AI_FAIR_USE, PAID_PLANS, SINGLE, showBarred } from "@/lib/content/pricing";
@@ -18,10 +18,10 @@ export function PricingCards() {
         <p className="text-[15px] font-bold uppercase tracking-[0.04em]">Ta boutique à {SINGLE.price} €{showBarred() ? <> au lieu de <s className="decoration-[#ef4444]">{SINGLE.was} €</s></> : null}</p>
         <p className="text-[12.5px] text-fg-muted">« Ma boutique », en paiement unique, sans abonnement : elle est à toi pour toujours.</p>
       </div>
-      <IntervalToggle value={interval} onChange={setPeriod} />
-      <div className="mx-auto mt-10 max-w-[640px]">
+      <div className="mx-auto mt-8 max-w-[640px]">
         <PlanPicker
           interval={interval}
+          onInterval={setPeriod}
           offer
           withSingle
           cta={(choice, iv) => (
