@@ -85,10 +85,14 @@ export function Paywall({ brief, draft, unlockStoreId, initialInterval = "month"
   }
 
   // « Ma boutique » : paiement unique pour la boutique d'aperçu (page Stripe préparée au survol, comme les offres).
+  // Option « 5 visuels pub » : cochée ou non, la page Stripe préparée est refaite.
+  const [adPack, setAdPackState] = useState(false);
+  const adPackRef = useRef(false);
+  const setAdPack = (v: boolean) => { adPackRef.current = v; setAdPackState(v); single.current = null; };
   const single = useRef<Promise<{ url: string }> | null>(null);
   const prepareSingle = () => {
     if (!unlockStoreId) return null;
-    single.current ??= api.startSingleCheckout(unlockStoreId, true);
+    single.current ??= api.startSingleCheckout(unlockStoreId, true, adPackRef.current);
     single.current.catch(() => { single.current = null; });
     return single.current;
   };
@@ -97,7 +101,20 @@ export function Paywall({ brief, draft, unlockStoreId, initialInterval = "month"
     setBusy("single");
     savePending();
     try {
-      const { url } = await (prepareSingle() ?? api.startSingleCheckout(unlockStoreId));
+      const { url } = await (prepareSingle() ?? api.startSingleCheckout(unlockStoreId, false, adPackRef.current));
+      window.location.href = url;
+    } catch (e) {
+      toast((e as Error).message, "error");
+      setBusy(null);
+    }
+  }
+
+  // « À vie » : paiement unique de 150 €.
+  async function buyLifetime() {
+    setBusy("lifetime");
+    savePending();
+    try {
+      const { url } = await api.startOneTime("lifetime");
       window.location.href = url;
     } catch (e) {
       toast((e as Error).message, "error");
@@ -141,8 +158,15 @@ export function Paywall({ brief, draft, unlockStoreId, initialInterval = "month"
           waitlist={waitlist}
           withSingle
           percent={billing.data?.discountPercent ?? 0}
+          adPack={adPack}
+          onAdPack={unlockStoreId ? setAdPack : undefined}
           cta={(choice, iv) => {
             const plan = PAID_PLANS.find((p) => p.id === choice);
+            if (choice === "lifetime") return (
+              <button type="button" onClick={buyLifetime} disabled={!!busy} className={pickerButtonClass}>
+                {busy === "lifetime" ? <Spinner /> : <>Continuer <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></>}
+              </button>
+            );
             // « Ma boutique » sans aperçu à débloquer : on crée d'abord l'aperçu gratuit, puis on paie dessus.
             if (choice === "single" && !unlockStoreId) return <Link href="/app" className={pickerButtonClass}>Créer mon aperçu <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></Link>;
             return choice === "single" || !plan ? (

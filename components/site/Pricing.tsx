@@ -25,7 +25,7 @@ export function PricingCards() {
           offer
           withSingle
           cta={(choice, iv) => (
-            <Link href={choice === "single" ? "/quiz" : `/inscription?plan=${choice}&interval=${iv}`} className={pickerButtonClass}>
+            <Link href={choice === "single" ? "/quiz" : choice === "lifetime" ? "/inscription?plan=lifetime" : `/inscription?plan=${choice}&interval=${iv}`} className={pickerButtonClass}>
               Continuer <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
           )}

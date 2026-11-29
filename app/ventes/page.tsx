@@ -28,7 +28,7 @@ const PERIODS = [
   { id: "all", label: "Depuis le début", vs: "" },
 ] as const;
 type PeriodId = (typeof PERIODS)[number]["id"];
-const PLAN_NAME: Record<string, string> = { pro: "Starter", agency: "Pro", single: "Ma boutique" };
+const PLAN_NAME: Record<string, string> = { pro: "Starter", agency: "Pro", single: "Ma boutique", lifetime: "À vie", extend: "+7 jours", upgrade: "Starter (1er mois offert)" };
 const eur = (cents: number) => formatMoney(cents, "EUR");
 const pct = (n: number) => `${(n * 100).toLocaleString("fr-FR", { maximumFractionDigits: 1 })} %`;
 const VAPID = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
@@ -611,7 +611,7 @@ function Dashboard({ s }: { s: OwnerStats }) {
             {s.recent.map((r, i) => (
               <li key={i} className="flex items-center gap-3 py-3">
                 <span className={cn("rounded-full px-2 py-0.5 text-[11px] font-medium", r.kind === "cancel" ? "bg-[#fee8e5] text-[#b42318]" : r.kind === "new" ? "bg-[#d9f7e8] text-[#0a6b48]" : "bg-[#f1f1f1] text-[#444]")}>
-                  {r.kind === "new" ? "Nouvel abonné" : r.kind === "payment" ? (r.plan === "single" ? "Achat unique" : "Renouvellement") : "Arrêt"}
+                  {r.kind === "new" ? "Nouvel abonné" : r.kind === "payment" ? (["single", "lifetime", "extend"].includes(r.plan ?? "") ? "Achat unique" : "Renouvellement") : "Arrêt"}
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate">{PLAN_NAME[r.plan ?? ""] ?? r.plan}{r.email && <span className="text-[#8a8a8a]"> · {r.email}</span>}</span>

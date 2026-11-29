@@ -5,15 +5,19 @@ import { HttpError } from "./http";
 import { db, must } from "./supabase";
 
 // Quotas par offre (doivent correspondre à lib/content/pricing.ts).
-export const LIMITS: Record<PlanId, { stores: number; conversations: number; images: number; shops: number }> = {
+// « lite » : offre « À vie » après ses 3 premiers mois (limites réduites, voir LITE dans lib/content/pricing.ts).
+export type QuotaPlan = PlanId | "lite";
+export const quotaPlan = (u: { plan: PlanId; lite?: boolean }): QuotaPlan => (u.lite ? "lite" : u.plan);
+export const LIMITS: Record<QuotaPlan, { stores: number; conversations: number; images: number; shops: number }> = {
   free: { stores: 0, conversations: 0, images: 0, shops: 1 }, // sans abonnement
   pro: { stores: 999, conversations: 150, images: 100, shops: 1 }, // offre Starter
   agency: { stores: 999, conversations: 400, images: 300, shops: 3 }, // offre Pro
+  lite: { stores: 1, conversations: 50, images: 30, shops: 1 }, // « À vie », après 3 mois
 };
 
 export const period = () => new Date().toISOString().slice(0, 7);
 
-export async function getUsage(userId: string, plan: PlanId): Promise<Usage> {
+export async function getUsage(userId: string, plan: QuotaPlan): Promise<Usage> {
   const monthStart = `${period()}-01T00:00:00Z`;
   const [u, stores, aiBudget, made] = await Promise.all([
     db().from("usage").select("conversations, images").eq("user_id", userId).eq("period", period()).maybeSingle(),
@@ -34,7 +38,7 @@ export async function getUsage(userId: string, plan: PlanId): Promise<Usage> {
   };
 }
 
-export async function assertQuota(userId: string, plan: PlanId, kind: "conversations" | "images" | "stores") {
+export async function assertQuota(userId: string, plan: QuotaPlan, kind: "conversations" | "images" | "stores") {
   const u = await getUsage(userId, plan);
   if (u[kind].used >= u[kind].limit) {
     const what = { conversations: "messages à l'IA", images: "images", stores: "boutiques" }[kind];

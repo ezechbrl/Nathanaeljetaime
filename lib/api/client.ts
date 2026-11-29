@@ -95,6 +95,12 @@ export const sendMessage = (storeId: string, content: string) =>
     : mock.sendMessage(storeId, content);
 
 // Images
+// Option « 5 visuels pub » de « Ma boutique ».
+export type AdVisuals = { paid: boolean; visuals: { url: string; hook: string }[] };
+export const getAdVisuals = (storeId: string): Promise<AdVisuals> =>
+  live ? request<AdVisuals>(`/api/stores/${storeId}/ads`) : Promise.resolve({ paid: false, visuals: [] });
+export const createAdVisuals = (storeId: string): Promise<AdVisuals> =>
+  live ? request<AdVisuals>(`/api/stores/${storeId}/ads`, { method: "POST" }) : Promise.resolve({ paid: false, visuals: [] });
 export const listAssets = (storeId: string) =>
   live ? request<{ assets: Asset[] }>(`/api/stores/${storeId}/assets`) : mock.listAssets(storeId);
 export const generateAsset = (storeId: string, input: { prompt: string; kind: Asset["kind"]; aspectRatio: "1:1" | "4:5" | "16:9" }) =>
@@ -122,16 +128,26 @@ export const dismissRecommendation = (id: string) =>
   live ? request<{ recommendation: Recommendation }>(`/api/recommendations/${id}/dismiss`, { method: "POST" }) : mock.setRecommendation(id, "dismissed");
 
 // Facturation
-export type Billing = { subscription: Subscription; usage: Usage; invoices: Invoice[]; offerEndsAt: string | null; offerKind?: "waitlist" | "launch" | null; discountPercent?: number; discountUntil?: string | null };
+export type BillingExtras = {
+  lifetime: { since: string; liteFrom: string; lite: boolean } | null; // offre « À vie »
+  upgrade: { endsAt: string; freeDays: number } | null; // après « Ma boutique » : Starter, 1er mois offert
+  singleUntil: string | null; // fin des retouches « Ma boutique »
+  canExtend: boolean; // +7 jours de retouches possibles
+  extendDays: number;
+};
+export type Billing = { subscription: Subscription; usage: Usage; invoices: Invoice[]; offerEndsAt: string | null; offerKind?: "waitlist" | "launch" | null; discountPercent?: number; discountUntil?: string | null; extras?: BillingExtras };
 export const getBilling = (sync = false): Promise<Billing> =>
   live ? request<Billing>(`/api/billing${sync ? "?sync=1" : ""}`) : mock.getBilling();
 // Paiement unique « Ma boutique » pour une boutique d'aperçu.
-export const startSingleCheckout = (storeId: string, prefetch = false) =>
-  live ? request<{ url: string }>("/api/billing/checkout", { method: "POST", json: { plan: "single", storeId, prefetch } }) : mock.checkout("pro");
-export const startCheckout = (plan: "pro" | "agency", interval: "month" | "year", prefetch = false) =>
+export const startSingleCheckout = (storeId: string, prefetch = false, adPack = false) =>
+  live ? request<{ url: string }>("/api/billing/checkout", { method: "POST", json: { plan: "single", storeId, prefetch, adPack } }) : mock.checkout("pro");
+// Paiements « À vie », « +7 jours de retouches » et Starter avec 1er mois offert (après « Ma boutique »).
+export const startOneTime = (plan: "lifetime" | "extend" | "upgrade", prefetch = false) =>
+  live ? request<{ url: string }>("/api/billing/checkout", { method: "POST", json: { plan, prefetch } }) : mock.checkout("pro");
+export const startCheckout = (plan: "pro" | "agency", interval: "month" | "quarter" | "year", prefetch = false) =>
   live ? request<{ url: string }>("/api/billing/checkout", { method: "POST", json: { plan, interval, prefetch } }) : mock.checkout(plan);
 // Clic sur « Payer » quand la page de paiement était déjà prête (préparée au survol) : compté dans l'entonnoir.
-export const logCheckoutOpened = (plan: "pro" | "agency", interval: "month" | "year") => {
+export const logCheckoutOpened = (plan: "pro" | "agency" | "single" | "lifetime" | "extend" | "upgrade", interval?: "month" | "quarter" | "year") => {
   if (!live) return;
   const payload = JSON.stringify({ plan, interval, opened: true });
   try {

@@ -1,6 +1,7 @@
 "use client";
 
 import { SupplierCard } from "@/components/app/SupplierCard";
+import { AdVisualsCard } from "@/components/app/AdVisualsCard";
 import { ExternalLink, History, RotateCcw, Trash2 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -89,6 +90,7 @@ export default function StoreDashboard() {
 
         <aside className="space-y-4">
           <StoreCoach store={store} assets={assets.data?.assets} />
+          <AdVisualsCard store={store} />
           <SupplierCard store={store} onSaved={setStore} />
           <ThemeColorsCard store={store} />
           {store.status === "published" && <TestimonialCard />}

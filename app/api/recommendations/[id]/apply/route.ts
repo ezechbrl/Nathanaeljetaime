@@ -2,7 +2,7 @@ import { ownedStore, requireUser } from "@/lib/server/auth";
 import { editPlan } from "@/lib/server/ai";
 import { HttpError, json, notFound, route } from "@/lib/server/http";
 import { toRecommendation, toStore } from "@/lib/server/mappers";
-import { assertQuota, consume } from "@/lib/server/quota";
+import { assertQuota, consume, quotaPlan } from "@/lib/server/quota";
 import { assertAiBudget } from "@/lib/server/budget";
 import { db, must } from "@/lib/server/supabase";
 import type { StorePlan } from "@/lib/store-schema";
@@ -17,8 +17,8 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (_req, { pa
   if (!reco) throw notFound();
   const store = await ownedStore(user.id, reco.store_id);
   if (!store.plan) throw new HttpError(409, "conflict", "La boutique n'est pas prête.");
-  await assertAiBudget(user.id, user.plan); // abonnement requis + crédit d'IA
-  await assertQuota(user.id, user.plan, "conversations");
+  await assertAiBudget(user.id, quotaPlan(user)); // abonnement requis + crédit d'IA
+  await assertQuota(user.id, quotaPlan(user), "conversations");
   const result = await editPlan({ plan: store.plan as StorePlan, language: store.language, history: [], message: reco.instruction || reco.title, userId: user.id });
   await consume(user.id, "conversations");
   const theme = { ...(store.theme as Record<string, unknown>), colors: result.plan.brand.colors };

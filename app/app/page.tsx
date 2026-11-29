@@ -1,5 +1,6 @@
 "use client";
 
+import { SingleExtras } from "@/components/app/SingleExtras";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -70,6 +71,7 @@ export default function AppHome() {
         </div>
         <div className="relative mt-10">
           <Suspense><Welcome /><CreateStore /></Suspense>
+          {(user.single || user.lifetime || user.singleStoreId) && <SingleExtras compact />}
           <div className="mx-auto mt-14 max-w-[1100px]">
             <p className="mb-4 text-center text-[15px] font-medium text-fg-muted">Comment ça marche, en 15 secondes</p>
             <div className="rounded-[17px] bg-white/10 p-[1.5px]">

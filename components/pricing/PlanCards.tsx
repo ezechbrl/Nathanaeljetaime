@@ -3,9 +3,9 @@
 import { Check, CreditCard, Headphones, Rocket, ShieldCheck, ShoppingBag, Sparkles, Star, Timer, X, Zap } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
-import { PAID_PLANS, SINGLE, SINGLE_FEATURES, SINGLE_MISSING, WAITLIST_PRICES, euro, showBarred, withOffer, type Plan, type PlanFeature } from "@/lib/content/pricing";
+import { PAID_PLANS, QUARTER, SINGLE, SINGLE_FEATURES, SINGLE_MISSING, WAITLIST_PRICES, euro, showBarred, withOffer, type Plan, type PlanFeature } from "@/lib/content/pricing";
 
-export type Interval = "month" | "year";
+export type Interval = "month" | "quarter" | "year";
 
 // Fond « aurore » vert, commun à la page Tarifs et à l'écran d'abonnement.
 export function AuroraBackground({ className }: { className?: string }) {
@@ -32,6 +32,8 @@ export function IntervalToggle({ value, onChange }: { value: Interval; onChange:
 // Prix payé à chaque période (mois ou an) ; avec une offre, `was` est le prix normal (barré).
 // `waitlist` : prix réservé aux inscrits de la liste d'attente (plus bas que l'offre de lancement).
 export function planPrice(plan: Plan, interval: Interval, offer = false, waitlist = false) {
+  // 3 mois (Starter seulement) : barré = 3 mois payés au mois (comparaison réelle entre nos formules).
+  if (interval === "quarter") return { billed: QUARTER.price, was: plan.monthly * 3 };
   const billed = interval === "year" ? plan.yearly : plan.monthly;
   if (offer && waitlist && plan.id !== "free") return { billed: WAITLIST_PRICES[plan.id][interval === "year" ? "yearly" : "monthly"], was: withOffer(billed) }; // barré : le prix des autres (offre de lancement)
   // Prix barré : l'ancien prix réellement payé (39 € / 79 € par mois), pendant 30 jours seulement.

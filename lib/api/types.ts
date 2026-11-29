@@ -22,6 +22,8 @@ export type User = {
   single?: boolean; // achat « Ma boutique » encore valable (7 jours)
   singleUntil?: string | null;
   singleStoreId?: string | null; // boutique achetée avec « Ma boutique » (téléchargeable pour toujours)
+  lifetime?: boolean; // offre « À vie »
+  lite?: boolean; // « À vie » après 3 mois : limites réduites
 };
 
 export type Usage = {
@@ -156,7 +158,7 @@ export type Insight = { storeId: string; summary: string; createdAt: string };
 export type Subscription = {
   plan: PlanId;
   status: "active" | "trialing" | "past_due" | "canceled";
-  interval: "month" | "year" | null;
+  interval: "month" | "quarter" | "year" | null;
   renewsAt: string | null;
   cancelAtPeriodEnd: boolean;
   amount?: number | null; // montant réellement payé par période, en centimes (offre de lancement comprise)

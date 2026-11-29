@@ -1,4 +1,5 @@
 import { after } from "next/server";
+import { quotaPlan } from "@/lib/server/quota";
 import { ownedStore, requireUser } from "@/lib/server/auth";
 import { assertAiBudget } from "@/lib/server/budget";
 import { HttpError, json, route } from "@/lib/server/http";
@@ -14,7 +15,7 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (_req, { pa
   const store = await ownedStore(user.id, (await params).id);
   if (store.status !== "locked") throw new HttpError(409, "conflict", "Cette boutique est déjà débloquée.");
   if (user.single && user.single_store_id !== store.id) throw new HttpError(402, "subscription_required", "Ton achat « Ma boutique » couvre une autre boutique. Prends un abonnement pour débloquer celle-ci.");
-  await assertAiBudget(user.id, user.plan); // abonnement requis
+  await assertAiBudget(user.id, quotaPlan(user)); // abonnement requis
   // Une seule génération, même si le bouton est cliqué deux fois.
   const claimed = must(await db().from("stores").update({ status: "generating", updated_at: new Date().toISOString() }).eq("id", store.id).eq("status", "locked").select("*")) as typeof store[];
   if (!claimed.length) throw new HttpError(409, "conflict", "Le déblocage est déjà en cours.");

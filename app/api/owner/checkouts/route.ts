@@ -18,7 +18,7 @@ export const GET = route(async () => {
       const k = `${e.plan}${e.billing_interval ? `:${e.billing_interval}` : ""}`;
       p.plans[k] = (p.plans[k] ?? 0) + 1;
       p.last = e.created_at;
-    } else if (e.kind !== "payment" || e.plan === "single") p.paid = true; // « Ma boutique » = paiement plan single
+    } else if (e.kind !== "payment" || ["single", "lifetime", "extend"].includes(e.plan)) p.paid = true; // paiements uniques (Ma boutique, À vie, +7 jours)
     people.set(e.user_id, p);
   }
   const list = [...people.values()].filter((p) => p.opens > 0);

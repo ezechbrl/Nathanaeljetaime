@@ -3,7 +3,7 @@ import { ownedStore, requireUser } from "@/lib/server/auth";
 import { editPlan } from "@/lib/server/ai";
 import { body, HttpError, json, route } from "@/lib/server/http";
 import { toMessage, toStore } from "@/lib/server/mappers";
-import { assertQuota, consume, rateLimit } from "@/lib/server/quota";
+import { assertQuota, consume, rateLimit, quotaPlan } from "@/lib/server/quota";
 import { assertAiBudget } from "@/lib/server/budget";
 import { db, must } from "@/lib/server/supabase";
 import type { StorePlan } from "@/lib/store-schema";
@@ -58,8 +58,8 @@ export const POST = route<Ctx>(async (req, { params }) => {
   if (color) {
     result = colorEdit(store.plan as StorePlan, color);
   } else {
-    await step("crédit", () => assertAiBudget(user.id, user.plan)); // abonnement requis + crédit d'IA
-    await step("quota", () => assertQuota(user.id, user.plan, "conversations"));
+    await step("crédit", () => assertAiBudget(user.id, quotaPlan(user))); // abonnement requis + crédit d'IA
+    await step("quota", () => assertQuota(user.id, quotaPlan(user), "conversations"));
     const history = (await step("historique", async () => must(await db().from("chat_messages").select("role, content").eq("store_id", store.id).order("created_at", { ascending: false }).limit(10))) as { role: "user" | "assistant"; content: string }[]).reverse();
     result = await step("IA", () => editPlan({ plan: store.plan as StorePlan, language: store.language, history, message: content, userId: user.id }));
     await step("compteur", () => consume(user.id, "conversations"));

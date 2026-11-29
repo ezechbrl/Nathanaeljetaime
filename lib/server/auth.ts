@@ -1,5 +1,6 @@
 import "server-only";
 import { HttpError } from "./http";
+import { LIFETIME } from "@/lib/content/pricing";
 import { authClient, db, must } from "./supabase";
 
 export type UserRow = {
@@ -20,6 +21,9 @@ export type UserRow = {
   discount_until?: string | null;
   single_store_id?: string | null;
   single?: boolean; // calculé : achat « Ma boutique » encore valable (et pas d'abonnement)
+  lifetime_since?: string | null; // achat « À vie »
+  lifetime?: boolean; // calculé : « À vie » (sans abonnement)
+  lite?: boolean; // calculé : « À vie » après ses 3 premiers mois (limites réduites)
 };
 
 // Utilisateur connecté (ou erreur 401). Crée sa fiche au premier passage (ex. connexion Google).
@@ -55,7 +59,13 @@ export async function requireUser(): Promise<UserRow & { email_verified: boolean
 }
 
 // Achat « Ma boutique » encore valable : mêmes droits qu'un Starter pendant 7 jours (une seule boutique).
+// « À vie » : droits Starter les 3 premiers mois, puis limites réduites (« lite »), sans fin.
 export function withSingle<T extends UserRow>(row: T): T {
+  if (row.plan === "free" && row.lifetime_since) {
+    const full = new Date(row.lifetime_since);
+    full.setMonth(full.getMonth() + LIFETIME.fullMonths);
+    return { ...row, plan: "pro", lifetime: true, lite: Date.now() > full.getTime() };
+  }
   if (row.plan === "free" && row.single_until && new Date(row.single_until).getTime() > Date.now()) return { ...row, plan: "pro", single: true };
   return row;
 }

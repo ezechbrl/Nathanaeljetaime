@@ -6,6 +6,7 @@ import { sendLaunchEmails } from "@/lib/server/launch-mail";
 import { sendOfferReminders } from "@/lib/server/offer-reminders";
 import { sendHesitationFollowups } from "@/lib/server/hesitation-followup";
 import { refreshEmailEvents } from "@/lib/server/email-tracking";
+import { sendUpgradeOffers } from "@/lib/server/upgrade-mail";
 
 export const maxDuration = 120;
 
@@ -19,7 +20,9 @@ export async function GET(req: Request) {
   const reminders = await sendOfferReminders();
   // Ceux qui hésitent (réponse sur l'aperçu ou paiement ouvert sans payer) : un e-mail rassurant + −15 %.
   const followups = await sendHesitationFollowups().catch((e) => { console.warn("Relance hésitation", (e as Error).message); return -1; });
+  // Acheteurs « Ma boutique » au 5e jour : Starter avec le premier mois offert.
+  const upgrades = await sendUpgradeOffers().catch((e) => { console.warn("Offre jour 5", (e as Error).message); return -1; });
   // État des mails envoyés (délivré, ouvert, cliqué) relu chez Resend.
   const emails = await refreshEmailEvents().catch((e) => { console.warn("Suivi des mails", (e as Error).message); return -1; });
-  return NextResponse.json({ reminders, followups, launch, impact, emails });
+  return NextResponse.json({ reminders, followups, upgrades, launch, impact, emails });
 }

@@ -70,7 +70,7 @@ export const GET = route(async () => {
   // Vrais visiteurs : ni robots (filtrés à l'enregistrement), ni passages venant de Shopify.
   const realVisits: Record<string, any>[] = visits.filter((v) => !v.excluded).map((v) => ({ ...v, created_at: v.first_seen as string }));
   const active = subs.filter((s) => s.status === "active" && (s.shopify_subscription_id || s.stripe_subscription_id) && !s.test && s.plan !== "free");
-  const monthly = (s: Record<string, any>) => toEur(Number(s.amount_cents ?? 0), s.currency) / (s.interval === "year" ? 12 : 1);
+  const monthly = (s: Record<string, any>) => toEur(Number(s.amount_cents ?? 0), s.currency) / (s.interval === "year" ? 12 : s.interval === "quarter" ? 3 : 1);
   // MRR = abonnements qui vont continuer. Ceux qui ont programmé leur arrêt sont comptés à part (encore payés jusqu'à la fin de la période).
   const ending = active.filter((s) => s.cancel_at_period_end);
   const mrr = Math.round(active.filter((s) => !s.cancel_at_period_end).reduce((t, s) => t + monthly(s), 0));

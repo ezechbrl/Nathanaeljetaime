@@ -70,6 +70,17 @@ export const SINGLE = { price: 39, was: 49, offer: 39, days: 7 };
 // La loi demande que le prix barré soit le plus bas des 30 derniers jours : ils disparaissent tout seuls après.
 export const BARRED_UNTIL = "2026-12-23T23:00:00Z";
 export const showBarred = () => Date.now() < new Date(BARRED_UNTIL).getTime();
+// Abonnement Starter payé tous les 3 mois (69 € au lieu de 3 × 29 €). Seulement pour Starter.
+export const QUARTER = { price: 69, months: 3 };
+// « À vie » : un seul paiement. Les 3 premiers mois, tout le Starter ; ensuite, à vie, des limites réduites (LITE).
+// Doit correspondre à lib/server/quota.ts (LIMITS.lite) et lib/server/budget.ts (AI_LIMITS.lite).
+export const LIFETIME = { price: 150, fullMonths: 3 };
+export const LITE = { stores: 1, images: 30, conversations: 50 };
+// Options de « Ma boutique » : 5 visuels pub (coché au paiement) et 7 jours de retouches en plus.
+export const ADPACK = { price: 9, count: 5 };
+export const EXTEND = { price: 15, days: 7 };
+// Après « Ma boutique » : à partir du 5e jour, Starter avec le premier mois offert (rien à payer avant 30 jours).
+export const UPGRADE = { fromDay: 5, untilDay: 14, freeDays: 30 };
 export const SINGLE_MISSING = ["Boutiques illimitées", "Éditeur IA sans limite de temps"];
 export const SINGLE_FEATURES = [
   "Ta boutique complète, créée par l'IA",

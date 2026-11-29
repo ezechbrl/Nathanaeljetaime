@@ -2,13 +2,13 @@ import { z } from "zod";
 import { requireUser, type UserRow, withSingle } from "@/lib/server/auth";
 import { body, HttpError, json, noContent, route } from "@/lib/server/http";
 import { toUser } from "@/lib/server/mappers";
-import { getUsage } from "@/lib/server/quota";
+import { getUsage, quotaPlan } from "@/lib/server/quota";
 import { authClient, db, must } from "@/lib/server/supabase";
 import { billingFor } from "@/lib/server/billing";
 
 export const GET = route(async () => {
   const user = await requireUser();
-  return json({ user: toUser(user), usage: await getUsage(user.id, user.plan) });
+  return json({ user: toUser(user), usage: await getUsage(user.id, quotaPlan(user)) });
 });
 
 const Patch = z.object({

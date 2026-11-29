@@ -5,7 +5,7 @@ import { HttpError } from "./http";
 import { db, must } from "./supabase";
 import { falUsdMicros, logCost } from "./costs";
 
-const SIZES = { "1:1": { width: 1024, height: 1024 }, "4:5": { width: 896, height: 1120 }, "16:9": { width: 1344, height: 768 } } as const;
+const SIZES = { "1:1": { width: 1024, height: 1024 }, "4:5": { width: 896, height: 1120 }, "16:9": { width: 1344, height: 768 }, "9:16": { width: 768, height: 1344 } } as const;
 export type AspectRatio = keyof typeof SIZES;
 
 // fal.ai limite le nombre d'images en cours en même temps (erreur 429) : on attend un peu et on réessaie
@@ -58,7 +58,7 @@ export async function generateImage(prompt: string, ratio: AspectRatio, sizeOver
 // Variante d'une image existante (même produit, nouvelle scène) via FLUX Kontext.
 // Pas de repli sur une génération libre : elle inventerait un autre produit. En cas d'échec, la scène est
 // simplement abandonnée (le thème se rabat sur les photos du produit).
-const KONTEXT_RATIO: Record<AspectRatio, string> = { "1:1": "1:1", "4:5": "3:4", "16:9": "16:9" };
+const KONTEXT_RATIO: Record<AspectRatio, string> = { "1:1": "1:1", "4:5": "3:4", "16:9": "16:9", "9:16": "9:16" };
 // Modèles essayés dans l'ordre : Nano Banana sait faire tourner le produit (vrais nouveaux angles) en le
 // gardant identique ; FLUX Kontext sert de secours.
 const EDIT_MODELS = [...new Set([process.env.FAL_EDIT_MODEL ?? "fal-ai/nano-banana/edit", "fal-ai/flux-pro/kontext"])];

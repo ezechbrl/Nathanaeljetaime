@@ -5,7 +5,7 @@ import { badRequest, body, HttpError, json, route } from "@/lib/server/http";
 import { createJob, GENERATE_STEPS, runGeneration, runTeaser, TEASER_STEPS } from "@/lib/server/jobs";
 import { toJob, toStore } from "@/lib/server/mappers";
 import { storeImage } from "@/lib/server/images";
-import { assertQuota, rateLimit } from "@/lib/server/quota";
+import { assertQuota, rateLimit, quotaPlan } from "@/lib/server/quota";
 import { assertAiBudget } from "@/lib/server/budget";
 import { connectionFor } from "@/lib/server/shopify";
 import { db, must } from "@/lib/server/supabase";
@@ -42,8 +42,8 @@ export const POST = route(async (req) => {
     const claimed = must(await db().from("users").update({ free_store_used: true }).eq("id", user.id).eq("free_store_used", false).select("id")) as unknown[];
     if (!claimed.length) throw new HttpError(402, "subscription_required", "Choisis ton offre pour créer ta boutique (sans engagement).");
   } else {
-    await assertAiBudget(user.id, user.plan); // abonnement requis
-    await assertQuota(user.id, user.plan, "stores");
+    await assertAiBudget(user.id, quotaPlan(user)); // abonnement requis
+    await assertQuota(user.id, quotaPlan(user), "stores");
     if (input.mode === "recraft" && !input.productUrl) await connectionFor(user.id, input.shopConnectionId ?? null);
   }
 

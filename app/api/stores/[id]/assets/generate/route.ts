@@ -5,7 +5,7 @@ import { env } from "@/lib/server/env";
 import { body, HttpError, json, route } from "@/lib/server/http";
 import { createJob, runImage } from "@/lib/server/jobs";
 import { toJob } from "@/lib/server/mappers";
-import { assertQuota, consume, rateLimit } from "@/lib/server/quota";
+import { assertQuota, consume, rateLimit, quotaPlan } from "@/lib/server/quota";
 
 export const maxDuration = 120;
 
@@ -22,7 +22,7 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (req, { par
   const input = await body(req, Input);
   await rateLimit(`image:${user.id}`, 10, 60);
   if (user.plan === "free") throw new HttpError(402, "subscription_required", "Choisis ton offre pour générer des images.");
-  await assertQuota(user.id, user.plan, "images");
+  await assertQuota(user.id, quotaPlan(user), "images");
   await consume(user.id, "images");
   const job = await createJob(store.id, user.id, "image", [{ key: "images", label: "Génération de l'image" }], input);
   after(() => runImage(job, store.id));

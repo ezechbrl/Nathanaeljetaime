@@ -3,23 +3,29 @@ import type Anthropic from "@anthropic-ai/sdk";
 import type { PlanId } from "@/lib/api/types";
 import { HttpError } from "./http";
 import { db, must } from "./supabase";
+import { withSingle, type UserRow } from "./auth";
 
 // Deux limites d'IA par client et par offre, comme Claude :
 //   - une recharge toutes les SESSION_HOURS heures (session) ;
 //   - une limite par semaine glissante, puis 24 h de pause.
 // Montants en euros. À garder cohérents avec la page Tarifs (lib/content/pricing.ts).
-export const AI_LIMITS: Record<PlanId, { session: number; week: number }> = {
+type BudgetPlan = PlanId | "lite";
+export const AI_LIMITS: Record<BudgetPlan, { session: number; week: number }> = {
   free: { session: 0, week: 0 }, // sans abonnement : pas d'IA
   pro: { session: 1, week: 3 }, // offre Starter
   agency: { session: 2, week: 7 }, // offre Pro
+  lite: { session: 0.5, week: 1.5 }, // « À vie », après 3 mois
 };
 export const SESSION_HOURS = 5;
 const USD_TO_EUR = 0.92; // à ajuster si le taux de change bouge beaucoup
 const micros = (eur: number) => Math.round(eur * 1_000_000);
 
-async function planOf(userId: string): Promise<PlanId> {
-  const row = must(await db().from("users").select("plan").eq("id", userId).maybeSingle()) as { plan: PlanId } | null;
-  return row?.plan ?? "free";
+// Offre réelle du client, avec « Ma boutique » (7 jours) et « À vie » (Starter puis limites réduites).
+async function planOf(userId: string): Promise<BudgetPlan> {
+  const row = must(await db().from("users").select("*").eq("id", userId).maybeSingle()) as UserRow | null;
+  if (!row) return "free";
+  const u = withSingle(row);
+  return u.lite ? "lite" : u.plan;
 }
 
 // Tarifs Claude Opus 5.5, en dollars par million de tokens.
@@ -45,7 +51,7 @@ function wait(until: string) {
 
 const eurText = (n: number) => n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 
-function blockedError(until: string, reason: "week" | "session", plan: PlanId) {
+function blockedError(until: string, reason: "week" | "session", plan: BudgetPlan) {
   const l = AI_LIMITS[plan];
   const upsell = plan === "free" ? " Active un abonnement Vigenia pour utiliser l'IA." : plan === "pro" ? " Passe à l'offre Pro pour 2× plus de crédit." : "";
   return reason === "session"
@@ -54,7 +60,7 @@ function blockedError(until: string, reason: "week" | "session", plan: PlanId) {
 }
 
 // Renvoie la fin du blocage (et sa raison) si le client ne peut pas utiliser l'IA, sinon null.
-export async function aiBlock(userId: string, plan?: PlanId): Promise<{ until: string; reason: "week" | "session" } | null> {
+export async function aiBlock(userId: string, plan?: BudgetPlan): Promise<{ until: string; reason: "week" | "session" } | null> {
   const l = AI_LIMITS[plan ?? (await planOf(userId))];
   const rows = must(await db().rpc("ai_budget_check", { p_user: userId, p_week_budget: micros(l.week), p_session_budget: micros(l.session), p_session_seconds: SESSION_HOURS * 3600 })) as
     { blocked_until: string | null; reason: "week" | "session" | null }[];
@@ -62,7 +68,7 @@ export async function aiBlock(userId: string, plan?: PlanId): Promise<{ until: s
   return r?.blocked_until && r.reason ? { until: r.blocked_until, reason: r.reason } : null;
 }
 
-export async function assertAiBudget(userId: string, plan?: PlanId) {
+export async function assertAiBudget(userId: string, plan?: BudgetPlan) {
   const p = plan ?? (await planOf(userId));
   // Pas d'offre gratuite : l'IA est réservée aux abonnés.
   if (p === "free") throw new HttpError(402, "subscription_required", "Choisis ton offre pour utiliser l'IA (sans engagement).");
@@ -76,7 +82,7 @@ export async function chargeAi(userId: string, cost: number) {
   must(await db().rpc("ai_budget_add", { p_user: userId, p_micros: cost, p_week_budget: micros(l.week) }));
 }
 
-export async function aiBudgetStatus(userId: string, plan: PlanId) {
+export async function aiBudgetStatus(userId: string, plan: BudgetPlan) {
   const l = AI_LIMITS[plan];
   const row = must(await db().from("users").select("ai_spent_micros, ai_window_start, ai_blocked_until, ai_session_start, ai_session_spent_micros").eq("id", userId).maybeSingle()) as
     { ai_spent_micros: number; ai_window_start: string; ai_blocked_until: string | null; ai_session_start: string | null; ai_session_spent_micros: number } | null;

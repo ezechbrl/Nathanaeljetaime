@@ -3,7 +3,7 @@ import { CANCEL_REASONS, cancelLabel } from "@/lib/content/cancel";
 import Stripe from "stripe";
 import type { Invoice, PlanId, Subscription } from "@/lib/api/types";
 import { formatMoney } from "@/lib/format";
-import { LAUNCH_OFFER, PLANS, SINGLE, WAITLIST_PRICES, withOffer } from "@/lib/content/pricing";
+import { ADPACK, EXTEND, LAUNCH_OFFER, LIFETIME, PLANS, QUARTER, SINGLE, UPGRADE, WAITLIST_PRICES, withOffer } from "@/lib/content/pricing";
 import { env } from "./env";
 import { HttpError } from "./http";
 import { notifyOwner, saleMessage } from "./notify";
@@ -17,6 +17,7 @@ import type { UserRow } from "./auth";
 // reste le même à vie pour cet abonnement : aucun identifiant de prix à configurer dans Stripe.
 
 type PaidPlan = "pro" | "agency";
+export type BillingInterval = "month" | "quarter" | "year";
 const NAMES: Record<PaidPlan, string> = { pro: "Vigenia Starter", agency: "Vigenia Pro" };
 
 let client: Stripe | null = null;
@@ -47,8 +48,9 @@ export const activeDiscount = (user: Pick<UserRow, "discount_percent" | "discoun
 // Prix avec la réduction personnelle (arrondi à l'euro), pour le site et pour Stripe.
 export const discounted = (base: number, percent: number) => Math.round(base * (1 - percent / 100));
 
-export function priceFor(plan: PaidPlan, interval: "month" | "year", offer: "waitlist" | "launch" | null) {
+export function priceFor(plan: PaidPlan, interval: BillingInterval, offer: "waitlist" | "launch" | null) {
   const info = PLANS.find((p) => p.id === plan)!;
+  if (interval === "quarter") return QUARTER.price; // Starter seulement (vérifié avant)
   const base = interval === "year" ? info.yearly : info.monthly;
   if (offer === "waitlist") return WAITLIST_PRICES[plan][interval === "year" ? "yearly" : "monthly"];
   if (offer === "launch") return withOffer(base);
@@ -67,19 +69,32 @@ async function newCustomer(user: UserRow) {
 
 // Page de paiement Stripe pour l'offre choisie. Le client enregistré est utilisé tel quel (un appel Stripe de
 // moins) ; s'il n'existe plus (ex. créé en mode test), on en crée un et on recommence une seule fois.
-export async function checkoutUrl(user: UserRow, plan: PaidPlan, interval: "month" | "year", cookie?: string | null) {
-  const [{ kind: offer }, saved] = await Promise.all([launchOffer(user, cookie), user.stripe_customer_id ?? newCustomer(user)]);
+export async function checkoutUrl(user: UserRow, plan: PaidPlan, interval: BillingInterval, cookie?: string | null, upgrade = false) {
+  if (interval === "quarter" && plan !== "pro") throw new HttpError(400, "invalid_input", "L'offre 3 mois existe seulement pour Starter.");
+  const [{ kind: offer }, saved] = await Promise.all([upgrade ? { kind: null } : launchOffer(user, cookie), user.stripe_customer_id ?? newCustomer(user)]);
   try {
-    return await createSession(user, plan, interval, offer, saved);
+    return await createSession(user, plan, interval, offer, saved, upgrade);
   } catch (e) {
     if (!missing(e) || !user.stripe_customer_id) throw e;
-    return createSession(user, plan, interval, offer, await newCustomer(user));
+    return createSession(user, plan, interval, offer, await newCustomer(user), upgrade);
   }
 }
 
-async function createSession(user: UserRow, plan: PaidPlan, interval: "month" | "year", offer: "waitlist" | "launch" | null, customer: string) {
+// Offre après « Ma boutique » : du 5e au 14e jour après l'achat, Starter au mois avec le 1er mois offert.
+export function upgradeOffer(user: UserRow, single_paid_at: string | null | undefined, hasSubscription: boolean) {
+  if (!user.single_store_id || !single_paid_at || hasSubscription || user.lifetime_since) return null;
+  const day = (Date.now() - new Date(single_paid_at).getTime()) / 86_400_000;
+  if (day < UPGRADE.fromDay - 1 || day > UPGRADE.untilDay) return null; // dès le 5e jour (4 jours pleins écoulés)
+  const endsAt = new Date(new Date(single_paid_at).getTime() + UPGRADE.untilDay * 86_400_000).toISOString();
+  return { endsAt, freeDays: UPGRADE.freeDays };
+}
+
+async function createSession(user: UserRow, plan: PaidPlan, interval: BillingInterval, offer: "waitlist" | "launch" | null, customer: string, upgrade = false) {
   const percent = activeDiscount(user);
-  const base = (interval === "year" ? PLANS.find((p) => p.id === plan)!.yearly : PLANS.find((p) => p.id === plan)!.monthly);
+  const info = PLANS.find((p) => p.id === plan)!;
+  const base = interval === "quarter" ? QUARTER.price : interval === "year" ? info.yearly : info.monthly;
+  const firstCharge = new Date(Date.now() + UPGRADE.freeDays * 86_400_000);
+  const firstDay = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "long" }).format(firstCharge);
   // Réduction personnelle : on garde le prix le plus bas (elle reste valable à vie sur cet abonnement).
   const amount = percent ? Math.min(priceFor(plan, interval, offer), discounted(base, percent)) : priceFor(plan, interval, offer);
   const session = await stripe().checkout.sessions.create({
@@ -91,19 +106,25 @@ async function createSession(user: UserRow, plan: PaidPlan, interval: "month" | 
       price_data: {
         currency: "eur",
         unit_amount: amount * 100,
-        recurring: { interval },
+        recurring: interval === "quarter" ? { interval: "month", interval_count: 3 } : { interval },
         product_data: {
-          name: NAMES[plan],
+          name: `${NAMES[plan]}${interval === "quarter" ? " · 3 mois" : ""}`,
           description: `${percent ? `Réduction personnelle −${percent} % à vie. ` : offer === "waitlist" ? "Prix spécial à vie. " : ""}Ta boutique Shopify complète : textes, photos, éditeur IA et mise en ligne guidée. Sans engagement.`,
           images: [`${env.appUrl()}/brand/icon-512.png`],
         },
       },
     }],
-    subscription_data: { metadata: { user_id: user.id, plan, interval, offer: percent ? `discount-${percent}` : offer ?? "none" } },
-    ...(offer || percent ? {} : { allow_promotion_codes: true }),
+    subscription_data: {
+      metadata: { user_id: user.id, plan, interval, offer: upgrade ? "upgrade" : percent ? `discount-${percent}` : offer ?? "none" },
+      // Acheteur « Ma boutique » : rien à payer avant 30 jours, puis le prix normal chaque mois.
+      ...(upgrade ? { trial_period_days: UPGRADE.freeDays } : {}),
+    },
+    ...(offer || percent || upgrade ? {} : { allow_promotion_codes: true }),
     locale: "fr",
     // Rassure juste au-dessus du bouton de paiement.
-    custom_text: { submit: { message: "Sans engagement : tu peux arrêter ton abonnement en un clic depuis ton compte Vigenia. Ta boutique se crée juste après le paiement. En payant, tu demandes que ta boutique soit créée tout de suite et tu renonces à ton droit de rétractation (article L221-28 du Code de la consommation)." } },
+    custom_text: { submit: { message: upgrade
+      ? `Rien à payer aujourd'hui : ton premier mois est offert. Le ${firstDay}, ${amount} € seront prélevés, puis chaque mois. Tu peux arrêter en un clic depuis ton compte Vigenia avant cette date, et tu ne paieras rien.`
+      : "Sans engagement : tu peux arrêter ton abonnement en un clic depuis ton compte Vigenia. Ta boutique se crée juste après le paiement. En payant, tu demandes que ta boutique soit créée tout de suite et tu renonces à ton droit de rétractation (article L221-28 du Code de la consommation)." } },
     success_url: `${env.appUrl()}/app/abonnement?checkout=success`,
     cancel_url: `${env.appUrl()}/app/abonnement`,
   });
@@ -111,31 +132,39 @@ async function createSession(user: UserRow, plan: PaidPlan, interval: "month" | 
   return session.url;
 }
 
-// Paiement unique « Ma boutique » (39 €) pour une boutique d'aperçu.
-export async function singleCheckoutUrl(user: UserRow, storeId: string) {
-  const amount = SINGLE.price;
+const LEGAL = "En payant, tu demandes que ta commande soit exécutée tout de suite et tu renonces à ton droit de rétractation (article L221-28 du Code de la consommation).";
+type OneTime = "single" | "lifetime" | "extend";
+const line = (name: string, description: string, euros: number) => ({
+  quantity: 1,
+  price_data: { currency: "eur", unit_amount: euros * 100, product_data: { name, description, images: [`${env.appUrl()}/brand/icon-512.png`] } },
+});
+
+// Paiements uniques : « Ma boutique » (39 €, option 5 visuels pub à 9 €), « À vie » (150 €), +7 jours de retouches (15 €).
+export async function singleCheckoutUrl(user: UserRow, storeId: string | null, kind: OneTime = "single", adPack = false) {
+  const meta: Record<string, string> = { kind, user_id: user.id, ...(storeId ? { store_id: storeId } : {}), ...(adPack ? { ad_pack: "1" } : {}) };
+  const lines = kind === "lifetime"
+    ? [line("Vigenia · À vie", `Un seul paiement, aucun abonnement. Les ${LIFETIME.fullMonths} premiers mois : tout le Starter. Ensuite, à vie : 1 boutique, 30 photos et 50 messages à l'IA par mois, et un crédit IA réduit.`, LIFETIME.price)]
+    : kind === "extend"
+      ? [line(`Vigenia · +${EXTEND.days} jours de retouches`, `${EXTEND.days} jours de plus pour modifier ta boutique avec l'IA. Paiement unique.`, EXTEND.price)]
+      : [
+          line("Vigenia · Ma boutique", `Ta boutique complète (textes, photos, design, thème Shopify) et ${SINGLE.days} jours de retouches avec l'IA. Paiement unique, sans abonnement.`, SINGLE.price),
+          ...(adPack ? [line(`Vigenia · ${ADPACK.count} visuels pub`, `${ADPACK.count} images verticales de ton produit avec une accroche, prêtes pour TikTok et Instagram.`, ADPACK.price)] : []),
+        ];
+  const message = kind === "lifetime"
+    ? `Un seul paiement, jamais de prélèvement chaque mois. ${LEGAL}`
+    : kind === "extend" ? `Paiement unique, sans abonnement. ${LEGAL}`
+      : `Paiement unique, sans abonnement. Ta boutique complète se crée juste après le paiement. ${LEGAL}`;
   const create = (customer: string) => stripe().checkout.sessions.create({
     mode: "payment",
     customer,
     client_reference_id: user.id,
-    line_items: [{
-      quantity: 1,
-      price_data: {
-        currency: "eur",
-        unit_amount: amount * 100,
-        product_data: {
-          name: "Vigenia · Ma boutique",
-          description: `Ta boutique complète (textes, photos, design, thème Shopify) et ${SINGLE.days} jours de retouches avec l'IA. Paiement unique, sans abonnement.`,
-          images: [`${env.appUrl()}/brand/icon-512.png`],
-        },
-      },
-    }],
-    metadata: { kind: "single", user_id: user.id, store_id: storeId },
-    payment_intent_data: { metadata: { kind: "single", user_id: user.id, store_id: storeId } },
+    line_items: lines,
+    metadata: meta,
+    payment_intent_data: { metadata: meta },
     locale: "fr",
-    custom_text: { submit: { message: "Paiement unique, sans abonnement. Ta boutique complète se crée juste après le paiement. En payant, tu demandes que ta boutique soit créée tout de suite et tu renonces à ton droit de rétractation (article L221-28 du Code de la consommation)." } },
+    custom_text: { submit: { message } },
     success_url: `${env.appUrl()}/app/abonnement?checkout=success`,
-    cancel_url: `${env.appUrl()}/app/boutiques/${storeId}`,
+    cancel_url: storeId && kind === "single" ? `${env.appUrl()}/app/boutiques/${storeId}` : `${env.appUrl()}/app/abonnement`,
   });
   let session;
   try {
@@ -148,20 +177,34 @@ export async function singleCheckoutUrl(user: UserRow, storeId: string) {
   return session.url;
 }
 
-// Paiement « Ma boutique » réussi (webhook) : 7 jours de droits Starter pour cette boutique, vente enregistrée.
+// Paiement unique réussi (webhook) : « Ma boutique » (7 jours de droits Starter pour cette boutique, option visuels pub),
+// « À vie » (droits permanents) ou +7 jours de retouches. Vente enregistrée.
 export async function singlePaid(s: Stripe.Checkout.Session) {
   const userId = s.metadata?.user_id;
   const storeId = s.metadata?.store_id;
-  if (s.metadata?.kind !== "single" || !userId || s.payment_status !== "paid") return;
-  const until = new Date(Date.now() + SINGLE.days * 86_400_000).toISOString();
-  await db().from("users").update({ single_until: until, single_store_id: storeId ?? null }).eq("id", userId);
-  // La boutique reste marquée comme payée, même si le client en achète une autre plus tard.
-  if (storeId) await db().from("stores").update({ single_paid_at: new Date().toISOString() }).eq("id", storeId).eq("user_id", userId);
-  const user = must(await db().from("users").select("email").eq("id", userId).maybeSingle()) as { email: string } | null;
+  const kind = s.metadata?.kind as OneTime | undefined;
+  if (!kind || !["single", "lifetime", "extend"].includes(kind) || !userId || s.payment_status !== "paid") return;
+  const now = new Date().toISOString();
+  const user = must(await db().from("users").select("email, single_until").eq("id", userId).maybeSingle()) as { email: string; single_until: string | null } | null;
+  let label = "Ma boutique (paiement unique)";
+  if (kind === "single") {
+    const until = new Date(Date.now() + SINGLE.days * 86_400_000).toISOString();
+    await db().from("users").update({ single_until: until, single_store_id: storeId ?? null }).eq("id", userId);
+    // La boutique reste marquée comme payée, même si le client en achète une autre plus tard.
+    if (storeId) await db().from("stores").update({ single_paid_at: now, ...(s.metadata?.ad_pack === "1" ? { ad_pack_paid_at: now } : {}) }).eq("id", storeId).eq("user_id", userId);
+    if (s.metadata?.ad_pack === "1") label += ` + ${ADPACK.count} visuels pub`;
+  } else if (kind === "lifetime") {
+    await db().from("users").update({ lifetime_since: now }).eq("id", userId);
+    label = "À vie (paiement unique)";
+  } else {
+    const from = Math.max(Date.now(), user?.single_until ? new Date(user.single_until).getTime() : 0);
+    await db().from("users").update({ single_until: new Date(from + EXTEND.days * 86_400_000).toISOString() }).eq("id", userId);
+    label = `+${EXTEND.days} jours de retouches`;
+  }
   const amount = s.amount_total ?? 0;
-  await notifyOwner(`💰 Nouvelle vente Vigenia${s.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", "Ma boutique (paiement unique)", formatMoney(amount, "EUR")));
+  await notifyOwner(`💰 Nouvelle vente Vigenia${s.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", label, formatMoney(amount, "EUR")));
   if (s.livemode) {
-    await logRevenue({ user_id: userId, kind: "payment", plan: "single" as PlanId, amount_cents: amount, currency: "EUR", external_id: `single:${s.id}` });
+    await logRevenue({ user_id: userId, kind: "payment", plan: kind as PlanId, amount_cents: amount, currency: "EUR", external_id: `${kind}:${s.id}` });
     await referralPaid(userId, amount);
   }
 }
@@ -193,7 +236,8 @@ export async function syncSubscription(sub: Stripe.Subscription) {
   const mapped = planOf(sub);
   const active = ["active", "trialing", "past_due"].includes(sub.status);
   const plan: PlanId = active && mapped ? mapped : "free";
-  const interval = item?.price.recurring?.interval === "year" ? "year" : "month";
+  const rec = item?.price.recurring;
+  const interval = rec?.interval === "year" ? "year" : rec?.interval === "month" && rec.interval_count === 3 ? "quarter" : "month";
   const amount = item?.price.unit_amount ?? null;
   const periodEnd = item?.current_period_end ? new Date(item.current_period_end * 1000).toISOString() : null;
   await db().from("subscriptions").upsert({
@@ -234,7 +278,7 @@ export async function syncSubscription(sub: Stripe.Subscription) {
     const offer = sub.metadata?.offer;
     // Stripe envoie souvent 2 événements presque en même temps (abonnement créé puis mis à jour) : une seule notification.
     const { error: seen } = await db().from("webhook_events").insert({ id: `notify:new:${sub.id}` });
-    if (!seen) await notifyOwner(`💰 Nouvelle vente Vigenia${sub.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", info.name, `${formatMoney(amount ?? 0, "EUR")}/${interval === "year" ? "an" : "mois"}${offer === "waitlist" ? " avec le prix spécial" : ""}`));
+    if (!seen) await notifyOwner(`💰 Nouvelle vente Vigenia${sub.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", info.name, `${formatMoney(amount ?? 0, "EUR")}/${interval === "year" ? "an" : interval === "quarter" ? "3 mois" : "mois"}${offer === "waitlist" ? " avec le prix spécial" : offer === "upgrade" ? " (1er mois offert, après Ma boutique)" : ""}`));
     if (sub.livemode && before?.stripe_subscription_id !== sub.id) {
       await logRevenue({ user_id: userId, kind: "new", plan, amount_cents: amount ?? 0, currency: "EUR", external_id: `new:${sub.id}` });
       // La facture payée arrive souvent juste avant : son paiement a été noté avec l'ancien plan (« free »).
