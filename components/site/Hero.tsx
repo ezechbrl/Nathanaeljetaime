@@ -27,8 +27,8 @@ export function Hero() {
           Ta boutique Shopify qui <span className="serif-accent pr-1">vend</span>, en 3 minutes
         </Reveal>
         <Reveal delay={180} as="p" className="mx-auto mt-5 max-w-2xl text-[16px] font-medium leading-relaxed text-fg-muted sm:mt-6 sm:text-lg">
-          <span className="sm:hidden"><span className="font-semibold text-white">La qualité d'une agence</span>, pour <span className="underline-green text-white">le prix d'un resto</span>.</span>
-          <span className="hidden sm:inline">Textes, photos, vrais avis et design à ta marque : <span className="font-semibold text-white">la qualité d'une agence</span>, pour <span className="underline-green text-white">le prix d'un resto</span>. Toi, tu valides et tu vends.</span>
+          <span className="sm:hidden">Colle le lien de ton produit : <span className="font-semibold text-white">ta boutique complète apparaît sous tes yeux</span>.</span>
+          <span className="hidden sm:inline">Colle le lien de ton produit : textes, photos et design à ta marque, <span className="font-semibold text-white">ta boutique complète apparaît sous tes yeux</span>. Toi, tu valides et tu vends.</span>
         </Reveal>
         <Reveal delay={260} className="mt-9">
           <div id="creer" className="scroll-mt-28"><PromptBox align="center" /></div>

@@ -42,7 +42,9 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   const f = find(slug);
   if (!f) notFound();
   const { p, niche, brief, idea } = f;
-  const others = [...niche.products.map(([name]) => name), ...EXTRA_PRODUCTS.filter((x) => x.niche === niche.id).map((x) => x.name)].filter((name) => name !== p.name);
+  const others = [...niche.products.map(([name]) => name), ...EXTRA_PRODUCTS.filter((x) => x.niche === niche.id).map((x) => x.name)].filter((name) => name !== p.name).slice(0, 10);
+  // Pour chaque idée : une phrase qui donne envie (le besoin qu'elle règle).
+  const hook = (name: string) => [...PRODUCT_PAGES, ...EXTRA_PRODUCTS].find((x) => x.name === name)?.why ?? niche.products.find(([n]) => n === name)?.[1] ?? "";
   const quiz = `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;
   const faq = [
     { q: `Pourquoi vendre ce produit ?`, a: p.why },
@@ -86,13 +88,36 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
 
         <section className="mt-14">
           <h2 className="text-h2">D&apos;autres idées : {niche.label.toLowerCase()}</h2>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {others.map((name) => <Link key={name} href={`/vendre/${productSlug(name)}`} className="surface rounded-card p-4 text-[15px] transition-colors hover:text-accent">{name} →</Link>)}
+          {/* 3 idées tout de suite, les autres (10 au total) derrière « Voir plus ». */}
+          <div className="mt-6 grid gap-3 sm:grid-cols-3">
+            {others.slice(0, 3).map((name) => <IdeaCard key={name} name={name} hook={hook(name)} />)}
           </div>
-          <p className="mt-4 text-sm"><Link href={`/idees-produits/${idea.slug}`} className="text-accent hover:underline">Toutes les idées {niche.label.toLowerCase()} →</Link> · <Link href="/idees-produits" className="text-accent hover:underline">Les 72 idées de produits →</Link></p>
+          {others.length > 3 && (
+            <details className="group mt-3">
+              <summary className="flex cursor-pointer list-none items-center justify-center gap-2 rounded-full border border-white/15 px-5 py-3 text-sm font-semibold hover:border-white/40 group-open:hidden">Voir {others.length - 3} autres idées <ArrowRight className="h-4 w-4 rotate-90" /></summary>
+              <div className="grid gap-3 sm:grid-cols-3">
+                {others.slice(3).map((name) => <IdeaCard key={name} name={name} hook={hook(name)} />)}
+              </div>
+            </details>
+          )}
+          <div className="mt-5 flex flex-wrap gap-2 text-sm">
+            <Link href={`/idees-produits/${idea.slug}`} className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Toutes les idées {niche.label.toLowerCase()} →</Link>
+            <Link href="/idees-produits" className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Plus de niches →</Link>
+            <Link href="/classements" className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Nos tier lists →</Link>
+          </div>
         </section>
         <KeyGuides />
       </Container>
     </>
+  );
+}
+
+// Carte d'idée : le nom, puis ce qui donne envie de le vendre.
+function IdeaCard({ name, hook }: { name: string; hook: string }) {
+  return (
+    <Link href={`/vendre/${productSlug(name)}`} className="surface group block rounded-card p-4 transition-colors hover:border-white/25">
+      <p className="text-[15.5px] font-semibold group-hover:text-accent">{name} →</p>
+      {hook && <p className="mt-1 line-clamp-2 text-[13.5px] text-fg-muted">{hook}</p>}
+    </Link>
   );
 }
