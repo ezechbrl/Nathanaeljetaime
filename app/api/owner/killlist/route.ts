@@ -1,4 +1,5 @@
-import { json, route } from "@/lib/server/http";
+import { HttpError, json, route } from "@/lib/server/http";
+import { randomToken } from "@/lib/server/crypto";
 import { requireOwner } from "@/lib/server/owner";
 import { db, must } from "@/lib/server/supabase";
 
@@ -42,5 +43,35 @@ export const GET = route(async () => {
   const setting = must(await db().from("owner_settings").select("value").eq("key", "dreams").maybeSingle()) as { value: string | null } | null;
   let dreams: Record<string, string> = {};
   try { dreams = setting?.value ? JSON.parse(setting.value) : {}; } catch { dreams = {}; }
-  return json({ total: cum, sales: sales.length, best24, bestMonth: Math.max(0, ...Object.values(months)), steps: STEPS, done, dreams });
+  return json({ total: cum, sales: sales.length, best24, bestMonth: Math.max(0, ...Object.values(months)), steps: STEPS, done, dreams, shots: await shotUrls() });
+});
+
+// Captures d'écran (une par palier ou rêve), dans un stockage privé : liens valables 1 heure.
+async function shotMap(): Promise<Record<string, string>> {
+  const row = must(await db().from("owner_settings").select("value").eq("key", "killshots").maybeSingle()) as { value: string | null } | null;
+  try { return row?.value ? JSON.parse(row.value) : {}; } catch { return {}; }
+}
+async function shotUrls() {
+  const map = await shotMap();
+  const out: Record<string, string> = {};
+  await Promise.all(Object.entries(map).map(async ([id, path]) => {
+    const { data } = await db().storage.from("owner-private").createSignedUrl(path, 3600);
+    if (data?.signedUrl) out[id] = data.signedUrl;
+  }));
+  return out;
+}
+
+export const POST = route(async (req) => {
+  await requireOwner();
+  const form = await req.formData();
+  const id = String(form.get("id") ?? "");
+  const file = form.get("file");
+  if (!/^(total|day|month)-\d+$|^dream-[a-z]+$/.test(id) || !(file instanceof File)) throw new HttpError(400, "invalid_input", "Capture invalide.");
+  if (!/^image\//.test(file.type) || file.size > 10_000_000) throw new HttpError(400, "invalid_input", "Envoie une image de moins de 10 Mo.");
+  const ext = file.type.includes("png") ? "png" : file.type.includes("webp") ? "webp" : "jpg";
+  const path = `killlist/${id}-${Date.now()}-${randomToken(6)}.${ext}`;
+  must(await db().storage.from("owner-private").upload(path, new Uint8Array(await file.arrayBuffer()), { contentType: file.type }));
+  const map = { ...(await shotMap()), [id]: path };
+  await db().from("owner_settings").upsert({ key: "killshots", value: JSON.stringify(map), updated_at: new Date().toISOString() });
+  return json({ shots: await shotUrls() });
 });
