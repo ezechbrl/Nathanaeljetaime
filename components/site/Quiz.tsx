@@ -167,8 +167,10 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   const profile: Step[] = [];
   // Démo : seulement les 2 questions qui parlent le plus à l'écran (à qui vendre, à quel prix).
   // 29 nov. : retour à 10 questions (5 avant le compte, 5 après) : à qui, livraison et fournisseur, où, prix, où trouver ses clients.
-  const tail: Step[] = demo ? ["audience", "price"] : ["audience", "supply", "market", "price", "channel"];
-  const plan: Step[] = [...head, ...ideaStep, ...productSteps, ...(logged ? [] : ["account" as Step]), ...profile, ...tail];
+  // 29 nov. (soir) : la question livraison et fournisseur est retirée (le fournisseur se règle plus tard, dans la boutique)
+  // et le compte passe à la toute fin : on a répondu à tout, on crée son compte pour voir sa boutique.
+  const tail: Step[] = demo ? ["audience", "price"] : ["audience", "market", "price", "channel"];
+  const plan: Step[] = [...head, ...ideaStep, ...productSteps, ...profile, ...tail, ...(logged ? [] : ["account" as Step])];
   const questions: Step[] = plan.filter((x) => x !== "account");
   const index = plan.indexOf(step);
   const qIndex = questions.indexOf(step);
@@ -197,8 +199,13 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
     try { localStorage.setItem(STATE_KEY, JSON.stringify({ t: Date.now(), preset: preset?.text ?? "", history, level, goal, time, budget, shopify, hasIdea, idea, big, niche, product, audience, market, supply, channel, price, income, supplierUrl })); } catch { /* stockage indisponible */ }
   }, [history, level, goal, time, budget, shopify, hasIdea, idea, big, niche, product, audience, market, supply, channel, price, income, supplierUrl, preset?.text]);
   // Connecté pendant l'étape compte (ou déjà connecté en y arrivant) : on passe à la suite.
-  const afterAccount: Step = plan[plan.indexOf("account") + 1] ?? "level";
-  useEffect(() => { if (step === "account" && logged) setHistory((h) => [...h.slice(0, -1), afterAccount]); }, [step, logged, afterAccount]);
+  // Le compte est la dernière étape : une fois connecté (ou s'il passe), la boutique se crée.
+  const accountDone = useRef(false);
+  useEffect(() => {
+    if (step !== "account" || !logged || accountDone.current) return;
+    accountDone.current = true;
+    void finish(null);
+  }, [step, logged]); // eslint-disable-line react-hooks/exhaustive-deps
   const back = () => setHistory((h) => (h.length > 1 ? h.slice(0, -1) : h));
   // Recommencer le quiz depuis le début (toutes les réponses effacées).
   const restart = () => {
@@ -211,7 +218,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   };
   // Réponse gardée d'une ancienne version du quiz (question qui n'existe plus) : on repart du début.
   // Questions retirées : on avance à la suivante au lieu de tout recommencer (quiz commencé avant la mise à jour).
-  const MOVED: Partial<Record<Step, Step>> = { level: "audience", budget: "audience", shopify: "audience", goal: "audience", time: "audience" };
+  const MOVED: Partial<Record<Step, Step>> = { supply: "market", level: "audience", budget: "audience", shopify: "audience", goal: "audience", time: "audience" };
   useEffect(() => {
     if (step === "account" || plan.includes(step)) return;
     const to = MOVED[step];
@@ -317,7 +324,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
         {step === "time" && <Grid options={TIMES} value={time} cols={4} onPick={setTime} />}
         {step === "budget" && <Grid options={BUDGETS} value={budget} cols={4} onPick={setBudget} />}
         {step === "shopify" && <Grid options={SHOPIFY} value={shopify} cols={4} onPick={setShopify} />}
-        {step === "account" && <QuizAccount onDone={(ok) => (ok ? setLogged(true) : go(afterAccount))} />}
+        {step === "account" && <QuizAccount onDone={(ok) => (ok ? setLogged(true) : void finish(null))} />}
         {step === "market" && <Grid options={MARKETS} value={market} cols={4} onPick={setMarket} />}
         {step === "supply" && (
           <div className="space-y-4">
@@ -378,6 +385,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
       {/* On choisit (la carte s'éclaire en vert), puis « Continuer » : rien ne passe tout seul. */}
       {step !== "style" && step !== "account" && ready[step] && !busy && (step === plan[plan.length - 1]
         ? <NextButton label="Créer ma boutique" onClick={() => finish(null)} />
+        : plan[plan.indexOf(step) + 1] === "account" ? <NextButton label="Voir ma boutique" onClick={goNext} />
         : <NextButton onClick={goNext} />)}
       {busy && <p className="mt-8 flex items-center justify-center gap-3 text-fg-muted"><Spinner /> Ta boutique se prépare…</p>}
     </div>

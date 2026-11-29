@@ -29,7 +29,7 @@ export function QuizAccount({ onDone }: { onDone: (loggedIn: boolean) => void })
   return (
     <div className="mx-auto max-w-[460px] rounded-[22px] border border-white/15 bg-white/[0.04] p-5 sm:p-6">
       <ul className="mb-5 space-y-1.5 text-[14px] text-white/80">
-        {["Tes réponses sont gardées", "Ton aperçu de boutique est gratuit", "Sans carte bancaire"].map((t) => (
+        {["Ta boutique se crée juste après", "Ton aperçu est gratuit", "Sans carte bancaire"].map((t) => (
           <li key={t} className="flex items-center gap-2"><Check className="h-4 w-4 text-[#3dff9a]" />{t}</li>
         ))}
       </ul>
@@ -37,7 +37,7 @@ export function QuizAccount({ onDone }: { onDone: (loggedIn: boolean) => void })
         <label htmlFor="quiz-email" className="block text-sm font-semibold text-white">Ton adresse e-mail</label>
         <input id="quiz-email" type="email" required autoFocus autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="toi@exemple.com" className="field mt-2 h-14 text-[16px]" />
         <button type="submit" disabled={loading} className="mt-3 flex h-14 w-full items-center justify-center gap-2 rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] glow-hover text-[16px] font-semibold text-white disabled:opacity-60">
-          {loading ? <Spinner /> : <>Continuer le quiz <ArrowRight className="h-5 w-5" /></>}
+          {loading ? <Spinner /> : <>Voir ma boutique <ArrowRight className="h-5 w-5" /></>}
         </button>
       </form>
       {error && <p role="alert" className="mt-2 text-sm text-bad">{error}</p>}

@@ -3,6 +3,7 @@ import { CTA, isWaitlist } from "@/lib/launch";
 import { Reveal } from "@/components/ui/Reveal";
 import { PromptBox } from "./PromptBox";
 import { DemoVideos } from "./DemoVideos";
+import { PhoneDemo } from "./PhoneDemo";
 import { StoreMarquee } from "./StoreMarquee";
 import { NotificationPhone } from "./PhoneNotifications";
 
@@ -67,7 +68,8 @@ export function Hero() {
         {/* Démonstration : enregistrement réel de l'app, sous les boutiques qui défilent. */}
         <Reveal delay={380} className="relative mx-auto mt-10 max-w-[1320px] sm:mt-14">
           <div aria-hidden className="absolute -inset-6 rounded-[32px] blur-2xl" />
-          <div className="relative"><DemoVideos /></div>
+          <div className="relative hidden sm:block"><DemoVideos /></div>
+          <div className="relative sm:hidden"><PhoneDemo /></div>
         </Reveal>
       </div>
     </section>

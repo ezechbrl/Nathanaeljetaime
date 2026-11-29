@@ -6,6 +6,7 @@ import { PageHero } from "@/components/site/PageHero";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PricingCards } from "@/components/site/Pricing";
+import { PhoneDemo } from "@/components/site/PhoneDemo";
 
 export const metadata: Metadata = { title: { absolute: "Vigenia : tarifs et aperçu gratuit de ta boutique Shopify IA" }, alternates: { canonical: "/tarifs" }, description: "Teste Vigenia gratuitement : l'aperçu de ta boutique Shopify est offert. Ensuite, choisis la formule qui te va : une boutique unique ou un abonnement sans engagement." };
 
@@ -32,6 +33,8 @@ export default function PricingPage() {
           <p className="text-xs text-fg-faint">2 minutes · gratuit · sans carte bancaire</p>
         </div>
       </PageHero>
+      {/* 14 sur 14 des visiteurs arrivés directement ici repartaient : on montre d'abord ce qu'on obtient. */}
+      <div className="mb-10 px-4 sm:hidden"><PhoneDemo /></div>
       <Container><PricingCards /></Container>
       <FaqSection title="Questions sur les tarifs" items={PRICING_FAQ} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: PRICING_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />

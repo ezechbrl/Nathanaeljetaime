@@ -19,10 +19,10 @@ const eur = (n: number) => `${Math.round(n).toLocaleString("fr-FR")} €`;
 
 function Row({ label, date }: { label: string; date?: string }) {
   return (
-    <li className="flex items-center gap-3 border-b border-[#eee] py-3.5 last:border-0">
-      <span className={date ? "grid h-6 w-6 shrink-0 place-items-center rounded-[7px] bg-[#0a8f62] text-white" : "h-6 w-6 shrink-0 rounded-[7px] border-[1.5px] border-[#bbb]"}>{date && <Check className="h-4 w-4" strokeWidth={3} />}</span>
-      <span className={date ? "flex-1 text-[#999]" : "flex-1 text-[#111]"}>{label}</span>
-      {date && <span className="whitespace-nowrap text-[13px] font-medium text-[#0a8f62]">{date}</span>}
+    <li className="flex items-center gap-3 border-b border-white/10 py-3.5 last:border-0">
+      <span className={date ? "grid h-6 w-6 shrink-0 place-items-center rounded-[7px] bg-[#3dff9a] text-black" : "h-6 w-6 shrink-0 rounded-[7px] border-[1.5px] border-white/35"}>{date && <Check className="h-4 w-4" strokeWidth={3} />}</span>
+      <span className={date ? "flex-1 text-white/45" : "flex-1 text-white"}>{label}</span>
+      {date && <span className="whitespace-nowrap text-[13px] font-medium text-[#3dff9a]">{date}</span>}
     </li>
   );
 }
@@ -30,8 +30,8 @@ function Row({ label, date }: { label: string; date?: string }) {
 function List({ title, items }: { title: string; items: { label: string; date?: string }[] }) {
   return (
     <section className="mt-8">
-      <h2 className="mb-1 text-[13px] font-semibold uppercase tracking-[0.08em] text-[#999]">{title}</h2>
-      <ul className="rounded-[18px] bg-white px-4 shadow-[0_1px_3px_rgb(0_0_0/0.06)]">{items.map((i) => <Row key={i.label} {...i} />)}</ul>
+      <h2 className="mb-1 text-[13px] font-semibold uppercase tracking-[0.08em] text-white/45">{title}</h2>
+      <ul className="rounded-[18px] border border-white/10 bg-white/[0.04] px-4">{items.map((i) => <Row key={i.label} {...i} />)}</ul>
     </section>
   );
 }
@@ -44,24 +44,24 @@ export default function KillListPage() {
   const next = d ? d.steps.total.find((v) => v > d.total) ?? d.steps.total[d.steps.total.length - 1] : 0;
   const prev = d ? [...d.steps.total].reverse().find((v) => v <= d.total && v < next) ?? 0 : 0;
   return (
-    <main className="mx-auto min-h-dvh max-w-[560px] bg-[#f6f7f6] px-5 pb-16 pt-[max(20px,env(safe-area-inset-top))] text-[#111]">
-      <Link href="/ventes" className="inline-flex items-center gap-1.5 py-2 text-[14px] text-[#666]"><ArrowLeft className="h-4 w-4" /> Ventes</Link>
-      {err && <p className="mt-10 text-center text-[#999]">Impossible de charger. Ouvre d'abord l'app Ventes.</p>}
-      {!d && !err && <p className="mt-10 text-center text-[#999]">Chargement…</p>}
+    <div className="min-h-dvh bg-black"><main className="mx-auto min-h-dvh max-w-[560px] bg-black px-5 pb-16 pt-[max(20px,env(safe-area-inset-top))] text-white">
+      <Link href="/ventes" className="inline-flex items-center gap-1.5 py-2 text-[14px] text-white/55"><ArrowLeft className="h-4 w-4" /> Ventes</Link>
+      {err && <p className="mt-10 text-center text-white/50">Impossible de charger. Ouvre d'abord l'app Ventes.</p>}
+      {!d && !err && <p className="mt-10 text-center text-white/50">Chargement…</p>}
       {d && (
         <>
-          <p className="mt-6 text-[14px] font-semibold text-[#0a8f62]">Encaissé avec Vigenia</p>
+          <p className="mt-6 text-[14px] font-semibold text-[#3dff9a]">Encaissé avec Vigenia</p>
           <p className="mt-1 text-[clamp(56px,18vw,92px)] font-bold leading-none tracking-[-0.04em]">{eur(d.total)}</p>
-          <p className="mt-4 text-[17px]">Prochain objectif : <b className="text-[#0a8f62]">{eur(next)}</b> · encore {eur(Math.max(0, next - d.total))}</p>
-          <div className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-[#e4e8e6]"><div className="h-full rounded-full bg-[#0a8f62]" style={{ width: `${Math.max(2, Math.min(100, ((d.total - prev) / (next - prev)) * 100))}%` }} /></div>
-          <p className="mt-2 text-[13px] text-[#999]">{d.sales} ventes · meilleur 24 h : {eur(d.best24)} · meilleur mois : {eur(d.bestMonth)}</p>
+          <p className="mt-4 text-[17px]">Prochain objectif : <b className="text-[#3dff9a]">{eur(next)}</b> · encore {eur(Math.max(0, next - d.total))}</p>
+          <div className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-[#3dff9a]" style={{ width: `${Math.max(2, Math.min(100, ((d.total - prev) / (next - prev)) * 100))}%` }} /></div>
+          <p className="mt-2 text-[13px] text-white/50">{d.sales} ventes · meilleur jour : {eur(d.best24)} · meilleur mois : {eur(d.bestMonth)}</p>
 
           <List title="Paliers" items={d.steps.total.map((v) => ({ label: eur(v), date: d.done[`total-${v}`] }))} />
-          <List title="En 24 h" items={d.steps.day.map((v) => ({ label: `${eur(v)} en 24 h`, date: d.done[`day-${v}`] }))} />
-          <List title="En un mois" items={d.steps.month.map((v) => ({ label: `${eur(v)} en un mois`, date: d.done[`month-${v}`] }))} />
+          <List title="Par jour" items={d.steps.day.map((v) => ({ label: `${eur(v)} / jour`, date: d.done[`day-${v}`] }))} />
+          <List title="Par mois" items={d.steps.month.map((v) => ({ label: `${eur(v)} / mois`, date: d.done[`month-${v}`] }))} />
           <List title="Rêves" items={DREAMS.map(([id, label]) => ({ label, date: d.dreams[id] }))} />
         </>
       )}
-    </main>
+    </main></div>
   );
 }
