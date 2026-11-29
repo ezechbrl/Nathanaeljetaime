@@ -13,6 +13,7 @@ import { shortReview } from "@/lib/format";
 import { sanitizeHtml } from "@/lib/sanitize";
 import type { IconName } from "@/lib/store-schema";
 import { marqueeFor, marqueeStyle, marqueeTexts, onColor, orderFor } from "@/lib/store-style";
+import { PayLogos } from "./PayLogos";
 
 export type PreviewPage = "accueil" | "produit" | "faq" | "a-propos";
 const NAV: [PreviewPage, string][] = [["accueil", "Accueil"], ["produit", "Boutique"], ["faq", "FAQ"]];
@@ -147,20 +148,24 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
     <span className="inline-flex gap-px" aria-label={`${rating}/5`}>{[1, 2, 3, 4, 5].map((i) => <Star key={i} style={{ width: size, height: size }} className={rating >= i - 0.5 ? "fill-[#f5b301] text-[#f5b301]" : "fill-current opacity-20"} />)}</span>
   );
   const flag = (c?: string) => (c && /^[A-Za-z]{2}$/.test(c) ? String.fromCodePoint(...[...c.toUpperCase().replace("UK", "GB")].map((x) => 0x1f1a5 + x.charCodeAt(0))) : "");
-  const reviewsSection = reviews?.items.length ? (
+  const bestReviews = [...(reviews?.items ?? [])].filter((r) => r.rating >= 4).sort((a, b) => b.rating - a.rating).slice(0, 8);
+  const reviewsSection = bestReviews.length ? (
     <section className={cn(pad, sec)}>
       <div className="text-center">
         <h3 className={cn("text-[2rem] tracking-tight", H)}>Ce qu&apos;en disent les acheteurs</h3>
-        <p className="mt-3 flex items-center justify-center gap-2 text-[15px]"><Stars rating={reviews.average} size={17} /><strong>{reviews.average.toFixed(1).replace(".", ",")}/5</strong><span className="opacity-60">· {reviews.total.toLocaleString("fr-FR")} avis</span></p>
+        <p className="mt-3 flex items-center justify-center gap-2 text-[15px]"><Stars rating={reviews!.average} size={17} /><strong>{reviews!.average.toFixed(1).replace(".", ",")}/5</strong><span className="opacity-60">· {reviews!.total.toLocaleString("fr-FR")} avis</span></p>
       </div>
-      <div className={cn("mt-8 grid gap-4", mobile ? "grid-cols-1" : "grid-cols-2")}>
-        {reviews.items.slice(0, 4).map((r, i) => (
-          <figure key={i} className="grid content-start gap-3 rounded-[18px] border p-5" style={{ borderColor: `${primary}1f` }}>
-            <Stars rating={r.rating} />
-            <p className="text-sm leading-relaxed">{shortReview(r.text)}</p>
-            <figcaption className="text-[13px]"><strong>{r.author || "—"}</strong> {flag(r.country)}</figcaption>
-          </figure>
-        ))}
+      {/* Les meilleurs avis (4 et 5 étoiles), en grand, qui défilent tout seuls (pause au survol). */}
+      <div className="group mt-8 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">
+        <div className="flex w-max gap-4 group-hover:[animation-play-state:paused]" style={{ animation: `sp-mq ${Math.max(24, bestReviews.length * 6)}s linear infinite` }}>
+          {[...bestReviews, ...bestReviews].map((r, i) => (
+            <figure key={i} aria-hidden={i >= bestReviews.length || undefined} className={cn("grid shrink-0 content-start gap-3 rounded-[20px] border p-6", mobile ? "w-[78vw] max-w-[320px]" : "w-[340px]")} style={{ borderColor: `${primary}1f`, background: `${primary}05` }}>
+              <Stars rating={r.rating} size={18} />
+              <p className="text-[16px] leading-relaxed">« {shortReview(r.text)} »</p>
+              <figcaption className="text-[13px]"><strong>{r.author || "Acheteur"}</strong> {flag(r.country)}</figcaption>
+            </figure>
+          ))}
+        </div>
       </div>
       <p className="mt-2 text-center text-[12px] opacity-55">Avis d&apos;acheteurs de ce produit, traduits automatiquement.</p>
     </section>
@@ -203,11 +208,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   ) : null;
 
   // Logos des moyens de paiement acceptés par Shopify Payments (affichés sous le bouton, comme sur Shopify).
-  const PayBadges = () => (
-    <div className="mt-3 flex flex-wrap items-center justify-center gap-1.5" aria-label="Moyens de paiement">
-      {["VISA", "Mastercard", "CB", "PayPal", "Apple Pay", "G Pay"].map((p) => <span key={p} className="rounded-[5px] border bg-white px-1.5 py-0.5 text-[10px] font-bold tracking-tight text-[#1f2937]" style={{ borderColor: "#e5e7eb" }}>{p}</span>)}
-    </div>
-  );
+  const PayBadges = () => <PayLogos className="mt-3" />;
   // Titre du haut de page : quelques mots en couleur (le cœur de la promesse), comme dans le thème.
   const heroTitle = (onDark: boolean) => {
     const w = home.heroAccent?.trim();

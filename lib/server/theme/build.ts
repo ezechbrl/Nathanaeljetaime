@@ -146,7 +146,7 @@ export function themeContent(ctx: ThemeContext): Record<string, string> {
   const reviewsSection = {
     type: "testimonials",
     settings: { scheme: "base", title: "", note: reviews?.items.length ? L.reviews_note : "" },
-    ...blocks((reviews?.items ?? []).slice(0, 4).map((r) => ({ type: "review", settings: { quote: shortReview(r.text), author: r.author || "—", country: flag(r.country), stars: Math.min(5, Math.max(1, Math.round(r.rating))) } }))),
+    ...blocks([...(reviews?.items ?? [])].filter((r) => r.rating >= 4).sort((a, b) => b.rating - a.rating).slice(0, 8).map((r) => ({ type: "review", settings: { quote: shortReview(r.text), author: r.author || "—", country: flag(r.country), stars: Math.min(5, Math.max(1, Math.round(r.rating))) } }))),
   };
   // Moments d'usage : une scène de vie par moment (personne de la cible qui utilise le produit).
   const moments = home.moments?.items.slice(0, 3).map((m, i) => ({ ...m, image: file(`life${i + 1}`), image_asset: asset(`life${i + 1}`) })) ?? [];

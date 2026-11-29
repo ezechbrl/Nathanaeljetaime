@@ -39,9 +39,9 @@ export async function supplierReviews(opts: { url: string; fromPage?: RawReviews
   const id = opts.url.match(/aliexpress\.[a-z.]+\/item\/(?:[^/]*\/)?(\d{6,})/i)?.[1];
   const found = (id ? await aliExpressReviews(id).catch(() => undefined) : undefined) ?? opts.fromPage;
   if (!found || (!found.items.length && found.total < 1)) return undefined;
-  // 4 avis au plus, bien notés, ni trop courts ni trop longs (1 ou 2 phrases à l'affichage).
+  // Les meilleurs avis (4 et 5 étoiles), 8 au plus, ni trop courts ni trop longs (1 ou 2 phrases à l'affichage).
   const score = (r: RawReview) => r.rating + (r.text.length >= 40 && r.text.length <= 220 ? 1 : 0);
-  const picked = [...found.items].sort((a, b) => score(b) - score(a)).slice(0, 4);
+  const picked = found.items.filter((r) => r.rating >= 4).sort((a, b) => score(b) - score(a)).slice(0, 8);
   // Traduction impossible : on garde la note, sans afficher d'avis dans une autre langue.
   const texts = picked.length ? await translateReviews(picked.map((r) => r.text), opts.language, opts.userId).catch(() => null) : [];
   const items = await Promise.all((texts ? picked : []).map(async (r, i) => ({

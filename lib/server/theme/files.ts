@@ -314,6 +314,12 @@ p{margin:0}
 .stars .off{color:color-mix(in srgb,var(--fgc,#000) 22%,transparent)}
 .rv-sum{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;font-size:17px}
 .rv-note{text-align:center;font-size:13px;margin-top:8px}
+.rv-marquee{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.rv-track{display:flex;gap:18px;width:max-content;animation:rv-scroll 45s linear infinite}
+.rv-marquee:hover .rv-track{animation-play-state:paused}
+.rv-track .quote{width:min(340px,78vw);flex:none;margin:0;font-size:17px;line-height:1.5}
+@keyframes rv-scroll{to{transform:translateX(calc(-50% - 9px))}}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-marquee{overflow-x:auto}}
 .p-rating{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:15px;color:inherit;text-decoration:none}
 .p-rating span{opacity:.7;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:900px){.quotes{columns:1}}
@@ -810,12 +816,12 @@ ${schema({ name: "Fiche produit", settings: [SCHEME, { type: "select", id: "head
       <h2 class="title">{{ section.settings.title | default: settings.label_reviews_title }}</h2>
       {%- if settings.rating != blank -%}<p class="rv-sum">{% render 'stars', rating: settings.rating %}<strong>{{ settings.rating }}/5</strong>{% if settings.rating_count > 0 %}<span class="muted">· {{ settings.rating_count }} {{ settings.label_reviews }}</span>{% endif %}</p>{%- endif -%}
     </div>
-    <div class="quotes">{%- for block in section.blocks -%}<figure class="quote reveal" {{ block.shopify_attributes }}>
+    <div class="rv-marquee"><div class="rv-track">{%- for pass in (1..2) -%}{%- for block in section.blocks -%}<figure class="quote"{% if pass == 2 %} aria-hidden="true"{% else %} {{ block.shopify_attributes }}{% endif %}>
       {%- if block.settings.photo != blank -%}<img class="quote__img" src="{{ block.settings.photo }}" alt="" width="600" height="600" loading="lazy">{%- endif -%}
       {% render 'stars', rating: block.settings.stars %}
       <p>{{ block.settings.quote }}</p>
       <figcaption><strong>{{ block.settings.author }}</strong>{% if block.settings.country != blank %} <span class="muted">{{ block.settings.country }}</span>{% endif %}</figcaption>
-    </figure>{%- endfor -%}</div>
+    </figure>{%- endfor -%}{%- endfor -%}</div></div>
     {%- if section.settings.note != blank -%}<p class="rv-note muted">{{ section.settings.note }}</p>{%- endif -%}
   </div>
 </section>
