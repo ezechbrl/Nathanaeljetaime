@@ -1,7 +1,7 @@
 "use client";
 
 import { Check, Sparkles, Timer } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { ADPACK, LIFETIME, LITE, PAID_PLANS, QUARTER, SINGLE, euro, showBarred, type Plan } from "@/lib/content/pricing";
 import { planPrice, type Interval, type Left } from "./PlanCards";
@@ -11,18 +11,16 @@ export type Choice = "pro" | "agency" | "single" | "lifetime";
 // Ce que contient chaque offre, en clair (le Pro a plus de lignes : c'est l'offre la plus complète).
 const POINTS: Record<Choice, string[]> = {
   pro: [
-    "Ta boutique Shopify prête en 3 minutes, à partir de ton idée ou d'un lien",
-    "Photos pro, textes qui donnent envie d'acheter et vrais avis clients",
-    "Offres par lot (1, 2, 3 produits) pour vendre plus",
-    "Modifie tout en parlant à l'IA, quand tu veux",
-    "1 boutique Shopify connectée, 100 photos et 150 messages par mois",
+    "1 boutique Shopify connectée, prête en 3 minutes à partir d'un lien",
+    "100 photos pro et 150 messages à l'IA chaque mois",
+    "Textes de vente, vrais avis clients et offres par lot déjà prêts",
+    "Tu modifies tout en parlant à l'IA, quand tu veux",
   ],
   agency: [
-    "Tout ce qu'il y a dans le Starter",
-    "3 boutiques Shopify : teste 3 produits en même temps, garde le gagnant",
-    "300 photos par mois (3× plus que le Starter)",
+    "3 boutiques Shopify connectées : teste 3 produits en même temps",
+    "300 photos pro par mois (3× plus que Starter)",
     "400 messages à l'IA par mois et 2× plus de crédit IA",
-    "Refais tes photos et tes textes dès qu'un produit change",
+    "Tout ce qu'il y a dans Starter",
     "Support prioritaire : on te répond en premier",
   ],
   single: [
@@ -36,7 +34,8 @@ const POINTS: Record<Choice, string[]> = {
   lifetime: [
     "Un seul paiement : plus jamais de prélèvement chaque mois",
     `Les ${LIFETIME.fullMonths} premiers mois : tout le Starter (boutiques, photos, IA)`,
-    `Ensuite, à vie : ${LITE.stores} boutique, ${LITE.images} photos et ${LITE.conversations} messages à l'IA par mois, et un crédit IA réduit`,
+    `Ensuite, à vie : ${LITE.stores} boutique, ${LITE.images} photos et ${LITE.conversations} messages à l'IA par mois`,
+    "Tes textes, photos et thème Shopify restent téléchargeables",
     "Ta boutique reste à toi pour toujours",
   ],
 };
@@ -83,6 +82,20 @@ export function PlanPicker({ interval, onInterval, left, offer = false, waitlist
     ? <><span className="font-semibold text-white">{euro(SINGLE.price + (adPack ? ADPACK.price : 0))}</span> une fois</>
     : current === "lifetime" ? <><span className="font-semibold text-white">{euro(LIFETIME.price)}</span> une fois</>
       : <><span className="font-semibold text-white">{euro(sel.billed)}</span> {per(iv)}{sel.was !== null && <span className="ml-1.5 text-fg-faint line-through decoration-[#ef4444] decoration-2">{euro(sel.was)}</span>}</>;
+  const track = useRef<HTMLDivElement>(null);
+  // Onglet ou point touché : on fait glisser jusqu'à l'offre et on la choisit.
+  const goTo = (id: "pro" | "agency") => {
+    pick(id);
+    const el = track.current;
+    if (el) el.scrollTo({ left: id === "agency" ? el.scrollWidth : 0, behavior: "smooth" });
+  };
+  // Glissé au doigt : l'offre visible devient l'offre choisie (si l'abonnement est déjà choisi).
+  const onSwipe = () => {
+    const el = track.current;
+    if (!el || iv === "quarter") return;
+    const id = el.scrollLeft > el.clientWidth / 2 ? "agency" : "pro";
+    if ((current === "pro" || current === "agency") && current !== id) pick(id);
+  };
   const card = "relative block w-full cursor-pointer rounded-[22px] border p-5 text-left transition-all sm:p-6";
   const keys = (c: Choice) => ({ tabIndex: 0, onClick: () => pick(c), onKeyDown: (e: React.KeyboardEvent) => { if (e.key === "Enter" || e.key === " ") pick(c); } });
 
@@ -108,37 +121,63 @@ export function PlanPicker({ interval, onInterval, left, offer = false, waitlist
       )}
 
       <div role="radiogroup" aria-label="Choisis ton offre" className="space-y-5">
-        {/* 1. Starter, seul et en grand. */}
-        <div role="radio" aria-checked={current === "pro"} {...keys("pro")}
-          className={cn(card, current === "pro" ? "border-[1.5px] border-[#14b886] bg-[#0f1a17] shadow-[0_0_34px_-8px_rgb(20_184_134/0.75),inset_0_0_24px_-12px_rgb(20_184_134/0.5)]" : "border-white/10 bg-black/25 hover:border-white/20")}>
-          <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.08em] text-white"><Sparkles className="h-3.5 w-3.5" />Le plus avantageux</span>
-          <span className="flex items-center gap-4">
-            {dot(current === "pro", "border-[#14b886] bg-[#14b886]")}
-            <span className="min-w-0 flex-1">
-              <span className="block text-[1.6rem] font-semibold leading-tight tracking-[-0.02em] text-white">Starter</span>
-              <span className="mt-0.5 block text-[15px] text-fg-muted">
-                <span className="font-semibold text-white">{euro(main.billed)}</span> {per(iv)}
-                {main.was !== null && <span className="ml-1.5 text-fg-faint line-through decoration-[#ef4444] decoration-2">{euro(main.was)}</span>}
-              </span>
-            </span>
-            <span className="shrink-0 text-right"><span className="block text-[1.55rem] font-semibold leading-none tracking-[-0.03em] tabular-nums text-white">{perDay(main.billed, iv)} €</span><span className="mt-1 block text-[13px] text-fg-muted">/ jour</span></span>
-          </span>
-          {points("pro")}
-        </div>
-
-        {/* Pro : plus petit, en bleu (pas d'offre 3 mois). */}
-        {iv !== "quarter" && (
-          <div role="radio" aria-checked={current === "agency"} {...keys("agency")}
-            className={cn("relative flex w-full cursor-pointer items-center gap-3 rounded-[18px] border px-4 py-3.5 text-left transition-all",
-              current === "agency" ? "border-[1.5px] border-[#38bdf8] bg-[#0c1a24] shadow-[0_0_26px_-10px_rgb(56_189_248/0.7)]" : "border-[#7dd3fc]/25 bg-[#7dd3fc]/[0.04] hover:border-[#7dd3fc]/45")}>
-            {dot(current === "agency", "border-[#38bdf8] bg-[#0284c7]")}
-            <span className="min-w-0 flex-1">
-              <span className="block text-[16px] font-semibold text-[#bae6fd]">Pro <span className="font-normal text-fg-muted">· {euro(pro.billed)} {per(iv)}</span></span>
-              <span className="block text-[12.5px] leading-snug text-fg-muted">3 boutiques, 3× plus de photos, 2× plus d'IA, support prioritaire</span>
-            </span>
+        {/* 1. Abonnement : Starter et Pro côte à côte, on glisse de l'un à l'autre (onglets au-dessus, points dessous). */}
+        <div>
+          {iv !== "quarter" && (
+            <div role="tablist" aria-label="Starter ou Pro" className="mb-3 flex justify-center gap-2">
+              {(["pro", "agency"] as const).map((id) => {
+                const on = (current === "agency" ? "agency" : "pro") === id;
+                return (
+                  <button key={id} type="button" role="tab" aria-selected={on} onClick={() => goTo(id)}
+                    className={cn("rounded-full border px-4 py-1.5 text-[13.5px] font-semibold transition-colors",
+                      id === "pro" ? (on ? "border-[#14b886] bg-[#14b886]/20 text-white" : "border-white/15 text-fg-muted hover:text-white")
+                        : (on ? "border-[#38bdf8] bg-[#0284c7]/25 text-[#e0f2fe]" : "border-[#7dd3fc]/35 text-[#7dd3fc] hover:bg-[#0284c7]/15"))}>
+                    {id === "pro" ? "Starter" : "Pro"}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+          <div ref={track} onScroll={onSwipe} className="-mx-1 flex snap-x snap-mandatory overflow-x-auto px-1 pt-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {(iv === "quarter" ? (["pro"] as const) : (["pro", "agency"] as const)).map((id) => {
+              const on = current === id;
+              const pr = id === "pro" ? main : pro;
+              const green = id === "pro";
+              return (
+                <div key={id} className="w-full shrink-0 snap-center px-0.5">
+                  <div role="radio" aria-checked={on} {...keys(id)}
+                    className={cn(card, on
+                      ? green ? "border-[1.5px] border-[#14b886] bg-[#0f1a17] shadow-[0_0_34px_-8px_rgb(20_184_134/0.75),inset_0_0_24px_-12px_rgb(20_184_134/0.5)]" : "border-[1.5px] border-[#38bdf8] bg-[#0c1a24] shadow-[0_0_30px_-10px_rgb(56_189_248/0.7)]"
+                      : green ? "border-white/10 bg-black/25 hover:border-white/20" : "border-[#7dd3fc]/25 bg-[#7dd3fc]/[0.04] hover:border-[#7dd3fc]/45")}>
+                    <span className={cn("absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.08em] text-white",
+                      green ? "bg-[linear-gradient(180deg,#14b886,#00876a)]" : "bg-[linear-gradient(180deg,#0ea5e9,#0369a1)]")}>
+                      {green ? <><Sparkles className="h-3.5 w-3.5" />Le plus avantageux</> : "Pour aller plus loin"}
+                    </span>
+                    <span className="flex items-center gap-4">
+                      {dot(on, green ? "border-[#14b886] bg-[#14b886]" : "border-[#38bdf8] bg-[#0284c7]")}
+                      <span className="min-w-0 flex-1">
+                        <span className={cn("block text-[1.6rem] font-semibold leading-tight tracking-[-0.02em]", green ? "text-white" : "text-[#e0f2fe]")}>{green ? "Starter" : "Pro"}</span>
+                        <span className="mt-0.5 block text-[15px] text-fg-muted">
+                          <span className="font-semibold text-white">{euro(pr.billed)}</span> {per(iv)}
+                          {pr.was !== null && <span className="ml-1.5 text-fg-faint line-through decoration-[#ef4444] decoration-2">{euro(pr.was)}</span>}
+                        </span>
+                      </span>
+                      <span className="shrink-0 text-right"><span className="block text-[1.55rem] font-semibold leading-none tracking-[-0.03em] tabular-nums text-white">{perDay(pr.billed, iv)} €</span><span className="mt-1 block text-[13px] text-fg-muted">/ jour</span></span>
+                    </span>
+                    {points(id)}
+                  </div>
+                </div>
+              );
+            })}
           </div>
-        )}
-        {current === "agency" && points("agency")}
+          {iv !== "quarter" && (
+            <div className="mt-3 flex justify-center gap-1.5" aria-hidden>
+              {(["pro", "agency"] as const).map((id) => (
+                <span key={id} className={cn("h-2 rounded-full transition-all", (current === "agency" ? "agency" : "pro") === id ? (id === "pro" ? "w-5 bg-[#14b886]" : "w-5 bg-[#38bdf8]") : "w-2 bg-white/25")} />
+              ))}
+            </div>
+          )}
+        </div>
 
         {/* 2. Ma boutique : paiement unique, jaune doux. */}
         {withSingle && (
