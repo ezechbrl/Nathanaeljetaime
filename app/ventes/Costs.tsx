@@ -14,7 +14,9 @@ export function Costs({ mrr }: { mrr: number }) {
   const [error, setError] = useState("");
   const [edit, setEdit] = useState<Draft | null>(null);
   const [busy, setBusy] = useState(false);
-  useEffect(() => { api.cachedOwner("costs", api.getOwnerCosts, (r) => setList(r.costs), (e) => setError(e.message)); }, []);
+  const [extra, setExtra] = useState<{ usage?: Awaited<ReturnType<typeof api.getOwnerCosts>>["usage"]; recharges?: Awaited<ReturnType<typeof api.getOwnerCosts>>["recharges"] }>({});
+  useEffect(() => { api.cachedOwner("costs", api.getOwnerCosts, (r) => { setList(r.costs); setExtra({ usage: r.usage, recharges: r.recharges }); }, (e) => setError(e.message)); }, []);
+  const usd = (n: number) => `${n.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} $`;
 
   // Total fixe par mois, par devise (l'année est divisée par 12 ; « à l'usage » n'est pas compté).
   const fixed: Record<string, number> = {};
@@ -48,6 +50,18 @@ export function Costs({ mrr }: { mrr: number }) {
       {list && (
         <>
           <p className="mt-2 text-[12.5px] text-[#616161]">Fixe par mois : <b className="text-[#d72c0d]">{Object.keys(fixed).length ? Object.entries(fixed).map(([cur, c]) => `−${money(Math.round(c), cur)}`).join(" ") : "—"}</b> · ton MRR : <b className="text-[#0a8f5f]">{money(mrr, "EUR")}</b></p>
+          {extra.usage && (
+            <div className="mt-2 grid grid-cols-2 gap-2">
+              {([["Aujourd'hui", extra.usage.today], ["Ce mois-ci", extra.usage.month]] as const).map(([label, u]) => (
+                <div key={label} className="rounded-[12px] bg-[#fff5f5] p-2.5">
+                  <p className="text-[11.5px] font-semibold text-[#616161]">{label}</p>
+                  <p className="mt-0.5 text-[16px] font-bold tabular-nums text-[#d72c0d]">−{usd(u.anthropicUsd + u.falUsd)}</p>
+                  <p className="text-[11px] leading-snug text-[#8a8a8a]">{u.previews} aperçu{u.previews > 1 ? "s" : ""} · {u.stores} boutique{u.stores > 1 ? "s" : ""}<br />IA texte {usd(u.anthropicUsd)} · images ≈ {usd(u.falUsd)}</p>
+                </div>
+              ))}
+              <p className="col-span-2 text-[10.5px] text-[#8a8a8a]">{extra.usage.since ? `Compté depuis le ${new Date(extra.usage.since).toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}. ` : "Compté à partir des prochains aperçus. "}Texte : coût exact d'après l'usage. Images : estimation (fal ne donne pas le prix de chaque image).</p>
+            </div>
+          )}
           <ul className="mt-2 divide-y divide-[#eee]">
             {list.map((c) => (
               <li key={c.id}>
@@ -58,6 +72,8 @@ export function Costs({ mrr }: { mrr: number }) {
                       {c.last_cents != null && c.last_at ? `dernier : −${money(c.last_cents, c.last_currency || c.currency)} le ${new Date(c.last_at).toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}` : "pas encore de paiement vu"}
                       {c.method ? ` · ${c.method.replace("Carte se terminant par ", "carte ")}` : ""}
                     </span>
+                    {extra.recharges?.[c.name] && c.period === "usage" && <span className="block text-[11.5px] font-medium text-[#d72c0d]">ce mois : −{money(extra.recharges[c.name].cents, extra.recharges[c.name].currency)} ({extra.recharges[c.name].count} recharge{extra.recharges[c.name].count > 1 ? "s" : ""})</span>}
+                    {c.what && c.period === "usage" && <span className="block truncate text-[11px] text-[#8a8a8a]">{c.what}</span>}
                   </span>
                   <span className="shrink-0 text-right">
                     <span className="block text-[14px] font-bold tabular-nums text-[#d72c0d]">{c.amount_cents != null ? `−${money(c.amount_cents, c.currency)}` : c.period === "usage" ? "à l'usage" : "?"}</span>

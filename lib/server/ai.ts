@@ -6,6 +6,7 @@ import { HomeBaseSchema, ProductBaseSchema, RichHomeSchema, RichProductSchema, S
 import { STORE_STYLES } from "@/lib/store-style";
 import { env } from "./env";
 import { chargeAi, costMicros } from "./budget";
+import { anthropicUsdMicros, logCost } from "./costs";
 import { HttpError } from "./http";
 
 const MODEL = "claude-opus-5-5";
@@ -79,6 +80,7 @@ async function structured<T extends z.ZodType>(opts: { schema: T; system: string
   });
   // Facturé même si la réponse est refusée ou incomplète.
   if (opts.userId) await chargeAi(opts.userId, costMicros(res.usage));
+  logCost("anthropic", opts.model ?? MODEL, anthropicUsdMicros(opts.model ?? MODEL, res.usage));
   if (res.stop_reason === "refusal") throw new HttpError(422, "generation_failed", "La demande a été refusée par l'IA. Reformule ton brief.");
   if (res.stop_reason === "max_tokens" || !res.parsed_output) throw new HttpError(422, "generation_failed", "La réponse de l'IA est incomplète. Réessaie.");
   return res.parsed_output as z.infer<T>;
@@ -133,6 +135,7 @@ export async function generateTeaser(input: { brief: string; language: string; s
     messages: [{ role: "user", content: [data("brief", input.brief), input.sourceText && data("page produit", input.sourceText.slice(0, 6000))].filter(Boolean).join("\n\n") }],
   });
   const usd = (res.usage.input_tokens * 0.1 + res.usage.output_tokens * 0.5) / 1_000_000;
+  logCost("anthropic", TEASER_MODEL, anthropicUsdMicros(TEASER_MODEL, res.usage));
   console.info(`Aperçu gratuit : ${(usd * 0.92).toFixed(4)} € d'IA`);
   if (res.stop_reason === "refusal") throw new HttpError(422, "generation_failed", "La demande a été refusée par l'IA. Reformule ton brief.");
   if (!res.parsed_output) throw new HttpError(422, "generation_failed", "La réponse de l'IA est incomplète. Réessaie.");

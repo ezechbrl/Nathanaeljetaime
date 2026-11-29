@@ -3,6 +3,7 @@ import { randomToken } from "./crypto";
 import { env } from "./env";
 import { HttpError } from "./http";
 import { db, must } from "./supabase";
+import { falUsdMicros, logCost } from "./costs";
 
 const SIZES = { "1:1": { width: 1024, height: 1024 }, "4:5": { width: 896, height: 1120 }, "16:9": { width: 1344, height: 768 } } as const;
 export type AspectRatio = keyof typeof SIZES;
@@ -26,7 +27,10 @@ async function falPost(model: string, key: string, payload: unknown) {
       if (attempt >= waits.length) throw e;
     }
     const retry = !res || res.status === 429 || res.status >= 500;
-    if (res && (!retry || attempt >= waits.length)) return res;
+    if (res && (!retry || attempt >= waits.length)) {
+      if (res.ok) logCost("fal", model, falUsdMicros(model), true); // coût estimé (fal ne le renvoie pas)
+      return res;
+    }
     if (res) await res.text().catch(() => "");
     await new Promise((r) => setTimeout(r, waits[attempt] + Math.random() * 2000));
   }
