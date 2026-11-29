@@ -1,0 +1,6 @@
+{
+ "note": "Journal des passages SEO et blog (heure de Paris). Rempli à chaque passage, lu par le topo pour le compte rendu précis.",
+ "passes": [
+  {"at": "2026-11-29 00:37", "type": "seo", "priority": ["/blog/creer-logo-boutique-en-ligne", "/blog/delais-livraison-dropshipping", "/blog/livraison-gratuite-boutique-en-ligne", "/blog/politique-de-retour-boutique-en-ligne", "/blog/idees-produits-noel-boutique-en-ligne"], "reinforced_count": 19, "created_count": 19, "fixes": "7 questions et 3 produits en double avec des pages existantes retirés et redirigés vers l'original", "ok": true}
+ ]
+}
