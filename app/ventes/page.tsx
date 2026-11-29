@@ -406,6 +406,10 @@ function Dashboard({ s }: { s: OwnerStats }) {
 
       {/* Puis l'argent : objectif du mois, cases de paiement, revenu mensuel et prochain palier */}
       <MoneyHero s={s} />
+      {/* Kill list : les paliers et les rêves d'Ezechiel, cochés tout seuls. */}
+      <Link href="/ventes/kill-list" className="flex items-center justify-between rounded-[18px] bg-white px-4 py-3.5 text-[15px] font-semibold text-[#111] shadow-[0_1px_3px_rgb(0_0_0/0.08)]">
+        <span>🎯 Kill list</span><span className="text-[13px] font-normal text-[#0a8f62]">Voir mes paliers →</span>
+      </Link>
 
       {/* Les chiffres clés de la période, tous à la même taille */}
       <div className="grid grid-cols-2 gap-3">

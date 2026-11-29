@@ -221,6 +221,8 @@ export type JourneysData = { steps: string[]; rows: Journey[]; today: { signups:
 export const getOwnerJourneys = () => request<JourneysData>("/api/owner/journeys", { headers: ownerHeaders() });
 export type LivePerson = { id: string; doing: string; email: string | null; source: string | null; device: string | null; country: string | null; pages: number | null; since: string; lastSeen: string; store: { id: string; name: string; status: string } | null; quiz: { step: string; index: number; total: number | null; finished: boolean } | null; checkout: boolean };
 export const getOwnerLive = () => request<{ people: LivePerson[] }>("/api/owner/live", { headers: ownerHeaders() });
+export type KillList = { total: number; sales: number; best24: number; bestMonth: number; steps: { total: number[]; day: number[]; month: number[] }; done: Record<string, string>; dreams: Record<string, string> };
+export const getOwnerKillList = () => request<KillList>("/api/owner/killlist", { headers: ownerHeaders() });
 export const getOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number>; since?: string }>("/api/owner/quiz", { headers: ownerHeaders() });
 export const resetOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number>; since?: string }>("/api/owner/quiz", { method: "POST", headers: ownerHeaders() });
 export type CheckoutPerson = { userId: string; email: string; discount: number | null; opens: number; plans: Record<string, number>; first: string; last: string; paid: boolean; stores: { id: string; name: string; status: string }[]; hesitation: { reason: string; details: string | null } | null };
