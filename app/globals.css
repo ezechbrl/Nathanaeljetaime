@@ -201,3 +201,4 @@
 
 /* Ligne pointillée qui avance (accueil, étape Shopify ↔ Vigenia). */
 @keyframes dash-move { to { background-position: 18px 0; } }
+@keyframes dash-path { to { stroke-dashoffset: -21; } }

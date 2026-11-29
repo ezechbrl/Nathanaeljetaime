@@ -16,21 +16,19 @@ export function LpDemo() {
   const [i, setI] = useState(0);
   const [p, setP] = useState(0);
   const ref = useRef<HTMLVideoElement>(null);
-  const seen = useRef(false);
   const d = DEMOS[i];
 
+  // Lecture automatique dès l'arrivée sur la page (sans son), sans rien toucher ; on enchaîne les deux démos.
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
     v.muted = true;
     setP(0);
     const speed = () => { if (v.duration) v.playbackRate = Math.max(1, Math.min(2.5, v.duration / SECONDS)); };
-    v.addEventListener("loadedmetadata", speed);
-    speed();
-    if (seen.current) v.play().catch(() => {});
-    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.current = true; v.play().catch(() => {}); } else v.pause(); }, { threshold: 0.25 });
-    io.observe(v);
-    return () => { io.disconnect(); v.removeEventListener("loadedmetadata", speed); };
+    const start = () => { speed(); v.play().catch(() => {}); };
+    v.addEventListener("loadedmetadata", start);
+    start();
+    return () => v.removeEventListener("loadedmetadata", start);
   }, [i]);
 
   const step = Math.min(d.steps.length - 1, Math.floor(p * d.steps.length));
@@ -49,7 +47,7 @@ export function LpDemo() {
         </div>
         {/* Ligne vert électrique sous les deux onglets : elle avance avec la démo. */}
         <div className="mt-3 h-[3px] overflow-hidden rounded-full bg-white/10">
-          <div className="h-full rounded-full bg-[#3dff9a] shadow-[0_0_12px_#3dff9a] transition-[width] duration-200 ease-linear" style={{ width: `${((i + p) / DEMOS.length) * 100}%` }} />
+          <div className="h-full rounded-full bg-[#3dff9a] shadow-[0_0_12px_#3dff9a] transition-[width] duration-200 ease-linear" style={{ width: `${p * 100}%` }} />
         </div>
       </div>
       <div className="overflow-hidden rounded-[24px] border border-[#3dff9a]/25 bg-[#0b1512] p-1.5 shadow-[0_40px_120px_-40px_rgb(20_184_134/0.55)]">
@@ -57,8 +55,9 @@ export function LpDemo() {
           key={d.id}
           ref={ref}
           muted
+          autoPlay
           playsInline
-          preload="metadata"
+          preload="auto"
           poster={`/videos/demo-${d.id}-end.jpg`}
           onTimeUpdate={(e) => { const v = e.currentTarget; if (v.duration) setP(v.currentTime / v.duration); }}
           onEnded={() => setI((k) => (k + 1) % DEMOS.length)}

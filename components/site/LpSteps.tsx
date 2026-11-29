@@ -1,4 +1,5 @@
-import { Check, MessageSquare, ShoppingBag } from "lucide-react";
+import { Check, MessageSquare } from "lucide-react";
+import { ShopifyBag } from "./ShopifyBag";
 import { LogoMark } from "@/components/ui/Logo";
 import { Sequence } from "./Sequence";
 
@@ -47,13 +48,17 @@ export function LpSteps() {
           </Sequence>
         </Step>
         <Step n={3} title="Publie sur Shopify, puis améliore en parlant à l'IA" text="Ta boutique s'installe sur ton propre compte Shopify, guidé pas à pas. Ensuite, tu changes ce que tu veux en une phrase : un texte, une photo, une section.">
-          <div className="flex items-center justify-between gap-3">
-            <span className="grid justify-items-center gap-2 text-[13px] text-fg-muted"><span className="grid h-16 w-16 place-items-center rounded-[18px] bg-white text-[#5e8e3e] shadow-lg"><ShoppingBag className="h-8 w-8" /></span>Shopify</span>
-            <span aria-hidden className="h-[2px] flex-1 bg-[repeating-linear-gradient(90deg,#3dff9a_0_10px,transparent_10px_18px)] bg-[length:18px_2px] [animation:dash-move_1s_linear_infinite]" />
-            <span className="grid justify-items-center gap-2 text-[13px] text-fg-muted"><span className="grid h-16 w-16 place-items-center rounded-[18px] border border-[#3dff9a]/30 bg-[#0f2a20]"><LogoMark className="h-10 w-10" /></span>Vigenia</span>
+          {/* Comme un vrai branchement : Shopify en haut à gauche, Vigenia en bas à droite, reliés par un chemin pointillé qui avance. */}
+          <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-white/45">Connexion boutique</p>
+          <div className="relative mt-4 h-[190px] sm:h-[210px]">
+            <svg aria-hidden className="absolute inset-0 h-full w-full overflow-visible" viewBox="0 0 400 200" preserveAspectRatio="none">
+              <path d="M70 40 H200 V160 H330" fill="none" stroke="#3dff9a" strokeWidth="3" strokeDasharray="12 9" vectorEffect="non-scaling-stroke" className="[animation:dash-path_1.2s_linear_infinite]" />
+            </svg>
+            <span className="absolute left-0 top-0 grid justify-items-center gap-2 text-[13px] text-fg-muted"><span className="grid h-[76px] w-[76px] place-items-center rounded-[20px] bg-white shadow-lg"><ShopifyBag className="h-11 w-11" /></span>Shopify</span>
+            <span className="absolute bottom-0 right-0 grid justify-items-center gap-2 text-[13px] text-fg-muted"><span className="grid h-[76px] w-[76px] place-items-center rounded-[20px] border border-[#3dff9a]/30 bg-[#0f2a20] shadow-[0_0_30px_-8px_rgb(61_255_154/0.6)]"><LogoMark className="h-11 w-11" /></span>Vigenia</span>
           </div>
           <Sequence every={1000} className="mt-5 grid gap-2">
-            <p className="flex items-center gap-2 text-[13px] text-fg-muted"><span className="h-2 w-2 rounded-full bg-[#3dff9a]" />Boutique Shopify reliée</p>
+            <p className="flex items-center gap-2 text-[14px] text-fg-muted"><span className="h-2.5 w-2.5 rounded-full bg-[#3dff9a] shadow-[0_0_8px_#3dff9a]" />Boutique Shopify connectée</p>
             <p className="ml-auto flex w-fit max-w-full items-center gap-2 rounded-[12px] border border-white/10 bg-black/30 px-3.5 py-2.5 text-[14px]"><MessageSquare className="h-4 w-4 shrink-0 text-fg-muted" />Ajoute une section avis clients sur l'accueil</p>
             <p className="flex w-fit items-center gap-2 rounded-full border border-[#3dff9a]/30 bg-[#3dff9a]/10 px-3.5 py-2 text-[14px] text-white">Section ajoutée <Check className="h-4 w-4 text-[#3dff9a]" /></p>
           </Sequence>
