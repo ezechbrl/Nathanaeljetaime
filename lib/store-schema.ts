@@ -130,6 +130,8 @@ export const StorePlanSchema = z.object({
   reviews: ReviewsSchema.optional(),
   // Photos du produit chez le fournisseur (lien importé) : base des photos de la boutique.
   sourceImages: z.array(z.string()).optional(),
+  // Vidéo du produit publiée par le fournisseur, copiée dans notre stockage (affichée sur la fiche produit).
+  productVideo: z.string().optional(),
 });
 
 export type StorePlan = z.infer<typeof StorePlanSchema>;

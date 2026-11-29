@@ -118,6 +118,26 @@ export async function storeImage(storeId: string, bytes: Uint8Array, contentType
   return { path, url: data.publicUrl };
 }
 
+// Vidéo du produit publiée par le fournisseur : copiée dans notre stockage (les liens du fournisseur expirent
+// ou refusent l'affichage ailleurs). Ignorée si elle est trop lourde ou si ce n'est pas une vidéo.
+export async function storeSupplierVideo(storeId: string, url: string): Promise<string | null> {
+  const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 25_000);
+  try {
+    const res = await fetch(url, { signal: ctrl.signal, headers: { "user-agent": "Mozilla/5.0", referer: "https://www.aliexpress.com/" } });
+    const type = res.headers.get("content-type") ?? "";
+    const size = Number(res.headers.get("content-length") ?? 0);
+    if (!res.ok || !/video|octet-stream/.test(type) || size > 30_000_000) return null;
+    const bytes = new Uint8Array(await res.arrayBuffer());
+    if (bytes.length < 20_000 || bytes.length > 30_000_000) return null;
+    const path = `${storeId}/video-${Date.now()}-${randomToken(6)}.mp4`;
+    must(await db().storage.from("assets").upload(path, bytes, { contentType: "video/mp4", upsert: false }));
+    return db().storage.from("assets").getPublicUrl(path).data.publicUrl;
+  } catch (e) {
+    console.warn("Vidéo du fournisseur non copiée :", (e as Error).message);
+    return null;
+  } finally { clearTimeout(t); }
+}
+
 // Emplacement d'un visuel dans la boutique, lu dans le nom du fichier (ex. « hero-… »).
 export const SLOTS = ["packshot", "white", "studio", "detail", "inuse", "hero", "moment1", "moment2", "moment3", "story", "life1", "life2", "life3", "life4"] as const;
 export type Slot = (typeof SLOTS)[number];

@@ -250,6 +250,10 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
         {imgs.gallery.length > 1 && (
           <div className="flex gap-2">{imgs.gallery.slice(0, 5).map((a, i) => <button type="button" key={a.id} onClick={() => setShot(i)} className="w-1/5 overflow-hidden rounded-xl border-2 transition-opacity" style={{ borderColor: i === shot % imgs.gallery.length ? accent : "transparent", opacity: i === shot % imgs.gallery.length ? 1 : 0.7 }}><img loading="lazy" decoding="async" src={a.url} alt="" className="aspect-square w-full object-cover" /></button>)}</div>
         )}
+        {/* Vidéo du produit publiée par le fournisseur (quand le lien en avait une). */}
+        {plan.productVideo && (
+          <video src={plan.productVideo} className="aspect-square w-full rounded-[18px] bg-black object-cover" autoPlay muted loop playsInline controls preload="metadata" aria-label="Vidéo du produit" />
+        )}
         {prod.highlights?.length ? (
           <div className="grid grid-cols-3 gap-2 rounded-[18px] p-4" style={{ background: mix(background, accent, 0.18) }}>
             {prod.highlights.slice(0, 3).map((h) => { const I = ICON[h.icon as IconName] ?? Check; return <div key={h.title} className="grid justify-items-center gap-2 text-center text-[12px] font-semibold"><span className="grid h-9 w-9 place-items-center rounded-xl" style={{ background, color: accent }}><I className="h-4 w-4" /></span>{h.title}</div>; })}

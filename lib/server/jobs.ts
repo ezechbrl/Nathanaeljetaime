@@ -7,7 +7,7 @@ import { generatePages, generateStrategy, generateTeaser } from "./ai";
 import { UnreadablePageError, readPublicStore, type ProductPage } from "@/lib/fetch-product-page";
 import { supplierReviews } from "./reviews";
 import { cachedProductPage } from "./link-cache";
-import { editImage, generateImage, slotOf, storeImage, type AspectRatio, type Slot } from "./images";
+import { editImage, generateImage, slotOf, storeImage, storeSupplierVideo, type AspectRatio, type Slot } from "./images";
 import { connectionFor, installTheme, publish, readStoreContent, uploadSceneFiles, type ShopifyIds } from "./shopify";
 import { themeZipUrl } from "./theme/link";
 import { db, must } from "./supabase";
@@ -178,14 +178,16 @@ export async function runGeneration(job: Record<string, any>, store: StoreRow) {
 
     await step("images");
     // Avis réels des acheteurs chez le fournisseur, lus pendant que les photos se font.
-    const [reviews] = await Promise.all([
+    const [reviews, video] = await Promise.all([
       page ? supplierReviews({ url: page.url, fromPage: page.reviews, storeId: store.id, language: store.language, userId: store.user_id }).catch((e) => {
         console.warn("Avis du fournisseur non récupérés :", errorMessage(e));
         return undefined;
       }) : undefined,
+      page?.video ? storeSupplierVideo(store.id, page.video) : null,
       generateStoreImages(store.id, plan, (d, t) => void step.sub(d / t), screenshots[0] ?? (store.teaser as { image?: string | null } | null)?.image ?? undefined, theme.heroLayout),
     ]);
     if (reviews) plan.reviews = reviews;
+    if (video) plan.productVideo = video;
 
     await step("theme");
     await db().from("stores").update({ plan, theme, name: plan.brand.name, status: "ready", updated_at: new Date().toISOString() }).eq("id", store.id);

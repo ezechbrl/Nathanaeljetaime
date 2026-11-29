@@ -102,7 +102,7 @@ function jsonLdProducts(html: string) {
 // Avis tels que lus sur la page (langue d'origine), avant traduction.
 export type RawReview = { author: string; country?: string; rating: number; text: string; photo?: string };
 export type RawReviews = { average: number; total: number; items: RawReview[] };
-export type ProductPage = { text: string; images: string[]; title: string; url: string; reviews?: RawReviews };
+export type ProductPage = { text: string; images: string[]; title: string; url: string; reviews?: RawReviews; video?: string };
 
 // Lit une page produit (la sienne ou celle d'un fournisseur : AliExpress, Amazon, CJ, boutique Shopify…)
 // et en tire le titre, une description et les photos du produit, pour nourrir la génération.
@@ -173,7 +173,12 @@ export function parseProductHtml(html: string, url: string): ProductPage {
     .trim();
   const text = `${facts}\n\nTexte de la page :\n${decode(body)}`.slice(0, MAX_CHARS);
   if (!title && body.length < 200) throw new UnreadablePageError("La page ne contient pas d'informations sur le produit.");
-  return { text, images: [...images].slice(0, 6), title, url, reviews: pageReviews(html, ld) };
+  // Vidéo du produit publiée par le vendeur (AliExpress : lien .mp4 dans les données de la page), si elle existe.
+  const ldVideo = ld.map((p) => [p.video].flat()[0]).find(Boolean) as { contentUrl?: string } | string | undefined;
+  const rawVideo = (typeof ldVideo === "string" ? ldVideo : ldVideo?.contentUrl)
+    ?? html.match(/https?:(?:\\?\/){2}(?:video\.aliexpress-media\.com|cloud\.video\.taobao\.com|[a-z0-9.-]*alicdn\.com)[^"'\s<>]*?\.mp4(?:\?[^"'\s<>]*)?/i)?.[0];
+  const video = rawVideo ? decode(rawVideo.replace(/\\\//g, "/").replace(/\\u002F/gi, "/")) : undefined;
+  return { text, images: [...images].slice(0, 6), title, url, reviews: pageReviews(html, ld), video: video && /^https:\/\/[^\s]+\.mp4/i.test(video) ? video : undefined };
 }
 
 // Note et avis présents dans la page elle-même : données structurées (boutiques Shopify, Amazon…)

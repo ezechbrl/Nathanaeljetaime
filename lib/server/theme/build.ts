@@ -89,6 +89,7 @@ export function themeContent(ctx: ThemeContext): Record<string, string> {
       body_font: theme.bodyFont,
       free_shipping_threshold: freeShippingThreshold,
       ...(reviews && reviews.average >= 1 ? { rating: reviews.average.toFixed(1), rating_count: reviews.total } : {}),
+      ...(plan.productVideo ? { product_video: plan.productVideo } : {}),
       ...labels,
       sections: {
         announcement: { type: "announcement", ...blocks((home.announcements?.length ? home.announcements : [shipOffer, returnOffer, plan.brand.tagline].filter(Boolean)).slice(0, 3).map((text, i) => ({ type: "msg", settings: { icon: (["truck", "return", "gift"] as const)[i] ?? "sparkle", text: clip(text, 110) } }))) },

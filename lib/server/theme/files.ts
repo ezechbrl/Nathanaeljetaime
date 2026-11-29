@@ -314,6 +314,7 @@ p{margin:0}
 .stars .off{color:color-mix(in srgb,var(--fgc,#000) 22%,transparent)}
 .rv-sum{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;font-size:17px}
 .rv-note{text-align:center;font-size:13px;margin-top:8px}
+.p-video{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;background:#000;margin-top:14px}
 .rv-marquee{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .rv-track{display:flex;gap:18px;width:max-content;animation:rv-scroll 45s linear infinite}
 .rv-marquee:hover .rv-track{animation-play-state:paused}
@@ -545,6 +546,7 @@ const PRODUCT_CORE = `{%- assign current = product.selected_or_first_available_v
           {%- for m in product.media -%}<button type="button" data-src="{{ m | image_url: width: 1400 }}" class="{% if forloop.first %}is-active{% endif %}" aria-label="{{ forloop.index }}"><img src="{{ m | image_url: width: 240 }}" alt="" width="240" height="240" loading="lazy"></button>{%- endfor -%}
         </div>
       {%- endif -%}
+      {%- if settings.product_video != blank -%}<video class="p-video" src="{{ settings.product_video }}" autoplay muted loop playsinline controls preload="metadata" aria-label="{{ product.title | escape }}"></video>{%- endif -%}
       {%- assign hl_count = 0 -%}{%- for block in section.blocks -%}{%- if block.type == 'highlight' -%}{%- assign hl_count = hl_count | plus: 1 -%}{%- endif -%}{%- endfor -%}
       {%- if hl_count > 0 -%}
         <div class="hl">{%- for block in section.blocks -%}{%- if block.type == 'highlight' -%}<div {{ block.shopify_attributes }}>{% render 'icon', name: block.settings.icon %}{{ block.settings.title }}</div>{%- endif -%}{%- endfor -%}</div>
@@ -961,6 +963,7 @@ export const SETTINGS_SCHEMA = [
   { name: "Panier", settings: [
     { type: "number", id: "free_shipping_threshold", label: "Livraison offerte à partir de (0 = pas de barre)", default: 0 },
     { type: "text", id: "rating", label: "Note moyenne des avis (ex. 4.8, vide = masquée)" },
+    { type: "text", id: "product_video", label: "Vidéo du produit (adresse .mp4, vide = masquée)" },
     { type: "number", id: "rating_count", label: "Nombre d'avis", default: 0 },
   ] },
   { name: "Textes", settings: LABEL_KEYS.map((k) => ({ type: "text", id: `label_${k}`, label: k, default: DEFAULT_LABELS[k] })) },
