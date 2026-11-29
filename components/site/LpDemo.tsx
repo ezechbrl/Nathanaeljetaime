@@ -1,15 +1,16 @@
 "use client";
 
-import { Link2, PenLine } from "lucide-react";
+import { Check, Link2, PenLine } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 
-// Démo de l'accueil : deux vrais enregistrements de l'app (accélérés). Les onglets sont collés à la vidéo,
-// une barre avance pendant la lecture, et à la fin on passe tout seul à l'autre démo.
+// Démo de l'accueil : deux vrais enregistrements de l'app. Une ligne verte traverse les deux onglets pendant
+// la lecture (environ 12 s par démo), une liste se coche au fil de la vidéo, puis on passe à l'autre démo.
 const DEMOS = [
-  { id: "start", label: "Décrire", icon: PenLine, title: "Une phrase, une boutique" },
-  { id: "link", label: "Coller un lien", icon: Link2, title: "Un lien AliExpress, une boutique" },
+  { id: "start", label: "Décrire", icon: PenLine, title: "Une phrase, une boutique", steps: ["Tu décris ton idée en une phrase", "L'IA écrit les textes et crée les photos", "Ta boutique est prête", "Tu modifies tout en parlant à l'IA"] },
+  { id: "link", label: "Coller un lien", icon: Link2, title: "Un lien AliExpress, une boutique", steps: ["Tu colles le lien de ton produit", "L'IA lit le produit et ses avis", "Ta boutique est prête", "Tu la publies sur Shopify"] },
 ] as const;
+const SECONDS = 12;
 
 export function LpDemo() {
   const [i, setI] = useState(0);
@@ -23,27 +24,35 @@ export function LpDemo() {
     if (!v) return;
     v.muted = true;
     setP(0);
+    const speed = () => { if (v.duration) v.playbackRate = Math.max(1, Math.min(2.5, v.duration / SECONDS)); };
+    v.addEventListener("loadedmetadata", speed);
+    speed();
     if (seen.current) v.play().catch(() => {});
     const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.current = true; v.play().catch(() => {}); } else v.pause(); }, { threshold: 0.25 });
     io.observe(v);
-    return () => io.disconnect();
+    return () => { io.disconnect(); v.removeEventListener("loadedmetadata", speed); };
   }, [i]);
 
+  const step = Math.min(d.steps.length - 1, Math.floor(p * d.steps.length));
   return (
     <div className="mx-auto w-full max-w-[1000px]">
-      <div role="tablist" aria-label="Démonstrations" className="mx-auto mb-3 grid w-full max-w-[420px] grid-cols-2 gap-2">
-        {DEMOS.map((x, k) => {
-          const on = k === i; const I = x.icon;
-          return (
-            <button key={x.id} type="button" role="tab" aria-selected={on} onClick={() => setI(k)} className={cn("relative overflow-hidden rounded-full border px-4 py-2.5 text-[14px] font-semibold transition-colors", on ? "border-[#3dff9a]/50 bg-[#3dff9a]/10 text-white" : "border-white/10 bg-black/20 text-fg-muted hover:text-white")}>
-              <span className="relative z-10 inline-flex items-center gap-2"><I className="h-4 w-4" />{x.label}</span>
-              {/* Barre de progression de la démo en cours. */}
-              {on && <span aria-hidden className="absolute bottom-0 left-0 h-[3px] bg-[#3dff9a] transition-[width] duration-200 ease-linear" style={{ width: `${p * 100}%` }} />}
-            </button>
-          );
-        })}
+      <div className="mx-auto mb-4 w-full max-w-[440px]">
+        <div role="tablist" aria-label="Démonstrations" className="grid grid-cols-2 gap-2">
+          {DEMOS.map((x, k) => {
+            const on = k === i; const I = x.icon;
+            return (
+              <button key={x.id} type="button" role="tab" aria-selected={on} onClick={() => setI(k)} className={cn("inline-flex items-center justify-center gap-2 rounded-full border px-4 py-2.5 text-[14px] font-semibold transition-colors", on ? "border-[#3dff9a]/50 bg-[#3dff9a]/10 text-white" : "border-white/10 bg-black/20 text-fg-muted hover:text-white")}>
+                <I className="h-4 w-4" />{x.label}
+              </button>
+            );
+          })}
+        </div>
+        {/* Ligne vert électrique sous les deux onglets : elle avance avec la démo. */}
+        <div className="mt-3 h-[3px] overflow-hidden rounded-full bg-white/10">
+          <div className="h-full rounded-full bg-[#3dff9a] shadow-[0_0_12px_#3dff9a] transition-[width] duration-200 ease-linear" style={{ width: `${((i + p) / DEMOS.length) * 100}%` }} />
+        </div>
       </div>
-      <div className="overflow-hidden rounded-[22px] border border-[#3dff9a]/20 bg-[#0b1512] p-1.5 shadow-[0_40px_120px_-40px_rgb(20_184_134/0.55)]">
+      <div className="overflow-hidden rounded-[24px] border border-[#3dff9a]/25 bg-[#0b1512] p-1.5 shadow-[0_40px_120px_-40px_rgb(20_184_134/0.55)]">
         <video
           key={d.id}
           ref={ref}
@@ -53,12 +62,24 @@ export function LpDemo() {
           poster={`/videos/demo-${d.id}-end.jpg`}
           onTimeUpdate={(e) => { const v = e.currentTarget; if (v.duration) setP(v.currentTime / v.duration); }}
           onEnded={() => setI((k) => (k + 1) % DEMOS.length)}
-          className="block aspect-video w-full rounded-[16px] bg-black object-cover"
+          className="block aspect-video w-full rounded-[18px] bg-black object-cover"
           aria-label={`Démonstration : ${d.title}`}
         >
           <source src={`/videos/demo-${d.id}.mp4`} type="video/mp4" />
           <source src={`/videos/demo-${d.id}.webm`} type="video/webm" />
         </video>
+        {/* Ce qui se passe dans la vidéo, coché au fur et à mesure. */}
+        <ul className="grid gap-2.5 px-4 pb-4 pt-5 sm:grid-cols-2 sm:px-6">
+          {d.steps.map((t, k) => {
+            const done = k < step || p > 0.97; const now = k === step && !done;
+            return (
+              <li key={t} className={cn("flex items-center gap-3 text-[15px] transition-colors sm:text-[16px]", done ? "text-white/60" : now ? "text-white" : "text-white/35")}>
+                <span className={cn("grid h-6 w-6 shrink-0 place-items-center rounded-full border-2 transition-all", done ? "border-[#3dff9a] bg-[#3dff9a] text-black" : now ? "border-[#3dff9a] shadow-[0_0_10px_#3dff9a]" : "border-white/25")}>{done && <Check className="h-3.5 w-3.5" strokeWidth={3.5} />}</span>
+                {t}
+              </li>
+            );
+          })}
+        </ul>
       </div>
       <p className="mt-3 text-center text-[13px] text-fg-faint">Vrai enregistrement de l'app, accéléré.</p>
     </div>

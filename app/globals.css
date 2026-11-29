@@ -198,3 +198,6 @@
 
 /* Mot mis en avant avec un petit trait vert dessous (29/11 : un peu de couleur, discrète). */
 .serif-accent.accent-line { background: linear-gradient(transparent 84%, rgb(61 255 154 / .55) 84%, rgb(61 255 154 / .55) 90%, transparent 90%); }
+
+/* Ligne pointillée qui avance (accueil, étape Shopify ↔ Vigenia). */
+@keyframes dash-move { to { background-position: 18px 0; } }
