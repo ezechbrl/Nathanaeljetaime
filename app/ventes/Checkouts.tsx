@@ -7,7 +7,7 @@ import * as api from "@/lib/api/client";
 
 // Noms affichés : dans la base, « pro » = Starter, « agency » = Pro, « single » = Ma boutique.
 const PLAN: Record<string, string> = { pro: "Starter", agency: "Pro", single: "Ma boutique", lifetime: "À vie", extend: "+7 jours", upgrade: "Starter (1er mois offert)" };
-const PRICE: Record<string, string> = { "pro:month": "29 €/mois", "pro:year": "249 €/an", "agency:month": "59 €/mois", "agency:year": "499 €/an", single: "39 €" };
+const PRICE: Record<string, string> = { "pro:month": "29 €/mois", "pro:year": "243 €/an", "pro:quarter": "75 €/3 mois", "agency:month": "59 €/mois", "agency:year": "499 €/an", single: "39 €" };
 const HES: Record<string, string> = { price: "trop cher", doubt: "pas sûr que ça marche pour lui", quality: "l'aperçu ne lui plaît pas assez", unclear: "ne comprend pas bien ce qu'il aura", later: "regarde juste pour l'instant", other: "autre chose" };
 const PARIS = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "short", hour: "2-digit", minute: "2-digit" });
 

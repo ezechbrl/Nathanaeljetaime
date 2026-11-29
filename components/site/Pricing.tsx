@@ -14,11 +14,7 @@ export function PricingCards() {
   return (
     <div className="relative isolate mx-auto max-w-[760px] overflow-clip rounded-[28px] border border-white/10 px-4 py-10 sm:px-10">
       <AuroraBackground className="-z-10" />
-      <div className="mx-auto mb-6 max-w-[760px] rounded-[18px] border border-white/15 bg-white/[0.03] px-5 py-3 text-center">
-        <p className="text-[15px] font-bold uppercase tracking-[0.04em]">Ta boutique à {SINGLE.price} €{showBarred() ? <> au lieu de <s className="decoration-[#ef4444]">{SINGLE.was} €</s></> : null}</p>
-        <p className="text-[12.5px] text-fg-muted">« Ma boutique », en paiement unique, sans abonnement : elle est à toi pour toujours.</p>
-      </div>
-      <div className="mx-auto mt-8 max-w-[640px]">
+      <div className="mx-auto mt-2 max-w-[640px]">
         <PlanPicker
           interval={interval}
           onInterval={setPeriod}
