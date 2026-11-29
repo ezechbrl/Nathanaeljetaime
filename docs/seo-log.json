@@ -113,7 +113,12 @@
    "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
    "/vendre/gant-de-toilettage-pour-animaux",
    "/lexique/avant-apres",
-   "/lexique/periode-de-test"
+   "/lexique/periode-de-test",
+   "/questions/peut-on-revendre-un-produit-aliexpress-plus-cher",
+   "/questions/que-repondre-a-un-client-qui-trouve-le-produit-moins-cher-ailleurs",
+   "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien",
+   "/vendre/gourde-avec-rappel-d-hydratation",
+   "/lexique/valeur-percue"
   ]
  },
  "reinforced": [
@@ -232,6 +237,26 @@
   "/questions/comment-creer-une-carte-cadeau-sur-shopify",
   "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify",
   "/questions/comment-configurer-les-zones-de-livraison-sur-shopify",
-  "/questions/comment-ajouter-une-video-sur-une-fiche-produit-shopify"
+  "/questions/comment-ajouter-une-video-sur-une-fiche-produit-shopify",
+  "/questions/comment-gerer-le-stock-sur-shopify",
+  "/questions/comment-personnaliser-les-e-mails-de-commande-shopify",
+  "/questions/comment-ajouter-un-collaborateur-sur-sa-boutique-shopify",
+  "/questions/pourquoi-ma-boutique-shopify-est-lente",
+  "/questions/comment-utiliser-l-application-mobile-shopify",
+  "/questions/comment-demander-un-emballage-neutre-a-un-fournisseur-aliexpress",
+  "/questions/comment-trouver-les-tailles-d-un-vetement-sur-aliexpress",
+  "/questions/comment-obtenir-un-remboursement-sur-aliexpress",
+  "/questions/comment-passer-une-commande-aliexpress-pour-un-client-de-sa-boutique",
+  "/questions/que-faire-si-un-fournisseur-aliexpress-est-en-rupture-de-stock",
+  "/questions/que-faire-si-un-client-recoit-un-produit-casse-en-dropshipping",
+  "/questions/comment-rassurer-un-client-qui-attend-son-colis-depuis-longtemps",
+  "/questions/comment-automatiser-son-dropshipping",
+  "/questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+  "/questions/comment-passer-du-dropshipping-a-sa-propre-marque",
+  "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier",
+  "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
+  "/vendre/gant-de-toilettage-pour-animaux",
+  "/lexique/avant-apres",
+  "/lexique/periode-de-test"
  ]
 }

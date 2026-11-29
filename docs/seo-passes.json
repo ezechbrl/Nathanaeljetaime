@@ -108,6 +108,31 @@
    "slug": "passer-de-wix-a-shopify",
    "keyword": "wix vers shopify",
    "ok": true
+  },
+  {
+   "at": "2026-11-29 12:37",
+   "type": "seo",
+   "priority": [
+    "/questions/comment-changer-le-theme-de-sa-boutique-shopify",
+    "/questions/combien-de-produits-mettre-sur-sa-boutique-de-dropshipping",
+    "/questions/comment-changer-la-devise-de-sa-boutique-shopify",
+    "/questions/comment-modifier-le-menu-de-sa-boutique-shopify",
+    "/questions/comment-traduire-sa-boutique-shopify-en-anglais",
+    "/questions/comment-fermer-temporairement-sa-boutique-shopify",
+    "/questions/amazon-ou-boutique-shopify-que-choisir",
+    "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
+    "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify"
+   ],
+   "reinforced_count": 20,
+   "created": [
+    "/questions/peut-on-revendre-un-produit-aliexpress-plus-cher",
+    "/questions/que-repondre-a-un-client-qui-trouve-le-produit-moins-cher-ailleurs",
+    "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien",
+    "/vendre/gourde-avec-rappel-d-hydratation",
+    "/lexique/valeur-percue"
+   ],
+   "fixes": "Question en double fusionnée : « Comment mettre sa boutique Shopify en maintenance ? » réunie dans « Comment fermer temporairement sa boutique Shopify ? » (redirection)",
+   "ok": true
   }
  ]
 }

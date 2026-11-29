@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
       { source: "/vendre/brosse-vapeur-pour-chat", destination: "/vendre/brosse-vapeur-anti-poils", permanent: true },
       { source: "/vendre/bandes-de-resistance-en-tissu", destination: "/vendre/bandes-elastiques", permanent: true },
       { source: "/questions/comment-utiliser-l-ia-pour-creer-une-boutique-en-ligne", destination: "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia", permanent: true },
+      { source: "/questions/comment-mettre-sa-boutique-shopify-en-maintenance", destination: "/questions/comment-fermer-temporairement-sa-boutique-shopify", permanent: true },
       // Deux articles sur le prix de Shopify : fusionnés dans l'ancien (déjà connu de Google).
       { source: "/blog/combien-coute-shopify", destination: "/blog/combien-coute-boutique-shopify", permanent: true },
       // Ouverture de l'app depuis Shopify (installation ou admin) : l'adresse de l'app reçoit ?shop=…&hmac=…
