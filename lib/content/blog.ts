@@ -10,6 +10,95 @@ export type BlogPost = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "gerer-boutique-shopify-telephone",
+    title: "Gérer sa boutique Shopify depuis son téléphone : la routine simple de chaque jour",
+    excerpt: "Tu peux gérer ta boutique Shopify depuis ton téléphone : commandes, messages, produits et statistiques. Voici une routine courte, étape par étape, pour ne rien oublier et garder du temps pour vendre.",
+    category: "Shopify",
+    date: "2026-11-29",
+    readingMinutes: 7,
+    sections: [
+      { paragraphs: [
+        "Oui, tu peux gérer ta boutique Shopify depuis ton téléphone, et pour beaucoup de petits vendeurs c'est même là que tout se passe. L'application mobile Shopify permet de suivre les commandes, répondre aux clients, modifier un produit ou regarder tes ventes du jour. Le plus dur n'est pas de savoir où cliquer : c'est d'avoir une routine qui ne laisse rien passer. Ce guide te donne une routine simple, en quelques blocs, que tu peux faire entre deux cours, dans les transports ou le soir.",
+        "Si tu cherches seulement comment installer et découvrir l'application, commence par notre question dédiée à l'application mobile Shopify. Ici, on parle d'organisation : quoi faire chaque jour, chaque semaine, et comment éviter les erreurs qu'on fait sur un petit écran.",
+      ] },
+      { heading: "Peut-on vraiment gérer une boutique Shopify uniquement sur téléphone ?", paragraphs: [
+        "Pour le quotidien, oui : traiter les commandes, répondre aux messages, ajouter une photo, changer un prix ou créer un code promo se fait très bien sur mobile. Pour les gros chantiers, un ordinateur reste plus confortable : changer de thème, réorganiser la page d'accueil, importer beaucoup de produits ou lire des rapports détaillés.",
+        "La bonne méthode : le téléphone pour le suivi de tous les jours, et une session sur ordinateur de temps en temps pour les changements importants. Si tu n'as pas d'ordinateur, c'est faisable aussi, il faudra juste plus de patience sur les réglages du thème.",
+      ] },
+      { heading: "Les réglages à faire une fois pour toutes", paragraphs: [
+        "Avant de parler de routine, prends cinq minutes pour régler ton téléphone. Ces réglages évitent d'oublier une commande ou un message.",
+      ], list: [
+        "Active les notifications des nouvelles commandes, mais pas forcément toutes les autres : trop de notifications, et tu finis par les ignorer.",
+        "Installe une application de messagerie client (comme la messagerie de Shopify) pour recevoir les questions des visiteurs au même endroit.",
+        "Ajoute l'accès à ton fournisseur ou à ton application de dropshipping sur ton téléphone, si elle a une version mobile.",
+        "Enregistre dans tes notes 5 réponses toutes faites : délai de livraison, suivi de colis, retour, taille, paiement.",
+        "Mets ta boutique en favori dans ton navigateur pour la voir comme un client.",
+      ] },
+      { heading: "La routine du matin (10 minutes)", paragraphs: [
+        "Le matin, l'objectif est simple : que chaque commande et chaque message de la nuit soient traités.",
+      ], list: [
+        "Ouvre les commandes non traitées et vérifie l'adresse de chaque client.",
+        "En dropshipping, passe ou vérifie la commande chez le fournisseur.",
+        "Réponds aux messages reçus, en commençant par les questions avant achat : ce sont des ventes possibles.",
+        "Regarde les paniers abandonnés de la veille ; si la relance automatique est activée, vérifie qu'elle est bien partie.",
+        "Note en une ligne ce qui pose question (un client inquiet, un produit en rupture).",
+      ] },
+      { heading: "Dans la journée : répondre vite sans y passer sa vie", paragraphs: [
+        "Un client qui pose une question attend une réponse rapide. Sur téléphone, tu peux répondre en une minute avec tes réponses toutes faites, en les personnalisant avec son prénom et le détail de sa question.",
+        "Évite en revanche de modifier ta boutique toutes les heures. Changer un prix ou une photo plusieurs fois par jour rend tes résultats impossibles à lire. Note tes idées, et fais les changements à un moment précis de la semaine.",
+      ] },
+      { heading: "La routine du soir (10 minutes)", paragraphs: [
+        "Le soir, c'est le moment de regarder ce qui s'est passé et de préparer le lendemain.",
+      ], list: [
+        "Regarde les ventes et les visites du jour dans les statistiques de l'application.",
+        "Vérifie les numéros de suivi des commandes expédiées et envoie-les aux clients si ce n'est pas automatique.",
+        "Publie ta vidéo du jour sur ton réseau principal, avec le lien de ta boutique.",
+        "Réponds aux derniers messages.",
+        "Prépare l'idée de la vidéo de demain.",
+      ] },
+      { heading: "Ce qu'il vaut mieux faire une fois par semaine", paragraphs: [
+        "Certaines tâches n'ont pas besoin d'être quotidiennes. Regroupe-les sur un créneau d'une heure par semaine, idéalement sur un écran plus grand si tu peux.",
+      ], list: [
+        "Analyser les chiffres de la semaine : visites, taux de conversion, panier moyen, sources de trafic.",
+        "Changer une seule chose sur la fiche produit (photo, titre ou offre) pour voir l'effet la semaine suivante.",
+        "Vérifier le stock ou la disponibilité chez le fournisseur.",
+        "Relire tes pages livraison et retours si quelque chose a changé.",
+        "Préparer les vidéos de la semaine suivante.",
+      ] },
+      { heading: "Comment modifier un produit Shopify sur téléphone ?", paragraphs: [
+        "Dans l'application, ouvre Produits, choisis le produit, puis modifie le titre, la description, le prix ou les photos. Pour ajouter une photo, tu peux la prendre directement avec l'appareil photo du téléphone : pratique pour montrer un détail ou une nouvelle couleur. Enregistre, puis ouvre la fiche dans ton navigateur pour vérifier le rendu comme un client.",
+      ] },
+      { heading: "Les erreurs fréquentes sur petit écran", paragraphs: [
+        "Le téléphone rend tout plus rapide, mais aussi plus facile de se tromper.",
+      ], list: [
+        "Modifier le mauvais produit ou la mauvaise variante : relis toujours le nom avant d'enregistrer.",
+        "Oublier de vérifier le rendu : une description qui semble courte sur l'application peut être un gros bloc de texte sur la page.",
+        "Répondre trop vite et promettre un délai que le fournisseur ne peut pas tenir.",
+        "Laisser les notifications envahir ta journée : fixe-toi des moments pour répondre.",
+      ] },
+      { heading: "Faire ses vidéos produit avec le même téléphone", paragraphs: [
+        "Ton téléphone sert aussi à faire venir des visiteurs. Une vidéo courte qui montre le produit en action, filmée près d'une fenêtre pour avoir une belle lumière, suffit souvent. Garde les premières secondes pour montrer le problème que le produit règle, puis le résultat. Ajoute des sous-titres : beaucoup de gens regardent sans le son.",
+      ] },
+      { heading: "Gérer les commandes en dropshipping depuis son téléphone", paragraphs: [
+        "En dropshipping, chaque commande de ta boutique doit être passée chez le fournisseur. Sur téléphone, garde une méthode fixe : tu ouvres la commande dans Shopify, tu copies l'adresse du client, tu passes la commande chez le fournisseur, puis tu notes le numéro de commande du fournisseur dans les notes de la commande Shopify. Ce petit numéro te fera gagner beaucoup de temps le jour où un client demande où est son colis.",
+        "Si tu utilises une application qui relie ta boutique au fournisseur, vérifie quand même chaque jour que les commandes sont bien parties : une carte refusée ou un produit en rupture peut bloquer l'envoi sans que tu le remarques.",
+      ] },
+      { heading: "Sécuriser son compte Shopify sur téléphone", paragraphs: [
+        "Ton téléphone contient l'accès à ta boutique, à tes ventes et parfois à tes paiements. Active la validation en deux étapes sur ton compte Shopify, verrouille ton téléphone avec un code et ne partage jamais tes identifiants. Si quelqu'un t'aide, ajoute-le comme collaborateur avec ses propres accès plutôt que de lui donner ton mot de passe.",
+        "Méfie-toi aussi des faux messages qui imitent Shopify pour te faire entrer ton mot de passe : en cas de doute, ouvre toi-même l'application plutôt que de cliquer sur un lien reçu.",
+      ] },
+      { heading: "Créer et préparer sa boutique sans ordinateur avec Vigenia", paragraphs: [
+        "Si tu n'as pas encore de boutique, tu peux aussi la préparer depuis ton téléphone : sur vigenia.com, colle le lien de ton produit ou réponds au quiz, et Vigenia crée l'aperçu complet de ta boutique Shopify (textes, design, photos) en quelques minutes. L'aperçu est gratuit : tu vois le résultat avant de décider, puis tu l'installes sur ton compte Shopify. Tu peux commencer par le quiz sur vigenia.com/quiz.",
+      ] },
+      { heading: "Questions fréquentes", paragraphs: [
+        "L'application Shopify est-elle gratuite ? L'application se télécharge gratuitement ; elle sert à gérer ta boutique, qui a son propre abonnement Shopify (tarifs sur le site officiel).",
+        "Peut-on changer de thème depuis son téléphone ? C'est possible mais peu confortable ; mieux vaut le faire sur un ordinateur ou une tablette quand tu peux.",
+        "Comment être prévenu de chaque commande ? Active les notifications de commande dans l'application et sur ton téléphone.",
+        "Combien de temps par jour faut-il pour gérer une petite boutique ? Avec une routine comme celle-ci, une vingtaine de minutes de gestion suffit souvent ; le reste du temps sert à créer du contenu pour attirer des clients.",
+      ] },
+    ],
+  },
+  {
     slug: "relancer-paniers-abandonnes",
     title: "Paniers abandonnés : relancer ses clients par e-mail (avec exemples)",
     excerpt: "Comment relancer un panier abandonné par e-mail sur ta boutique en ligne : quand envoyer les relances, quoi écrire, faut-il offrir une réduction, et comment réduire les abandons avant même qu'ils arrivent.",
