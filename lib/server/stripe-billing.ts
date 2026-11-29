@@ -9,6 +9,7 @@ import { HttpError } from "./http";
 import { notifyOwner, saleMessage } from "./notify";
 import { db, must } from "./supabase";
 import { isWaitlistMember } from "./waitlist";
+import { referralPaid } from "./referral";
 import type { UserRow } from "./auth";
 
 // Abonnements Vigenia payés par carte sur vigenia.com (Stripe Checkout).
@@ -159,7 +160,10 @@ export async function singlePaid(s: Stripe.Checkout.Session) {
   const user = must(await db().from("users").select("email").eq("id", userId).maybeSingle()) as { email: string } | null;
   const amount = s.amount_total ?? 0;
   await notifyOwner(`💰 Nouvelle vente Vigenia${s.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", "Ma boutique (paiement unique)", formatMoney(amount, "EUR")));
-  if (s.livemode) await logRevenue({ user_id: userId, kind: "payment", plan: "single" as PlanId, amount_cents: amount, currency: "EUR", external_id: `single:${s.id}` });
+  if (s.livemode) {
+    await logRevenue({ user_id: userId, kind: "payment", plan: "single" as PlanId, amount_cents: amount, currency: "EUR", external_id: `single:${s.id}` });
+    await referralPaid(userId, amount);
+  }
 }
 
 export async function portalUrl(user: UserRow) {
@@ -248,6 +252,7 @@ export async function invoicePaid(invoice: Stripe.Invoice) {
   const user = must(await db().from("users").select("id, plan, referred_by").eq("stripe_customer_id", String(invoice.customer)).maybeSingle()) as { id: string; plan: PlanId; referred_by: string | null } | null;
   if (!user) return;
   await logRevenue({ user_id: user.id, kind: "payment", plan: user.plan, amount_cents: invoice.amount_paid, currency: invoice.currency.toUpperCase(), external_id: `pay:${invoice.id}` });
+  await referralPaid(user.id, invoice.amount_paid);
   if (!user.referred_by) return;
   const aff = must(await db().from("affiliates").select("user_id, commission_rate").eq("code", user.referred_by).maybeSingle()) as { user_id: string; commission_rate: number } | null;
   if (!aff || aff.user_id === user.id) return;

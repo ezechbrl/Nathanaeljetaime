@@ -124,6 +124,12 @@ export const GET = route(async () => {
       cancels: ev.filter((e) => e.kind === "cancel").length,
       stores: stores.filter((x) => f(at(x))).length,
       checkouts: new Set(ev.filter((e) => e.kind === "checkout").map((e) => e.user_id)).size,
+      // Parmi ceux qui ont ouvert la page de paiement sur la période : combien ont payé ensuite.
+      checkoutPaid: [...new Set(ev.filter((e) => e.kind === "checkout").map((e) => e.user_id))].filter((uid) => {
+        const first = Math.min(...ev.filter((e) => e.kind === "checkout" && e.user_id === uid).map((e) => new Date(at(e)).getTime()));
+        return events.some((e) => e.kind === "payment" && e.user_id === uid && new Date(at(e)).getTime() >= first - 60_000);
+      }).length,
+      payers: new Set(ev.filter((e) => e.kind === "payment").map((e) => e.user_id)).size,
     };
   };
   const top = (rows: Record<string, any>[], key: string, n = 6, label = (v: string) => v) =>

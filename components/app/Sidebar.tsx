@@ -2,7 +2,7 @@
 
 import {
   ChevronsUpDown, CreditCard, Gift, HelpCircle, Home, Image as ImageIcon, LayoutGrid, Lightbulb, LogOut,
-  Menu, MessageSquare, Plus, Settings, Sparkles, Store as StoreIcon, TrendingUp, Video, Wand2, X,
+  Menu, MessageSquare, Plus, Settings, Sparkles, Store as StoreIcon, TrendingUp, UserPlus, Video, Wand2, X,
 } from "lucide-react";
 import Link from "next/link";
 import { useParams, usePathname, useRouter } from "next/navigation";
@@ -113,6 +113,7 @@ function SidebarBody() {
         )}
         <div className="space-y-0.5">
           <NavLink href="/app/abonnement" icon={CreditCard}>Abonnement</NavLink>
+          <NavLink href="/app/parrainage" icon={UserPlus} tint="green">Parrainage</NavLink>
           <NavLink href="/app/affiliation" icon={Gift} tint="rose">Affiliation</NavLink>
           <NavLink href="/app/aide" icon={HelpCircle}>Aide et contact</NavLink>
           <NavLink href="/app/parametres" icon={Settings}>Paramètres</NavLink>

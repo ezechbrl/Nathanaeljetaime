@@ -185,7 +185,7 @@ export type GenerateStoreInput = {
 
 // Tableau de bord du fondateur (montants en centimes d'euro).
 // Chiffres d'une période ; `prev` = la même période juste avant (pour les flèches ↑ ↓).
-export type OwnerCounts = { visits: number; signups: number; revenue: number; sales: number; newSubs: number; cancels: number; waitlist: number; accounts: number; stores: number; checkouts: number };
+export type OwnerCounts = { visits: number; signups: number; revenue: number; sales: number; newSubs: number; cancels: number; waitlist: number; accounts: number; stores: number; checkouts: number; checkoutPaid?: number; payers?: number };
 export type OwnerPeriod = OwnerCounts & {
   prev: OwnerCounts;
   audience: { avgSeconds: number; pagesPerVisit: number; bounce: number; mobile: number };

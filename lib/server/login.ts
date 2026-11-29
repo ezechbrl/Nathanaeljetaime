@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { requireUser } from "./auth";
 import { hmacHex } from "./crypto";
 import { env } from "./env";
+import { applyReferralSignup } from "./referral";
 import { db } from "./supabase";
 
 const SHOP = /^[a-z0-9][a-z0-9-]*\.myshopify\.com$/;
@@ -18,6 +19,7 @@ export async function afterEmailLogin(cookieHeader: string | null, shop?: string
   if (ref && !user.referred_by && /^[a-z0-9-]{2,40}$/i.test(ref)) {
     await db().from("users").update({ referred_by: ref }).eq("id", user.id);
     await db().from("affiliate_events").insert({ code: ref, kind: "signup", referred_user_id: user.id });
+    await applyReferralSignup(user.id, ref);
   }
   return user;
 }

@@ -9,21 +9,23 @@ const STEPS: [string, string][] = [
   ["income", "1. Revenu visé (curseur)"], ["idea", "2. A-t-il une idée ?"],
   ["big", "3. Grande catégorie"], ["sub", "4. Petite catégorie"], ["product", "5. Choix du produit"],
   ["account", "Création du compte (e-mail)"],
-  ["level", "6. Niveau en e-commerce"], ["budget", "7. Budget de départ"], ["shopify", "8. A-t-il Shopify ?"],
-  ["audience", "9. À qui vendre"], ["market", "10. Pays de vente"], ["supply", "11. Livraison + fournisseur"], ["channel", "12. Où trouver ses clients"], ["price", "13. Prix de vente (dernière)"],
-  // Anciennes questions (quiz d'avant le 26 novembre) : encore visibles tant qu'elles sont dans les 7 derniers jours.
-  ["goal", "Ancien : objectif"], ["time", "Ancien : temps disponible"], ["style", "Ancien : cœur / croix"],
+  ["audience", "6. À qui vendre"], ["supply", "7. Livraison + fournisseur"], ["market", "8. Pays de vente"], ["price", "9. Prix de vente"], ["channel", "10. Où trouver ses clients (dernière)"],
 ];
 
 // Ventes : où les visiteurs s'arrêtent dans le quiz (7 derniers jours).
 export function QuizFunnel() {
-  const [d, setD] = useState<{ started: number; finished: number; stops: Record<string, number> } | null>(null);
+  const [d, setD] = useState<{ started: number; finished: number; stops: Record<string, number>; since?: string } | null>(null);
   const [error, setError] = useState("");
   useEffect(() => { api.cachedOwner("quiz", api.getOwnerQuiz, setD, (e) => setError(e.message)); }, []);
+  async function reset() {
+    if (!confirm("Remettre les chiffres du quiz à zéro ? (les anciennes données sont gardées, on compte juste à partir de maintenant)")) return;
+    try { setD(await api.resetOwnerQuiz()); } catch (e) { setError((e as Error).message); }
+  }
+  const sinceLabel = d?.since ? `depuis le ${new Date(d.since).toLocaleString("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}` : "7 derniers jours";
   const max = d ? Math.max(1, ...Object.values(d.stops)) : 1;
   return (
     <section className="min-w-0 overflow-hidden rounded-[18px] bg-white p-4 text-[#111] shadow-[0_10px_30px_-18px_rgb(0_0_0/0.6)] sm:p-5">
-      <h2 className="flex items-center gap-2 text-[17px] font-semibold"><span className="grid h-8 w-8 place-items-center rounded-[10px] bg-[#d9f7e8] text-[#047857]"><ListChecks className="h-4 w-4" /></span>Quiz (7 derniers jours)</h2>
+      <h2 className="flex items-center gap-2 text-[17px] font-semibold"><span className="grid h-8 w-8 place-items-center rounded-[10px] bg-[#d9f7e8] text-[#047857]"><ListChecks className="h-4 w-4" /></span>Quiz <span className="font-normal text-[#8a8a8a]">({sinceLabel})</span><button type="button" onClick={reset} className="ml-auto rounded-full bg-[#f1f1f1] px-2.5 py-1 text-[11px] font-medium text-[#616161] hover:bg-[#e5e5e5]">Remettre à zéro</button></h2>
       {error && <p className="mt-2 text-sm text-[#d72c0d]">{error}</p>}
       {!d && !error && <p className="mt-2 text-sm text-[#8a8a8a]">Chargement…</p>}
       {d && (d.started ? (
@@ -48,7 +50,7 @@ export function QuizFunnel() {
           </div>
           <p className="mt-2 text-xs text-[#8a8a8a]">Avec une idée de produit, le quiz saute les questions 3 à 5.</p>
         </>
-      ) : <p className="mt-2 text-sm text-[#8a8a8a]">Personne n&apos;a encore commencé le quiz depuis la mise en place du suivi.</p>)}
+      ) : <p className="mt-2 text-sm text-[#8a8a8a]">Personne n&apos;a encore commencé le quiz sur cette période.</p>)}
     </section>
   );
 }

@@ -56,7 +56,11 @@ export const GET = route(async (req) => {
       if (error) return fail("compte-existant");
       userId = data.user.id;
       await db().from("users").upsert({ id: userId, email: info.email, first_name: firstName, referred_by: ref ?? null });
-      if (ref) await db().from("affiliate_events").insert({ code: ref, kind: "signup", referred_user_id: userId });
+      if (ref) {
+        await db().from("affiliate_events").insert({ code: ref, kind: "signup", referred_user_id: userId });
+        const { applyReferralSignup } = await import("@/lib/server/referral");
+        await applyReferralSignup(userId, ref);
+      }
       await signInAs(info.email);
     }
   }

@@ -3,6 +3,7 @@ import { requireUser } from "@/lib/server/auth";
 import { env } from "@/lib/server/env";
 import { route } from "@/lib/server/http";
 import { rememberDevice } from "@/lib/server/login";
+import { applyReferralSignup } from "@/lib/server/referral";
 import { authClient, db } from "@/lib/server/supabase";
 
 // Retour de Google, des liens de confirmation d'e-mail et de réinitialisation du mot de passe.
@@ -21,6 +22,7 @@ export const GET = route(async (req) => {
   if (ref && !user.referred_by && /^[a-z0-9-]{2,40}$/i.test(ref)) {
     await db().from("users").update({ referred_by: ref }).eq("id", user.id);
     await db().from("affiliate_events").insert({ code: ref, kind: "signup", referred_user_id: user.id });
+    await applyReferralSignup(user.id, ref);
   }
   return NextResponse.redirect(`${env.appUrl()}${safeNext}`);
 });

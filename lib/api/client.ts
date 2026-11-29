@@ -161,6 +161,8 @@ export const getOwnerStore = (id: string) =>
 export const savePushSubscription = (sub: PushSubscriptionJSON) => request<void>("/api/owner/push", { method: "POST", json: sub, headers: ownerHeaders() });
 
 // Affiliation
+export type Referral = { code: string; link: string; friends: number; paid: number; rewards: { status: string; at: string }[] };
+export const getReferral = () => (live ? request<{ referral: Referral }>("/api/referral") : Promise.resolve({ referral: { code: "demo-ab12", link: "https://vigenia.com/r/demo-ab12", friends: 0, paid: 0, rewards: [] } as Referral }));
 export const getAffiliate = () => (live ? request<{ affiliate: Affiliate | null }>("/api/affiliate") : mock.getAffiliate());
 export const joinAffiliate = (payoutEmail: string) =>
   live ? request<{ affiliate: Affiliate }>("/api/affiliate/join", { method: "POST", json: { payoutEmail } }) : mock.joinAffiliate(payoutEmail);
@@ -203,7 +205,8 @@ export type JourneysData = { steps: string[]; rows: Journey[]; today: { signups:
 export const getOwnerJourneys = () => request<JourneysData>("/api/owner/journeys", { headers: ownerHeaders() });
 export type LivePerson = { id: string; doing: string; email: string | null; source: string | null; device: string | null; country: string | null; pages: number | null; since: string; lastSeen: string; store: { id: string; name: string; status: string } | null; quiz: { step: string; index: number; total: number | null; finished: boolean } | null; checkout: boolean };
 export const getOwnerLive = () => request<{ people: LivePerson[] }>("/api/owner/live", { headers: ownerHeaders() });
-export const getOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number> }>("/api/owner/quiz", { headers: ownerHeaders() });
+export const getOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number>; since?: string }>("/api/owner/quiz", { headers: ownerHeaders() });
+export const resetOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number>; since?: string }>("/api/owner/quiz", { method: "POST", headers: ownerHeaders() });
 export type CheckoutPerson = { userId: string; email: string; discount: number | null; opens: number; plans: Record<string, number>; first: string; last: string; paid: boolean; stores: { id: string; name: string; status: string }[]; hesitation: { reason: string; details: string | null } | null };
 export type OwnerCost = { id: string; name: string; what: string | null; amount_cents: number | null; currency: "EUR" | "USD"; period: "month" | "year" | "usage" | "once"; method: string | null; essential: boolean; last_cents?: number | null; last_currency?: string | null; last_at?: string | null };
 export const getOwnerCosts = () => request<{ costs: OwnerCost[] }>("/api/owner/costs", { headers: ownerHeaders() });

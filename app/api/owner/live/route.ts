@@ -36,7 +36,7 @@ export const GET = route(async () => {
     if (ev.some((e) => e.kind === "new")) doing = "Vient de s'abonner 🎉";
     else if (path.startsWith("/app/abonnement")) doing = ev.length ? "Est sur le choix de l'offre (a déjà ouvert le paiement Stripe)" : "Regarde les offres et les prix";
     else if (/^\/app\/boutiques\/[^/]+/.test(path)) doing = st ? `Regarde son aperçu « ${st.name} »${st.status === "generating" ? " (en création)" : st.status === "locked" ? " (pas encore payé)" : ""}` : "Regarde sa boutique";
-    else if (path === "/quiz" || path.startsWith("/app/quiz")) doing = q ? (q.finished ? "A fini le quiz, son aperçu se crée" : `Répond au quiz : question ${Math.min(q.max_index + 1, q.total ?? 15)} sur ${q.total ?? 15} (${QUIZ_STEP[q.last_step] ?? q.last_step})`) : "Commence le quiz";
+    else if (path === "/quiz" || path.startsWith("/app/quiz")) doing = q ? (q.finished ? "A fini le quiz, son aperçu se crée" : `Répond au quiz : question ${Math.min(q.max_index + 1, q.total ?? 10)} sur ${q.total ?? 10} (${QUIZ_STEP[q.last_step] ?? q.last_step})`) : "Commence le quiz";
     else if (path.startsWith("/inscription")) doing = "Crée son compte";
     else if (path.startsWith("/connexion")) doing = "Se connecte";
     else if (path.startsWith("/tarifs")) doing = "Regarde la page des prix";

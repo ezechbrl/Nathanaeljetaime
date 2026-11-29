@@ -47,6 +47,8 @@ export async function requireUser(): Promise<UserRow & { email_verified: boolean
     ) as UserRow;
     if (row.referred_by) {
       await db().from("affiliate_events").insert({ code: row.referred_by, kind: "signup", referred_user_id: row.id });
+      const { applyReferralSignup } = await import("./referral");
+      await applyReferralSignup(row.id, row.referred_by);
     }
   }
   return { ...withSingle(row), email_verified: !!auth.email_confirmed_at };

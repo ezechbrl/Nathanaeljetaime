@@ -158,7 +158,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
 
   // Ordre revu le 26 nov. 2026 d'après les abandons : d'abord le plus excitant (combien gagner, quoi vendre),
   // puis le compte une fois le produit choisi, et seulement ensuite les questions de profil.
-  // 13 questions sans idée (10 avec son idée, 9 avec un lien ou une description de l'accueil).
+  // 10 questions sans idée (7 avec son idée, 6 avec un lien ou une description de l'accueil), le compte au milieu.
   // Démo vidéo : revenu visé, objectif, choix du produit en photos, puis à qui et à quel prix.
   const head: Step[] = demo ? ["income", "goal"] : ["income"];
   const ideaStep: Step[] = preset || demo ? [] : ["idea"];
@@ -166,8 +166,8 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   // Profil retiré le 28 nov. : ces 3 questions juste après le compte faisaient partir des gens (8 arrêts sur « level » en 7 jours).
   const profile: Step[] = [];
   // Démo : seulement les 2 questions qui parlent le plus à l'écran (à qui vendre, à quel prix).
-  // Seulement les questions qui changent vraiment la boutique : à qui, où, à quel prix.
-  const tail: Step[] = demo ? ["audience", "price"] : ["audience", "market", "price"];
+  // 29 nov. : retour à 10 questions (5 avant le compte, 5 après) : à qui, livraison et fournisseur, où, prix, où trouver ses clients.
+  const tail: Step[] = demo ? ["audience", "price"] : ["audience", "supply", "market", "price", "channel"];
   const plan: Step[] = [...head, ...ideaStep, ...productSteps, ...(logged ? [] : ["account" as Step]), ...profile, ...tail];
   const questions: Step[] = plan.filter((x) => x !== "account");
   const index = plan.indexOf(step);
@@ -211,7 +211,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   };
   // Réponse gardée d'une ancienne version du quiz (question qui n'existe plus) : on repart du début.
   // Questions retirées : on avance à la suivante au lieu de tout recommencer (quiz commencé avant la mise à jour).
-  const MOVED: Partial<Record<Step, Step>> = { level: "audience", budget: "audience", shopify: "audience", supply: "price", channel: "price" };
+  const MOVED: Partial<Record<Step, Step>> = { level: "audience", budget: "audience", shopify: "audience", goal: "audience", time: "audience" };
   useEffect(() => {
     if (step === "account" || plan.includes(step)) return;
     const to = MOVED[step];
