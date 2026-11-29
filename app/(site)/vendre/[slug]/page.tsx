@@ -42,7 +42,7 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   const f = find(slug);
   if (!f) notFound();
   const { p, niche, brief, idea } = f;
-  const others = [...niche.products.map(([name]) => name), ...EXTRA_PRODUCTS.filter((x) => x.niche === niche.id).map((x) => x.name)].filter((name) => name !== p.name).slice(0, 10);
+  const others = [...niche.products.map(([name]) => name), ...EXTRA_PRODUCTS.filter((x) => x.niche === niche.id).map((x) => x.name)].filter((name) => name !== p.name).slice(0, 6);
   // Pour chaque idée : une phrase qui donne envie (le besoin qu'elle règle).
   const hook = (name: string) => [...PRODUCT_PAGES, ...EXTRA_PRODUCTS].find((x) => x.name === name)?.why ?? niche.products.find(([n]) => n === name)?.[1] ?? "";
   const quiz = `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;
@@ -105,6 +105,11 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
             <Link href="/idees-produits" className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Plus de niches →</Link>
             <Link href="/classements" className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Nos tier lists →</Link>
           </div>
+          <Link href="/app/idees" className="mt-4 flex items-center gap-3 rounded-card border border-[#3dff9a]/25 bg-[#3dff9a]/[0.06] p-4 hover:border-[#3dff9a]/50">
+            <span className="text-2xl" aria-hidden>🎄</span>
+            <span className="min-w-0 flex-1"><span className="block font-semibold">Encore plus d&apos;idées dans ton espace</span><span className="block text-[13.5px] text-fg-muted">Les niches de Noël (pour elle, pour lui, maison, animaux) avec tous les produits classés, à voir une fois connecté.</span></span>
+            <ArrowRight className="h-4 w-4 shrink-0" />
+          </Link>
         </section>
         <KeyGuides />
       </Container>

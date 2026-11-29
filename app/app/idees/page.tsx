@@ -4,7 +4,11 @@ import { useState } from "react";
 import { ChristmasCountdown } from "@/components/site/ChristmasCountdown";
 import { TierBoard } from "@/components/site/TierBoard";
 import { boardItems } from "@/lib/content/ranking-board";
-import { ALL_RANKINGS } from "@/lib/content/rankings";
+import { APP_RANKINGS } from "@/lib/content/app-rankings";
+import { ALL_RANKINGS as PUBLIC_RANKINGS } from "@/lib/content/rankings";
+
+// Connecté : les niches de Noël (réservées à l'espace client) d'abord, puis toutes les tier lists du site.
+const ALL_RANKINGS = [PUBLIC_RANKINGS[0], ...APP_RANKINGS, ...PUBLIC_RANKINGS.slice(1)];
 
 // Espace client : toutes les tier lists, interactives. Un produit → sa fiche (pourquoi, à qui, vidéo, à vérifier)
 // et un bouton pour créer sa boutique avec ce produit (le quiz garde l'idée et saute les questions de produit).
@@ -22,7 +26,7 @@ export default function IdeasPage() {
       <div className="relative mt-5 flex gap-2 overflow-x-auto pb-2">
         {ALL_RANKINGS.map((x) => (
           <button key={x.slug} type="button" onClick={() => setSlug(x.slug)} className={`shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] transition ${x.slug === slug ? "border-[#3dff9a] bg-[#3dff9a]/10 font-semibold text-white" : "border-white/15 text-fg-muted hover:text-white"}`}>
-            {x.slug.includes("noel") ? "🎄 " : ""}{short(x.h1)}
+            {x.slug.includes("noel") ? "🎄 " : ""}{x.slug.startsWith("noel-") ? x.title.replace("Noël : ", "") : short(x.h1)}
           </button>
         ))}
       </div>
