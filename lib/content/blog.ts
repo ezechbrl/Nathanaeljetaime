@@ -1654,6 +1654,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Les bénéfices avant les caractéristiques", paragraphs: ["« Tient 8 heures » avant « cire d'abeille 12 % ». Les caractéristiques prouvent les bénéfices, elles viennent après."] },
       { heading: "Les objections traitées dans la page", paragraphs: ["Une FAQ produit de 4 à 6 questions, écrites avec les mots de tes clients, évite qu'ils partent chercher la réponse ailleurs."] },
       { heading: "L'offre qui fait monter le panier", paragraphs: ["Un lot ou un produit complémentaire proposé juste sous le prix augmente le panier moyen sans ajouter d'étape."], list: ["Lot de 3 avec remise", "Produit complémentaire en un clic", "Seuil de livraison offerte affiché"] },
+      { heading: "Exemple de fiche produit avant / après", paragraphs: [
+        "Avant : « Lampe LED moderne, haute qualité, design élégant, plusieurs modes. » Après : « La lampe de chevet qui s'allume d'un toucher : lumière chaude pour lire, plus douce pour s'endormir. Rechargeable, sans câble sur la table de nuit. » La deuxième version dit à qui elle sert, ce qu'elle change et répond déjà à une question (le câble).",
+      ] },
+      { heading: "Questions fréquentes sur la fiche produit", paragraphs: [
+        "Quelle longueur pour une description produit ? Assez pour répondre aux vraies questions du client, avec des phrases courtes et des listes : sur téléphone, les gros blocs de texte sont peu lus.",
+        "Combien de photos mettre ? Plusieurs : le produit seul, en situation, un détail et une échelle de taille. Une courte vidéo d'utilisation aide aussi beaucoup.",
+        "Peut-on reprendre la description du fournisseur ? Mieux vaut l'éviter : elle est souvent traduite approximativement et identique chez d'autres vendeurs. Réécris-la pour ton client.",
+      ] },
     ],
   },
   {
@@ -1667,6 +1675,20 @@ export const POSTS: BlogPost[] = [
       { paragraphs: ["Une boutique généraliste vend beaucoup de produits sans identité forte. Une boutique de marque vend peu de produits à une audience précise, avec un ton et une promesse reconnaissables."] },
       { heading: "Pourquoi la marque gagne sur la durée", paragraphs: ["Les clients reviennent, recommandent et acceptent un prix plus élevé. La publicité devient plus efficace parce que le message est clair."] },
       { heading: "Comment démarrer", paragraphs: ["Un produit héros, une promesse, une identité cohérente sur toutes les pages. Les produits complémentaires viennent ensuite, quand le premier se vend."] },
+      { heading: "Boutique généraliste : avantages et limites", paragraphs: [
+        "Une boutique généraliste permet de tester beaucoup de produits vite et de suivre les tendances. Mais chaque produit a besoin de sa propre publicité, les clients reviennent rarement et la confiance est plus difficile à créer, parce que la boutique ne raconte rien de précis.",
+      ] },
+      { heading: "Boutique de niche ou de marque : avantages et limites", paragraphs: [
+        "Une boutique centrée sur un public (les cyclistes urbains, les jeunes parents, les amateurs de thé) parle à des gens qui se reconnaissent. Les vidéos, les textes et les produits se renforcent entre eux. En contrepartie, il faut bien choisir sa niche au départ et accepter de construire dans la durée.",
+      ] },
+      { heading: "Comment choisir pour toi", paragraphs: [
+        "Si tu veux surtout tester des produits, commence petit avec un produit phare plutôt qu'un catalogue géant. Dès qu'un produit marche, construis une marque autour de lui : un nom, une promesse, quelques produits complémentaires. Le quiz de Vigenia peut t'aider à trouver une niche qui te correspond, avec un aperçu gratuit de la boutique.",
+      ] },
+      { heading: "Questions fréquentes", paragraphs: [
+        "Peut-on transformer une boutique généraliste en boutique de marque ? Oui : garde les produits qui se vendent, retire les autres et réécris la boutique autour du public qui achète.",
+        "Faut-il déposer sa marque tout de suite ? Pas obligatoirement pour tester, mais vérifie que le nom est libre ; les démarches de dépôt sont sur le site de l'INPI.",
+        "Une boutique de marque coûte-t-elle plus cher à lancer ? Pas forcément : la différence vient surtout du temps passé sur l'identité et le message.",
+      ] },
     ],
   },
   {
@@ -1689,6 +1711,17 @@ export const POSTS: BlogPost[] = [
         "Proposer un lot sous le prix",
         "Activer le paiement express (Shop Pay, Apple Pay)",
         "Supprimer les applications inutilisées qui ralentissent la boutique",
+      ] },
+      { heading: "Comment mesurer l'effet de chaque correction", paragraphs: [
+        "Note ton taux de conversion de la semaine (commandes ÷ visites) avant chaque changement, fais une seule correction, puis compare la semaine suivante avec un nombre de visites comparable. Avec peu de visites, regarde aussi les ajouts au panier : ils réagissent plus vite que les ventes.",
+      ] },
+      { heading: "Par où commencer si tu as peu de temps", paragraphs: [
+        "Commence par ce que voit un visiteur sur téléphone dans les premières secondes : le bouton d'achat visible, le prix et la livraison clairs, une photo qui montre le produit en vrai. Ce sont les corrections qui comptent le plus pour la plupart des petites boutiques.",
+      ] },
+      { heading: "Questions fréquentes sur le taux de conversion", paragraphs: [
+        "Quel est un bon taux de conversion ? Il varie beaucoup selon le produit, le prix et la source des visiteurs : compare-toi surtout à toi-même, semaine après semaine.",
+        "Pourquoi des visites sans ventes ? Souvent un manque de confiance, des frais de livraison découverts trop tard, ou des visiteurs qui ne correspondent pas au produit.",
+        "Faut-il refaire tout le design ? Rarement : les petites corrections ciblées font souvent plus d'effet qu'un nouveau thème.",
       ] },
     ],
   },

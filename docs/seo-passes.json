@@ -75,6 +75,31 @@
    "slug": "gerer-boutique-shopify-telephone",
    "keyword": "shopify téléphone",
    "ok": true
+  },
+  {
+   "at": "2026-11-29 09:37",
+   "type": "seo",
+   "priority": [
+    "/blog/fiche-produit-qui-convertit",
+    "/blog/boutique-de-marque-vs-generaliste",
+    "/blog/ameliorer-taux-de-conversion-shopify",
+    "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+    "/questions/comment-relier-sa-boutique-vigenia-a-shopify",
+    "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+    "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+    "/questions/combien-de-temps-faut-il-pour-creer-une-boutique-shopify",
+    "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir"
+   ],
+   "reinforced_count": 20,
+   "created": [
+    "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier",
+    "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
+    "/vendre/gant-de-toilettage-pour-animaux",
+    "/lexique/avant-apres",
+    "/lexique/periode-de-test"
+   ],
+   "fixes": "Question en double fusionnée : « Comment utiliser l'IA pour créer une boutique en ligne ? » réunie dans « Comment créer une boutique en ligne avec l'IA ? » (redirection)",
+   "ok": true
   }
  ]
 }

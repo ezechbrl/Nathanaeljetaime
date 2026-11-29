@@ -7,7 +7,6 @@
    "/questions/comment-reconnaitre-un-bon-fournisseur-sur-alibaba",
    "/questions/alibaba-ou-aliexpress-pour-se-lancer",
    "/questions/comment-mettre-son-logo-sur-un-produit-alibaba",
-   "/questions/comment-utiliser-l-ia-pour-creer-une-boutique-en-ligne",
    "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
    "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
    "/questions/comment-faire-des-photos-produit-avec-l-ia",
@@ -109,7 +108,12 @@
    "/questions/comment-se-demarquer-quand-d-autres-vendent-le-meme-produit",
    "/questions/peut-on-avoir-plusieurs-boutiques-shopify-avec-un-seul-compte",
    "/vendre/enrouleur-de-guirlandes-de-noel",
-   "/lexique/taux-de-retour"
+   "/lexique/taux-de-retour",
+   "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier",
+   "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
+   "/vendre/gant-de-toilettage-pour-animaux",
+   "/lexique/avant-apres",
+   "/lexique/periode-de-test"
   ]
  },
  "reinforced": [
@@ -118,7 +122,6 @@
   "/questions/comment-reconnaitre-un-bon-fournisseur-sur-alibaba",
   "/questions/alibaba-ou-aliexpress-pour-se-lancer",
   "/questions/comment-mettre-son-logo-sur-un-produit-alibaba",
-  "/questions/comment-utiliser-l-ia-pour-creer-une-boutique-en-ligne",
   "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
   "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
   "/questions/comment-faire-des-photos-produit-avec-l-ia",
@@ -209,6 +212,26 @@
   "/lexique/trade-assurance",
   "/lexique/incoterm",
   "/lexique/transitaire",
-  "/lexique/bouton-de-paiement-accelere"
+  "/lexique/bouton-de-paiement-accelere",
+  "/questions/comment-annuler-une-commande-aliexpress-passee-pour-un-client",
+  "/questions/que-faire-si-un-client-dit-que-le-produit-ne-ressemble-pas-aux-photos",
+  "/questions/comment-se-demarquer-quand-d-autres-vendent-le-meme-produit",
+  "/questions/peut-on-avoir-plusieurs-boutiques-shopify-avec-un-seul-compte",
+  "/vendre/sac-de-rangement-pour-sapin-artificiel",
+  "/vendre/enrouleur-de-guirlandes-de-noel",
+  "/lexique/produit-generique",
+  "/lexique/ioss",
+  "/lexique/taux-de-retour",
+  "/questions/que-vendre-pour-la-fete-des-meres",
+  "/questions/que-vendre-pour-la-rentree-scolaire",
+  "/questions/comment-calculer-sa-marge-sur-un-produit",
+  "/questions/comment-savoir-si-un-produit-est-rentable",
+  "/questions/comment-calculer-son-taux-de-conversion",
+  "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
+  "/questions/comment-faire-une-redirection-d-url-sur-shopify",
+  "/questions/comment-creer-une-carte-cadeau-sur-shopify",
+  "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify",
+  "/questions/comment-configurer-les-zones-de-livraison-sur-shopify",
+  "/questions/comment-ajouter-une-video-sur-une-fiche-produit-shopify"
  ]
 }
