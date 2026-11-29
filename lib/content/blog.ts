@@ -521,6 +521,14 @@ export const POSTS: BlogPost[] = [
         "Les photos ne montrent pas bien le produit",
         "Le prix paraît trop élevé par rapport à ce qui est montré",
       ] },
+      { heading: "Combien de temps pour avoir ses premiers clients ?", paragraphs: [
+        "Il n'y a pas de délai garanti. Ce qui accélère le plus, c'est la régularité : une vidéo par jour pendant plusieurs semaines apprend vite quel angle intéresse les gens. Note chaque semaine tes visites, tes paniers et tes ventes pour voir ce qui avance.",
+      ] },
+      { heading: "Questions fréquentes sur les premiers clients", paragraphs: [
+        "Faut-il payer de la publicité pour avoir ses premiers clients ? Pas forcément : les vidéos courtes, les communautés et le bouche-à-oreille fonctionnent sans budget, mais demandent du temps.",
+        "Mes amis peuvent-ils être mes premiers clients ? Oui, et leurs avis honnêtes et leurs photos rassurent les suivants. Ne leur demande jamais de faux avis.",
+        "Combien de vidéos publier par semaine ? Ce que tu peux tenir dans la durée : mieux vaut 4 vidéos par semaine pendant deux mois que 20 vidéos la première semaine puis plus rien.",
+      ] },
       { heading: "Une boutique qui donne envie d'acheter avec Vigenia", paragraphs: [
         "Faire venir des visiteurs ne sert à rien si la boutique ne les convainc pas. Vigenia crée ta boutique Shopify avec l'IA : textes qui expliquent clairement le produit, photos, pages rassurantes et offres par lot. Tu peux voir l'aperçu gratuitement sur vigenia.com.",
       ] },
@@ -558,6 +566,14 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Le relier à ta boutique Shopify", paragraphs: [
         "Tu peux acheter ton domaine directement dans Shopify (c'est le plus simple, la connexion se fait toute seule) ou chez un registrar externe puis le connecter en suivant le guide de Shopify. Dans les deux cas, garde bien l'accès au compte où il est enregistré : c'est un élément important de ta marque.",
+      ] },
+      { heading: "Où acheter son nom de domaine pour Shopify ?", paragraphs: [
+        "Tu peux l'acheter directement dans Shopify, ce qui le relie tout seul à ta boutique, ou chez un bureau d'enregistrement, puis le connecter en modifiant ses réglages DNS. Compare le prix de renouvellement, pas seulement celui de la première année.",
+      ] },
+      { heading: "Questions fréquentes sur le nom de domaine", paragraphs: [
+        "Peut-on changer de nom de domaine plus tard ? Oui, mais il faut rediriger l'ancien vers le nouveau pour ne pas perdre les visiteurs et le référencement.",
+        "Faut-il acheter plusieurs extensions ? Ce n'est pas obligatoire ; si ton nom compte beaucoup pour toi, prendre aussi le .fr ou le .com peut éviter qu'un autre le prenne.",
+        "Le nom de domaine doit-il contenir le produit ? Non : un nom de marque court et facile à retenir vaut souvent mieux qu'une suite de mots-clés.",
       ] },
       { heading: "Trouver le nom avec Vigenia", paragraphs: [
         "Pas encore de nom ? Vigenia propose un nom de marque pour ta boutique quand il crée ton aperçu gratuit, et le site propose aussi un générateur de nom de boutique gratuit dans ses outils. Pense ensuite à vérifier que le domaine est disponible.",
@@ -597,6 +613,11 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Où la mettre", paragraphs: [
         "Ajoute un lien vers ta page « À propos » dans le menu ou le pied de page de ta boutique. Tu peux aussi reprendre une phrase de ton histoire sur la page d'accueil ou la fiche produit : c'est souvent ce qui fait la différence avec une boutique « sans visage ».",
+      ] },
+      { heading: "Questions fréquentes sur la page « À propos »", paragraphs: [
+        "Faut-il montrer son visage ? Ce n'est pas obligatoire, mais une vraie photo ou une vraie histoire rassure beaucoup plus qu'un texte générique.",
+        "Quelle longueur pour une page À propos ? Quelques paragraphes suffisent : qui tu es, pourquoi tu as créé la boutique, ce que tu promets au client.",
+        "Peut-on parler du dropshipping sur sa page À propos ? Tu n'es pas obligé d'expliquer ton organisation, mais tout ce que tu écris doit être vrai, notamment sur l'origine des produits et les délais.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Quand Vigenia crée ta boutique Shopify, l'IA prépare les pages importantes et les textes rassurants à partir de ton produit et de ta cible. Tu les relis et tu ajoutes ta touche personnelle : c'est elle qui donne confiance. L'aperçu est gratuit sur vigenia.com.",
@@ -652,6 +673,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Shopify, c'est fait pour toi si…", paragraphs: [
         "Tu veux vendre des produits physiques (en stock ou en dropshipping) et tu veux une boutique sérieuse, que tu contrôles, sans dépendre d'une plateforme comme Vinted ou Etsy. Si tu veux juste vendre quelques objets d'occasion, une plateforme de vente entre particuliers sera plus simple.",
       ] },
+      { heading: "Shopify est-il gratuit ?", paragraphs: [
+        "Shopify propose en général une période d'essai, puis un abonnement mensuel pour garder la boutique en ligne et vendre. Les formules et les prix changent : vérifie-les sur le site officiel de Shopify. Le détail des coûts à prévoir est dans notre guide Combien coûte une boutique Shopify.",
+      ] },
+      { heading: "Questions fréquentes sur Shopify", paragraphs: [
+        "Faut-il savoir coder pour utiliser Shopify ? Non : tout se fait depuis l'administration, avec des thèmes et un éditeur visuel.",
+        "Peut-on faire du dropshipping avec Shopify ? Oui, c'est l'une des plateformes les plus utilisées pour ça, grâce aux applications qui relient la boutique aux fournisseurs.",
+        "Shopify ou Wix ? Shopify est pensé d'abord pour vendre ; Wix est plus généraliste. Notre comparatif détaille les différences.",
+      ] },
       { heading: "Créer ta boutique Shopify plus vite avec Vigenia", paragraphs: [
         "L'étape la plus longue, c'est souvent de transformer une boutique vide en boutique qui donne envie d'acheter. Vigenia crée ta boutique Shopify avec l'IA : nom, design, textes, photos et fiche produit, à partir de ton idée ou du lien de ton produit. L'aperçu est gratuit sur vigenia.com.",
       ] },
@@ -702,6 +731,11 @@ export const POSTS: BlogPost[] = [
       { heading: "Avant de te lancer", paragraphs: [
         "Quel que soit ton choix, renseigne-toi sur le statut à prendre pour vendre régulièrement (souvent la micro-entreprise en France) et sur les règles de ton activité. Si tu es mineur, parles-en avec tes parents : certaines démarches demandent leur accord.",
       ] },
+      { heading: "Questions fréquentes sur les idées de business en ligne", paragraphs: [
+        "Quel business en ligne lancer sans argent ? Les services en ligne et le contenu demandent surtout du temps ; une boutique en dropshipping demande un petit budget pour l'abonnement de la plateforme et un échantillon.",
+        "Quel business en ligne quand on est jeune ? Une petite boutique ou la revente sont de bons débuts ; si tu es mineur, l'activité et les paiements doivent être déclarés au nom d'un adulte responsable.",
+        "Comment savoir si une idée est bonne ? Teste-la vite et à petite échelle : quelques vidéos, une page simple, et regarde si des gens posent des questions ou achètent.",
+      ] },
       { heading: "Si tu choisis la boutique en ligne", paragraphs: [
         "Pour les idées 1 à 4, Vigenia peut te faire gagner beaucoup de temps : le quiz te propose des produits si tu n'as pas encore d'idée, puis l'IA crée l'aperçu de ta boutique Shopify gratuitement. Tu trouveras aussi 72 idées de produits sur vigenia.com/idees-produits.",
       ] },
@@ -749,6 +783,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Combien de temps avant d'être rentable ?", paragraphs: [
         "Personne ne peut te donner un délai sérieux : ça dépend du produit, du temps que tu y consacres et de ta façon de trouver des clients. Méfie-toi de ceux qui promettent des résultats rapides. Fixe-toi plutôt un budget et une durée de test, et décide ensuite selon les chiffres réels.",
       ] },
+      { heading: "Exemple de calcul de rentabilité", paragraphs: [
+        "Prends ton prix de vente, retire le coût du produit, la livraison, les frais de paiement et la TVA si tu y es soumis : il te reste ta marge par vente. Divise ensuite tes frais fixes du mois (abonnements, outils) par cette marge pour savoir combien de ventes il faut pour ne pas perdre d'argent. Fais le calcul avec tes vrais chiffres, pas des estimations optimistes.",
+      ] },
+      { heading: "Questions fréquentes sur la rentabilité", paragraphs: [
+        "Quelle marge viser par produit ? Assez pour payer la publicité et les imprévus : une marge trop faible ne laisse aucune place à l'erreur.",
+        "Une boutique peut-elle être rentable sans publicité ? Oui, si tu trouves des clients par les réseaux, le bouche-à-oreille ou Google, mais c'est souvent plus lent.",
+        "Quand faut-il arrêter un produit ? Quand, après un vrai test, il ne se vend pas ou ne laisse pas de marge : change d'angle ou de produit plutôt que d'insister.",
+      ] },
       { heading: "Réduire le coût de départ avec Vigenia", paragraphs: [
         "Moins tu dépenses pour créer ta boutique, plus vite tu peux devenir rentable. Vigenia crée ta boutique Shopify avec l'IA au lieu de payer une agence ou un freelance, et tu peux voir l'aperçu gratuitement sur vigenia.com avant de décider.",
       ] },
@@ -791,6 +833,11 @@ export const POSTS: BlogPost[] = [
       { heading: "Ce qui ne change pas, quelle que soit la méthode", paragraphs: [
         "Sans stock ou pas, tu restes un vendeur : il te faut une boutique qui inspire confiance, des prix qui te laissent une marge, des délais annoncés honnêtement, et un statut pour vendre régulièrement. Et surtout, il faut faire connaître ton produit : vidéos, réseaux sociaux, bouche-à-oreille.",
         "Tu cherches encore quoi vendre ? Jette un œil aux 72 idées de produits classées par univers sur vigenia.com/idees-produits.",
+      ] },
+      { heading: "Questions fréquentes sur la vente sans stock", paragraphs: [
+        "Est-ce légal de vendre sans stock ? Oui, le dropshipping et l'impression à la demande sont légaux, à condition de respecter les règles de la vente en ligne (informations, délais, droit de rétractation).",
+        "Quels sont les risques ? Les délais de livraison, la qualité variable et les ruptures chez le fournisseur : commande un échantillon et garde un fournisseur de secours.",
+        "Peut-on passer au stock plus tard ? Oui : quand un produit se vend régulièrement, un petit stock permet souvent de livrer plus vite et d'améliorer la marge.",
       ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Vigenia crée ta boutique Shopify avec l'IA : tu décris ton produit ou tu colles le lien de ton fournisseur, et tu obtiens un aperçu gratuit avec le nom, le design, les textes et les photos. C'est fait pour le dropshipping comme pour tes propres produits.",
@@ -892,6 +939,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Tester vite plutôt que chercher longtemps", paragraphs: [
         "Personne ne sait à l'avance si un produit va se vendre. Les vendeurs qui réussissent ne sont pas ceux qui trouvent le produit parfait du premier coup, ce sont ceux qui testent, regardent ce qui marche, et ajustent.",
         "Concrètement : lance ta boutique avec un produit, publie plusieurs vidéos, regarde les réactions pendant quelques semaines. Si rien ne bouge, change d'angle (une autre accroche, une autre cible) avant de changer de produit.",
+      ] },
+      { heading: "Quoi vendre en ligne quand on débute ?", paragraphs: [
+        "Un seul produit léger, solide, qui règle un problème précis et se montre bien en vidéo. Nos classements S, A, B, C et le quiz de Vigenia t'aident à choisir selon ton profil, puis l'aperçu gratuit te montre la boutique avec ce produit.",
+      ] },
+      { heading: "Questions fréquentes sur le choix du produit", paragraphs: [
+        "Quels produits éviter au début ? Les contrefaçons, les produits sous licence, les produits fragiles ou très réglementés comme les compléments alimentaires.",
+        "Faut-il vendre un produit à la mode ? Un produit tendance attire vite, mais la concurrence suit aussi vite : un angle précis ou un public bien choisi tient plus longtemps.",
+        "Combien de produits mettre au départ ? Un produit phare et quelques produits complémentaires suffisent pour tester.",
       ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Si tu n'as pas encore d'idée, le quiz de Vigenia te propose des produits selon ce qui t'attire, ton budget et tes clients, puis crée l'aperçu de ta boutique Shopify gratuitement. Tu vois tout de suite à quoi ressemblerait ta boutique avec ce produit, avant de dépenser quoi que ce soit.",
@@ -1022,6 +1077,11 @@ export const POSTS: BlogPost[] = [
         "Réponses types prêtes pour le service client",
         "Vidéos publiées tôt, plusieurs semaines avant Noël",
       ] },
+      { heading: "Questions fréquentes sur la boutique de Noël", paragraphs: [
+        "Est-il trop tard pour lancer une boutique de Noël en décembre ? Pas forcément : choisis des produits livrés rapidement, affiche une date limite de commande réaliste et propose des cartes cadeaux après cette date.",
+        "Que faire des invendus après Noël ? Garde les produits d'hiver pour janvier, fais une vraie promotion limitée ou prépare-les pour l'année suivante si c'est un produit de saison.",
+        "Faut-il faire une offre pour Noël ? Seulement si ta marge le permet, avec des dates et des conditions vraies.",
+      ] },
       { heading: "Être prêt à temps avec Vigenia", paragraphs: [
         "Si ta boutique n'est pas encore prête, Vigenia peut te faire gagner beaucoup de temps : à partir de ton produit (ou d'un lien fournisseur), elle crée en quelques minutes une boutique Shopify complète avec photos, textes, vrais avis et offres par lot. Tu peux ensuite tout modifier, par exemple pour ajouter ton message de Noël. L'aperçu de ta boutique est gratuit sur vigenia.com.",
       ] },
@@ -1065,6 +1125,14 @@ export const POSTS: BlogPost[] = [
         "Mettre des chiffres ou des tirets difficiles à dicter",
         "Choisir un nom trop long qui sera coupé partout",
         "Passer des semaines à chercher : un nom correct et une boutique en ligne valent mieux qu'un nom parfait et rien de lancé",
+      ] },
+      { heading: "Comment vérifier qu'un nom de boutique est libre ?", paragraphs: [
+        "Cherche le nom sur Google et sur les réseaux sociaux, vérifie que le nom de domaine est disponible, puis consulte la base des marques de l'INPI pour éviter un nom déjà déposé dans ton domaine d'activité.",
+      ] },
+      { heading: "Questions fréquentes sur le nom de boutique", paragraphs: [
+        "Un nom en anglais, c'est une bonne idée ? Oui s'il reste facile à prononcer et à écrire pour tes clients.",
+        "Faut-il mettre le produit dans le nom ? Pas obligatoirement : un nom de marque laisse plus de liberté si tu ajoutes d'autres produits plus tard.",
+        "Peut-on utiliser un générateur de noms ? Oui, pour trouver des idées ; vérifie ensuite toujours la disponibilité.",
       ] },
       { heading: "Avec Vigenia", paragraphs: ["Quand tu crées ta boutique avec Vigenia, l'IA te propose un nom de marque adapté à ton produit, avec ton accroche et tes couleurs. Tu peux le garder, le modifier ou en demander d'autres. L'aperçu de ta boutique est gratuit sur vigenia.com : c'est un bon moyen de voir ton nom « en vrai » avant de te décider."] },
     ],

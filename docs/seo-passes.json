@@ -1,6 +1,46 @@
 {
  "note": "Journal des passages SEO et blog (heure de Paris). Rempli à chaque passage, lu par le topo pour le compte rendu précis.",
  "passes": [
-  {"at": "2026-11-29 00:37", "type": "seo", "priority": ["/blog/creer-logo-boutique-en-ligne", "/blog/delais-livraison-dropshipping", "/blog/livraison-gratuite-boutique-en-ligne", "/blog/politique-de-retour-boutique-en-ligne", "/blog/idees-produits-noel-boutique-en-ligne"], "reinforced_count": 19, "created_count": 19, "fixes": "7 questions et 3 produits en double avec des pages existantes retirés et redirigés vers l'original", "ok": true}
+  {
+   "at": "2026-11-29 00:37",
+   "type": "seo",
+   "priority": [
+    "/blog/creer-logo-boutique-en-ligne",
+    "/blog/delais-livraison-dropshipping",
+    "/blog/livraison-gratuite-boutique-en-ligne",
+    "/blog/politique-de-retour-boutique-en-ligne",
+    "/blog/idees-produits-noel-boutique-en-ligne"
+   ],
+   "reinforced_count": 19,
+   "created_count": 19,
+   "fixes": "7 questions et 3 produits en double avec des pages existantes retirés et redirigés vers l'original",
+   "ok": true
+  },
+  {
+   "at": "2026-11-29 03:37",
+   "type": "seo",
+   "priority": [
+    "/blog/trouver-premiers-clients-boutique-en-ligne",
+    "/blog/nom-de-domaine-boutique-en-ligne",
+    "/blog/page-a-propos-boutique-en-ligne",
+    "/blog/shopify-c-est-quoi",
+    "/blog/idee-business-en-ligne",
+    "/blog/boutique-en-ligne-rentable",
+    "/blog/vendre-en-ligne-sans-stock",
+    "/blog/quoi-vendre-en-ligne",
+    "/blog/preparer-boutique-en-ligne-noel",
+    "/blog/trouver-nom-boutique-en-ligne"
+   ],
+   "reinforced_count": 20,
+   "created": [
+    "/questions/comment-reconnaitre-une-contrefacon-sur-aliexpress",
+    "/questions/comment-annuler-une-commande-aliexpress-passee-pour-un-client",
+    "/vendre/sac-de-rangement-pour-sapin-artificiel",
+    "/lexique/produit-generique",
+    "/lexique/ioss"
+   ],
+   "fixes": "",
+   "ok": true
+  }
  ]
 }
