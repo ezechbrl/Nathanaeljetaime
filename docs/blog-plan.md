@@ -28,7 +28,7 @@ Quand la liste est finie, elle choisit un nouveau sujet et l'ajoute ici.
 | dim. 6 déc. | Vendre sur Instagram : faire connaître sa boutique en ligne | vendre sur Instagram | vendre-sur-instagram-boutique |
 | lun. 7 déc. | Paniers abandonnés : relancer ses clients par e-mail | panier abandonné e-mail | relancer-paniers-abandonnes |
 | à venir | Gérer sa boutique Shopify depuis son téléphone | shopify téléphone | gerer-boutique-shopify-telephone |
-| à venir | Shopify ou Wix pour vendre en ligne : le comparatif honnête | shopify ou wix | shopify-ou-wix |
+| 29 nov. | Passer de Wix à Shopify : comment déplacer sa boutique sans rien perdre (le comparatif Shopify ou Wix existe déjà en question) | wix vers shopify | passer-de-wix-a-shopify |
 | à venir | Shopify ou WooCommerce : lequel choisir pour débuter ? | shopify ou woocommerce | shopify-ou-woocommerce |
 | à venir | Dropshipping avec l'IA : ce que l'IA peut vraiment faire pour toi | dropshipping ia | dropshipping-avec-ia |
 | à venir | Acheter sur Alibaba pour sa boutique : le guide du débutant | alibaba dropshipping | acheter-alibaba-boutique-en-ligne |

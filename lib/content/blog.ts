@@ -10,6 +10,89 @@ export type BlogPost = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "passer-de-wix-a-shopify",
+    title: "Passer de Wix à Shopify : comment déplacer sa boutique sans rien perdre",
+    excerpt: "Tu veux passer de Wix à Shopify ? Voici les étapes concrètes pour déplacer tes produits, tes pages, ton nom de domaine et ton référencement, sans perdre tes clients ni tes visites Google.",
+    category: "Shopify",
+    date: "2026-11-29",
+    readingMinutes: 8,
+    sections: [
+      { paragraphs: [
+        "Passer de Wix à Shopify se fait en quelques étapes : tu prépares la nouvelle boutique Shopify, tu y déplaces tes produits et tes pages, tu mets en place des redirections pour garder ton référencement, puis tu bascules ton nom de domaine. Le tout peut se faire sans fermer ta boutique actuelle, en gardant Wix en ligne jusqu'au dernier moment.",
+        "Ce guide ne refait pas le match Shopify contre Wix (on a une page dédiée pour ça). Il part du principe que ta décision est prise, et il te montre comment déménager proprement, dans le bon ordre, sans perdre tes produits, tes clients ni tes visites Google.",
+      ] },
+      { heading: "Pourquoi passer de Wix à Shopify ?", paragraphs: [
+        "Beaucoup de vendeurs commencent sur Wix parce que c'est simple pour créer un site, puis passent à Shopify quand la vente devient le cœur de leur activité : plus d'applications pour le e-commerce, des outils pensés pour les commandes, le dropshipping et les canaux de vente. Ce n'est pas obligatoire : si ta boutique Wix te convient et vend bien, rien ne t'oblige à déménager. Déménage pour un vrai besoin, pas par effet de mode.",
+      ] },
+      { heading: "Ce qu'il faut préparer avant de commencer", paragraphs: [
+        "Avant de toucher à quoi que ce soit, fais l'inventaire de ce que tu as. C'est ce qui évite les oublis le jour de la bascule.",
+      ], list: [
+        "La liste de tes produits, avec leurs variantes, prix, photos et descriptions.",
+        "La liste de tes pages : accueil, à propos, livraison, retours, contact, pages légales, articles de blog.",
+        "La liste des adresses (URL) de tes pages les plus visitées et les mieux placées sur Google, que tu retrouves dans Google Search Console.",
+        "Tes clients et tes commandes passées, si tu as besoin de les garder.",
+        "Les réglages de ton nom de domaine : où il a été acheté et qui le gère.",
+      ] },
+      { heading: "Étape 1 : créer et préparer la boutique Shopify", paragraphs: [
+        "Crée ton compte Shopify (les formules et tarifs sont sur le site officiel) et laisse la boutique protégée par mot de passe pendant la préparation. Choisis un thème simple, règle tes couleurs, ta police et ton logo, puis configure les paiements et la livraison. Tant que le mot de passe est actif, tes clients continuent d'acheter sur Wix sans rien voir.",
+      ] },
+      { heading: "Étape 2 : déplacer tes produits de Wix vers Shopify", paragraphs: [
+        "Pour quelques produits, le plus sûr est souvent de les recréer à la main dans Shopify : tu en profites pour améliorer les photos et réécrire les descriptions. Pour un catalogue plus grand, passe par un fichier CSV : regarde dans ton tableau de bord Wix si ta formule permet d'exporter tes produits, puis adapte le fichier au modèle CSV que propose Shopify dans la partie Produits avant de l'importer. Des applications de migration existent aussi sur l'App Store Shopify ; lis bien ce qu'elles importent avant de les utiliser.",
+        "Après l'import, vérifie chaque produit : variantes, prix, photos, poids pour la livraison et stock. Une erreur de prix copiée sur tout le catalogue se repère vite en relisant quelques fiches au hasard.",
+      ] },
+      { heading: "Étape 3 : recréer tes pages et ton contenu", paragraphs: [
+        "Les pages ne se copient pas automatiquement d'une plateforme à l'autre. Recrée-les dans Shopify : page d'accueil, à propos, FAQ, livraison, retours, contact, conditions de vente, mentions légales et confidentialité. Si tu as un blog sur Wix, recrée aussi tes articles les plus utiles dans le blog de Shopify. C'est l'occasion de mettre à jour ce qui a vieilli.",
+      ] },
+      { heading: "Étape 4 : garder ton référencement Google avec les redirections", paragraphs: [
+        "C'est l'étape la plus importante pour ne pas perdre tes visites. Les adresses de tes pages vont changer, par exemple tes fiches produit passeront à une adresse en /products/ sur Shopify. Sans redirection, les liens de Google mèneraient vers des pages introuvables.",
+        "Dans Shopify, la partie Navigation permet de créer des redirections d'URL : pour chaque ancienne adresse importante, indique la nouvelle page correspondante. Commence par les pages qui reçoivent le plus de visites d'après Search Console. Ensuite, quand la boutique est en ligne, envoie le nouveau sitemap à Google Search Console.",
+      ] },
+      { heading: "Étape 5 : basculer ton nom de domaine", paragraphs: [
+        "Quand tout est prêt, connecte ton nom de domaine à Shopify. Si tu l'as acheté chez un bureau d'enregistrement, tu modifies ses réglages DNS en suivant les instructions de Shopify. Si tu l'as acheté via Wix, tu peux soit le connecter à Shopify, soit le transférer ; renseigne-toi sur la procédure dans l'aide de Wix et de Shopify avant de lancer quoi que ce soit.",
+        "Choisis un moment calme pour la bascule, pas la veille d'une grosse période de ventes. Les changements de nom de domaine peuvent mettre un peu de temps à s'appliquer partout.",
+      ] },
+      { heading: "Étape 6 : tester puis ouvrir", paragraphs: [
+        "Avant de retirer le mot de passe de Shopify, passe une commande test complète, vérifie les e-mails de confirmation, ouvre la boutique sur téléphone et teste quelques anciennes adresses pour voir si les redirections fonctionnent. Ensuite seulement, retire le mot de passe et préviens tes clients du changement.",
+      ] },
+      { heading: "Les erreurs à éviter pendant la migration", paragraphs: [
+        "Un déménagement mal préparé peut faire perdre des ventes pendant plusieurs semaines.",
+      ], list: [
+        "Fermer la boutique Wix avant que Shopify soit prêt et testé.",
+        "Oublier les redirections des pages les mieux placées sur Google.",
+        "Importer les produits sans vérifier les prix et les variantes.",
+        "Basculer le nom de domaine en pleine période de forte vente.",
+        "Résilier Wix trop tôt, avant d'avoir récupéré tout ce dont tu as besoin.",
+      ] },
+      { heading: "Et mes clients et anciennes commandes ?", paragraphs: [
+        "Tes clients peuvent souvent être exportés puis importés en fichier CSV, mais leurs mots de passe ne suivent pas : ils devront recréer un mot de passe sur la nouvelle boutique. Garde un export de tes anciennes commandes pour ta comptabilité. Pour l'envoi d'e-mails à ta liste, vérifie que tu respectes leur consentement, comme expliqué sur le site de la CNIL.",
+      ] },
+      { heading: "La checklist du jour de la bascule", paragraphs: [
+        "Garde cette liste sous les yeux le jour où tu changes le nom de domaine. Elle tient en une heure si tout a été préparé avant.",
+      ], list: [
+        "Vérifier une dernière fois les prix et les stocks de chaque produit.",
+        "Connecter le nom de domaine à Shopify et le définir comme domaine principal.",
+        "Tester trois ou quatre anciennes adresses importantes : elles doivent arriver sur la bonne page.",
+        "Retirer le mot de passe de la boutique Shopify.",
+        "Passer une vraie commande test et l'annuler ensuite.",
+        "Envoyer le sitemap de Shopify dans Google Search Console.",
+        "Prévenir tes clients et mettre à jour les liens de tes réseaux sociaux.",
+      ] },
+      { heading: "Faut-il garder Wix quelques jours après ?", paragraphs: [
+        "Oui, c'est prudent : garde ton abonnement Wix actif quelques jours ou quelques semaines après la bascule, le temps de vérifier que tout fonctionne et que tu as bien récupéré tes données (produits, clients, commandes, textes et images).",
+        "Pendant cette période, surveille dans Search Console les pages signalées comme introuvables : chacune mérite une redirection supplémentaire vers la page la plus proche.",
+      ] },
+      { heading: "Repartir sur une boutique Shopify plus vite avec Vigenia", paragraphs: [
+        "Si ta boutique Wix est petite ou vieillissante, une autre option est de repartir d'une boutique neuve plutôt que de tout recopier. Sur vigenia.com, tu colles le lien de ton produit et Vigenia crée l'aperçu complet d'une boutique Shopify : textes, pages, design et photos. L'aperçu est gratuit ; tu compares avec ta boutique actuelle avant de décider, puis tu l'installes sur ton compte Shopify. Tu peux aussi passer par le quiz sur vigenia.com/quiz.",
+      ] },
+      { heading: "Questions fréquentes", paragraphs: [
+        "Combien de temps prend une migration de Wix à Shopify ? Pour une petite boutique, quelques jours de préparation suffisent souvent ; un gros catalogue ou beaucoup de pages demandent plus de temps.",
+        "Vais-je perdre mon référencement Google ? Le risque existe pendant la transition, mais des redirections bien faites et un sitemap envoyé à Search Console limitent fortement la perte.",
+        "Peut-on garder le même nom de domaine ? Oui, tu le connectes ou le transfères vers Shopify ; c'est même conseillé pour que tes clients te retrouvent.",
+        "Faut-il tout faire en un jour ? Non : prépare Shopify tranquillement derrière son mot de passe, et ne bascule qu'à la fin.",
+      ] },
+    ],
+  },
+  {
     slug: "gerer-boutique-shopify-telephone",
     title: "Gérer sa boutique Shopify depuis son téléphone : la routine simple de chaque jour",
     excerpt: "Tu peux gérer ta boutique Shopify depuis ton téléphone : commandes, messages, produits et statistiques. Voici une routine courte, étape par étape, pour ne rien oublier et garder du temps pour vendre.",
