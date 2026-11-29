@@ -41,6 +41,32 @@
    ],
    "fixes": "",
    "ok": true
+  },
+  {
+   "at": "2026-11-29 06:37",
+   "type": "seo",
+   "priority": [
+    "/blog/calculer-prix-de-vente-dropshipping",
+    "/blog/vendre-sur-tiktok-boutique-en-ligne",
+    "/blog/trouver-fournisseur-dropshipping",
+    "/blog/trouver-produit-gagnant-dropshipping",
+    "/blog/lancer-boutique-dropshipping-debutant",
+    "/blog/generateur-boutique-shopify-ia",
+    "/blog/premiere-vente-shopify",
+    "/blog/creer-boutique-shopify-avec-ia",
+    "/blog/creer-boutique-shopify-sans-coder",
+    "/blog/creer-boutique-shopify-etapes"
+   ],
+   "reinforced_count": 20,
+   "created": [
+    "/questions/que-faire-si-un-client-dit-que-le-produit-ne-ressemble-pas-aux-photos",
+    "/questions/comment-se-demarquer-quand-d-autres-vendent-le-meme-produit",
+    "/questions/peut-on-avoir-plusieurs-boutiques-shopify-avec-un-seul-compte",
+    "/vendre/enrouleur-de-guirlandes-de-noel",
+    "/lexique/taux-de-retour"
+   ],
+   "fixes": "Catégories de questions harmonisées (IA, Gadgets, Service client rangés dans les catégories existantes)",
+   "ok": true
   }
  ]
 }
