@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useParams, usePathname, useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { UsagePercent } from "@/components/ui/Feedback";
 import { Logo } from "@/components/ui/Logo";
 import * as api from "@/lib/api/client";
@@ -15,7 +15,7 @@ import { useApp } from "./AppContext";
 
 // Une petite couleur par rubrique (pastille d'icône), pour s'y retrouver d'un coup d'œil.
 const TINTS = {
-  green: "bg-white/[0.06] text-[#3dff9a]",
+  green: "bg-[#3dff9a]/12 text-[#3dff9a]",
   blue: "bg-[#3b82f6]/15 text-[#7cb2ff]",
   violet: "bg-[#8b5cf6]/15 text-[#b49bff]",
   amber: "bg-[#f59e0b]/15 text-[#fbbf5a]",
@@ -40,10 +40,20 @@ function StoreSwitcher({ currentId }: { currentId?: string }) {
   const { stores } = useApp();
   const [open, setOpen] = useState(false);
   const router = useRouter();
+  const box = useRef<HTMLDivElement>(null);
+  // Un appui ailleurs (ou Échap) referme la liste : elle ne reste plus bloquée ouverte.
+  useEffect(() => {
+    if (!open) return;
+    const away = (e: PointerEvent) => { if (box.current && !box.current.contains(e.target as Node)) setOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("pointerdown", away);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerdown", away); document.removeEventListener("keydown", esc); };
+  }, [open]);
   const current = stores.find((s) => s.id === currentId) ?? stores[0];
   if (!current) return null;
   return (
-    <div className="relative">
+    <div ref={box} className="relative">
       <button onClick={() => setOpen((o) => !o)} aria-expanded={open} className="flex w-full items-center gap-2.5 rounded-ctl border border-white/[0.07] bg-white/[0.02] px-2.5 py-2 text-left text-[13.5px] hover:border-white/15">
         <span className="h-5 w-5 shrink-0 rounded-[6px]" style={{ background: `linear-gradient(135deg, ${current.theme.colors.accent}, ${current.theme.colors.primary})` }} />
         <span className="flex-1 truncate font-semibold text-white">{current.name}</span>

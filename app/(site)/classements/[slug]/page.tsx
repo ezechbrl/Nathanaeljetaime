@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import { ChristmasCountdown } from "@/components/site/ChristmasCountdown";
-import { TierBoard, type BoardItem } from "@/components/site/TierBoard";
+import { TierBoard } from "@/components/site/TierBoard";
+import { boardItems } from "@/lib/content/ranking-board";
 import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { ALL_RANKINGS as RANKINGS } from "@/lib/content/rankings";
@@ -29,16 +30,7 @@ export default async function RankingPage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const r = RANKINGS.find((x) => x.slug === slug);
   if (!r) notFound();
-  const prod = (name?: string) => (name ? ALL_PRODUCTS.find((p) => p.name === name) : undefined);
-  const board: BoardItem[] = r.items.map((i) => {
-    const p = prod(i.product);
-    return {
-      id: productSlug(i.name), name: i.name, tier: i.tier, why: whyOf(i),
-      audience: p && p.why !== i.why ? p.why : undefined, video: p?.video, watch: p?.watch,
-      href: p ? `/vendre/${productSlug(p.name)}` : undefined,
-      examples: i.examples?.map((e) => ({ name: e, href: prod(e) ? `/vendre/${productSlug(e)}` : undefined })),
-    };
-  });
+  const board = boardItems(r);
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: r.h1, itemListElement: r.items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name })) };
   return (
     <>

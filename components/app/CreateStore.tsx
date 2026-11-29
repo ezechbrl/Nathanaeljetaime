@@ -235,22 +235,22 @@ export function CreateStore() {
             className="block w-full resize-none bg-transparent px-4 pb-2 pt-4 text-[15px] leading-relaxed placeholder:text-fg-faint focus:outline-none"
           />
           {mode === "start" && shotsRow}
-          <div className="flex flex-wrap items-center justify-between gap-2 px-3 pb-3">
-            <div className="flex flex-wrap gap-2">
+          <div className="flex items-center justify-between gap-2 px-3 pb-3">
+            <div className="flex min-w-0 flex-1 gap-2">
               <label className="sr-only" htmlFor="lang">Langue de la boutique</label>
-              <select id="lang" value={language} onChange={(e) => setLanguage(e.target.value)} className="h-8 rounded-[7px] border border-white/10 bg-white/[0.03] px-2 text-xs text-fg-muted">
+              <select id="lang" value={language} onChange={(e) => setLanguage(e.target.value)} className="h-8 min-w-0 shrink-0 rounded-[7px] border border-white/10 bg-white/[0.03] px-2 text-xs text-fg-muted">
                 {LANGUAGES.map((l) => <option key={l} value={l} className="bg-bg-2">{l.charAt(0).toUpperCase() + l.slice(1)}</option>)}
               </select>
               {shops.length > 0 && (
                 <>
                   <label className="sr-only" htmlFor="shop">Boutique Shopify</label>
-                  <select id="shop" value={shop} onChange={(e) => setShop(e.target.value)} className="h-8 max-w-[200px] rounded-[7px] border border-white/10 bg-white/[0.03] px-2 text-xs text-fg-muted">
+                  <select id="shop" value={shop} onChange={(e) => setShop(e.target.value)} className="h-8 min-w-0 max-w-[200px] flex-1 truncate rounded-[7px] border border-white/10 bg-white/[0.03] px-2 text-xs text-fg-muted">
                     {shops.map((c) => <option key={c.id} value={c.id} className="bg-bg-2">{c.shopDomain}</option>)}
                   </select>
                 </>
               )}
             </div>
-            <button type="submit" disabled={loading} className="inline-flex h-9 items-center gap-2 rounded-ctl border border-[#14b886]/60 bg-[linear-gradient(180deg,#14b886,#00876a)] px-3.5 text-sm font-medium text-white glow-hover disabled:opacity-60">
+            <button type="submit" disabled={loading} className="inline-flex h-9 shrink-0 items-center gap-2 rounded-ctl border border-[#14b886]/60 bg-[linear-gradient(180deg,#14b886,#00876a)] px-3.5 text-sm font-medium text-white glow-hover disabled:opacity-60">
               {loading ? <Spinner /> : <Sparkles className="h-4 w-4" />} Générer
             </button>
           </div>

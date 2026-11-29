@@ -9,6 +9,11 @@ import { NotificationPhone } from "./PhoneNotifications";
 export function Hero() {
   return (
     <section className="relative pb-16 pt-24 sm:pt-36">
+      {/* Petite touche de lumière (29/11) : une lueur verte et une lueur blanche très douces derrière le titre. */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute -left-24 top-0 h-[26rem] w-[26rem] rounded-full bg-[radial-gradient(closest-side,rgb(61_255_154/0.10),transparent)]" />
+        <div className="absolute -right-32 top-24 h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(closest-side,rgb(255_255_255/0.06),transparent)]" />
+      </div>
       <div className="relative mx-auto max-w-[1100px] px-4 sm:px-6 xl:grid xl:max-w-[1320px] xl:grid-cols-[minmax(0,1fr)_300px] xl:items-center xl:gap-14">
         <div className="min-w-0 text-center">
         {/* Sur téléphone, on va droit au titre (la pastille ne s'affiche que sur grand écran). */}

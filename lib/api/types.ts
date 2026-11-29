@@ -26,7 +26,7 @@ export type User = {
 
 export type Usage = {
   conversations: { used: number; limit: number };
-  images: { used: number; limit: number };
+  images: { used: number; limit: number; generated?: number }; // used/limit : studio photo ; generated : toutes les photos créées par l'IA ce mois-ci
   stores: { used: number; limit: number };
   resetsAt: string;
   // Budget d'IA du client : une recharge toutes les quelques heures (session) et une limite par semaine (24 h de pause).

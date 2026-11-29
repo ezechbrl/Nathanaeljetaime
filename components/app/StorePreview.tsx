@@ -65,6 +65,13 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
     const top = rootRef.current?.getBoundingClientRect().top ?? 0;
     if (top < 0) rootRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
+  // Menu ouvert : un appui ailleurs le referme (il ne reste plus bloqué ouvert).
+  useEffect(() => {
+    if (!menuOpen) return;
+    const away = (e: PointerEvent) => { if (!(e.target as Element | null)?.closest?.("[data-preview-menu]")) setMenuOpen(false); };
+    document.addEventListener("pointerdown", away);
+    return () => document.removeEventListener("pointerdown", away);
+  }, [menuOpen]);
   // Comme dans la vraie boutique : titres, textes et images apparaissent quand on descend.
   useEffect(() => {
     const root = rootRef.current;
@@ -323,7 +330,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
       <div className="flex h-9 items-center justify-center gap-2 px-4 text-center text-[11.5px]" style={{ background: primary, color: background }}>
         <Truck className="h-3.5 w-3.5" />{home.announcements?.[0] ?? offers[0] ?? plan.brand.tagline}
       </div>
-      <div className={cn("relative grid grid-cols-[1fr_auto_1fr] items-center border-b py-4", pad)} style={{ borderColor: `${primary}1a` }}>
+      <div data-preview-menu className={cn("relative grid grid-cols-[1fr_auto_1fr] items-center border-b py-4", pad)} style={{ borderColor: `${primary}1a` }}>
         {mobile
           ? <button type="button" onClick={() => setMenuOpen((v) => !v)} aria-label="Menu" className="justify-self-start"><Menu className="h-5 w-5" /></button>
           : <button type="button" onClick={() => go("accueil")} className={cn("justify-self-start text-xl tracking-tight", H)}>{plan.brand.name}</button>}

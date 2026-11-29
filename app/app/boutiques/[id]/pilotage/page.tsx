@@ -16,11 +16,12 @@ import { cn } from "@/lib/cn";
 import { formatMoney, formatNumber, formatPercent, formatShortDate } from "@/lib/format";
 
 type Metric = keyof Omit<MetricsPoint, "date">;
-const METRICS: { id: Metric; label: string; format: (n: number) => string }[] = [
-  { id: "conversionRate", label: "Taux de conversion", format: formatPercent },
-  { id: "revenue", label: "Chiffre d'affaires", format: (n) => formatMoney(n) },
-  { id: "orders", label: "Commandes", format: formatNumber },
-  { id: "sessions", label: "Visites", format: formatNumber },
+// Une couleur par chiffre (29/11 : un peu plus de couleur dans les tableaux de bord).
+const METRICS: { id: Metric; label: string; format: (n: number) => string; color: string }[] = [
+  { id: "conversionRate", label: "Taux de conversion", format: formatPercent, color: "#b49bff" },
+  { id: "revenue", label: "Chiffre d'affaires", format: (n) => formatMoney(n), color: "#3dff9a" },
+  { id: "orders", label: "Commandes", format: formatNumber, color: "#fbbf5a" },
+  { id: "sessions", label: "Visites", format: formatNumber, color: "#7cb2ff" },
 ];
 const IMPACT = { high: "Impact fort", medium: "Impact moyen", low: "Impact faible" };
 const AREA = { copy: "Textes", offer: "Offre", "product-page": "Fiche produit", trust: "Réassurance", seo: "SEO", speed: "Vitesse" };
@@ -95,8 +96,9 @@ export default function PilotPage() {
         {metrics.error ? <ErrorState message={metrics.error.message} onRetry={metrics.reload} /> : (
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             {METRICS.map((x) => (
-              <button key={x.id} onClick={() => setMetric(x.id)} aria-pressed={metric === x.id} className={cn("rounded-card border p-4 text-left transition-colors", metric === x.id ? "border-accent/35 bg-accent-deep/20" : "border-white/[0.07] bg-white/[0.02] hover:border-white/15")}>
-                <p className="text-xs text-fg-muted">{x.label}</p>
+              <button key={x.id} onClick={() => setMetric(x.id)} aria-pressed={metric === x.id} className={cn("relative overflow-hidden rounded-card border p-4 text-left transition-colors", metric === x.id ? "bg-white/[0.05]" : "border-white/[0.07] bg-white/[0.02] hover:border-white/15")} style={metric === x.id ? { borderColor: `${x.color}66` } : undefined}>
+                <span aria-hidden className="absolute inset-x-0 top-0 h-[3px]" style={{ background: x.color, opacity: metric === x.id ? 1 : 0.45 }} />
+                <p className="flex items-center gap-1.5 text-xs text-fg-muted"><span className="h-2 w-2 rounded-full" style={{ background: x.color }} />{x.label}</p>
                 {t && p ? (
                   <>
                     <p className="mt-2 text-2xl tracking-tight tabular-nums">{x.format(t[x.id === "revenue" ? "revenue" : x.id])}</p>

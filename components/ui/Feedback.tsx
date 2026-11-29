@@ -88,12 +88,17 @@ function Bar({ label, value, limit, hint }: { label: string; value: number; limi
 }
 
 // Résumé simple de l'utilisation (barre latérale) : crédit IA et images, en pourcentage.
+const fmtEur = (n: number) => `${n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} €`;
+
 export function UsagePercent({ usage }: { usage: Usage }) {
   const b = usage.aiBudget;
   const paused = b.blockedUntil ?? b.session.blockedUntil;
   const ai = paused ? 100 : Math.max(b.session.spentEur / Math.max(b.session.limitEur, 0.01), b.spentEur / Math.max(b.limitEur, 0.01)) * 100;
   const img = (usage.images.used / Math.max(usage.images.limit, 1)) * 100;
-  const rows = [{ label: "Crédit IA", pct: ai }, { label: "Images", pct: img }];
+  const rows = [
+    { label: "Crédit IA", pct: ai, note: paused ? null : `${fmtEur(Math.max(b.session.spentEur, 0))} / ${fmtEur(b.session.limitEur)} sur ${b.session.hours} h · ${fmtEur(b.spentEur)} / ${fmtEur(b.limitEur)} sur 7 jours` },
+    { label: "Studio photo", pct: img, note: `${usage.images.used} / ${usage.images.limit} ce mois-ci${usage.images.generated != null ? ` · ${usage.images.generated} photo${usage.images.generated > 1 ? "s" : ""} créée${usage.images.generated > 1 ? "s" : ""} en tout` : ""}` },
+  ];
   return (
     <div className="space-y-3">
       {rows.map((r) => {
@@ -102,11 +107,12 @@ export function UsagePercent({ usage }: { usage: Usage }) {
           <div key={r.label}>
             <div className="flex justify-between text-[12px] font-medium">
               <span className="text-fg/90">{r.label}</span>
-              <span className={cn("tabular-nums", pct > 85 ? "text-warn" : "text-accent")}>{pct} %</span>
+              <span className={cn("tabular-nums", pct > 85 ? "text-warn" : "text-accent")}>{r.pct > 0 && r.pct < 1 ? "< 1" : pct} %</span>
             </div>
             <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/[0.07]">
               <div className={cn("h-full rounded-full transition-[width] duration-500", pct > 85 ? "bg-warn" : "bg-[#3dff9a]")} style={{ width: `${Math.max(pct, 2)}%` }} />
             </div>
+            {r.note && <p className="mt-1 text-[10.5px] leading-snug text-fg-faint">{r.note}</p>}
           </div>
         );
       })}

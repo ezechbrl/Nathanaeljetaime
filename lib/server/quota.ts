@@ -14,17 +14,20 @@ export const LIMITS: Record<PlanId, { stores: number; conversations: number; ima
 export const period = () => new Date().toISOString().slice(0, 7);
 
 export async function getUsage(userId: string, plan: PlanId): Promise<Usage> {
-  const [u, stores, aiBudget] = await Promise.all([
+  const monthStart = `${period()}-01T00:00:00Z`;
+  const [u, stores, aiBudget, made] = await Promise.all([
     db().from("usage").select("conversations, images").eq("user_id", userId).eq("period", period()).maybeSingle(),
     db().from("stores").select("id", { count: "exact", head: true }).eq("user_id", userId).neq("status", "failed"), // une génération ratée ne compte pas
     aiBudgetStatus(userId, plan),
+    // Toutes les photos créées par l'IA ce mois-ci (boutiques + studio), pour un compteur vrai.
+    db().from("assets").select("id, stores!inner(user_id)", { count: "exact", head: true }).eq("stores.user_id", userId).neq("kind", "upload").gte("created_at", monthStart),
   ]);
   const row = must(u) as { conversations: number; images: number } | null;
   const now = new Date();
   const l = LIMITS[plan];
   return {
     conversations: { used: row?.conversations ?? 0, limit: l.conversations },
-    images: { used: row?.images ?? 0, limit: l.images },
+    images: { used: row?.images ?? 0, limit: l.images, generated: made.count ?? 0 },
     stores: { used: stores.count ?? 0, limit: l.stores },
     resetsAt: new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1)).toISOString(),
     aiBudget,

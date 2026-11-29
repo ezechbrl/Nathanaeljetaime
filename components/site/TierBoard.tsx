@@ -11,6 +11,7 @@ export type BoardItem = {
   // Fiche du produit (si elle existe) : à qui / pourquoi ça se vend, la vidéo à faire, ce qu'il faut vérifier.
   audience?: string; video?: string; watch?: string; href?: string;
   examples?: { name: string; href?: string }[];
+  create?: string; // espace client : lien pour créer sa boutique avec ce produit
 };
 
 export const TIERS: Record<TierKey, { color: string; label: string; short: string }> = {
@@ -88,7 +89,10 @@ export function TierBoard({ items }: { items: BoardItem[] }) {
                     <p className="mt-2 flex flex-wrap gap-1.5">{i.examples.map((e) => e.href ? <Link key={e.name} href={e.href} className="rounded-full border border-white/15 px-3 py-1 text-xs hover:border-white/40 hover:text-accent">{e.name} →</Link> : <span key={e.name} className="rounded-full border border-white/10 px-3 py-1 text-xs text-fg-muted">{e.name}</span>)}</p>
                   </div>
                 )}
-                {i.href && <Link href={i.href} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline sm:col-span-2">Le guide complet pour le vendre <ArrowRight className="h-4 w-4" /></Link>}
+                <div className="flex flex-wrap items-center gap-3 sm:col-span-2">
+                  {i.create && <Link href={i.create} className="inline-flex items-center gap-1.5 rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] px-4 py-2.5 text-sm font-semibold text-white">Créer ma boutique avec ce produit <ArrowRight className="h-4 w-4" /></Link>}
+                  {i.href && <Link href={i.href} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline">Le guide complet pour le vendre <ArrowRight className="h-4 w-4" /></Link>}
+                </div>
               </div>
             </div>
           );
