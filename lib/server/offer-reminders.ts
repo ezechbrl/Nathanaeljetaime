@@ -24,7 +24,7 @@ export async function sendOfferReminders() {
     const until = r.key === "offer-last" ? LAUNCH_OFFER.hours : LAUNCH_OFFER.hours - 1;
     // Rappel de mi-parcours : jamais la nuit (entre 22 h et 8 h, heure de Paris). Il attend le matin :
     // il reste valable de 12 h à 23 h après l'inscription, la tâche repasse chaque heure.
-    const parisHour = Number(new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", hour12: false }).format(new Date(now)));
+    const parisHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "numeric", hourCycle: "h23" }).format(new Date(now))) // « fr-FR » donnait « 05 h » (pas un nombre) : les mails partaient la nuit;
     if (r.key === "offer-reminder" && (parisHour >= 22 || parisHour < 8)) continue;
     const due = must(await db().from("users").select("id, email, first_name, created_at").eq("plan", "free")
       .lte("created_at", new Date(now - r.after * 3_600_000).toISOString()).gt("created_at", new Date(now - until * 3_600_000).toISOString())) as { id: string; email: string; first_name: string; created_at: string }[];

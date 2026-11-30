@@ -28,7 +28,7 @@ const OPENERS: Record<string, string> = {
 
 export async function sendHesitationFollowups() {
   const now = Date.now();
-  const parisHour = Number(new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", hour12: false }).format(new Date(now)));
+  const parisHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "numeric", hourCycle: "h23" }).format(new Date(now))) // « fr-FR » donnait « 05 h » (pas un nombre) : les mails partaient la nuit;
   if (parisHour >= 22 || parisHour < 8) return 0; // jamais la nuit : ça part le matin
   const from = new Date(now - 72 * 3_600_000).toISOString();
   const to = new Date(now - 3_600_000).toISOString();

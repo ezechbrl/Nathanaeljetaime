@@ -12,7 +12,7 @@ const TEST = /^(ezechiel\.barrellon|zouzou\.barrellon)/i;
 
 export async function sendUpgradeOffers() {
   const now = Date.now();
-  const parisHour = Number(new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", hour12: false }).format(new Date(now)));
+  const parisHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "numeric", hourCycle: "h23" }).format(new Date(now))) // « fr-FR » donnait « 05 h » (pas un nombre) : les mails partaient la nuit;
   if (parisHour >= 21 || parisHour < 9) return 0;
   const from = new Date(now - (UPGRADE.untilDay - 2) * 86_400_000).toISOString(); // assez tôt pour profiter de l'offre
   const to = new Date(now - (UPGRADE.fromDay - 1) * 86_400_000).toISOString(); // à partir du 5e jour
