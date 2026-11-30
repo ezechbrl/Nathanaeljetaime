@@ -88,7 +88,9 @@ function Build({ store, photo, onDone }: { store: Store | null; photo?: string; 
   return (
     <div onClick={() => { setP(100); finish(); }} className="mx-auto flex min-h-[86vh] max-w-[980px] cursor-pointer flex-col items-center justify-center gap-8 px-5 py-8 lg:flex-row lg:gap-14">
       <div className="w-full max-w-md text-center lg:text-left">
-        <h1 className="text-[clamp(1.8rem,1.3rem+2vw,2.6rem)] font-semibold tracking-[-0.03em]">On construit ta <span className="serif-accent">boutique</span></h1>
+        {/* Le nom du site en grand, pour qu'on le retienne dans la vidéo. */}
+        <p className="text-[clamp(2rem,1.4rem+2.4vw,3rem)] font-bold leading-none tracking-[-0.04em] text-white">vigenia<span className="text-[#3dff9a]">.com</span></p>
+        <h1 className="mt-4 text-[clamp(1.8rem,1.3rem+2vw,2.6rem)] font-semibold tracking-[-0.03em]">On construit ta <span className="serif-accent">boutique</span></h1>
         <div className="mt-5 flex items-center gap-3">
           <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-[linear-gradient(90deg,#14b886,#3dff9a)] transition-[width] duration-100" style={{ width: `${p}%` }} /></div>
           <span className="w-12 text-right text-lg font-semibold tabular-nums">{p}%</span>
@@ -141,7 +143,8 @@ function Reveal({ store, onAgain }: { store: Store; onAgain: () => void }) {
   return (
     <div className="px-4 pb-16 pt-8 sm:px-8 [animation:fade-in_.5s_ease-out_both]">
       <div className="mx-auto max-w-[1100px] text-center">
-        <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#14b886]">C'est prêt 🎉</p>
+        <p className="text-[clamp(2rem,1.4rem+2.4vw,3rem)] font-bold leading-none tracking-[-0.04em] text-white">vigenia<span className="text-[#3dff9a]">.com</span></p>
+        <p className="mt-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#14b886]">C'est prêt 🎉</p>
         <h1 className="mt-2 text-[clamp(1.9rem,1.3rem+2vw,2.8rem)] font-semibold tracking-[-0.03em]">Ta boutique <span className="serif-accent">{store.name}</span> est prête</h1>
         <div className="mt-8 overflow-hidden rounded-[16px] border border-white/10 bg-white text-left shadow-[0_30px_80px_-30px_rgb(0_0_0/0.8)]">
           <div className="max-h-[75vh] overflow-y-auto"><StorePreview store={store} assets={assets.data?.assets} /></div>
