@@ -3,7 +3,6 @@
 import { Check, Link2, PenLine } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
-import { LogoMark } from "@/components/ui/Logo";
 
 // Démo de l'accueil : deux vrais enregistrements de l'app. Une ligne verte traverse les deux onglets pendant
 // la lecture (environ 12 s par démo), une liste se coche au fil de la vidéo, puis on passe à l'autre démo.
@@ -33,7 +32,6 @@ export function LpDemo() {
   }, [i]);
 
   const step = Math.min(d.steps.length - 1, Math.floor(p * d.steps.length));
-  const phase = p > 0.25 && p < 0.6 ? "make" : p >= 0.72 ? "done" : null;
   return (
     <div className="mx-auto w-full max-w-[1000px]">
       <div className="mx-auto mb-4 w-full max-w-[440px]">
@@ -53,7 +51,6 @@ export function LpDemo() {
         </div>
       </div>
       <div className="overflow-hidden rounded-[24px] border border-[#3dff9a]/25 bg-[#0b1512] p-1.5 shadow-[0_40px_120px_-40px_rgb(20_184_134/0.55)]">
-        <div className="relative">
         <video
           key={d.id}
           ref={ref}
@@ -70,19 +67,6 @@ export function LpDemo() {
           <source src={`/videos/demo-${d.id}.mp4`} type="video/mp4" />
           <source src={`/videos/demo-${d.id}.webm`} type="video/webm" />
         </video>
-        {/* « vigenia.com » en grand : pendant la création, puis sur la boutique terminée. */}
-        {(phase === "make" || phase === "done") && (
-          <div key={phase} aria-hidden className="pointer-events-none absolute inset-x-0 bottom-[8%] flex justify-center [animation:rise_.5s_cubic-bezier(.2,.8,.2,1)_both]">
-            <span className="flex items-center gap-2.5 rounded-full border border-[#3dff9a]/40 bg-black/75 py-2 pl-2 pr-5 shadow-[0_10px_40px_-10px_rgb(61_255_154/0.7)] backdrop-blur-md sm:gap-3 sm:py-2.5 sm:pl-2.5 sm:pr-6">
-              <LogoMark className="h-8 w-8 sm:h-11 sm:w-11" />
-              <span className="text-left leading-tight">
-                <span className="block text-[20px] font-bold tracking-[-0.02em] text-white sm:text-[30px]">vigenia<span className="text-[#3dff9a]">.com</span></span>
-                <span className="block text-[11px] text-white/70 sm:text-[13px]">{phase === "make" ? "crée ta boutique en direct…" : "ta boutique est prête ✓"}</span>
-              </span>
-            </span>
-          </div>
-        )}
-      </div>
         {/* Ce qui se passe dans la vidéo, coché au fur et à mesure. */}
         <ul className="grid gap-2.5 px-4 pb-4 pt-5 sm:grid-cols-2 sm:px-6">
           {d.steps.map((t, k) => {
