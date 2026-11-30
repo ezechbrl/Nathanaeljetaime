@@ -42,7 +42,8 @@ export async function syncImpact() {
     await db().from("impact_actions").upsert({ id: a.Id, tracker: a.ActionTrackerName ?? null, state: a.State ?? null, payout_cents: payout, currency: a.Currency ?? null, event_at: a.EventDate ?? null, updated_at: new Date().toISOString() });
     if (!before) {
       fresh++;
-      await notifyOwner("🤝 Nouveau parrainage Shopify", `${trackerLabel(a.ActionTrackerName)} grâce à ton lien${payout ? ` · ${money} de commission` : ""}.`);
+      // Notification seulement quand le parrainage rapporte de l'argent (demandé le 30 nov.).
+      if (payout) await notifyOwner("🤝 Parrainage Shopify payant", `${trackerLabel(a.ActionTrackerName)} grâce à ton lien · ${money} de commission.`);
     } else if (before.state !== "APPROVED" && a.State === "APPROVED" && payout) {
       await notifyOwner("💸 Commission Shopify validée", `${money} validés pour un parrainage (${trackerLabel(a.ActionTrackerName)}).`);
     }
