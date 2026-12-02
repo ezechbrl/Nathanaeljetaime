@@ -600,13 +600,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "livraison-gratuite-boutique-en-ligne",
-    title: "Livraison gratuite sur sa boutique en ligne : bonne idée ou piège ?",
-    excerpt: "Offrir la livraison fait vendre, mais ça a un coût. Comment décider, les 3 façons de l'offrir sans perdre d'argent, et comment l'afficher clairement sur ta boutique.",
+    title: "Livraison gratuite sur sa boutique en ligne : bonne idée ou piège ? (et comment l'offrir sans perdre d'argent)",
+    excerpt: "Faut-il offrir la livraison gratuite sur sa boutique en ligne ? Ce que ça coûte vraiment, les 3 façons de l'offrir sans perdre d'argent (prix inclus, seuil, offre limitée), comment fixer un seuil, l'afficher clairement et l'activer sur Shopify.",
     category: "Conversion",
     date: "2026-11-27",
-    readingMinutes: 5,
+    readingMinutes: 7,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/calculer-prix-de-vente-dropshipping", label: "Calculer son prix de vente en dropshipping" },
+      { href: "/blog/delais-livraison-dropshipping", label: "Délais de livraison en dropshipping" },
+      { href: "/blog/ameliorer-taux-de-conversion-shopify", label: "10 corrections pour améliorer sa conversion Shopify" },
+      { href: "/quiz", label: "Créer l'aperçu de ta boutique" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : la livraison gratuite aide souvent à vendre, mais elle n'est jamais gratuite pour toi. Intègre son coût dans ton prix, ou offre-la à partir d'un montant de panier, et affiche-la clairement dès la fiche produit.",
         "Les frais de livraison découverts au dernier moment font partie des raisons qui font abandonner un panier. Beaucoup de vendeurs se demandent donc s'ils doivent offrir la livraison. La réponse : souvent oui, mais jamais sans faire le calcul.",
       ] },
       { heading: "La livraison n'est jamais vraiment gratuite", paragraphs: [
@@ -628,10 +636,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Comment activer la livraison gratuite sur Shopify ?", paragraphs: [
         "Dans les paramètres de Shopify, partie Expédition et livraison, crée un tarif à 0 € pour ta zone, ou un tarif gratuit à partir d'un montant de commande. Tu peux aussi créer une remise « livraison gratuite » avec un code, pour une offre limitée ou un créateur.",
       ] },
+      { heading: "Comment fixer un seuil de livraison gratuite", paragraphs: ["Le seuil sert à faire monter le panier, pas seulement à offrir un cadeau. Une méthode simple :"], list: ["Regarde le prix de ton produit phare et de tes lots", "Place le seuil un peu au-dessus du prix d'un seul produit, pour qu'il vaille la peine d'en prendre deux ou d'ajouter un accessoire", "Vérifie qu'au seuil, ta marge couvre bien la livraison offerte", "Affiche le seuil dans la barre d'annonce et rappelle-le dans le panier (« plus que … pour la livraison offerte »)"] },
+      { heading: "Livraison gratuite ou livraison rapide : que préférer ?", paragraphs: ["Certains clients préfèrent payer un peu pour recevoir plus vite. Proposer deux options, standard offerte au-dessus du seuil et rapide payante, laisse le choix sans que tu perdes d'argent. En dropshipping, ne propose une option rapide que si ton fournisseur peut vraiment la tenir."] },
       { heading: "Questions fréquentes sur la livraison gratuite", paragraphs: [
         "La livraison gratuite fait-elle vendre plus ? Les frais de livraison découverts au dernier moment font abandonner beaucoup de paniers ; les afficher clairement, ou les inclure dans le prix, aide à rassurer.",
         "Quel seuil choisir pour la livraison offerte ? Un montant un peu au-dessus de ton panier moyen, pour donner envie d'ajouter un produit.",
         "Doit-on l'offrir à l'international ? Pas forcément : commence par ton pays principal et calcule le coût réel ailleurs.",
+        "La livraison gratuite fait-elle vraiment vendre plus ? Souvent, des frais de livraison découverts au dernier moment font abandonner le panier ; mais l'effet dépend de ton produit et de ton prix. Teste et compare tes ventes avant et après.",
+        "Peut-on afficher « livraison gratuite » si elle est incluse dans le prix ? Oui, tant que le prix affiché est le prix total payé par le client et qu'aucun frais ne s'ajoute ensuite.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Les boutiques créées par Vigenia affichent clairement la livraison et les délais, et proposent des offres par lot qui augmentent le panier moyen. De quoi offrir la livraison à partir de 2 produits sans y perdre. Aperçu gratuit sur vigenia.com.",
@@ -640,13 +652,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "politique-de-retour-boutique-en-ligne",
-    title: "Politique de retour d'une boutique en ligne : ce qu'il faut savoir et quoi écrire",
-    excerpt: "Droit de rétractation de 14 jours, frais de retour, remboursement : les règles de base à connaître en France et comment écrire une politique de retour claire qui rassure tes clients.",
+    title: "Politique de retour d'une boutique en ligne : règles, modèle et cas du dropshipping",
+    excerpt: "Comment écrire la politique de retour de ta boutique en ligne ? Le droit de rétractation de 14 jours, qui paie le retour, les délais de remboursement, les produits défectueux, le cas du dropshipping, et un modèle simple à adapter.",
     category: "Guide",
     date: "2026-11-27",
-    readingMinutes: 6,
+    readingMinutes: 8,
+    updated: "2026-12-02",
+    links: [
+      { href: "/questions/comment-gerer-les-retours-en-dropshipping", label: "Gérer les retours en dropshipping" },
+      { href: "/questions/quelles-mentions-legales-mettre-sur-sa-boutique", label: "Quelles mentions légales sur sa boutique ?" },
+      { href: "/questions/comment-rendre-sa-boutique-en-ligne-digne-de-confiance", label: "Rendre sa boutique digne de confiance" },
+      { href: "/blog/delais-livraison-dropshipping", label: "Annoncer ses délais de livraison" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : en France, ton client peut en général changer d'avis pendant 14 jours après la réception, sans se justifier. Ta politique de retour doit dire clairement comment retourner un produit, qui paie le renvoi et sous quel délai il est remboursé. Les règles officielles sont sur service-public.fr.",
         "Quand on vend en ligne à des particuliers, on ne peut pas faire ce qu'on veut avec les retours. La loi protège les acheteurs, et une politique de retour claire est aussi un argument de confiance. Voici les bases, expliquées simplement.",
         "Cet article donne des repères généraux : pour ta situation précise, vérifie sur les sites officiels (comme service-public.fr) ou auprès d'un professionnel.",
       ] },
@@ -676,10 +696,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Exemple de politique de retour simple", paragraphs: [
         "« Tu as 14 jours après réception pour changer d'avis. Écris-nous à [ton e-mail] avec ton numéro de commande : on t'explique comment renvoyer le produit. Le remboursement est fait dès réception, avec le même moyen de paiement. Produit abîmé ou défectueux ? Envoie-nous une photo, on trouve une solution. » Adapte chaque point à ta boutique et vérifie les règles sur service-public.fr.",
       ] },
+      { heading: "Les étapes d'un retour, côté client", paragraphs: ["Décris-les simplement sur ta page, dans cet ordre :"], list: ["Le client te contacte par e-mail avec son numéro de commande", "Tu lui indiques l'adresse de retour et comment emballer le produit", "Il renvoie le colis, idéalement avec un suivi", "Tu vérifies l'état du produit à réception", "Tu rembourses avec le même moyen de paiement que la commande"] },
+      { heading: "Où afficher ta politique de retour", paragraphs: ["Elle doit être facile à trouver avant l'achat : un lien dans le pied de page, une ligne courte sous le bouton d'achat (« Retours possibles pendant 14 jours ») et un rappel dans l'e-mail de confirmation. Dans Shopify, les pages de politique se créent depuis les réglages, puis s'ajoutent au menu du pied de page."] },
       { heading: "Questions fréquentes sur les retours", paragraphs: [
         "Peut-on refuser un retour ? Le droit de rétractation s'applique à la plupart des ventes en ligne, avec quelques exceptions (produits personnalisés, par exemple) détaillées sur service-public.fr.",
         "Où afficher sa politique de retour ? Dans le pied de page, sur une page dédiée, et en résumé sur chaque fiche produit.",
         "Comment réduire les retours ? Des photos fidèles, un guide des tailles et une description précise évitent la plupart des déceptions.",
+        "Peut-on refuser un retour ? Pour certains produits, le droit de rétractation ne s'applique pas (par exemple les produits personnalisés ou descellés pour des raisons d'hygiène). Vérifie la liste exacte sur service-public.fr avant de l'écrire.",
+        "Faut-il rembourser les frais de livraison ? En cas de rétractation, le vendeur rembourse en principe aussi les frais de livraison initiaux au tarif standard ; les frais de renvoi peuvent rester à la charge du client si tu l'as indiqué clairement.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Vigenia propose des modèles de pages (dont la politique de retour) à adapter à ta boutique, avec les champs à compléter. Relis-les toujours et adapte-les à ta situation réelle.",
@@ -688,13 +712,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "idees-produits-noel-boutique-en-ligne",
-    title: "Idées de produits à vendre pour Noël sur sa boutique en ligne",
-    excerpt: "Quels produits vendre pour Noël ? Des idées par univers qui font de bons cadeaux, comment les présenter, et le calendrier à respecter pour ne pas rater les commandes.",
+    title: "Idées de produits à vendre pour Noël sur sa boutique en ligne (2026)",
+    excerpt: "Quels produits vendre pour Noël sur ta boutique en ligne ? Les critères d'un bon produit de fêtes, des idées par univers (cadeaux pour elle, pour lui, cocooning, animaux), le calendrier pour ne rater aucune commande et comment présenter ton produit comme un cadeau.",
     category: "Guide",
     date: "2026-11-27",
-    readingMinutes: 5,
+    readingMinutes: 7,
+    updated: "2026-12-02",
+    links: [
+      { href: "/classements/meilleurs-produits-a-vendre-noel", label: "Tier list : les meilleurs produits à vendre pour Noël" },
+      { href: "/blog/preparer-boutique-en-ligne-noel", label: "Préparer sa boutique pour Noël : la checklist" },
+      { href: "/idees-produits", label: "72 idées de produits par univers" },
+      { href: "/quiz", label: "Créer l'aperçu de ta boutique de Noël" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : pour Noël, vends un produit qui s'offre facilement (pas besoin de connaître la taille), qui se livre à temps et qui se montre bien en vidéo. Le plus important est le calendrier : il faut que les colis arrivent avant le 24.",
         "Noël est la période où les gens cherchent le plus d'idées de cadeaux. Pour une boutique en ligne, c'est une belle occasion, à condition d'avoir le bon produit et de tenir les délais.",
       ] },
       { heading: "Ce qui fait un bon produit de Noël", paragraphs: [], list: [
@@ -720,10 +752,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Quelle date limite de commande afficher pour Noël ?", paragraphs: [
         "Calcule ta date limite à partir du délai réel de livraison de ton fournisseur, puis ajoute quelques jours de marge. Affiche-la dans la barre d'annonce et sur les fiches produit : « Commande avant le [date] pour recevoir avant Noël ». Après cette date, propose plutôt une carte cadeau.",
       ] },
+      { heading: "Des idées par type de cadeau", paragraphs: ["Pour t'aider à trouver un angle, pense « pour qui » plutôt que « quoi » :"], list: ["Pour elle : petits soins, accessoires de bien-être, bijoux simples sans marque", "Pour lui : gadgets utiles du quotidien, accessoires de voyage ou de bureau", "Pour la maison : lumière d'ambiance, plaids, déco d'hiver", "Pour les animaux : jouets d'occupation, couchages douillets", "Pour les enfants : jeux simples et sûrs, conformes aux normes de sécurité européennes"] },
+      { heading: "Vendre pour Noël en dropshipping : le piège des délais", paragraphs: ["Si ton fournisseur est loin, les délais s'allongent encore en fin d'année. Mesure-les avec un échantillon dès maintenant, affiche une date limite de commande honnête, et privilégie un fournisseur avec un entrepôt proche pour les commandes de dernière minute. Après cette date, tu peux proposer une carte cadeau à imprimer."] },
       { heading: "Questions fréquentes sur les ventes de Noël", paragraphs: [
         "Quand commencer à vendre pour Noël ? Prépare tes vidéos et tes fiches dès octobre ou début novembre : les recherches de cadeaux commencent tôt.",
         "Quels produits éviter à Noël ? Ceux qui arrivent trop tard, les produits fragiles et les produits sous licence ou de marque.",
         "Faut-il faire des promotions ? Seulement si ta marge le permet, et avec de vraies dates : les fausses urgences font perdre la confiance.",
+        "Est-il trop tard pour lancer une boutique pour Noël ? Ça dépend de tes délais de livraison : si ton produit arrive en quelques jours, il reste du temps ; sinon, vise plutôt les soldes de janvier ou la Saint-Valentin.",
+        "Faut-il des emballages cadeaux ? Ce n'est pas obligatoire, mais une option « prêt à offrir » ou une jolie photo du produit emballé aide à se décider.",
       ] },
       { heading: "Aller plus loin", paragraphs: [
         "Retrouve 72 idées de produits par univers sur vigenia.com/idees-produits, et notre checklist pour préparer ta boutique en ligne pour Noël sur le blog. Avec Vigenia, tu peux aussi créer l'aperçu de ta boutique gratuitement en quelques minutes.",
@@ -732,13 +768,22 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "trouver-premiers-clients-boutique-en-ligne",
-    title: "Trouver ses premiers clients quand on lance sa boutique en ligne (sans gros budget)",
-    excerpt: "Ta boutique est en ligne mais personne n'achète ? 7 façons concrètes de trouver tes premiers clients sans gros budget publicitaire, et les erreurs qui font fuir les visiteurs.",
+    title: "Trouver ses premiers clients quand on lance sa boutique en ligne : 7 méthodes sans gros budget",
+    excerpt: "Ta boutique en ligne est prête mais personne n'achète ? 7 façons concrètes de trouver tes premiers clients sans gros budget (vidéos courtes, entourage, communautés, créateurs, Google, offre de lancement, publicité), un plan sur 14 jours et les erreurs qui font fuir.",
     category: "Conversion",
     date: "2026-11-27",
-    readingMinutes: 7,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/vendre-sur-tiktok-boutique-en-ligne", label: "Vendre sur TikTok avec sa boutique" },
+      { href: "/questions/comment-avoir-ses-premieres-ventes-sur-shopify", label: "Avoir ses premières ventes sur Shopify" },
+      { href: "/questions/combien-de-temps-pour-avoir-sa-premiere-vente-en-dropshipping", label: "Combien de temps pour la première vente ?" },
+      { href: "/blog/ameliorer-taux-de-conversion-shopify", label: "Améliorer son taux de conversion" },
+      { href: "/questions/comment-creer-une-newsletter-pour-sa-boutique", label: "Créer une newsletter pour sa boutique" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : tes premiers clients viendront surtout de vidéos courtes publiées régulièrement, de ton entourage et des communautés de ton univers. Garde la publicité payante pour plus tard, quand ta boutique est testée et que tu connais ta marge.",
         "Une boutique en ligne sans visiteurs, c'est comme un magasin dans une rue où personne ne passe. Le plus dur au début, ce n'est pas de créer la boutique : c'est de faire venir les premières personnes, puis de les convaincre d'acheter.",
         "Bonne nouvelle : pour les premières ventes, tu n'as pas forcément besoin d'un gros budget publicitaire. Voici 7 pistes concrètes.",
       ] },
@@ -773,10 +818,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Combien de temps pour avoir ses premiers clients ?", paragraphs: [
         "Il n'y a pas de délai garanti. Ce qui accélère le plus, c'est la régularité : une vidéo par jour pendant plusieurs semaines apprend vite quel angle intéresse les gens. Note chaque semaine tes visites, tes paniers et tes ventes pour voir ce qui avance.",
       ] },
+      { heading: "Un plan simple sur 14 jours", paragraphs: ["Pour ne pas t'éparpiller, suis ce rythme :"], list: ["Jours 1 à 2 : vérifie ta boutique sur téléphone, passe une commande test", "Jours 3 à 9 : publie une vidéo courte par jour, chaque fois avec une accroche différente", "Jours 3 à 9 : partage ta boutique dans deux ou trois communautés de ton univers, en apportant quelque chose d'utile", "Jour 10 : regarde quelles vidéos ont le plus de vues et de commentaires", "Jours 10 à 14 : refais des vidéos dans le style de celles qui ont marché, et améliore la fiche produit selon les questions reçues"] },
+      { heading: "Les idées de vidéos qui marchent pour un produit", paragraphs: ["Tu n'as pas besoin d'être face caméra. Quelques formats simples :"], list: ["Le problème, puis le produit qui le règle, en moins de 15 secondes", "Le déballage du colis et la première utilisation", "Avant / après, quand le produit s'y prête", "Trois façons d'utiliser le produit", "La réponse filmée à une question posée en commentaire"] },
       { heading: "Questions fréquentes sur les premiers clients", paragraphs: [
         "Faut-il payer de la publicité pour avoir ses premiers clients ? Pas forcément : les vidéos courtes, les communautés et le bouche-à-oreille fonctionnent sans budget, mais demandent du temps.",
         "Mes amis peuvent-ils être mes premiers clients ? Oui, et leurs avis honnêtes et leurs photos rassurent les suivants. Ne leur demande jamais de faux avis.",
         "Combien de vidéos publier par semaine ? Ce que tu peux tenir dans la durée : mieux vaut 4 vidéos par semaine pendant deux mois que 20 vidéos la première semaine puis plus rien.",
+        "Faut-il payer des influenceurs pour avoir ses premiers clients ? Pas forcément : des petits créateurs de ton univers acceptent parfois un produit offert contre une vidéo honnête. Dans tous les cas, le partenariat doit être indiqué clairement.",
+        "Pourquoi j'ai des vues mais pas de ventes ? Souvent, la vidéo attire mais la fiche produit ne rassure pas : prix, délais, avis, photos. Vérifie aussi que le lien mène bien au produit montré.",
       ] },
       { heading: "Une boutique qui donne envie d'acheter avec Vigenia", paragraphs: [
         "Faire venir des visiteurs ne sert à rien si la boutique ne les convainc pas. Vigenia crée ta boutique Shopify avec l'IA : textes qui expliquent clairement le produit, photos, pages rassurantes et offres par lot. Tu peux voir l'aperçu gratuitement sur vigenia.com.",
@@ -785,13 +834,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "nom-de-domaine-boutique-en-ligne",
-    title: "Nom de domaine pour sa boutique en ligne : comment le choisir (et l'erreur à éviter)",
-    excerpt: "Faut-il un nom de domaine pour sa boutique en ligne ? .com ou .fr ? Comment le choisir, le vérifier et le relier à Shopify, expliqué simplement pour débutant.",
+    title: "Nom de domaine pour sa boutique en ligne : comment le choisir, .com ou .fr, et le relier à Shopify",
+    excerpt: "Faut-il un nom de domaine pour sa boutique en ligne ? Comment le choisir (court, sans tirets, libre), .com ou .fr, où l'acheter, comment le relier à Shopify pas à pas, et l'erreur à éviter avec les marques déposées.",
     category: "Marque",
     date: "2026-11-27",
-    readingMinutes: 5,
+    readingMinutes: 7,
+    updated: "2026-12-02",
+    links: [
+      { href: "/questions/comment-connecter-un-nom-de-domaine-a-shopify", label: "Connecter un nom de domaine à Shopify" },
+      { href: "/blog/trouver-nom-boutique-en-ligne", label: "Trouver un nom pour sa boutique" },
+      { href: "/questions/comment-trouver-un-nom-pour-sa-boutique-en-ligne", label: "Comment trouver un nom de boutique ?" },
+      { href: "/quiz", label: "Créer l'aperçu de ta boutique (nom compris)" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : un nom de domaine à toi (ta-marque.com ou ta-marque.fr) rend ta boutique bien plus crédible qu'une adresse en myshopify.com. Choisis-le court, facile à dire, sans tiret, vérifie qu'il ne reprend pas une marque déposée, puis relie-le à Shopify en quelques minutes.",
         "Le nom de domaine, c'est l'adresse de ta boutique sur internet, par exemple « maboutique.com ». Ça paraît être un détail, mais une bonne adresse inspire confiance et se retient plus facilement.",
       ] },
       { heading: "Est-ce vraiment nécessaire ?", paragraphs: [
@@ -819,10 +876,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Où acheter son nom de domaine pour Shopify ?", paragraphs: [
         "Tu peux l'acheter directement dans Shopify, ce qui le relie tout seul à ta boutique, ou chez un bureau d'enregistrement, puis le connecter en modifiant ses réglages DNS. Compare le prix de renouvellement, pas seulement celui de la première année.",
       ] },
+      { heading: "Vérifier ton nom de domaine avant de l'acheter", paragraphs: ["Avant de payer, fais ces vérifications rapides :"], list: ["Le nom est libre en .com et en .fr (ou au moins dans l'extension que tu veux)", "Le nom d'utilisateur est disponible sur TikTok et Instagram", "Personne n'utilise déjà ce nom pour une marque proche (recherche sur le site de l'INPI)", "Le nom se dit et s'écrit sans hésitation quand tu le dis à voix haute", "Il ne contient pas le nom d'une marque connue ni le mot « Shopify »"] },
+      { heading: "Relier ton domaine à Shopify, étape par étape", paragraphs: ["Si tu achètes le domaine directement dans Shopify, il est relié automatiquement. Si tu l'as acheté ailleurs :"], list: ["Dans Shopify, ouvre la partie Domaines et choisis de connecter un domaine existant", "Copie les informations demandées (enregistrements DNS)", "Colle-les dans l'espace de gestion de ton registraire", "Reviens dans Shopify pour vérifier la connexion (ça peut prendre un peu de temps)", "Choisis ton domaine comme adresse principale de la boutique"] },
       { heading: "Questions fréquentes sur le nom de domaine", paragraphs: [
         "Peut-on changer de nom de domaine plus tard ? Oui, mais il faut rediriger l'ancien vers le nouveau pour ne pas perdre les visiteurs et le référencement.",
         "Faut-il acheter plusieurs extensions ? Ce n'est pas obligatoire ; si ton nom compte beaucoup pour toi, prendre aussi le .fr ou le .com peut éviter qu'un autre le prenne.",
         "Le nom de domaine doit-il contenir le produit ? Non : un nom de marque court et facile à retenir vaut souvent mieux qu'une suite de mots-clés.",
+        "Combien de temps pour que le domaine fonctionne ? Souvent rapidement, mais la propagation des réglages DNS peut prendre jusqu'à plusieurs heures. Shopify indique quand la connexion est vérifiée.",
+        "Faut-il acheter le .com et le .fr ? Ce n'est pas obligatoire ; si tu vends surtout en France, le .fr ou le .com suffit. Prendre les deux évite qu'un autre utilise le même nom.",
       ] },
       { heading: "Trouver le nom avec Vigenia", paragraphs: [
         "Pas encore de nom ? Vigenia propose un nom de marque pour ta boutique quand il crée ton aperçu gratuit, et le site propose aussi un générateur de nom de boutique gratuit dans ses outils. Pense ensuite à vérifier que le domaine est disponible.",
@@ -831,13 +892,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "page-a-propos-boutique-en-ligne",
-    title: "Page « À propos » d'une boutique en ligne : quoi écrire pour donner confiance",
-    excerpt: "La page « À propos » est l'une des plus visitées avant un premier achat. Quoi y écrire, la structure simple à suivre et un exemple pour donner confiance sans en faire trop.",
+    title: "Page « À propos » d'une boutique en ligne : quoi écrire, structure et exemple",
+    excerpt: "Que mettre dans la page « À propos » de ta boutique en ligne ? La structure en 5 parties, un exemple complet, ce qu'il ne faut pas écrire (fausses histoires, promesses), où l'afficher sur Shopify et comment elle rassure avant un premier achat.",
     category: "Conversion",
     date: "2026-11-27",
-    readingMinutes: 5,
+    readingMinutes: 7,
+    updated: "2026-12-02",
+    links: [
+      { href: "/questions/comment-ajouter-une-page-a-propos-sur-shopify", label: "Ajouter une page À propos sur Shopify" },
+      { href: "/questions/comment-rendre-sa-boutique-en-ligne-digne-de-confiance", label: "Rendre sa boutique digne de confiance" },
+      { href: "/questions/quelles-mentions-legales-mettre-sur-sa-boutique", label: "Les mentions légales d'une boutique" },
+      { href: "/blog/obtenir-avis-clients-boutique-en-ligne", label: "Obtenir des avis clients" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : ta page « À propos » doit dire qui tu es, pourquoi tu as créé ta boutique, ce que tu vends et à qui, et comment te contacter. Quelques paragraphes sincères suffisent : elle rassure un visiteur qui hésite avant sa première commande.",
         "Avant d'acheter sur une boutique qu'il ne connaît pas, un client se pose une question simple : « Est-ce que je peux faire confiance à ce site ? ». La page « À propos » est souvent là où il va chercher la réponse.",
       ] },
       { heading: "À quoi sert la page « À propos »", paragraphs: [
@@ -863,10 +932,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Où la mettre", paragraphs: [
         "Ajoute un lien vers ta page « À propos » dans le menu ou le pied de page de ta boutique. Tu peux aussi reprendre une phrase de ton histoire sur la page d'accueil ou la fiche produit : c'est souvent ce qui fait la différence avec une boutique « sans visage ».",
       ] },
+      { heading: "Les questions auxquelles ta page doit répondre", paragraphs: ["Un visiteur qui ouvre ta page « À propos » cherche, sans le dire, des réponses à ces questions :"], list: ["Qui est derrière cette boutique ? Une vraie personne, une petite équipe ?", "Pourquoi cette boutique existe-t-elle ? Quel problème veut-elle régler ?", "Pourquoi ces produits et pas d'autres ? Comment sont-ils choisis ?", "Que se passe-t-il si j'ai un souci ? Comment vous joindre ?"] },
+      { heading: "Le ton à adopter", paragraphs: ["Écris comme tu parlerais à un client en face de toi : simple, chaleureux, sans jargon. Une photo de toi ou de ton espace de travail aide beaucoup, si tu es à l'aise avec ça. Évite le style « leader du marché » quand tu démarres : la sincérité rassure davantage qu'une grande promesse."] },
       { heading: "Questions fréquentes sur la page « À propos »", paragraphs: [
         "Faut-il montrer son visage ? Ce n'est pas obligatoire, mais une vraie photo ou une vraie histoire rassure beaucoup plus qu'un texte générique.",
         "Quelle longueur pour une page À propos ? Quelques paragraphes suffisent : qui tu es, pourquoi tu as créé la boutique, ce que tu promets au client.",
         "Peut-on parler du dropshipping sur sa page À propos ? Tu n'es pas obligé d'expliquer ton organisation, mais tout ce que tu écris doit être vrai, notamment sur l'origine des produits et les délais.",
+        "Faut-il montrer son visage sur la page À propos ? Ce n'est pas obligatoire. Une photo du produit, de ton atelier ou de ton bureau humanise déjà la boutique.",
+        "Quelle longueur pour une page À propos ? Quelques paragraphes courts suffisent ; l'important est de répondre aux questions du visiteur, pas d'écrire beaucoup.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Quand Vigenia crée ta boutique Shopify, l'IA prépare les pages importantes et les textes rassurants à partir de ton produit et de ta cible. Tu les relis et tu ajoutes ta touche personnelle : c'est elle qui donne confiance. L'aperçu est gratuit sur vigenia.com.",

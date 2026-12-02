@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 12,
+    "next": 18,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -174,7 +174,13 @@
       "/blog/obtenir-avis-clients-boutique-en-ligne",
       "/blog/photos-produit-telephone-boutique",
       "/blog/creer-logo-boutique-en-ligne",
-      "/blog/delais-livraison-dropshipping"
+      "/blog/delais-livraison-dropshipping",
+      "/blog/livraison-gratuite-boutique-en-ligne",
+      "/blog/politique-de-retour-boutique-en-ligne",
+      "/blog/idees-produits-noel-boutique-en-ligne",
+      "/blog/trouver-premiers-clients-boutique-en-ligne",
+      "/blog/nom-de-domaine-boutique-en-ligne",
+      "/blog/page-a-propos-boutique-en-ligne"
     ]
   }
 }
