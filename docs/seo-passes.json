@@ -149,6 +149,22 @@
       "created": [],
       "fixes": "Blog : FAQ en données structurées pour tous les articles, date de mise à jour affichée et donnée à Google, bloc « À lire aussi » (liens internes) ; accueil : question « Vigenia, c'est quoi ? » ajoutée en tête de la FAQ.",
       "ok": true
+    },
+    {
+      "at": "2026-12-02 20:53",
+      "type": "seo-nuit",
+      "priority": [
+        "/idees-produits",
+        "/blog/choisir-niche-ecommerce",
+        "/blog/obtenir-avis-clients-boutique-en-ligne",
+        "/blog/photos-produit-telephone-boutique",
+        "/blog/creer-logo-boutique-en-ligne",
+        "/blog/delais-livraison-dropshipping"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "",
+      "ok": true
     }
   ]
 }

@@ -289,13 +289,22 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "choisir-niche-ecommerce",
-    title: "Choisir sa niche en e-commerce : la méthode simple pour débutant",
-    excerpt: "Comment choisir sa niche en e-commerce quand on débute : la méthode en 5 étapes, des exemples de niches, les erreurs à éviter et comment vérifier qu'une niche peut vendre avant de te lancer.",
+    title: "Choisir sa niche en e-commerce : la méthode simple pour débutant (avec exemples)",
+    excerpt: "Comment choisir sa niche en e-commerce ? Une niche = un public précis + un problème précis. La méthode en 5 étapes, une grille pour comparer tes idées, des exemples de niches, les signes qu'une niche peut vendre et les erreurs à éviter.",
     category: "Guide",
     date: "2026-11-28",
-    readingMinutes: 7,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/idees-produits", label: "72 idées de produits classées en 12 univers" },
+      { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
+      { href: "/blog/boutique-de-marque-vs-generaliste", label: "Boutique de marque ou généraliste ?" },
+      { href: "/blog/trouver-produit-gagnant-dropshipping", label: "Trouver un produit gagnant en dropshipping" },
+      { href: "/quiz", label: "Le quiz Vigenia : des niches selon ton profil" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : pour choisir ta niche, pars d'un public précis que tu comprends, trouve un problème concret qu'il a, vérifie que des gens achètent déjà pour le régler, puis calcule si tu peux le faire avec une vraie marge. Une niche ne se choisit pas parfaitement sur le papier : elle se valide en la testant.",
         "Choisir sa niche en e-commerce, c'est décider à qui tu vends et quel problème tu règles. C'est souvent l'étape qui bloque le plus les débutants : trop de choix, peur de se tromper, envie de tout vendre. Bonne nouvelle : il existe une méthode simple pour choisir une niche, la tester rapidement et changer si elle ne marche pas.",
         "Dans ce guide, tu vas voir ce qu'est vraiment une niche, comment en trouver une qui te correspond, comment vérifier qu'il y a des acheteurs, et les erreurs qui font perdre du temps.",
       ] },
@@ -323,11 +332,16 @@ export const POSTS: BlogPost[] = [
         "Une fois ta niche choisie, crée une boutique simple centrée sur un produit phare, publie quelques vidéos courtes et regarde les réactions : commentaires, clics, ajouts au panier. Si rien ne bouge après plusieurs vidéos, change d'abord d'accroche, puis de produit, et seulement ensuite de niche.",
         "Avec Vigenia, tu peux tester plusieurs idées très vite : le quiz te propose des niches et des produits selon ton profil, puis l'IA crée l'aperçu complet de ta boutique Shopify en quelques minutes, gratuitement. Tu peux comparer deux niches avant de choisir. Tu trouveras aussi des idées classées par univers sur notre page Idées de produits.",
       ] },
+      { heading: "La grille pour comparer tes idées de niche", paragraphs: ["Quand tu hésites entre plusieurs niches, note chacune de 1 à 3 sur ces critères, puis additionne. Ce n'est pas une science exacte, mais ça évite de choisir sur un coup de cœur."], list: ["Je comprends ce public et je sais lui parler", "Le problème est concret et facile à montrer en vidéo", "Il existe déjà des vendeurs et des contenus (preuve qu'il y a des acheteurs)", "Je peux me différencier par l'angle, le public ou la présentation", "Le produit est léger, solide et simple à livrer", "La marge reste correcte après tous les frais", "La niche n'est pas très réglementée (santé, enfants en bas âge, électrique)"] },
+      { heading: "Niche large, sous-niche ou micro-niche : jusqu'où aller ?", paragraphs: ["Une niche large (« les animaux ») attire beaucoup de monde mais ne dit rien de précis. Une sous-niche (« les chats d'appartement ») parle déjà à quelqu'un. Une micro-niche (« les chats d'appartement qui s'ennuient seuls la journée ») permet des textes et des vidéos très ciblés.", "Pour débuter, vise la sous-niche : assez précise pour avoir une identité, assez large pour trouver des clients et ajouter plus tard des produits complémentaires."] },
+      { heading: "Où trouver des idées de niche", paragraphs: ["Les meilleures idées viennent souvent de ce que tu observes autour de toi. Quelques sources simples à explorer :"], list: ["Les commentaires sous les vidéos TikTok et Instagram de ton univers : on y lit les vrais problèmes", "Les avis négatifs des produits existants : chaque plainte est une piste d'amélioration", "Les forums et groupes de passionnés (jardinage, vélo, aquariophilie…)", "Les saisons et fêtes : rentrée, Noël, été, Saint-Valentin", "Ta propre vie : ce qui t'agace au quotidien en agace sûrement d'autres"] },
       { heading: "Questions fréquentes sur le choix d'une niche", paragraphs: [
         "Peut-on changer de niche après le lancement ? Oui. Beaucoup de vendeurs changent de produit ou de public après les premiers tests. Garde ce qui a marché (photos, textes, méthode) et adapte-le.",
         "Faut-il être passionné par sa niche ? Ce n'est pas obligatoire, mais comprendre son public aide énormément à écrire de bons textes et à faire de bonnes vidéos.",
         "Une niche saturée, c'est forcément mauvais ? Non. Beaucoup de concurrence prouve une demande. Il faut simplement un angle différent ou un public plus précis.",
         "Combien de produits pour une boutique de niche ? Un produit phare et deux ou trois produits complémentaires suffisent pour commencer.",
+        "Comment trouver une niche rentable en dropshipping ? Cherche un public précis avec un problème qu'un produit léger règle bien, vérifie qu'il existe déjà des acheteurs, puis calcule ta marge avec tous les frais. La rentabilité se confirme seulement en testant.",
+        "Peut-on avoir plusieurs niches sur une même boutique ? C'est possible, mais la boutique perd vite son identité. Mieux vaut une boutique par niche, quitte à en tester deux en parallèle.",
       ] },
       { heading: "Exemple : choisir une niche en 30 minutes", paragraphs: [
         "Imaginons que tu aimes les animaux. Tu notes trois publics : propriétaires de chats en appartement, chiens qui tirent en laisse, animaux âgés. Pour chacun, tu cherches un problème et un produit : jouet d'occupation, harnais anti-traction, coussin orthopédique.",
@@ -337,13 +351,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "obtenir-avis-clients-boutique-en-ligne",
-    title: "Obtenir des avis clients sur sa boutique en ligne (sans tricher)",
-    excerpt: "Les avis rassurent les visiteurs, mais une boutique qui démarre n'en a pas. Comment obtenir tes premiers vrais avis, les afficher, répondre aux avis négatifs, et ce qui est interdit.",
+    title: "Obtenir des avis clients sur sa boutique en ligne : la méthode honnête (et ce qui est interdit)",
+    excerpt: "Comment obtenir des avis clients quand ta boutique démarre ? Le bon moment pour demander, un modèle de message, où afficher les avis sur Shopify, comment répondre aux avis négatifs, et les pratiques interdites en France.",
     category: "Conversion",
     date: "2026-11-27",
-    readingMinutes: 6,
+    readingMinutes: 8,
+    updated: "2026-12-02",
+    links: [
+      { href: "/questions/comment-ajouter-des-avis-clients-sur-shopify", label: "Comment ajouter des avis clients sur Shopify ?" },
+      { href: "/questions/comment-rendre-sa-boutique-en-ligne-digne-de-confiance", label: "Rendre sa boutique en ligne digne de confiance" },
+      { href: "/blog/fiche-produit-qui-convertit", label: "Anatomie d'une fiche produit qui convertit" },
+      { href: "/blog/politique-de-retour-boutique-en-ligne", label: "Écrire sa politique de retour" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : demande un avis quelques jours après la réception du colis, avec un message court et un lien direct ; affiche tous les avis (même les moins bons) près du bouton d'achat ; et n'invente, n'achète ni ne filtre jamais d'avis, c'est interdit.",
         "Avant d'acheter sur une boutique qu'il ne connaît pas, un visiteur cherche presque toujours ce qu'en pensent les autres. Les avis rassurent. Le problème : quand tu démarres, tu n'en as aucun. Voici comment obtenir tes premiers avis, honnêtement.",
       ] },
       { heading: "Ce qui est interdit", paragraphs: [
@@ -373,23 +395,36 @@ export const POSTS: BlogPost[] = [
       { heading: "Avec Vigenia", paragraphs: [
         "Vigenia ne crée jamais de faux avis. Ta boutique est prête à accueillir les vrais avis de tes clients, et l'IA t'indique quoi collecter pour prouver ce que tu avances. Aperçu gratuit de ta boutique sur vigenia.com.",
       ] },
+      { heading: "Un modèle de message pour demander un avis", paragraphs: ["Court, personnel, sans pression. Tu peux t'en inspirer et l'adapter à ton ton :", "« Bonjour [prénom], ton colis est bien arrivé ? J'espère que [produit] te plaît. Si tu as une minute, ton avis aiderait beaucoup d'autres personnes à se décider (et moi à m'améliorer) : [lien]. Merci ! »", "Envoie-le quelques jours après la livraison, pas le jour de la commande : le client doit avoir eu le temps d'utiliser le produit."] },
+      { heading: "Ajouter les avis sur une boutique Shopify", paragraphs: ["Sur Shopify, les avis s'ajoutent avec une application dédiée, dont beaucoup ont une version gratuite. Elles envoient l'e-mail de demande automatiquement après la livraison, affichent les étoiles sur la fiche produit et permettent aux clients d'ajouter des photos.", "Choisis une application qui n'importe pas de faux avis et qui affiche aussi les avis moyens : c'est ce qui rend l'ensemble crédible."] },
+      { heading: "Les erreurs qui font perdre la confiance", paragraphs: ["Même avec de vrais avis, certaines pratiques font fuir les visiteurs :"], list: ["Afficher uniquement des notes parfaites, toutes écrites de la même façon", "Laisser des questions de clients sans réponse pendant des jours", "Supprimer les avis négatifs au lieu d'y répondre", "Mettre des avis d'un autre produit sur ta fiche", "Promettre une réduction en échange d'un avis positif"] },
       { heading: "Questions fréquentes sur les avis clients", paragraphs: [
         "Peut-on demander un avis contre une réduction ? C'est possible, mais il faut l'indiquer clairement à côté de l'avis, et ne jamais demander un avis positif en échange.",
         "Faut-il afficher les avis négatifs ? Oui. Une réponse calme et une solution rassurent souvent plus qu'une page remplie uniquement d'avis parfaits.",
         "Quand demander un avis ? Quelques jours après la réception, quand le client a eu le temps d'utiliser le produit.",
         "Que faire sans aucun avis au début ? Rassure autrement : contact visible, délais clairs, politique de retour, vraies photos et vidéos du produit.",
+        "Les avis du fournisseur AliExpress peuvent-ils être affichés ? Ce sont de vrais avis sur le même produit, mais pas sur ta boutique : si tu les affiches, dis clairement d'où ils viennent et ne les présente pas comme des avis de tes propres clients.",
+        "Combien d'avis faut-il pour rassurer ? Il n'y a pas de chiffre magique : quelques avis détaillés avec photos rassurent souvent plus qu'une longue liste de notes sans texte.",
       ] },
     ],
   },
   {
     slug: "photos-produit-telephone-boutique",
-    title: "Faire de belles photos produit avec son téléphone pour sa boutique en ligne",
-    excerpt: "Pas besoin d'un appareil photo pro : avec ton téléphone, de la lumière naturelle et quelques astuces, tu peux faire des photos produit qui donnent envie d'acheter.",
+    title: "Photos produit avec son téléphone : le guide pour une boutique en ligne pro",
+    excerpt: "Comment faire de belles photos produit avec un téléphone ? Lumière, fond, réglages, angles indispensables, retouches et photos en situation : la méthode pas à pas pour des photos qui donnent envie d'acheter, sans matériel pro.",
     category: "Conversion",
     date: "2026-11-27",
-    readingMinutes: 6,
+    readingMinutes: 8,
+    updated: "2026-12-02",
+    links: [
+      { href: "/questions/comment-faire-des-photos-produit-avec-l-ia", label: "Faire des photos produit avec l'IA" },
+      { href: "/questions/peut-on-utiliser-les-photos-aliexpress-sur-sa-boutique", label: "Peut-on utiliser les photos AliExpress ?" },
+      { href: "/blog/fiche-produit-qui-convertit", label: "Anatomie d'une fiche produit qui convertit" },
+      { href: "/quiz", label: "Créer l'aperçu de ta boutique (photos comprises)" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : place ton produit près d'une fenêtre en journée, sur un fond uni et clair, nettoie l'objectif, coupe le flash, fais au moins cinq photos (face, angles, détail, en situation, taille réelle), puis retouche légèrement sans changer les couleurs.",
         "En ligne, le client ne peut pas toucher ton produit : les photos font tout le travail. Bonne nouvelle, les téléphones récents suffisent largement pour faire de belles photos produit, à condition de soigner quelques détails.",
       ] },
       { heading: "La lumière avant tout", paragraphs: [
@@ -421,23 +456,36 @@ export const POSTS: BlogPost[] = [
       { heading: "Avec Vigenia", paragraphs: [
         "Vigenia crée des photos de ton produit pour ta boutique, à partir de tes photos ou de celles du lien fournisseur, avec des fonds naturels et des mises en scène. Tu peux les mélanger avec tes propres photos. Aperçu gratuit sur vigenia.com.",
       ] },
+      { heading: "Le petit studio maison à moins d'une heure", paragraphs: ["Pas besoin d'acheter de matériel pour commencer. Avec ce que tu as chez toi, tu peux monter un coin photo propre :"], list: ["Une table près d'une fenêtre, en journée", "Une grande feuille blanche ou crème posée en courbe contre le mur (fond sans coin visible)", "Une seconde feuille blanche ou un carton pour renvoyer la lumière dans les ombres", "Une pile de livres ou un petit trépied pour garder le téléphone stable", "Un chiffon pour nettoyer le produit et l'objectif avant chaque séance"] },
+      { heading: "Photos en situation : montrer le produit dans la vraie vie", paragraphs: ["La photo sur fond blanc montre le produit ; la photo en situation montre ce qu'il change. Mets-le dans son vrai décor (cuisine, bureau, salle de bain), avec une main qui l'utilise si possible, et garde le décor simple pour que le produit reste le sujet.", "Une courte vidéo prise au téléphone, quelques secondes du produit en action, complète très bien les photos sur la fiche produit et sert aussi pour tes réseaux."] },
+      { heading: "Les erreurs qui trahissent une photo amateur", paragraphs: ["Elles se corrigent toutes en quelques minutes :"], list: ["Une lumière jaune de lampe mélangée à la lumière du jour", "Un arrière-plan encombré qui attire l'œil", "Des photos de tailles et de cadrages différents sur la même fiche", "Un produit poussiéreux ou avec des traces de doigts", "Des filtres qui changent la couleur réelle du produit"] },
       { heading: "Questions fréquentes sur les photos produit", paragraphs: [
         "Combien de photos par produit ? Assez pour répondre aux questions : produit seul, en situation, en détail, à l'échelle et contenu de la boîte.",
         "Quel fond utiliser ? Un fond simple et uni pour la photo principale, puis des photos en situation pour donner envie.",
         "Peut-on utiliser l'IA pour les photos ? Oui pour des mises en situation, à condition que le produit reste fidèle à la réalité.",
         "Faut-il un appareil photo ? Non, un téléphone récent avec une bonne lumière naturelle suffit largement.",
+        "Quel format de photo pour Shopify ? Des photos carrées de même taille donnent une fiche plus nette ; garde une bonne résolution et compresse-les pour que la page reste rapide.",
+        "Faut-il un fond blanc obligatoire ? Non, mais un fond uni et clair pour la photo principale rend la fiche plus lisible ; garde les décors pour les photos suivantes.",
       ] },
     ],
   },
   {
     slug: "creer-logo-boutique-en-ligne",
-    title: "Créer un logo pour sa boutique en ligne gratuitement : la méthode simple",
-    excerpt: "Pas besoin d'un graphiste pour démarrer : comment créer un logo simple et propre pour ta boutique en ligne, les règles à suivre, les outils gratuits et les erreurs à éviter.",
+    title: "Créer un logo pour sa boutique en ligne gratuitement : méthode, outils et erreurs à éviter",
+    excerpt: "Comment créer un logo de boutique en ligne gratuitement, sans graphiste ? Logo texte, choix de la police et des couleurs, outils gratuits, logo avec l'IA, format pour Shopify, et les erreurs qui posent problème (droits, marques).",
     category: "Marque",
     date: "2026-11-27",
-    readingMinutes: 5,
+    readingMinutes: 7,
+    updated: "2026-12-02",
+    links: [
+      { href: "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique", label: "Créer une identité visuelle pour sa boutique" },
+      { href: "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne", label: "Choisir les couleurs de sa boutique" },
+      { href: "/blog/trouver-nom-boutique-en-ligne", label: "Trouver un nom pour sa boutique" },
+      { href: "/quiz", label: "Créer l'aperçu de ta boutique (nom et couleurs compris)" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : pour démarrer, un logo texte suffit. Choisis une police qui colle à ton univers, deux couleurs maximum, vérifie qu'il reste lisible en tout petit, puis exporte-le en PNG transparent. Tu pourras le faire évoluer quand ta boutique vendra.",
         "Quand on lance sa boutique, on pense souvent qu'il faut un logo parfait. En réalité, pour démarrer, un logo simple, lisible et cohérent avec ta boutique suffit largement. Tu pourras toujours le faire évoluer quand tu vendras.",
       ] },
       { heading: "Ce qui fait un bon logo de boutique", paragraphs: [], list: [
@@ -465,10 +513,14 @@ export const POSTS: BlogPost[] = [
         "Prépare ton logo en PNG avec un fond transparent, assez grand pour rester net (par exemple quelques centaines de pixels de large), et une version carrée pour l'icône d'onglet et les réseaux sociaux. Dans Shopify, le logo s'ajoute depuis l'éditeur de thème, dans l'en-tête, où tu règles aussi sa largeur.",
         "Teste toujours le rendu sur téléphone : un logo trop large écrase le menu, un logo trop fin devient illisible.",
       ] },
+      { heading: "Créer ton logo en 5 étapes", paragraphs: ["Une méthode simple, à faire en une soirée :"], list: ["Écris le nom de ta boutique dans trois ou quatre polices différentes", "Garde celle qui correspond le mieux à ton public (douce, élégante, sportive, ludique)", "Choisis une couleur principale et teste le logo en noir, en blanc et en couleur", "Réduis-le à la taille d'une icône d'onglet : s'il devient illisible, simplifie", "Exporte une version horizontale et une version carrée, en PNG transparent"] },
+      { heading: "Les polices selon ton univers", paragraphs: ["La police dit beaucoup de ta boutique avant même qu'on lise le nom. Quelques repères simples :"], list: ["Bébé, enfants, cocooning : des lettres arrondies et douces", "Bijoux, beauté, déco haut de gamme : une police fine, avec ou sans empattements", "Sport, outils, tech : une police épaisse et nette", "Cuisine, gourmandise : une police chaleureuse, un peu manuscrite mais lisible"] },
       { heading: "Questions fréquentes sur le logo d'une boutique", paragraphs: [
         "Faut-il déposer son logo ? Ce n'est pas obligatoire pour démarrer, mais vérifie que personne n'utilise déjà un nom ou un logo proche. Les démarches de dépôt sont expliquées sur le site de l'INPI.",
         "Peut-on créer son logo avec l'IA ? Oui, des outils génèrent des propositions ; vérifie les conditions d'utilisation et retouche le résultat pour qu'il reste simple et lisible.",
         "Logo ou nom de marque : par quoi commencer ? Par le nom : le logo texte se construit ensuite autour de lui.",
+        "Quelle taille pour un logo sur Shopify ? Assez grand pour rester net à l'écran ; l'éditeur de thème te laisse régler la largeur affichée. Prévois aussi une petite version carrée pour l'icône d'onglet.",
+        "Peut-on utiliser une icône trouvée sur internet ? Seulement si sa licence l'autorise pour un usage commercial ; sinon, reste sur un logo texte ou crée ton propre symbole simple.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Quand Vigenia crée ta boutique, l'IA propose un nom de marque, des couleurs et une typographie cohérents avec ton produit. C'est une bonne base pour ton logo texte. Aperçu gratuit sur vigenia.com.",
@@ -477,13 +529,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "delais-livraison-dropshipping",
-    title: "Délais de livraison en dropshipping : comment les annoncer et rassurer tes clients",
-    excerpt: "En dropshipping, les délais de livraison font peur aux clients et causent beaucoup de remboursements. Comment les connaître vraiment, les annoncer honnêtement et rassurer avant et après l'achat.",
+    title: "Délais de livraison en dropshipping : les connaître, les annoncer et rassurer tes clients",
+    excerpt: "Quels délais de livraison annoncer en dropshipping ? Comment mesurer tes vrais délais, les afficher honnêtement (fiche produit, page livraison, e-mails), réduire les retards, gérer un colis en retard et respecter la loi sur l'information du client.",
     category: "Conversion",
     date: "2026-11-27",
-    readingMinutes: 7,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/livraison-gratuite-boutique-en-ligne", label: "Faut-il offrir la livraison ?" },
+      { href: "/questions/comment-gerer-les-retours-en-dropshipping", label: "Gérer les retours en dropshipping" },
+      { href: "/questions/quels-sont-les-autres-fournisseurs-que-aliexpress-pour-le-dropshipping", label: "Les fournisseurs autres qu'AliExpress" },
+      { href: "/blog/trouver-fournisseur-dropshipping", label: "Trouver un fournisseur de dropshipping fiable" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : mesure ton vrai délai avec un échantillon, annonce une fourchette honnête avant l'achat (fiche produit, page livraison, confirmation de commande), envoie le suivi dès qu'il existe, et préviens toi-même le client en cas de retard.",
         "En dropshipping, ce n'est pas toi qui envoies les colis : c'est ton fournisseur. Et quand il est loin, la livraison peut prendre du temps. C'est l'une des premières causes de messages inquiets, de demandes de remboursement et de mauvais avis.",
         "La bonne nouvelle : un délai un peu long n'est pas forcément un problème. Ce qui pose problème, c'est un délai mal annoncé. Voici comment connaître tes vrais délais, les afficher honnêtement et garder tes clients sereins.",
       ] },
@@ -523,10 +583,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Le lien avec les remboursements et les retours", paragraphs: [
         "Un retard non expliqué se transforme souvent en demande de remboursement, voire en litige avec la banque du client. Une communication claire réduit beaucoup ces situations. Prévois quand même une petite réserve d'argent pour les colis perdus ou très en retard : ça arrive à tous les vendeurs. Pour les règles de base sur les retours, lis notre article sur la politique de retour d'une boutique en ligne.",
       ] },
+      { heading: "Un modèle de texte de livraison honnête", paragraphs: ["Voici une base à adapter avec tes propres délais, mesurés sur ton échantillon :", "« Chaque commande est préparée puis expédiée avec un numéro de suivi, envoyé par e-mail. Livraison estimée : entre [X] et [Y] jours ouvrés après l'expédition. En période de fêtes, compte quelques jours de plus. Une question sur ta commande ? Écris-nous, on répond rapidement. »"] },
+      { heading: "Que faire quand un colis est en retard", paragraphs: ["Un retard arrive à tous les vendeurs. Ce qui compte, c'est la réaction :"], list: ["Vérifie le suivi et contacte le fournisseur avant que le client ne s'inquiète", "Écris au client avec une information précise, pas une phrase vague", "Propose une solution si le retard devient important : renvoi, remboursement partiel ou total", "Note les fournisseurs et les méthodes d'envoi qui posent problème pour en changer", "Garde une trace de tous les échanges en cas de litige"] },
       { heading: "Questions fréquentes sur les délais en dropshipping", paragraphs: [
         "Combien de temps prend une livraison depuis la Chine ? Ça dépend du fournisseur et du mode d'envoi : regarde le délai réel reçu sur ton échantillon plutôt que celui annoncé.",
         "Faut-il cacher que le produit vient de loin ? Non : annonce un délai honnête. Un délai clair déçoit beaucoup moins qu'une promesse non tenue.",
         "Comment livrer plus vite ? Cherche un fournisseur qui a un entrepôt en Europe, ou garde un petit stock de ton produit principal une fois qu'il se vend bien.",
+        "Que dit la loi sur les délais de livraison ? Le vendeur doit indiquer la date ou le délai de livraison avant la commande et le respecter ; en cas de dépassement, le client a des recours. Les règles détaillées sont sur service-public.fr.",
+        "Un délai long fait-il fuir les clients ? Un délai long annoncé clairement fait moins fuir qu'un délai court non tenu ; pour les produits qui marchent, cherche ensuite un fournisseur plus proche.",
       ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Quand Vigenia crée ta boutique Shopify, les textes de livraison sont pensés pour le dropshipping : délais annoncés honnêtement, page et FAQ qui rassurent. Tu indiques tes vrais délais et tu peux tout ajuster en discutant avec l'IA. L'aperçu de ta boutique est gratuit sur vigenia.com.",
