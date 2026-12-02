@@ -2,6 +2,10 @@ import { site } from "@/lib/site";
 
 export const HOME_FAQ = [
   {
+    q: "Vigenia, c'est quoi ?",
+    a: "Vigenia est un outil français qui crée ta boutique Shopify avec l'IA : tu colles le lien de ton produit ou tu décris ton idée, et tu obtiens en quelques minutes une boutique complète (nom, design, textes, photos, fiche produit, avis). L'aperçu est gratuit ; la boutique s'installe ensuite sur ton propre compte Shopify.",
+  },
+  {
     q: "Je colle un lien AliExpress : qu'est-ce que j'obtiens exactement ?",
     a: `Une boutique Shopify complète autour de ce produit : un nom de marque, une page d'accueil, une fiche produit avec photos studio et mises en situation, des offres par lot (1, 2 ou 3 unités), les vrais avis des acheteurs avec étoiles, une FAQ et un design aux couleurs de ta marque. Tu vois tout avant de publier.`,
   },

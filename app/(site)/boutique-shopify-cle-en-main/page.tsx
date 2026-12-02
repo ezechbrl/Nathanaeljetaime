@@ -12,9 +12,9 @@ import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 
 export const metadata: Metadata = {
-  title: { absolute: "Boutique Shopify clé en main : prix, contenu, agence ou IA · Vigenia" },
+  title: { absolute: "Boutique Shopify clé en main : prix, contenu, que choisir (agence ou IA) · Vigenia" },
   alternates: { canonical: "/boutique-shopify-cle-en-main" },
-  description: "Boutique Shopify clé en main : ce qu'elle doit contenir, combien elle coûte (agence, freelance ou IA), les pièges à éviter. Aperçu gratuit de ta boutique créée par l'IA en 3 minutes.",
+  description: "Boutique Shopify clé en main : ce qu'elle doit contenir, combien elle coûte (agence, freelance ou IA), la checklist pour bien la choisir et les pièges à éviter. Vois gratuitement l'aperçu de ta boutique créée par l'IA en 3 minutes.",
 };
 
 const INCLUDED = [
@@ -33,6 +33,20 @@ const FAQ = [
   { q: "Dois-je déjà avoir une boutique Shopify ?", a: "Non. Tu peux en ouvrir une pendant la création (Shopify propose une période d'essai), puis la connecter en deux clics." },
   { q: "Est-ce que je peux vendre tout de suite ?", a: "Une fois la boutique publiée et le paiement configuré dans Shopify, oui. On te guide pour les réglages restants (paiement, livraison, domaine)." },
   { q: "Les textes sont-ils uniques ?", a: "Oui. Ils sont écrits pour ta marque à partir de ta stratégie, pas copiés d'un modèle." },
+  { q: "C'est quoi exactement une boutique clé en main ?", a: "C'est une boutique en ligne livrée prête à vendre : pages, fiches produits, textes, visuels et réglages de base sont déjà faits. Il te reste à la relire, à brancher le paiement et la livraison, puis à la faire connaître." },
+  { q: "Boutique clé en main ou créer sa boutique soi-même ?", a: "Seul, tu ne paies que ton temps, mais il faut écrire les textes, faire les photos et tout régler. Clé en main, tu gagnes ce temps de construction. Si tu débutes, l'aperçu gratuit de Vigenia te permet de comparer avant de décider." },
+  { q: "Peut-on modifier une boutique clé en main après ?", a: "Oui. Sur ton compte Shopify, tout reste modifiable : textes, couleurs, photos, prix. Avec Vigenia, tu peux aussi demander les changements à l'IA en une phrase." },
+  { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
+];
+
+// Checklist pour choisir une boutique Shopify clé en main (vraies vérifications, sans promesse).
+const CHECKLIST = [
+  { t: "Sur ton propre compte Shopify", d: "La boutique doit être créée ou installée sur ton compte, pas sur celui du vendeur : sinon, tu ne contrôles ni tes clients ni tes ventes." },
+  { t: "Des textes écrits pour ta marque", d: "Copie un passage de la fiche produit dans Google : s'il apparaît sur d'autres boutiques, les textes sont recyclés." },
+  { t: "Aucune preuve inventée", d: "Pas de faux avis, de faux compteurs de ventes ni de compte à rebours qui se relance : c'est interdit et ça détruit la confiance." },
+  { t: "Un produit vérifiable", d: "Pas de marque connue ni de produit sous licence sans autorisation. Commande un échantillon avant de lancer." },
+  { t: "Les pages qui rassurent", d: "Livraison, retours, contact, à propos, conditions de vente, mentions légales : elles doivent exister, même simples." },
+  { t: "Ce qui est inclus, par écrit", d: "Photos, textes, nombre de pages, réglages, retouches après livraison : demande la liste précise avant de payer." },
 ];
 
 const COMPARE = [
@@ -48,6 +62,16 @@ export default function TurnkeyPage() {
       <PageHero eyebrow="Boutique prête à vendre" title={<>Une boutique Shopify <span className="serif-accent">prête à vendre</span> en 3 minutes</>} subtitle="Stratégie, textes, visuels, pages et SEO : ce qui prend trois semaines à la main est prêt en quelques minutes, à importer dans ta boutique Shopify.">
         <PromptBox />
       </PageHero>
+
+      {/* La réponse directe à la recherche, dès le haut de la page. */}
+      <section className="pt-16">
+        <Container className="max-w-[760px]">
+          <div className="rounded-[20px] border border-accent/25 bg-accent/[0.06] p-6 text-[17px] leading-[1.7] text-fg-muted">
+            <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent">En bref</p>
+            <p className="mt-2"><strong className="text-fg">Une boutique Shopify clé en main est une boutique livrée prête à vendre</strong> : nom, design, page d&apos;accueil, fiches produits, textes, visuels et pages de confiance sont déjà faits. Tu peux la faire créer par une agence, un freelance, l&apos;acheter toute faite, ou la générer avec l&apos;IA. Avec Vigenia, l&apos;aperçu est gratuit et prêt en quelques minutes ; tu ne paies que pour la débloquer.</p>
+          </div>
+        </Container>
+      </section>
 
       <section className="py-20">
         <Container>
@@ -94,6 +118,20 @@ export default function TurnkeyPage() {
       </section>
 
       <section className="py-20">
+        <Container className="max-w-[860px]">
+          <SectionHeading title="Bien choisir sa boutique Shopify clé en main : la checklist" subtitle="Six vérifications à faire avant de payer qui que ce soit, agence, freelance ou outil d'IA." />
+          <ol className="mt-10 grid gap-3 sm:grid-cols-2">
+            {CHECKLIST.map((c, i) => (
+              <li key={c.t} className="flex gap-3 rounded-[16px] border border-white/10 bg-white/[0.03] p-4">
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-sm font-semibold text-[#062b22]">{i + 1}</span>
+                <span><span className="block font-semibold text-fg">{c.t}</span><span className="mt-1 block text-[15px] text-fg-muted">{c.d}</span></span>
+              </li>
+            ))}
+          </ol>
+        </Container>
+      </section>
+
+      <section className="py-20">
         <Container className="max-w-[760px] space-y-6 text-[17px] leading-[1.75] text-fg-muted">
           <h2 className="text-2xl tracking-tight text-fg">Combien coûte une boutique Shopify clé en main ?</h2>
           <p>Il faut séparer deux coûts. Le premier, c&apos;est la création de la boutique : il dépend de qui la fait (agence, freelance, boutique toute faite ou outil d&apos;IA). Le second, c&apos;est Shopify lui-même : l&apos;abonnement à la plateforme, les frais sur les paiements et les éventuelles applications payantes. Ces tarifs changent : vérifie-les toujours sur le site officiel de Shopify (on détaille tous les frais dans notre guide <Link href="/blog/combien-coute-boutique-shopify" className="text-accent hover:underline">Prix Shopify : combien ça coûte ?</Link>).</p>
@@ -106,6 +144,16 @@ export default function TurnkeyPage() {
             <li>Une boutique copiée à des centaines d&apos;exemplaires, avec les mêmes textes</li>
             <li>Une boutique qui n&apos;est pas sur ton propre compte Shopify</li>
           </ul>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Une fois ta boutique livrée : les 5 étapes pour la lancer</h2>
+          <ol className="list-decimal space-y-2 pl-5">
+            <li>Relis chaque page à voix haute et corrige ce qui ne te ressemble pas.</li>
+            <li>Règle le paiement et la livraison dans Shopify, puis passe une commande test.</li>
+            <li>Connecte ton nom de domaine (<Link href="/questions/comment-connecter-un-nom-de-domaine-a-shopify" className="text-accent hover:underline">voir comment</Link>).</li>
+            <li>Vérifie la boutique sur téléphone : c&apos;est là que la plupart de tes clients achèteront.</li>
+            <li>Publie tes premières vidéos du produit avec le lien de ta boutique (<Link href="/blog/trouver-premiers-clients-boutique-en-ligne" className="text-accent hover:underline">trouver ses premiers clients</Link>).</li>
+          </ol>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Clé en main ou créer sa boutique soi-même ?</h2>
+          <p>Créer seul ne coûte que ton temps, mais il faut écrire les textes, faire ou retoucher les photos, choisir le thème et tout régler : pour un débutant, ça peut prendre plusieurs semaines. Une boutique clé en main te fait gagner cette construction, pour passer directement au test du produit. On compare les deux en détail dans <Link href="/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir" className="text-accent hover:underline">boutique clé en main ou créer soi-même : que choisir ?</Link>, et les étapes à la main sont dans <Link href="/blog/creer-boutique-shopify-etapes" className="text-accent hover:underline">créer une boutique Shopify en 7 étapes</Link>.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Clé en main ne veut pas dire « rien à faire »</h2>
           <p>Même avec une boutique complète, c&apos;est toi qui la fais vivre : commander un échantillon pour vérifier ton produit, relire les textes, régler les paiements et la livraison dans Shopify, puis faire connaître ta boutique, par exemple avec des vidéos courtes. La boutique clé en main te fait gagner le temps de la construction, pour que tu en passes plus à trouver tes clients. Pour démarrer, lis aussi <Link href="/blog/creer-boutique-en-ligne-debutant" className="text-accent hover:underline">créer sa boutique en ligne quand on débute</Link> et <Link href="/idees-produits" className="text-accent hover:underline">nos idées de produits</Link>.</p>
         </Container>

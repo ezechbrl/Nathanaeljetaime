@@ -5,8 +5,21 @@ export type BlogPost = {
   category: "Guide" | "Conversion" | "Shopify" | "Marque";
   date: string;
   readingMinutes: number;
+  updated?: string; // dernière mise à jour importante (affichée et donnée à Google)
+  links?: { href: string; label: string }[]; // pages proches à lire ensuite (maillage interne)
   sections: { heading?: string; paragraphs: string[]; list?: string[] }[];
 };
+
+// Questions fréquentes d'un article : chaque paragraphe de la section « Questions fréquentes… » est écrit
+// « La question ? La réponse. » ; on les découpe pour les données structurées (FAQ) lues par Google.
+export function postFaq(post: BlogPost): { q: string; a: string }[] {
+  const sec = post.sections.find((x) => /^questions fréquentes/i.test(x.heading ?? ""));
+  if (!sec) return [];
+  return sec.paragraphs.map((p) => {
+    const i = p.indexOf("? ");
+    return i > 0 ? { q: p.slice(0, i + 1).trim(), a: p.slice(i + 2).trim() } : null;
+  }).filter((x): x is { q: string; a: string } => !!x && x.a.length > 0);
+}
 
 export const POSTS: BlogPost[] = [
   {
@@ -1018,57 +1031,107 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "creer-boutique-en-ligne-debutant",
-    title: "Créer sa boutique en ligne quand on débute : le guide complet, étape par étape",
-    excerpt: "De l'idée à la première commande : choisir son produit, sa plateforme, créer les pages, fixer ses prix, se mettre en règle et trouver ses premiers clients. Le guide simple pour débutant.",
+    title: "Créer sa boutique en ligne quand on débute : le guide complet, étape par étape (2026)",
+    excerpt: "Comment créer sa boutique en ligne quand on débute ? Les 8 étapes dans l'ordre, de l'idée à la première commande : choisir son produit et son fournisseur, sa plateforme, créer les pages, fixer ses prix, se mettre en règle et trouver ses premiers clients. Avec le budget à prévoir et les erreurs de débutant à éviter.",
     category: "Guide",
     date: "2026-11-26",
-    readingMinutes: 8,
+    updated: "2026-12-02",
+    readingMinutes: 11,
+    links: [
+      { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
+      { href: "/blog/creer-boutique-shopify-etapes", label: "Créer une boutique Shopify : les 7 étapes qui comptent" },
+      { href: "/questions/quelles-pages-faut-il-sur-une-boutique-en-ligne", label: "Quelles pages faut-il sur une boutique en ligne ?" },
+      { href: "/questions/comment-creer-une-boutique-en-ligne-gratuitement", label: "Peut-on créer une boutique en ligne gratuitement ?" },
+      { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
+    ],
     sections: [
       { paragraphs: [
-        "Créer une boutique en ligne n'a jamais été aussi accessible. Mais quand on débute, on ne sait pas par où commencer, et on se perd vite entre les vidéos, les outils et les conseils contradictoires.",
-        "Voici les étapes dans l'ordre, de l'idée à la première commande. Garde ce guide sous la main et avance une étape à la fois.",
-      ] },
+          "Pour créer ta boutique en ligne quand tu débutes, avance dans cet ordre : choisis un seul produit, trouve un fournisseur fiable, ouvre ta boutique sur une plateforme simple comme Shopify, crée les pages essentielles, fixe un prix qui couvre tous tes frais, mets-toi en règle, puis fais connaître ta boutique avec des vidéos. Tu n'as besoin ni de savoir coder, ni d'un gros budget.",
+          "Le plus dur, quand on commence, c'est de ne pas se perdre entre les vidéos, les outils et les conseils contradictoires. Ce guide reprend chaque étape en détail, avec ce qu'il faut faire, ce qu'il faut éviter et combien de temps prévoir. Avance une étape à la fois.",
+        ] },
+      { heading: "Les 8 étapes en un coup d'œil", paragraphs: [
+          "Garde cette liste sous la main et coche au fur et à mesure :",
+        ], list: [
+          "Choisir ce que tu vas vendre",
+          "Trouver ton fournisseur et commander un échantillon",
+          "Choisir ta plateforme de boutique",
+          "Créer les pages essentielles",
+          "Fixer tes prix",
+          "Te mettre en règle",
+          "Trouver tes premiers clients",
+          "Analyser et améliorer chaque semaine",
+        ] },
       { heading: "Étape 1 : choisir ce que tu vas vendre", paragraphs: [
-        "Commence par un seul produit, ou une petite gamme autour d'un même univers. Un bon premier produit règle un petit problème ou fait plaisir, se comprend en quelques secondes de vidéo, et te laisse une marge correcte.",
-        "Si tu bloques, notre article « Quoi vendre en ligne quand on débute ? » détaille la méthode, et la page Idées de produits de Vigenia propose 72 idées classées par univers.",
-      ] },
+          "Commence par un seul produit, ou une petite gamme autour d'un même univers. Un bon premier produit règle un petit problème ou fait plaisir, se comprend en quelques secondes de vidéo, se livre facilement, et te laisse une marge correcte une fois tous les frais payés.",
+          "Évite au début les produits de marque ou sous licence (ce sont souvent des contrefaçons), les produits lourds ou fragiles, et ceux qui promettent un effet sur la santé. Notre article « Quoi vendre en ligne quand on débute ? » détaille la méthode, et la page Idées de produits de Vigenia propose des idées classées par univers.",
+        ] },
       { heading: "Étape 2 : trouver ton fournisseur", paragraphs: [
-        "Selon ton modèle, tu travailleras avec un fournisseur en dropshipping, un grossiste, un imprimeur à la demande, ou tu fabriqueras toi-même. Dans tous les cas : commande un échantillon, vérifie la qualité, les délais de livraison réels et la façon dont le fournisseur gère les problèmes.",
-      ] },
+          "Selon ton modèle, tu travailleras avec un fournisseur en dropshipping, un grossiste, un service d'impression à la demande, ou tu fabriqueras toi-même. Quel que soit le choix, commande un échantillon : c'est le seul moyen de vérifier la qualité réelle, l'emballage et le vrai délai de livraison.",
+          "Regarde aussi comment le fournisseur réagit quand tu lui poses une question : un fournisseur qui répond vite et clairement avant la vente sera plus simple à gérer le jour où un colis se perd.",
+        ] },
       { heading: "Étape 3 : choisir ta plateforme", paragraphs: [
-        "Shopify est la plateforme la plus utilisée pour créer une boutique en ligne : elle gère le paiement, les commandes et l'hébergement, sans avoir à coder. D'autres solutions existent, mais pour un débutant, l'important est de choisir un outil simple et de s'y tenir.",
-        "Pense à vérifier les tarifs à jour directement sur le site de la plateforme : ils changent régulièrement.",
-      ] },
-      { heading: "Étape 4 : créer les pages essentielles", paragraphs: ["Une boutique qui inspire confiance a au minimum :"], list: [
-        "Une page d'accueil claire : ce que tu vends, pour qui, et pourquoi c'est utile",
-        "Une fiche produit complète : photos, description simple, prix, délais de livraison, questions fréquentes",
-        "Une page contact avec une vraie adresse e-mail",
-        "Les pages légales : mentions légales, conditions générales de vente, politique de retour, confidentialité",
-      ] },
+          "Shopify est la plateforme la plus utilisée pour vendre en ligne : elle gère l'hébergement, le paiement, les commandes et les e-mails aux clients, sans écrire une ligne de code. D'autres solutions existent ; pour un débutant, l'important est d'en choisir une simple et de s'y tenir plutôt que de changer tous les mois.",
+          "Vérifie toujours les tarifs à jour sur le site officiel de la plateforme : ils changent régulièrement. On détaille tous les frais de Shopify dans notre guide sur le prix d'une boutique Shopify.",
+        ] },
+      { heading: "Étape 4 : créer les pages essentielles", paragraphs: [
+          "Une boutique qui inspire confiance a au minimum :",
+        ], list: [
+          "Une page d'accueil claire : ce que tu vends, pour qui, et pourquoi c'est utile",
+          "Une fiche produit complète : plusieurs photos, une description simple, le prix, les délais de livraison et une FAQ",
+          "Une page contact avec une vraie adresse e-mail, et une page À propos",
+          "Les pages légales : mentions légales, conditions générales de vente, politique de retour, confidentialité",
+        ] },
       { heading: "Étape 5 : fixer tes prix", paragraphs: [
-        "Ton prix doit couvrir le produit, la livraison, les frais de paiement, les éventuels retours, la publicité, et te laisser une marge. Beaucoup de débutants vendent trop bas et travaillent pour rien. Notre article sur le calcul du prix de vente en dropshipping t'explique la méthode pas à pas.",
-      ] },
+          "Ton prix doit couvrir le produit, la livraison, les frais de paiement, les retours éventuels et la publicité, puis te laisser une marge. L'erreur la plus fréquente des débutants est de vendre trop bas : ils ont des ventes, mais ne gagnent rien.",
+          "Calcule d'abord ce que te coûte une vente, tout compris, puis place ton prix au-dessus en regardant ce que proposent les autres vendeurs. Notre article sur le calcul du prix de vente en dropshipping t'explique la méthode pas à pas.",
+        ] },
       { heading: "Étape 6 : te mettre en règle", paragraphs: [
-        "Pour vendre régulièrement en France, il faut un statut, souvent la micro-entreprise pour démarrer. Tu dois aussi respecter les règles de la vente en ligne : informations claires sur les prix et les délais, droit de rétractation de tes clients, et produits conformes. Si tu es mineur ou si tu as un doute, renseigne-toi auprès d'un organisme officiel avant de te lancer.",
-      ] },
-      { heading: "Étape 7 : trouver tes premiers clients", paragraphs: ["Une boutique sans visiteurs ne vend rien. Les pistes les plus simples pour commencer :"], list: [
-        "Des vidéos courtes sur TikTok et Instagram qui montrent ton produit en action",
-        "Ton entourage et les groupes en ligne autour de ton univers",
-        "Des contenus utiles (articles, conseils) pour être trouvé sur Google à long terme",
-        "La publicité payante, seulement quand ta boutique et ta marge sont prêtes",
-      ] },
+          "Pour vendre régulièrement en France, il te faut un statut (souvent la micro-entreprise pour démarrer) et tu dois respecter les règles de la vente en ligne : prix et délais clairs, droit de rétractation de tes clients, produits conformes aux normes européennes. Les démarches officielles sont expliquées sur service-public.fr.",
+          "Si tu es mineur, renseigne-toi avant de lancer : certaines démarches demandent l'accord de tes parents. En cas de doute sur ta situation, demande à un organisme officiel ou à un comptable.",
+        ] },
+      { heading: "Étape 7 : trouver tes premiers clients", paragraphs: [
+          "Une boutique sans visiteurs ne vend rien. Les pistes les plus simples pour commencer :",
+        ], list: [
+          "Des vidéos courtes sur TikTok et Instagram qui montrent ton produit en action, avec le lien de ta boutique en bio",
+          "Ton entourage et les groupes en ligne autour de ton univers, sans spammer",
+          "Des contenus utiles (conseils, comparatifs) pour être trouvé sur Google dans la durée",
+          "La publicité payante, seulement quand ta boutique est testée et ta marge calculée",
+        ] },
       { heading: "Étape 8 : analyser et améliorer", paragraphs: [
-        "Regarde ce qui marche : quelles vidéos amènent des visiteurs, où les visiteurs quittent ta boutique, quelles questions reviennent. Améliore une chose à la fois. La plupart des boutiques qui vendent bien ont été améliorées des dizaines de fois.",
-      ] },
+          "Chaque semaine, regarde trois choses : combien de visiteurs arrivent, combien ajoutent au panier, combien achètent. Si les visiteurs partent sans rien ajouter, travaille ta fiche produit ; s'ils ajoutent au panier sans payer, regarde la livraison et la confiance. Change une seule chose à la fois pour savoir ce qui marche.",
+        ] },
+      { heading: "Combien coûte la création d'une boutique en ligne ?", paragraphs: [
+          "Pour une première boutique, le budget tient en quelques postes : l'abonnement de la plateforme, un nom de domaine, un ou deux échantillons, et éventuellement de la publicité. Tu peux commencer avec un thème gratuit et des applications gratuites, puis investir seulement quand ton produit commence à se vendre.",
+          "Si tu fais créer ta boutique, ajoute le prix de la création : une agence ou un freelance fait un devis selon le travail, et avec Vigenia l'aperçu est gratuit puis la boutique se débloque à 39 € une fois.",
+        ] },
+      { heading: "Peut-on créer une boutique en ligne gratuitement ?", paragraphs: [
+          "Tu peux préparer ta boutique sans rien payer : les plateformes proposent souvent une période d'essai, les thèmes de base sont gratuits, et l'aperçu de Vigenia est gratuit. Mais pour vendre dans la durée, il faut payer au minimum l'abonnement de la plateforme. Méfie-toi des offres présentées comme entièrement gratuites qui se rattrapent sur des commissions élevées ou des options cachées.",
+        ] },
+      { heading: "Les erreurs de débutant à éviter", paragraphs: [
+          "Ce sont elles qui font abandonner le plus de boutiques :",
+        ], list: [
+          "Passer des semaines sur le design avant d'avoir choisi son produit",
+          "Ne jamais commander d'échantillon et découvrir la qualité par les plaintes des clients",
+          "Mettre vingt produits au lieu d'un produit phare bien présenté",
+          "Annoncer des délais de livraison plus courts que la réalité",
+          "Oublier les frais de paiement et la publicité dans le prix",
+          "Copier la description du fournisseur mot pour mot",
+          "Abandonner après une semaine sans vente au lieu de tester d'autres vidéos",
+        ] },
+      { heading: "Combien de temps pour créer sa boutique en ligne ?", paragraphs: [
+          "Si ton produit, ton fournisseur et tes photos sont prêts, une boutique simple peut être en ligne en une journée. Ce qui prend du temps, c'est surtout le choix du produit et l'écriture des textes. Avec un outil d'IA, l'aperçu complet de la boutique est prêt en quelques minutes : il te reste à relire, régler le paiement et la livraison, puis publier.",
+        ] },
       { heading: "Aller plus vite avec Vigenia", paragraphs: [
-        "Les étapes 3 et 4 sont souvent celles qui prennent le plus de temps. Avec Vigenia, tu réponds à quelques questions ou tu colles le lien de ton produit, et l'IA crée ta boutique Shopify : nom, design, textes, photos et pages. L'aperçu est gratuit sur vigenia.com, et tu peux ensuite tout modifier.",
-      ] },
+          "Les étapes 3 et 4 sont souvent celles qui prennent le plus de temps. Avec Vigenia, tu réponds à quelques questions ou tu colles le lien de ton produit, et l'IA crée ta boutique Shopify : nom, design, textes, photos et pages. L'aperçu est gratuit, sans carte bancaire, et tu peux tout modifier ensuite en discutant avec l'IA.",
+        ] },
       { heading: "Questions fréquentes pour créer sa boutique en ligne", paragraphs: [
-        "Peut-on créer une boutique en ligne sans savoir coder ? Oui. Les plateformes comme Shopify se règlent avec des menus et des boutons, et un outil comme Vigenia prépare même les textes, le design et les photos.",
-        "Combien de temps pour créer sa boutique ? Une boutique simple peut être prête en une journée si ton produit, tes photos et tes textes sont prêts. Avec l'IA, l'aperçu complet est prêt en quelques minutes.",
-        "Faut-il un statut pour vendre ? Pour vendre régulièrement, oui : renseigne-toi sur les démarches officielles (service-public.fr) avant tes premières ventes.",
-        "Combien de produits pour commencer ? Un produit phare bien présenté suffit souvent pour débuter.",
-      ] },
+          "Peut-on créer une boutique en ligne sans savoir coder ? Oui. Les plateformes comme Shopify se règlent avec des menus et des boutons, et un outil comme Vigenia prépare même les textes, le design et les photos.",
+          "Quelle plateforme choisir pour une première boutique ? Une plateforme simple qui gère le paiement et les commandes pour toi ; Shopify est la plus utilisée, et la plus simple pour démarrer sans technique.",
+          "Faut-il un statut pour vendre en ligne ? Pour vendre régulièrement, oui : la micro-entreprise est souvent choisie pour démarrer. Renseigne-toi sur service-public.fr avant tes premières ventes.",
+          "Combien de produits pour commencer ? Un produit phare bien présenté suffit souvent, avec éventuellement deux ou trois produits complémentaires.",
+          "Peut-on créer sa boutique en ligne depuis son téléphone ? Oui, en grande partie : Shopify et Vigenia s'utilisent sur téléphone. Un ordinateur reste plus confortable pour relire les pages et régler les paiements.",
+          "Combien de temps avant la première vente ? Personne ne peut te le promettre : ça dépend du produit, de la boutique et de ta façon de la faire connaître. Publier régulièrement des vidéos et améliorer ta fiche produit chaque semaine augmente tes chances.",
+        ] },
     ],
   },
   {
@@ -1128,62 +1191,102 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "dropshipping-c-est-quoi",
-    title: "Le dropshipping, c'est quoi ? Explication simple pour débutant",
-    excerpt: "Le dropshipping permet de vendre en ligne sans acheter de stock. Comment ça marche vraiment, ce que ça coûte, les avantages, les pièges et les règles à respecter en France.",
+    title: "Le dropshipping, c'est quoi ? Définition simple, fonctionnement et règles (2026)",
+    excerpt: "Le dropshipping, c'est vendre en ligne sans stock : ton fournisseur expédie directement à ton client. Définition simple, fonctionnement étape par étape, exemple concret, ce que ça coûte, avantages, inconvénients, différence avec le e-commerce classique et règles à respecter en France.",
     category: "Guide",
     date: "2026-11-26",
-    readingMinutes: 7,
+    updated: "2026-12-02",
+    readingMinutes: 10,
+    links: [
+      { href: "/questions/est-ce-que-le-dropshipping-est-legal-en-france", label: "Le dropshipping est-il légal en France ?" },
+      { href: "/questions/le-dropshipping-est-il-encore-rentable", label: "Le dropshipping est-il encore rentable ?" },
+      { href: "/questions/dropshipping-ou-print-on-demand-que-choisir", label: "Dropshipping ou print on demand : que choisir ?" },
+      { href: "/blog/trouver-fournisseur-dropshipping", label: "Trouver un fournisseur de dropshipping fiable" },
+      { href: "/blog/lancer-boutique-dropshipping-debutant", label: "Lancer sa boutique de dropshipping quand on débute" },
+    ],
     sections: [
       { paragraphs: [
-        "Le dropshipping, c'est une façon de vendre en ligne sans avoir de stock chez toi. Tu crées une boutique, tu vends un produit, et c'est ton fournisseur qui l'envoie directement à ton client.",
-        "C'est souvent présenté comme un moyen facile de gagner de l'argent. La réalité est plus nuancée : c'est un vrai commerce, avec des règles, des coûts et du travail. Voici comment ça marche, sans promesse magique.",
-      ] },
-      { heading: "Comment ça marche, étape par étape", paragraphs: ["Le principe est simple :"], list: [
-        "Tu choisis un produit chez un fournisseur (par exemple sur AliExpress, CJ Dropshipping ou un grossiste européen)",
-        "Tu le mets en vente sur ta boutique en ligne, à ton prix",
-        "Un client commande et paie sur ta boutique",
-        "Tu passes la commande chez ton fournisseur, avec l'adresse de ton client",
-        "Le fournisseur envoie le colis directement au client",
-        "Ta marge, c'est la différence entre ce que le client t'a payé et tout ce que tu as dépensé",
-      ] },
-      { heading: "Les avantages", paragraphs: ["C'est pour ça que beaucoup de débutants commencent par là :"], list: [
-        "Pas besoin d'acheter de stock à l'avance : tu achètes seulement ce que tu as vendu",
-        "Tu peux tester plusieurs produits sans risquer beaucoup d'argent",
-        "Pas de colis à préparer chez toi",
-        "Tu peux le faire depuis ton téléphone ou ton ordinateur, à ton rythme",
-      ] },
-      { heading: "Les inconvénients (à connaître avant de te lancer)", paragraphs: ["Le dropshipping a aussi de vrais points faibles :"], list: [
-        "Les délais de livraison peuvent être longs quand le fournisseur est loin : il faut les annoncer honnêtement",
-        "Tu ne vois pas le produit avant ton client : commande toujours un échantillon pour vérifier la qualité",
-        "Les marges sont souvent plus faibles qu'avec du stock, surtout si tu paies de la publicité",
-        "Beaucoup de vendeurs proposent les mêmes produits : il faut une boutique qui inspire confiance et une bonne façon de présenter ton produit",
-        "C'est toi qui gères le service client, les retours et les colis perdus, même si tu n'as jamais touché le produit",
-      ] },
+          "Le dropshipping est une façon de vendre en ligne sans avoir de stock : tu vends un produit sur ta boutique, puis tu commandes ce produit chez ton fournisseur, qui l'expédie directement à ton client. Tu ne touches jamais le colis ; ta marge est la différence entre le prix payé par ton client et tout ce que la vente t'a coûté.",
+          "C'est souvent présenté comme un moyen facile de gagner de l'argent. La réalité est plus nuancée : c'est un vrai commerce, avec des règles, des frais et du service client. Voici comment ça marche vraiment, sans promesse magique.",
+        ] },
+      { heading: "Définition du dropshipping en une phrase", paragraphs: [
+          "Le dropshipping (on dit aussi « livraison directe ») est un modèle de vente où le vendeur s'occupe de la boutique, du marketing et du service client, pendant que le fournisseur s'occupe du stock et de l'expédition. Le vendeur ne paie le produit qu'après l'avoir vendu.",
+        ] },
+      { heading: "Comment ça marche, étape par étape", paragraphs: [
+          "Le circuit d'une commande en dropshipping :",
+        ], list: [
+          "Tu choisis un produit chez un fournisseur (par exemple sur AliExpress, CJ Dropshipping ou chez un grossiste européen)",
+          "Tu le mets en vente sur ta boutique en ligne, à ton prix, avec tes propres photos et textes",
+          "Un client commande et paie sur ta boutique",
+          "Tu passes la commande chez ton fournisseur, avec l'adresse de ton client (souvent automatiquement grâce à une application)",
+          "Le fournisseur expédie le colis directement au client et te donne le numéro de suivi",
+          "Tu transmets le suivi au client et tu gères ses questions jusqu'à la réception",
+        ] },
+      { heading: "Un exemple concret de commande", paragraphs: [
+          "Imagine que tu vends une lampe de chevet tactile. Une cliente la commande un soir sur ta boutique et paie en ligne. Le lendemain, tu passes la même commande chez ton fournisseur en indiquant son adresse ; tu paies le produit et la livraison au fournisseur. Le colis part de chez lui, tu envoies le numéro de suivi à ta cliente, et elle reçoit sa lampe sans savoir qui l'a emballée.",
+          "Ce que tu gagnes, c'est le prix qu'elle a payé, moins le produit, la livraison, les frais de paiement et la part de publicité qui t'a amené cette vente. Si un de ces postes est oublié dans ton calcul, une vente peut te coûter de l'argent.",
+        ] },
+      { heading: "Les avantages du dropshipping", paragraphs: [
+          "C'est pour ça que beaucoup de débutants commencent par là :",
+        ], list: [
+          "Pas de stock à acheter à l'avance : tu paies seulement ce que tu as déjà vendu",
+          "Tu peux tester plusieurs produits sans immobiliser d'argent",
+          "Pas de colis à préparer ni de local à louer",
+          "Tu peux gérer ta boutique depuis ton ordinateur ou ton téléphone, à ton rythme",
+        ] },
+      { heading: "Les inconvénients à connaître avant de te lancer", paragraphs: [
+          "Le dropshipping a aussi de vrais points faibles :",
+        ], list: [
+          "Les délais de livraison peuvent être longs quand le fournisseur est loin : annonce-les honnêtement",
+          "Tu ne vois pas le produit avant ton client : commande toujours un échantillon",
+          "Les marges sont souvent plus faibles qu'avec du stock, surtout avec de la publicité payante",
+          "Beaucoup de vendeurs proposent les mêmes produits : ta boutique doit inspirer confiance et présenter le produit mieux que les autres",
+          "C'est toi qui gères le service client, les retours et les colis perdus, même sans avoir touché le produit",
+        ] },
+      { heading: "Dropshipping ou e-commerce avec stock : la différence", paragraphs: [
+          "Avec du stock, tu achètes tes produits à l'avance, tu les stockes et tu les expédies toi-même (ou via un prestataire). Ça demande plus d'argent au départ, mais tu contrôles la qualité, l'emballage et les délais, et tu achètes souvent moins cher à l'unité.",
+          "Le dropshipping inverse ces points : très peu d'argent au départ, mais moins de contrôle. Beaucoup de vendeurs commencent en dropshipping pour tester un produit, puis passent à du stock quand le produit se vend bien.",
+        ] },
+      { heading: "Dropshipping ou print on demand ?", paragraphs: [
+          "Le print on demand (impression à la demande) est une forme de livraison directe pour des produits personnalisés : t-shirts, mugs, affiches imprimés avec tes propres designs après chaque commande. Il te permet de vendre des créations uniques, alors que le dropshipping classique revend des produits existants. On compare les deux en détail dans notre page « Dropshipping ou print on demand : que choisir ? ».",
+        ] },
       { heading: "Ce que ça coûte pour démarrer", paragraphs: [
-        "Les principaux frais sont : l'abonnement de ta boutique (Shopify ou une autre plateforme), un nom de domaine si tu en veux un, l'échantillon de ton produit, et éventuellement de la publicité. Tu peux aussi commencer sans publicité, avec des vidéos sur TikTok ou Instagram, mais ça demande plus de temps.",
-        "Prévois aussi une petite réserve pour les remboursements et les colis perdus : ça arrive à tous les vendeurs.",
-      ] },
+          "Les principaux frais sont l'abonnement de ta boutique (Shopify ou une autre plateforme), un nom de domaine, un ou deux échantillons de ton produit, et éventuellement de la publicité. Tu peux aussi commencer sans publicité, avec des vidéos sur TikTok ou Instagram, mais ça demande plus de temps.",
+          "Prévois aussi une petite réserve pour les remboursements et les colis perdus : ça arrive à tous les vendeurs, même aux meilleurs.",
+        ] },
       { heading: "Est-ce légal en France ?", paragraphs: [
-        "Oui, le dropshipping est légal. Mais tu es un vendeur comme un autre : tu dois respecter les règles de la vente en ligne. En pratique, il faut un statut pour vendre régulièrement (souvent la micro-entreprise), des mentions légales et des conditions de vente sur ta boutique, et respecter le droit de rétractation de tes clients.",
-        "Tu es aussi responsable de ce que tu vends : pas de contrefaçon, des produits conformes aux normes européennes, et des délais de livraison annoncés honnêtement. Si tu as un doute sur ta situation, renseigne-toi auprès d'un organisme officiel ou d'un comptable.",
-      ] },
-      { heading: "Par où commencer ?", paragraphs: ["Si tu veux te lancer, voici un ordre simple :"], list: [
-        "Choisis un produit qui règle un problème et qui se montre bien en vidéo",
-        "Trouve un fournisseur sérieux et commande un échantillon",
-        "Calcule ta marge en comptant tous les frais",
-        "Crée une boutique claire, qui inspire confiance",
-        "Publie des vidéos de ton produit et regarde ce qui marche",
-      ] },
+          "Oui, le dropshipping est légal. Mais tu es un vendeur comme un autre et tu dois respecter les règles de la vente en ligne : un statut pour vendre régulièrement (souvent la micro-entreprise), des mentions légales et des conditions de vente sur ta boutique, des prix et des délais clairs, et le droit de rétractation de tes clients.",
+          "Tu es aussi responsable de ce que tu vends : pas de contrefaçon, des produits conformes aux normes européennes, et des délais annoncés honnêtement. Les démarches officielles sont sur service-public.fr ; en cas de doute, demande à un comptable.",
+        ] },
+      { heading: "Les idées reçues sur le dropshipping", paragraphs: [
+          "Quelques phrases qu'on entend souvent, et ce qu'il en est vraiment :",
+        ], list: [
+          "« C'est de l'argent facile » : non, c'est un commerce qui demande du travail, des tests et du service client",
+          "« Il suffit de trouver le bon produit » : la façon de présenter le produit et de le faire connaître compte autant",
+          "« Pas besoin de déclarer » : faux, une activité régulière se déclare",
+          "« Le client ne verra pas la différence » : il voit les délais et la qualité, d'où l'importance de l'échantillon",
+        ] },
+      { heading: "Par où commencer ?", paragraphs: [
+          "Si tu veux te lancer, voici un ordre simple :",
+        ], list: [
+          "Choisis un produit qui règle un problème et qui se montre bien en vidéo",
+          "Trouve un fournisseur sérieux et commande un échantillon",
+          "Calcule ta marge en comptant tous les frais",
+          "Crée une boutique claire, qui inspire confiance",
+          "Publie des vidéos de ton produit et regarde ce qui marche, chaque semaine",
+        ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
-        "La création de la boutique est l'étape qui prend souvent le plus de temps aux débutants. Avec Vigenia, tu réponds à quelques questions (ou tu colles le lien de ton produit) et l'IA crée l'aperçu de ta boutique Shopify : nom, design, textes et photos. L'aperçu est gratuit, sur vigenia.com.",
-        "Tu restes le vendeur : c'est toi qui choisis ton produit, ton fournisseur et tes prix. Vigenia te fait gagner du temps sur la boutique pour que tu puisses te concentrer sur tes clients.",
-      ] },
+          "La création de la boutique est souvent l'étape la plus longue pour un débutant. Avec Vigenia, tu colles le lien de ton produit (AliExpress par exemple) ou tu réponds à quelques questions, et l'IA crée l'aperçu de ta boutique Shopify : nom, design, textes, photos et vrais avis du produit. L'aperçu est gratuit.",
+          "Tu restes le vendeur : c'est toi qui choisis ton produit, ton fournisseur et tes prix. Vigenia te fait gagner du temps sur la boutique pour que tu te concentres sur tes clients.",
+        ] },
       { heading: "Questions fréquentes sur le dropshipping", paragraphs: [
-        "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
-        "Faut-il beaucoup d'argent pour commencer ? Moins qu'avec du stock : un abonnement de boutique, un échantillon, un domaine. La publicité est facultative au début.",
-        "Quel est le plus gros risque ? Les délais et la qualité, que tu contrôles moins. D'où l'importance de l'échantillon et d'un fournisseur fiable.",
-        "Peut-on créer une boutique de dropshipping avec l'IA ? Oui : Vigenia crée l'aperçu complet de ta boutique Shopify à partir d'un lien produit, gratuitement.",
-      ] },
+          "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
+          "Faut-il beaucoup d'argent pour commencer le dropshipping ? Moins qu'avec du stock : un abonnement de boutique, un domaine et un échantillon suffisent pour démarrer. La publicité est facultative au début.",
+          "Quel est le plus gros risque du dropshipping ? Les délais et la qualité, que tu contrôles moins. D'où l'importance de l'échantillon et d'un fournisseur fiable.",
+          "Le dropshipping est-il encore rentable ? Il peut l'être quand le produit, le prix et la boutique sont bien choisis, mais aucun résultat n'est garanti : calcule ta marge réelle avant de dépenser en publicité.",
+          "Peut-on faire du dropshipping sans site ? Il faut un endroit où vendre : ta propre boutique (le plus courant) ou une place de marché qui l'autorise, en respectant ses règles.",
+          "Peut-on créer une boutique de dropshipping avec l'IA ? Oui : Vigenia crée l'aperçu complet de ta boutique Shopify à partir d'un lien produit, gratuitement.",
+        ] },
     ],
   },
   {
@@ -1657,47 +1760,105 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "combien-coute-boutique-shopify",
-    title: "Prix Shopify : combien coûte vraiment une boutique Shopify ? Tous les frais",
-    excerpt: "Prix Shopify : le coût d'une boutique ne se résume pas à l'abonnement. Abonnement, frais de paiement, applications, thème, domaine : la liste complète des frais à prévoir, et comment garder un budget de départ raisonnable.",
+    title: "Prix Shopify 2026 : combien coûte vraiment une boutique Shopify ? Tous les frais",
+    excerpt: "Shopify prix : combien coûte une boutique Shopify au total ? Abonnement mensuel ou annuel, frais de paiement, thème, applications, domaine, publicité et création de la boutique : la liste complète des frais, un budget type pour débuter et les erreurs qui font exploser la facture.",
     category: "Shopify",
     date: "2026-11-28",
-    readingMinutes: 7,
+    updated: "2026-12-02",
+    readingMinutes: 10,
+    links: [
+      { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
+      { href: "/questions/est-ce-que-shopify-est-payant", label: "Est-ce que Shopify est payant ?" },
+      { href: "/questions/combien-coute-une-boutique-en-ligne-pour-demarrer", label: "Combien coûte une boutique en ligne pour démarrer ?" },
+      { href: "/boutique-shopify-cle-en-main", label: "Boutique Shopify clé en main : prix, contenu, agence ou IA" },
+      { href: "/tarifs", label: "Les tarifs de Vigenia (aperçu gratuit)" },
+    ],
     sections: [
       { paragraphs: [
-        "Quand on cherche « Shopify prix », on tombe d'abord sur le prix de l'abonnement. Mais pour connaître le vrai budget d'une boutique, il faut compter tous les frais. Voici la liste complète, sans chiffres inventés : les tarifs de Shopify changent selon les pays et les périodes, donc vérifie toujours les montants à jour sur le site officiel de Shopify.",
-      ] },
-      { heading: "1. L'abonnement Shopify", paragraphs: [
-        "Shopify fonctionne avec un abonnement mensuel ou annuel, avec plusieurs formules. Plus la formule est élevée, plus tu as de fonctions et de comptes collaborateurs. Pour débuter seul, la formule de base suffit en général. Shopify propose souvent une période d'essai ou un premier mois à prix réduit : regarde les offres du moment avant de t'inscrire.",
-      ] },
-      { heading: "2. Les frais sur les paiements", paragraphs: [
-        "À chaque vente, une petite part du paiement est prise par la solution de paiement. Le pourcentage dépend de ta formule et du moyen de paiement utilisé. Ces frais comptent dans ta marge : intègre-les dans ton calcul de prix.",
-      ] },
-      { heading: "3. Les applications", paragraphs: [
-        "Beaucoup d'applications Shopify sont gratuites ou ont une version gratuite, d'autres sont payantes chaque mois. Elles s'additionnent vite. Au début, n'installe que ce dont tu as vraiment besoin : avis clients, e-mails, et éventuellement une application de dropshipping.",
-      ] },
-      { heading: "4. Le thème", paragraphs: [
-        "Shopify propose des thèmes gratuits, largement suffisants pour démarrer. Les thèmes payants s'achètent en une fois. Un thème payant ne fait pas vendre à lui seul : la clarté de ta fiche produit compte bien plus.",
-      ] },
+          "Combien coûte Shopify ? Le prix d'une boutique Shopify, c'est l'abonnement mensuel (ou annuel) à Shopify, plus les frais prélevés sur chaque paiement, plus les options que tu choisis : applications payantes, thème payant, nom de domaine et publicité. Avec un thème gratuit et deux ou trois applications gratuites, ton coût de départ reste proche du seul abonnement.",
+          "Les tarifs de Shopify changent selon le pays, la devise et les offres du moment : on ne recopie donc aucun montant ici, pour ne jamais te donner un chiffre périmé. Vérifie toujours le prix à jour sur la page officielle des tarifs de Shopify. Ce guide te donne la liste complète de ce que tu vas payer, et comment garder chaque poste sous contrôle.",
+        ] },
+      { heading: "Shopify prix : le résumé en 30 secondes", paragraphs: [
+          "Si tu ne lis qu'une partie, lis celle-ci. Voici ce que tu paies, et à qui :",
+        ], list: [
+          "À Shopify, chaque mois ou chaque année : l'abonnement (la formule choisie)",
+          "À chaque vente : des frais de paiement, pris automatiquement sur le montant encaissé",
+          "Une fois par an : ton nom de domaine, si tu en prends un",
+          "Selon tes choix : applications payantes, thème payant",
+          "En dehors de Shopify : tes produits, tes échantillons, la livraison et ta publicité",
+          "Et si tu ne la fais pas seul : la création de la boutique (agence, freelance ou outil d'IA)",
+        ] },
+      { heading: "1. L'abonnement Shopify : au mois ou à l'année ?", paragraphs: [
+          "Shopify fonctionne avec un abonnement, avec plusieurs formules. Plus la formule est haute, plus tu as de fonctions avancées et de comptes pour tes collaborateurs. Pour débuter seul avec un ou quelques produits, la formule de base suffit presque toujours : tu pourras monter de formule plus tard, en quelques clics, sans refaire ta boutique.",
+          "Tu peux en général payer au mois ou à l'année. Le paiement annuel revient moins cher par mois, mais il t'engage sur douze mois : attends d'avoir testé ta boutique et ton produit avant de le choisir. Shopify propose aussi souvent une période d'essai ou des premiers mois à prix réduit : regarde l'offre du moment au moment de t'inscrire.",
+        ] },
+      { heading: "2. Les frais sur les paiements : ce que Shopify prend sur chaque vente", paragraphs: [
+          "À chaque commande, une part du paiement est retenue pour le traitement de la carte bancaire. Le pourcentage dépend de ta formule, du pays et du moyen de paiement. Si tu utilises la solution de paiement intégrée de Shopify, tu évites en général les frais de transaction supplémentaires que Shopify applique quand tu passes par un prestataire de paiement externe : regarde bien ce point sur la page des tarifs avant de choisir.",
+          "Ces frais ne se voient pas sur ta facture Shopify : ils sont retirés du montant que tu reçois. C'est pour ça qu'il faut les intégrer dans ton calcul de prix dès le départ, sinon ta marge réelle sera plus faible que prévu.",
+        ] },
+      { heading: "3. Le thème : gratuit ou payant ?", paragraphs: [
+          "Shopify propose des thèmes gratuits, propres et adaptés au téléphone, largement suffisants pour démarrer. Les thèmes payants s'achètent en une fois sur la boutique de thèmes de Shopify. Un thème payant ne fait pas vendre à lui seul : la photo du produit, la clarté de l'offre et la confiance comptent bien plus que le thème.",
+        ] },
+      { heading: "4. Les applications : le poste qui grimpe en silence", paragraphs: [
+          "Les applications ajoutent des fonctions à ta boutique : avis clients, e-mails, dropshipping, traduction. Beaucoup ont une version gratuite ; d'autres se paient chaque mois, et leurs abonnements s'additionnent vite sans qu'on s'en rende compte.",
+          "La règle simple : n'installe une application que pour un besoin précis, et fais le tri chaque mois. Une application payante qui ne t'apporte ni ventes ni temps gagné doit sauter. Bonus : moins d'applications, c'est aussi une boutique plus rapide.",
+        ] },
       { heading: "5. Le nom de domaine", paragraphs: [
-        "Un nom de domaine à toi (par exemple taboutique.fr) se paie chaque année. Tu peux l'acheter directement dans Shopify ou ailleurs puis le connecter. C'est un petit budget qui rend ta boutique bien plus crédible.",
-      ] },
-      { heading: "6. Ce qui n'est pas Shopify mais qu'il faut prévoir", paragraphs: [
-      ], list: ["Un ou deux échantillons de ton produit, pour vérifier la qualité et le délai", "Un petit budget pour te faire connaître, si tu choisis la publicité", "La création de la boutique elle-même, si tu ne la fais pas seul", "Une petite réserve pour les imprévus : colis perdu, remboursement"] },
-      { heading: "7. La publicité : le vrai poste", paragraphs: ["C'est souvent la plus grosse dépense. Tu peux commencer gratuitement avec du contenu sur TikTok ou Instagram, puis tester la publicité avec un petit budget quand ta fiche produit est prête. Ne mets jamais en pub une boutique que tu n'as pas testée."] },
-      { heading: "Comment estimer ton budget Shopify par mois ?", paragraphs: [
-        "Fais un petit tableau avec deux colonnes : les frais fixes (qui reviennent chaque mois) et les frais variables (qui dépendent de tes ventes). Ça te donne un budget réaliste avant même d'ouvrir ta boutique.",
-        "Mets à jour ce tableau chaque mois avec tes vrais chiffres : tu verras vite ce qui coûte trop cher par rapport à ce que ça t'apporte.",
-      ], list: ["Frais fixes : abonnement Shopify, applications payantes, domaine divisé par 12", "Frais variables : frais de paiement, livraison, publicité", "Coût par vente : produit + livraison + frais de paiement", "Ce qui reste : ta marge réelle"] },
+          "Un nom de domaine à toi (par exemple ta-marque.fr) se renouvelle chaque année. Tu peux l'acheter directement dans Shopify ou chez un registraire, puis le connecter. C'est un petit budget, mais il change beaucoup la confiance des visiteurs par rapport à une adresse en myshopify.com.",
+        ] },
+      { heading: "6. Prix Shopify pour du dropshipping : les frais en plus", paragraphs: [
+          "En dropshipping, tu ajoutes à l'abonnement Shopify le prix de chaque produit chez ton fournisseur et la livraison jusqu'à ton client, payés seulement quand tu vends. Il faut aussi compter l'application qui relie ta boutique à ton fournisseur (beaucoup ont une version gratuite), un ou deux échantillons pour vérifier la qualité, et une petite réserve pour les remboursements et les colis perdus.",
+          "Le dropshipping coûte peu au départ parce que tu n'achètes pas de stock, mais ta marge par vente est plus fine : calcule-la avant de fixer ton prix, avec tous ces frais.",
+        ] },
+      { heading: "7. La publicité : souvent la plus grosse dépense", paragraphs: [
+          "Une boutique sans visiteurs ne vend pas, et la publicité payante devient vite le premier poste de dépense. Tu peux commencer sans : des vidéos courtes sur TikTok ou Instagram qui montrent ton produit en action. Quand ta fiche produit est prête et que tu connais ta marge, teste la publicité avec un petit budget fixé à l'avance, jamais l'inverse.",
+        ] },
+      { heading: "8. Le prix de la création : agence, freelance ou IA", paragraphs: [
+          "Si tu ne crées pas ta boutique toi-même, il faut ajouter le prix de la création. Une agence fait un travail sur mesure avec un accompagnement, en général l'option la plus chère et la plus longue. Un freelance est souvent plus rapide et moins cher, avec un résultat qui dépend de son expérience : demande toujours plusieurs devis écrits et regarde ses boutiques déjà faites.",
+          "Avec un outil d'IA comme Vigenia, l'aperçu de ta boutique (nom, design, textes, photos, fiche produit) est gratuit et prêt en quelques minutes. Pour la débloquer, c'est 39 € une fois avec « Ma boutique », ou un abonnement (Starter 29 € par mois) si tu veux créer et retoucher plusieurs boutiques. L'abonnement Shopify, lui, se paie toujours directement à Shopify.",
+        ] },
+      { heading: "Combien coûte une boutique Shopify pour débuter : le budget type", paragraphs: [
+          "Pour un premier lancement raisonnable, voici ce qu'on te conseille de prévoir, poste par poste, en notant toi-même les montants à jour :",
+        ], list: [
+          "L'abonnement Shopify de base, au mois pendant les premiers mois de test",
+          "Un thème gratuit",
+          "Deux ou trois applications gratuites (avis, e-mails, et ton outil de dropshipping si besoin)",
+          "Un nom de domaine à ton nom",
+          "Un ou deux échantillons de ton produit",
+          "Un petit budget de test pour la publicité, fixé à l'avance, ou zéro si tu commences avec des vidéos gratuites",
+          "Une réserve pour les imprévus (remboursement, colis perdu)",
+        ] },
+      { heading: "Comment calculer ton budget Shopify par mois", paragraphs: [
+          "Fais un tableau à deux colonnes. Dans la première, les frais fixes qui reviennent chaque mois, que tu vendes ou non. Dans la seconde, les frais variables, qui dépendent de chaque vente. Tu sais alors combien tu dois vendre pour couvrir tes frais fixes.",
+          "Mets-le à jour chaque mois avec tes vrais chiffres : tu verras tout de suite ce qui coûte trop cher pour ce que ça rapporte.",
+        ], list: [
+          "Frais fixes : abonnement Shopify, applications payantes, domaine divisé par 12",
+          "Frais variables : prix du produit, livraison, frais de paiement, publicité",
+          "Coût d'une vente : produit + livraison + frais de paiement + part de publicité",
+          "Ta marge : prix de vente moins le coût d'une vente",
+        ] },
+      { heading: "Les erreurs qui font exploser le prix d'une boutique Shopify", paragraphs: [
+          "La plupart des budgets qui dérapent ont les mêmes causes :",
+        ], list: [
+          "Payer l'année entière avant d'avoir testé son produit",
+          "Installer dix applications « au cas où » et oublier de les désinstaller",
+          "Acheter un thème payant pour compenser une fiche produit peu claire",
+          "Lancer de la publicité sur une boutique pas encore testée sur téléphone",
+          "Oublier les frais de paiement dans le calcul du prix de vente",
+          "Payer une boutique « déjà rentable » vendue avec des promesses de gains",
+        ] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
-        "Shopify a-t-il une version gratuite ? Shopify propose en général une période d'essai, puis un abonnement payant. Il n'y a pas de formule gratuite pour vendre durablement : vérifie les offres du moment sur le site officiel.",
-        "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis. Le domaine se paie une fois par an. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
-        "Pourquoi le prix change selon les pays ? Shopify affiche ses tarifs selon la devise et les taxes de chaque pays. En France, la TVA s'ajoute aux prix hors taxes : regarde toujours le prix TTC sur la page officielle.",
-        "Combien coûte une agence pour créer une boutique Shopify ? Ça dépend du travail demandé : une agence ou un freelance fait un devis selon le nombre de pages, les textes, les photos et les réglages. Demande plusieurs devis. Avec Vigenia, l'aperçu est gratuit et la boutique se débloque dès 39 €.",
-      ] },
-      { heading: "Comment garder un budget de départ raisonnable", paragraphs: [
-        "Commence avec la formule de base, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos courtes gratuites avant de payer de la publicité. Et calcule ta marge avec tous ces frais avant de fixer ton prix.",
-        "Pour gagner du temps sur la création, Vigenia crée l'aperçu de ta boutique Shopify gratuitement en quelques minutes. Tu ne paies que si tu veux la débloquer : 39 € une fois avec « Ma boutique », ou un abonnement si tu veux plusieurs boutiques. L'abonnement Shopify, lui, se paie directement à Shopify.",
-      ] },
+          "Shopify est-il gratuit ? Non : Shopify propose en général une période d'essai, puis un abonnement payant pour vendre. Il n'existe pas de formule gratuite pour tenir une boutique dans la durée ; vérifie les offres du moment sur le site officiel.",
+          "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis, plus le domaine divisé sur l'année. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
+          "Shopify prend-il une commission sur chaque vente ? Il y a toujours des frais de traitement des paiements par carte. Shopify peut en plus prendre des frais de transaction si tu utilises un prestataire de paiement externe au lieu de sa solution intégrée : les conditions exactes sont sur sa page des tarifs.",
+          "Vaut-il mieux payer Shopify au mois ou à l'année ? Au mois pour tester, puisque tu peux arrêter quand tu veux. À l'année une fois que ta boutique vend, car le prix par mois est plus bas.",
+          "Pourquoi le prix de Shopify change selon les pays ? Shopify affiche ses tarifs dans la devise et avec les taxes de chaque pays. En France, regarde le prix toutes taxes comprises sur la page officielle.",
+          "Quel est le prix d'un site e-commerce Shopify fait par une agence ? Il dépend du travail demandé (nombre de pages, textes, photos, réglages) : demande plusieurs devis détaillés. Avec Vigenia, l'aperçu est gratuit et la boutique se débloque dès 39 € une fois.",
+        ] },
+      { heading: "Garder un budget de départ raisonnable", paragraphs: [
+          "Commence avec la formule de base payée au mois, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos gratuites avant de payer de la publicité. Et calcule ta marge avec tous les frais avant de fixer ton prix.",
+          "Pour ne pas payer la création au prix d'une agence, Vigenia crée l'aperçu complet de ta boutique Shopify gratuitement, en quelques minutes : tu vois le résultat avant de dépenser quoi que ce soit.",
+        ] },
     ],
   },
   {

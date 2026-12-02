@@ -6,7 +6,7 @@ import { Container } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { LightRays } from "@/components/ui/LightRays";
 import { FinalCta } from "@/components/site/FinalCta";
-import { POSTS } from "@/lib/content/blog";
+import { POSTS, postFaq } from "@/lib/content/blog";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { formatDate } from "@/lib/format";
 
@@ -27,11 +27,15 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const others = POSTS.filter((p) => p.slug !== slug).slice(0, 2);
 
   // Données structurées lues par Google (titre, date, auteur) pour mieux présenter l'article.
-  const ld = { "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.excerpt, datePublished: post.date, dateModified: post.date, inLanguage: "fr-FR", author: { "@type": "Organization", name: "Vigenia", url: "https://vigenia.com" }, publisher: { "@type": "Organization", name: "Vigenia", logo: { "@type": "ImageObject", url: "https://vigenia.com/brand/icon-512.png" } }, mainEntityOfPage: `https://vigenia.com/blog/${post.slug}` };
+  const ld = { "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.excerpt, datePublished: post.date, dateModified: post.updated ?? post.date, inLanguage: "fr-FR", author: { "@type": "Organization", name: "Vigenia", url: "https://vigenia.com" }, publisher: { "@type": "Organization", name: "Vigenia", logo: { "@type": "ImageObject", url: "https://vigenia.com/brand/icon-512.png" } }, mainEntityOfPage: `https://vigenia.com/blog/${post.slug}` };
+
+  const faq = postFaq(post);
+  const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <article>
         <header className="relative pb-12 pt-36 sm:pt-44">
           <LightRays />
@@ -39,7 +43,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             <Reveal><Link href="/blog" className="inline-flex items-center gap-2 text-sm text-fg-muted hover:text-fg"><ArrowLeft className="h-4 w-4" /> Blog</Link></Reveal>
             <Reveal delay={60} as="p" className="mt-8 text-sm text-accent">{post.category} · {post.readingMinutes} min de lecture</Reveal>
             <Reveal delay={100} as="h1" className="mt-3 text-h1">{post.title}</Reveal>
-            <Reveal delay={160} as="p" className="mt-6 text-sm text-fg-faint">{formatDate(post.date)}</Reveal>
+            <Reveal delay={160} as="p" className="mt-6 text-sm text-fg-faint">{formatDate(post.date)}{post.updated && post.updated !== post.date ? ` · mis à jour le ${formatDate(post.updated)}` : ""}</Reveal>
           </Container>
         </header>
         <Container className="max-w-[760px]">
@@ -52,6 +56,15 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               </section>
             ))}
           </div>
+          {/* Pages proches, choisies pour cet article (maillage interne). */}
+          {!!post.links?.length && (
+            <nav aria-label="À lire aussi" className="mt-12 rounded-card border border-white/10 p-5">
+              <p className="text-sm font-semibold text-fg">À lire aussi</p>
+              <ul className="mt-3 space-y-2 text-[15px]">
+                {post.links.map((l) => <li key={l.href}><Link href={l.href} className="text-accent hover:underline">{l.label}</Link></li>)}
+              </ul>
+            </nav>
+          )}
           {/* Maillage interne : chaque article mène vers les idées de produits et le quiz (pages qui convertissent). */}
           <div className="mt-12 grid gap-3 sm:grid-cols-2">
             <Link href="/idees-produits" className="surface rounded-card p-5 transition-colors hover:border-white/25">

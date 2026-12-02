@@ -1,138 +1,154 @@
 {
- "note": "Journal des passages SEO et blog (heure de Paris). Rempli à chaque passage, lu par le topo pour le compte rendu précis.",
- "passes": [
-  {
-   "at": "2026-11-29 00:37",
-   "type": "seo",
-   "priority": [
-    "/blog/creer-logo-boutique-en-ligne",
-    "/blog/delais-livraison-dropshipping",
-    "/blog/livraison-gratuite-boutique-en-ligne",
-    "/blog/politique-de-retour-boutique-en-ligne",
-    "/blog/idees-produits-noel-boutique-en-ligne"
-   ],
-   "reinforced_count": 19,
-   "created_count": 19,
-   "fixes": "7 questions et 3 produits en double avec des pages existantes retirés et redirigés vers l'original",
-   "ok": true
-  },
-  {
-   "at": "2026-11-29 03:37",
-   "type": "seo",
-   "priority": [
-    "/blog/trouver-premiers-clients-boutique-en-ligne",
-    "/blog/nom-de-domaine-boutique-en-ligne",
-    "/blog/page-a-propos-boutique-en-ligne",
-    "/blog/shopify-c-est-quoi",
-    "/blog/idee-business-en-ligne",
-    "/blog/boutique-en-ligne-rentable",
-    "/blog/vendre-en-ligne-sans-stock",
-    "/blog/quoi-vendre-en-ligne",
-    "/blog/preparer-boutique-en-ligne-noel",
-    "/blog/trouver-nom-boutique-en-ligne"
-   ],
-   "reinforced_count": 20,
-   "created": [
-    "/questions/comment-reconnaitre-une-contrefacon-sur-aliexpress",
-    "/questions/comment-annuler-une-commande-aliexpress-passee-pour-un-client",
-    "/vendre/sac-de-rangement-pour-sapin-artificiel",
-    "/lexique/produit-generique",
-    "/lexique/ioss"
-   ],
-   "fixes": "",
-   "ok": true
-  },
-  {
-   "at": "2026-11-29 06:37",
-   "type": "seo",
-   "priority": [
-    "/blog/calculer-prix-de-vente-dropshipping",
-    "/blog/vendre-sur-tiktok-boutique-en-ligne",
-    "/blog/trouver-fournisseur-dropshipping",
-    "/blog/trouver-produit-gagnant-dropshipping",
-    "/blog/lancer-boutique-dropshipping-debutant",
-    "/blog/generateur-boutique-shopify-ia",
-    "/blog/premiere-vente-shopify",
-    "/blog/creer-boutique-shopify-avec-ia",
-    "/blog/creer-boutique-shopify-sans-coder",
-    "/blog/creer-boutique-shopify-etapes"
-   ],
-   "reinforced_count": 20,
-   "created": [
-    "/questions/que-faire-si-un-client-dit-que-le-produit-ne-ressemble-pas-aux-photos",
-    "/questions/comment-se-demarquer-quand-d-autres-vendent-le-meme-produit",
-    "/questions/peut-on-avoir-plusieurs-boutiques-shopify-avec-un-seul-compte",
-    "/vendre/enrouleur-de-guirlandes-de-noel",
-    "/lexique/taux-de-retour"
-   ],
-   "fixes": "Catégories de questions harmonisées (IA, Gadgets, Service client rangés dans les catégories existantes)",
-   "ok": true
-  },
-  {
-   "at": "2026-11-29 09:13",
-   "type": "blog",
-   "title": "Gérer sa boutique Shopify depuis son téléphone : la routine simple de chaque jour",
-   "slug": "gerer-boutique-shopify-telephone",
-   "keyword": "shopify téléphone",
-   "ok": true
-  },
-  {
-   "at": "2026-11-29 09:37",
-   "type": "seo",
-   "priority": [
-    "/blog/fiche-produit-qui-convertit",
-    "/blog/boutique-de-marque-vs-generaliste",
-    "/blog/ameliorer-taux-de-conversion-shopify",
-    "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
-    "/questions/comment-relier-sa-boutique-vigenia-a-shopify",
-    "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
-    "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
-    "/questions/combien-de-temps-faut-il-pour-creer-une-boutique-shopify",
-    "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir"
-   ],
-   "reinforced_count": 20,
-   "created": [
-    "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier",
-    "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
-    "/vendre/gant-de-toilettage-pour-animaux",
-    "/lexique/avant-apres",
-    "/lexique/periode-de-test"
-   ],
-   "fixes": "Question en double fusionnée : « Comment utiliser l'IA pour créer une boutique en ligne ? » réunie dans « Comment créer une boutique en ligne avec l'IA ? » (redirection)",
-   "ok": true
-  },
-  {
-   "at": "2026-11-29 11:13",
-   "type": "blog",
-   "title": "Passer de Wix à Shopify : comment déplacer sa boutique sans rien perdre",
-   "slug": "passer-de-wix-a-shopify",
-   "keyword": "wix vers shopify",
-   "ok": true
-  },
-  {
-   "at": "2026-11-29 12:37",
-   "type": "seo",
-   "priority": [
-    "/questions/comment-changer-le-theme-de-sa-boutique-shopify",
-    "/questions/combien-de-produits-mettre-sur-sa-boutique-de-dropshipping",
-    "/questions/comment-changer-la-devise-de-sa-boutique-shopify",
-    "/questions/comment-modifier-le-menu-de-sa-boutique-shopify",
-    "/questions/comment-traduire-sa-boutique-shopify-en-anglais",
-    "/questions/comment-fermer-temporairement-sa-boutique-shopify",
-    "/questions/amazon-ou-boutique-shopify-que-choisir",
-    "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
-    "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify"
-   ],
-   "reinforced_count": 20,
-   "created": [
-    "/questions/peut-on-revendre-un-produit-aliexpress-plus-cher",
-    "/questions/que-repondre-a-un-client-qui-trouve-le-produit-moins-cher-ailleurs",
-    "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien",
-    "/vendre/gourde-avec-rappel-d-hydratation",
-    "/lexique/valeur-percue"
-   ],
-   "fixes": "Question en double fusionnée : « Comment mettre sa boutique Shopify en maintenance ? » réunie dans « Comment fermer temporairement sa boutique Shopify ? » (redirection)",
-   "ok": true
-  }
- ]
+  "note": "Journal des passages SEO et blog (heure de Paris). Rempli à chaque passage, lu par le topo pour le compte rendu précis.",
+  "passes": [
+    {
+      "at": "2026-11-29 00:37",
+      "type": "seo",
+      "priority": [
+        "/blog/creer-logo-boutique-en-ligne",
+        "/blog/delais-livraison-dropshipping",
+        "/blog/livraison-gratuite-boutique-en-ligne",
+        "/blog/politique-de-retour-boutique-en-ligne",
+        "/blog/idees-produits-noel-boutique-en-ligne"
+      ],
+      "reinforced_count": 19,
+      "created_count": 19,
+      "fixes": "7 questions et 3 produits en double avec des pages existantes retirés et redirigés vers l'original",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29 03:37",
+      "type": "seo",
+      "priority": [
+        "/blog/trouver-premiers-clients-boutique-en-ligne",
+        "/blog/nom-de-domaine-boutique-en-ligne",
+        "/blog/page-a-propos-boutique-en-ligne",
+        "/blog/shopify-c-est-quoi",
+        "/blog/idee-business-en-ligne",
+        "/blog/boutique-en-ligne-rentable",
+        "/blog/vendre-en-ligne-sans-stock",
+        "/blog/quoi-vendre-en-ligne",
+        "/blog/preparer-boutique-en-ligne-noel",
+        "/blog/trouver-nom-boutique-en-ligne"
+      ],
+      "reinforced_count": 20,
+      "created": [
+        "/questions/comment-reconnaitre-une-contrefacon-sur-aliexpress",
+        "/questions/comment-annuler-une-commande-aliexpress-passee-pour-un-client",
+        "/vendre/sac-de-rangement-pour-sapin-artificiel",
+        "/lexique/produit-generique",
+        "/lexique/ioss"
+      ],
+      "fixes": "",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29 06:37",
+      "type": "seo",
+      "priority": [
+        "/blog/calculer-prix-de-vente-dropshipping",
+        "/blog/vendre-sur-tiktok-boutique-en-ligne",
+        "/blog/trouver-fournisseur-dropshipping",
+        "/blog/trouver-produit-gagnant-dropshipping",
+        "/blog/lancer-boutique-dropshipping-debutant",
+        "/blog/generateur-boutique-shopify-ia",
+        "/blog/premiere-vente-shopify",
+        "/blog/creer-boutique-shopify-avec-ia",
+        "/blog/creer-boutique-shopify-sans-coder",
+        "/blog/creer-boutique-shopify-etapes"
+      ],
+      "reinforced_count": 20,
+      "created": [
+        "/questions/que-faire-si-un-client-dit-que-le-produit-ne-ressemble-pas-aux-photos",
+        "/questions/comment-se-demarquer-quand-d-autres-vendent-le-meme-produit",
+        "/questions/peut-on-avoir-plusieurs-boutiques-shopify-avec-un-seul-compte",
+        "/vendre/enrouleur-de-guirlandes-de-noel",
+        "/lexique/taux-de-retour"
+      ],
+      "fixes": "Catégories de questions harmonisées (IA, Gadgets, Service client rangés dans les catégories existantes)",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29 09:13",
+      "type": "blog",
+      "title": "Gérer sa boutique Shopify depuis son téléphone : la routine simple de chaque jour",
+      "slug": "gerer-boutique-shopify-telephone",
+      "keyword": "shopify téléphone",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29 09:37",
+      "type": "seo",
+      "priority": [
+        "/blog/fiche-produit-qui-convertit",
+        "/blog/boutique-de-marque-vs-generaliste",
+        "/blog/ameliorer-taux-de-conversion-shopify",
+        "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "/questions/comment-relier-sa-boutique-vigenia-a-shopify",
+        "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "/questions/combien-de-temps-faut-il-pour-creer-une-boutique-shopify",
+        "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir"
+      ],
+      "reinforced_count": 20,
+      "created": [
+        "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier",
+        "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
+        "/vendre/gant-de-toilettage-pour-animaux",
+        "/lexique/avant-apres",
+        "/lexique/periode-de-test"
+      ],
+      "fixes": "Question en double fusionnée : « Comment utiliser l'IA pour créer une boutique en ligne ? » réunie dans « Comment créer une boutique en ligne avec l'IA ? » (redirection)",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29 11:13",
+      "type": "blog",
+      "title": "Passer de Wix à Shopify : comment déplacer sa boutique sans rien perdre",
+      "slug": "passer-de-wix-a-shopify",
+      "keyword": "wix vers shopify",
+      "ok": true
+    },
+    {
+      "at": "2026-11-29 12:37",
+      "type": "seo",
+      "priority": [
+        "/questions/comment-changer-le-theme-de-sa-boutique-shopify",
+        "/questions/combien-de-produits-mettre-sur-sa-boutique-de-dropshipping",
+        "/questions/comment-changer-la-devise-de-sa-boutique-shopify",
+        "/questions/comment-modifier-le-menu-de-sa-boutique-shopify",
+        "/questions/comment-traduire-sa-boutique-shopify-en-anglais",
+        "/questions/comment-fermer-temporairement-sa-boutique-shopify",
+        "/questions/amazon-ou-boutique-shopify-que-choisir",
+        "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
+        "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify"
+      ],
+      "reinforced_count": 20,
+      "created": [
+        "/questions/peut-on-revendre-un-produit-aliexpress-plus-cher",
+        "/questions/que-repondre-a-un-client-qui-trouve-le-produit-moins-cher-ailleurs",
+        "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien",
+        "/vendre/gourde-avec-rappel-d-hydratation",
+        "/lexique/valeur-percue"
+      ],
+      "fixes": "Question en double fusionnée : « Comment mettre sa boutique Shopify en maintenance ? » réunie dans « Comment fermer temporairement sa boutique Shopify ? » (redirection)",
+      "ok": true
+    },
+    {
+      "at": "2026-12-02 19:56",
+      "type": "seo-nuit",
+      "priority": [
+        "/boutique-shopify-cle-en-main",
+        "/blog/combien-coute-boutique-shopify",
+        "/tarifs",
+        "/",
+        "/blog/creer-boutique-en-ligne-debutant",
+        "/blog/dropshipping-c-est-quoi"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "Blog : FAQ en données structurées pour tous les articles, date de mise à jour affichée et donnée à Google, bloc « À lire aussi » (liens internes) ; accueil : question « Vigenia, c'est quoi ? » ajoutée en tête de la FAQ.",
+      "ok": true
+    }
+  ]
 }

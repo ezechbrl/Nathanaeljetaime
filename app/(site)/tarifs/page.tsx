@@ -20,6 +20,9 @@ const PRICING_FAQ = [
   { q: "Comment marche l'offre « À vie » ?", a: "Tu paies 150 € une seule fois, et plus jamais rien chaque mois. Les 3 premiers mois, tu as tout le Starter. Ensuite, à vie, tu gardes 1 boutique, 30 photos et 50 messages à l'IA par mois, avec un crédit IA réduit. Ta boutique reste à toi pour toujours." },
   { q: "C'est quoi l'abonnement 3 mois ?", a: "C'est le Starter payé tous les 3 mois : 75 € au lieu de 87 € (3 × 29 €), soit 25 € par mois. Il se renouvelle tous les 3 mois, et tu peux l'arrêter quand tu veux depuis ton compte." },
   { q: "Combien coûte une boutique Shopify au total avec Vigenia ?", a: "Il y a deux coûts : Vigenia pour créer la boutique (aperçu gratuit, puis 39 € une fois ou un abonnement dès 29 € par mois) et l'abonnement Shopify, payé à Shopify, dont les tarifs à jour sont sur son site officiel." },
+  { q: "Y a-t-il des frais cachés ?", a: "Non. Le prix affiché est celui que tu paies à Vigenia, sans frais d'installation. À côté, tu paies seulement ton abonnement Shopify (directement à Shopify) et, si tu en veux, ton nom de domaine et tes applications." },
+  { q: "Que se passe-t-il après les 7 jours de « Ma boutique » ?", a: "Ta boutique reste à toi pour toujours, sur ton compte Shopify, et tu peux toujours la télécharger. Seules les retouches avec l'IA s'arrêtent : tu peux ajouter 7 jours pour 15 €, ou passer à Starter si tu veux continuer à créer et retoucher." },
+  { q: "Puis-je changer d'offre ou arrêter quand je veux ?", a: "Oui. Les abonnements sont sans engagement : tu passes de Starter à Pro (ou l'inverse) depuis ton compte, et tu peux arrêter en un clic. Ce qui a été créé reste dans ta boutique Shopify." },
   { q: "L'abonnement Shopify est-il inclus ?", a: "Non. Shopify facture son propre abonnement pour héberger ta boutique. Notre offre couvre la création, l'édition et l'optimisation par l'IA." },
 ];
 
