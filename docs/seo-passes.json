@@ -197,6 +197,23 @@
       "created": [],
       "fixes": "",
       "ok": true
+    },
+    {
+      "at": "2026-12-02 23:53",
+      "type": "seo-nuit",
+      "priority": [
+        "/blog/trouver-nom-boutique-en-ligne",
+        "/blog/calculer-prix-de-vente-dropshipping",
+        "/blog/vendre-sur-tiktok-boutique-en-ligne",
+        "/blog/trouver-fournisseur-dropshipping",
+        "/blog/trouver-produit-gagnant-dropshipping",
+        "/blog/lancer-boutique-dropshipping-debutant"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "outil : intro insérée aussi quand le premier bloc tient sur une ligne",
+      "ok": true,
+      "error": null
     }
   ]
 }
