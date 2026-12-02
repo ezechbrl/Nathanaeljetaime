@@ -214,6 +214,23 @@
       "fixes": "outil : intro insérée aussi quand le premier bloc tient sur une ligne",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 00:52",
+      "type": "seo-nuit",
+      "priority": [
+        "/blog/generateur-boutique-shopify-ia",
+        "/blog/premiere-vente-shopify",
+        "/blog/creer-boutique-shopify-avec-ia",
+        "/blog/creer-boutique-shopify-sans-coder",
+        "/blog/creer-boutique-shopify-etapes",
+        "/blog/fiche-produit-qui-convertit"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "budget pub chiffré non sourcé retiré de /blog/premiere-vente-shopify",
+      "ok": true,
+      "error": null
     }
   ]
 }
