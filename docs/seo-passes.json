@@ -181,6 +181,22 @@
       "created": [],
       "fixes": "",
       "ok": true
+    },
+    {
+      "at": "2026-12-02 22:52",
+      "type": "seo-nuit",
+      "priority": [
+        "/blog/shopify-c-est-quoi",
+        "/blog/idee-business-en-ligne",
+        "/blog/boutique-en-ligne-rentable",
+        "/blog/vendre-en-ligne-sans-stock",
+        "/blog/quoi-vendre-en-ligne",
+        "/blog/preparer-boutique-en-ligne-noel"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "",
+      "ok": true
     }
   ]
 }

@@ -948,13 +948,22 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "shopify-c-est-quoi",
-    title: "Shopify, c'est quoi ? Comment ça marche et est-ce fait pour toi",
-    excerpt: "Shopify est la plateforme la plus utilisée pour créer une boutique en ligne sans coder. Ce qu'elle fait, comment elle marche, ce qu'il faut prévoir et pour qui elle est faite.",
+    title: "Shopify, c'est quoi ? Définition, fonctionnement, prix et avis pour débutant",
+    excerpt: "Shopify, c'est quoi ? La plateforme qui permet de créer une boutique en ligne sans coder : ce qu'elle fait, comment elle marche étape par étape, ce qu'elle coûte, ses avantages et limites, les alternatives, et si c'est fait pour toi.",
     category: "Shopify",
     date: "2026-11-26",
-    readingMinutes: 6,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/combien-coute-boutique-shopify", label: "Prix Shopify : tous les frais d'une boutique" },
+      { href: "/questions/est-ce-que-shopify-est-payant", label: "Est-ce que Shopify est payant ?" },
+      { href: "/questions/quel-theme-shopify-choisir-pour-debuter", label: "Quel thème Shopify choisir pour débuter ?" },
+      { href: "/questions/amazon-ou-boutique-shopify-que-choisir", label: "Amazon ou boutique Shopify : que choisir ?" },
+      { href: "/blog/creer-boutique-shopify-etapes", label: "Créer une boutique Shopify en 7 étapes" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : Shopify est un service en ligne, payé par abonnement, qui te donne tout pour vendre sur ta propre boutique : le site, l'hébergement, le paiement, la gestion des commandes et des applications, sans écrire de code. Tu gardes ta marque, tes clients et tes ventes.",
         "Si tu t'intéresses au e-commerce, tu as forcément entendu parler de Shopify. Mais concrètement, c'est quoi ? Un site ? Une appli ? Un hébergeur ? Voici une explication simple, sans jargon.",
       ] },
       { heading: "Shopify en une phrase", paragraphs: [
@@ -998,10 +1007,15 @@ export const POSTS: BlogPost[] = [
       { heading: "Shopify est-il gratuit ?", paragraphs: [
         "Shopify propose en général une période d'essai, puis un abonnement mensuel pour garder la boutique en ligne et vendre. Les formules et les prix changent : vérifie-les sur le site officiel de Shopify. Le détail des coûts à prévoir est dans notre guide Combien coûte une boutique Shopify.",
       ] },
+      { heading: "Shopify ou une place de marché (Amazon, Etsy) : la différence", paragraphs: ["Sur une place de marché, tu vends dans la boutique de quelqu'un d'autre : les clients sont déjà là, mais tu suis ses règles, tu partages ta page avec des concurrents et tu ne gardes pas vraiment le lien avec tes clients.", "Avec Shopify, la boutique est à toi : ton nom, ton design, tes règles et tes clients. En contrepartie, c'est à toi de faire venir les visiteurs. Beaucoup de vendeurs combinent les deux : une boutique Shopify comme base, et une place de marché comme canal en plus."] },
+      { heading: "Les alternatives à Shopify", paragraphs: ["D'autres solutions existent, chacune avec son style :"], list: ["Des créateurs de sites tout-en-un, plus orientés vitrine, avec une partie boutique", "Des solutions libres à installer soi-même, plus souples mais plus techniques", "Les places de marché, pour vendre sans créer de site", "Les plateformes spécialisées (créations, produits numériques)"] },
+      { heading: "Ce qu'il faut savoir avant de s'inscrire", paragraphs: ["Garde ces points en tête avant d'ouvrir ton compte :"], list: ["Les tarifs et les offres d'essai sont sur la page officielle de Shopify, et ils changent", "Les applications payantes s'ajoutent à l'abonnement", "Il faut un statut pour vendre régulièrement (service-public.fr)", "Ta boutique doit avoir ses pages légales avant d'ouvrir", "Tu peux préparer la boutique avec un mot de passe et ne l'ouvrir qu'une fois prête"] },
       { heading: "Questions fréquentes sur Shopify", paragraphs: [
         "Faut-il savoir coder pour utiliser Shopify ? Non : tout se fait depuis l'administration, avec des thèmes et un éditeur visuel.",
         "Peut-on faire du dropshipping avec Shopify ? Oui, c'est l'une des plateformes les plus utilisées pour ça, grâce aux applications qui relient la boutique aux fournisseurs.",
         "Shopify ou Wix ? Shopify est pensé d'abord pour vendre ; Wix est plus généraliste. Notre comparatif détaille les différences.",
+        "Shopify est-il fait pour un débutant ? Oui : il se règle avec des menus, sans code, et des milliers de tutoriels existent. Le plus dur n'est pas l'outil, c'est de choisir le bon produit et de trouver ses clients.",
+        "Peut-on utiliser Shopify en français ? Oui, l'interface et la boutique peuvent être en français, et tu peux aussi traduire ta boutique dans d'autres langues.",
       ] },
       { heading: "Créer ta boutique Shopify plus vite avec Vigenia", paragraphs: [
         "L'étape la plus longue, c'est souvent de transformer une boutique vide en boutique qui donne envie d'acheter. Vigenia crée ta boutique Shopify avec l'IA : nom, design, textes, photos et fiche produit, à partir de ton idée ou du lien de ton produit. L'aperçu est gratuit sur vigenia.com.",
@@ -1010,13 +1024,22 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "idee-business-en-ligne",
-    title: "Idée de business en ligne : 8 idées réalistes pour débuter (et comment choisir)",
-    excerpt: "Tu veux lancer un business en ligne mais tu ne sais pas lequel ? 8 idées réalistes quand on débute, ce qu'elles demandent vraiment, et une méthode simple pour choisir la tienne.",
+    title: "Idée de business en ligne : 8 idées réalistes pour débuter en 2026 (et comment choisir)",
+    excerpt: "Quelle idée de business en ligne choisir quand on débute ? 8 idées réalistes (boutique, dropshipping, créations, impression à la demande, produits numériques, seconde main, services, contenu), ce qu'elles demandent vraiment, un comparatif et une méthode pour choisir.",
     category: "Guide",
     date: "2026-11-26",
-    readingMinutes: 7,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/vendre-en-ligne-sans-stock", label: "Vendre en ligne sans stock : 4 façons" },
+      { href: "/blog/creer-boutique-en-ligne-debutant", label: "Créer sa boutique en ligne quand on débute" },
+      { href: "/questions/quels-outils-d-ia-utiliser-pour-un-business-en-ligne", label: "Quels outils d'IA pour un business en ligne ?" },
+      { href: "/blog/boutique-en-ligne-rentable", label: "Une boutique en ligne, c'est rentable ?" },
+      { href: "/quiz", label: "Le quiz Vigenia pour trouver ton produit" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : pour débuter un business en ligne avec peu d'argent, les pistes les plus réalistes sont une boutique avec un produit, le dropshipping, l'impression à la demande ou les produits numériques. Choisis selon ton budget, ton temps et ce que tu sais faire, puis teste vite à petite échelle.",
         "Sur internet, on voit passer des centaines d'« idées de business » qui promettent de l'argent facile. La vérité : aucun business n'est facile, et aucun n'est garanti. Mais certains sont beaucoup plus accessibles que d'autres quand on débute avec peu d'argent.",
         "Voici 8 idées réalistes, avec ce qu'elles demandent vraiment.",
       ] },
@@ -1053,10 +1076,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Avant de te lancer", paragraphs: [
         "Quel que soit ton choix, renseigne-toi sur le statut à prendre pour vendre régulièrement (souvent la micro-entreprise en France) et sur les règles de ton activité. Si tu es mineur, parles-en avec tes parents : certaines démarches demandent leur accord.",
       ] },
+      { heading: "Comparatif rapide des 8 idées", paragraphs: ["Pour t'aider à comparer d'un coup d'œil :"], list: ["Boutique avec stock : plus de contrôle, mais il faut avancer l'argent du stock", "Dropshipping : peu d'argent au départ, marges plus fines, délais à surveiller", "Tes créations : une vraie différence, mais ton temps de fabrication limite les ventes", "Impression à la demande : tes designs sans stock, marge par article plus faible", "Produits numériques : aucun envoi, mais il faut une vraie expertise à transmettre", "Seconde main : démarrage facile, beaucoup de temps passé à trouver et photographier", "Services en ligne : des clients vite si tu as une compétence, mais c'est ton temps que tu vends", "Contenu : très long à démarrer, puis il soutient tous les autres modèles"] },
+      { heading: "Les erreurs quand on choisit son business en ligne", paragraphs: ["Elles font perdre des mois :"], list: ["Choisir l'idée qui promet le plus de gains sur les réseaux, plutôt que celle qui te correspond", "Changer d'idée toutes les deux semaines sans en tester aucune jusqu'au bout", "Payer une formation chère avant d'avoir fait un premier test", "Oublier le statut et les règles de la vente en ligne"] },
       { heading: "Questions fréquentes sur les idées de business en ligne", paragraphs: [
         "Quel business en ligne lancer sans argent ? Les services en ligne et le contenu demandent surtout du temps ; une boutique en dropshipping demande un petit budget pour l'abonnement de la plateforme et un échantillon.",
         "Quel business en ligne quand on est jeune ? Une petite boutique ou la revente sont de bons débuts ; si tu es mineur, l'activité et les paiements doivent être déclarés au nom d'un adulte responsable.",
         "Comment savoir si une idée est bonne ? Teste-la vite et à petite échelle : quelques vidéos, une page simple, et regarde si des gens posent des questions ou achètent.",
+        "Quel business en ligne lancer sans argent ? Les services et le contenu demandent surtout du temps ; une boutique en dropshipping ou en impression à la demande demande peu d'argent au départ, mais pas zéro (abonnement, échantillon).",
+        "Peut-on lancer un business en ligne à côté de ses études ou de son travail ? Oui, beaucoup commencent ainsi ; choisis un modèle qui ne demande pas de répondre à toute heure, et organise des créneaux fixes chaque semaine.",
       ] },
       { heading: "Si tu choisis la boutique en ligne", paragraphs: [
         "Pour les idées 1 à 4, Vigenia peut te faire gagner beaucoup de temps : le quiz te propose des produits si tu n'as pas encore d'idée, puis l'IA crée l'aperçu de ta boutique Shopify gratuitement. Tu trouveras aussi 72 idées de produits sur vigenia.com/idees-produits.",
@@ -1065,13 +1092,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "boutique-en-ligne-rentable",
-    title: "Une boutique en ligne, c'est rentable ? La réponse honnête (avec le calcul)",
-    excerpt: "Est-ce qu'une boutique en ligne peut être rentable quand on débute ? Ce qui fait gagner ou perdre de l'argent, le calcul simple à faire avant de se lancer, et les erreurs qui coûtent cher.",
+    title: "Une boutique en ligne, c'est rentable ? La réponse honnête, avec le calcul pas à pas",
+    excerpt: "Une boutique en ligne est-elle rentable quand on débute ? La différence entre chiffre d'affaires et bénéfice, le calcul de la marge par produit puis par mois, ce qui rend une boutique rentable, les erreurs qui coûtent cher et le temps à prévoir.",
     category: "Guide",
     date: "2026-11-26",
-    readingMinutes: 6,
+    readingMinutes: 8,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/calculer-prix-de-vente-dropshipping", label: "Calculer son prix de vente en dropshipping" },
+      { href: "/questions/le-dropshipping-est-il-encore-rentable", label: "Le dropshipping est-il encore rentable ?" },
+      { href: "/questions/comment-fixer-son-prix-en-dropshipping", label: "Comment fixer son prix ?" },
+      { href: "/blog/combien-coute-boutique-shopify", label: "Prix Shopify : tous les frais" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : une boutique en ligne peut être rentable, mais rien n'est garanti. Elle l'est quand chaque vente laisse une vraie marge après le produit, la livraison, les frais de paiement et la publicité, et quand les ventes du mois couvrent tes frais fixes. Fais le calcul avant de dépenser.",
         "« Est-ce que c'est rentable ? » C'est la bonne question à se poser avant de lancer une boutique en ligne. La réponse honnête : ça peut l'être, mais ce n'est jamais automatique. Beaucoup de boutiques ne gagnent rien, souvent pour les mêmes raisons. Voici comment savoir si la tienne a une chance.",
       ] },
       { heading: "Chiffre d'affaires n'est pas bénéfice", paragraphs: [
@@ -1108,10 +1143,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Exemple de calcul de rentabilité", paragraphs: [
         "Prends ton prix de vente, retire le coût du produit, la livraison, les frais de paiement et la TVA si tu y es soumis : il te reste ta marge par vente. Divise ensuite tes frais fixes du mois (abonnements, outils) par cette marge pour savoir combien de ventes il faut pour ne pas perdre d'argent. Fais le calcul avec tes vrais chiffres, pas des estimations optimistes.",
       ] },
+      { heading: "Le seuil de rentabilité, expliqué simplement", paragraphs: ["Ton seuil de rentabilité, c'est le nombre de ventes par mois à partir duquel tu ne perds plus d'argent. Pour le trouver, additionne tes frais fixes du mois (abonnement, applications, domaine divisé par 12), puis divise par la marge que te laisse une vente.", "Si ce nombre te paraît impossible à atteindre au début, deux leviers : augmenter la marge par vente (prix, lots, fournisseur) ou réduire les frais fixes (moins d'applications)."] },
+      { heading: "Les leviers pour améliorer ta rentabilité", paragraphs: ["Avant de chercher plus de visiteurs, regarde ce que rapporte déjà chaque visiteur :"], list: ["Proposer des lots (2 ou 3 produits) pour augmenter le panier moyen", "Négocier ou comparer les fournisseurs une fois que le produit se vend", "Améliorer la fiche produit pour convertir plus de visiteurs", "Faire revenir les clients avec des e-mails et des produits complémentaires", "Couper les dépenses qui ne rapportent rien (applications, publicités non rentables)"] },
       { heading: "Questions fréquentes sur la rentabilité", paragraphs: [
         "Quelle marge viser par produit ? Assez pour payer la publicité et les imprévus : une marge trop faible ne laisse aucune place à l'erreur.",
         "Une boutique peut-elle être rentable sans publicité ? Oui, si tu trouves des clients par les réseaux, le bouche-à-oreille ou Google, mais c'est souvent plus lent.",
         "Quand faut-il arrêter un produit ? Quand, après un vrai test, il ne se vend pas ou ne laisse pas de marge : change d'angle ou de produit plutôt que d'insister.",
+        "Quelle marge viser sur une boutique en ligne ? Il n'y a pas de chiffre universel : vise une marge qui couvre la publicité nécessaire pour trouver un client et qui te laisse encore un bénéfice. Fais le calcul produit par produit.",
+        "Peut-on être rentable sans publicité payante ? Oui, avec du contenu gratuit (vidéos courtes, Google), mais ça demande plus de temps et de régularité avant de voir les premières ventes.",
       ] },
       { heading: "Réduire le coût de départ avec Vigenia", paragraphs: [
         "Moins tu dépenses pour créer ta boutique, plus vite tu peux devenir rentable. Vigenia crée ta boutique Shopify avec l'IA au lieu de payer une agence ou un freelance, et tu peux voir l'aperçu gratuitement sur vigenia.com avant de décider.",
@@ -1120,13 +1159,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "vendre-en-ligne-sans-stock",
-    title: "Vendre en ligne sans stock : les 4 façons de faire quand on débute",
-    excerpt: "Dropshipping, impression à la demande, produits numériques, précommande : comment vendre en ligne sans acheter de stock, avec les avantages et les limites de chaque méthode.",
+    title: "Vendre en ligne sans stock : les 4 méthodes pour débuter (dropshipping, impression, numérique, précommande)",
+    excerpt: "Comment vendre en ligne sans stock ? Les 4 méthodes (dropshipping, impression à la demande, produits numériques, précommande), comment chacune fonctionne, un comparatif, les règles à respecter et comment choisir selon ton profil.",
     category: "Guide",
     date: "2026-11-26",
-    readingMinutes: 6,
+    readingMinutes: 8,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/dropshipping-c-est-quoi", label: "Le dropshipping, c'est quoi ?" },
+      { href: "/questions/dropshipping-ou-print-on-demand-que-choisir", label: "Dropshipping ou print on demand ?" },
+      { href: "/questions/comment-commencer-le-dropshipping-sans-argent", label: "Commencer le dropshipping sans argent" },
+      { href: "/blog/idee-business-en-ligne", label: "8 idées de business en ligne" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : pour vendre en ligne sans stock, tu peux faire expédier tes produits par un fournisseur (dropshipping), faire imprimer tes designs à chaque commande (impression à la demande), vendre des produits numériques, ou vendre en précommande avant de fabriquer. Dans tous les cas, tu restes le vendeur responsable.",
         "Acheter du stock avant d'avoir vendu quoi que ce soit, c'est le plus gros risque quand on lance une boutique : si le produit ne plaît pas, l'argent est bloqué dans des cartons.",
         "Heureusement, il existe plusieurs façons de vendre en ligne sans stock. Chacune a ses avantages et ses limites. Voici les 4 principales, expliquées simplement.",
       ] },
@@ -1156,10 +1203,14 @@ export const POSTS: BlogPost[] = [
         "Sans stock ou pas, tu restes un vendeur : il te faut une boutique qui inspire confiance, des prix qui te laissent une marge, des délais annoncés honnêtement, et un statut pour vendre régulièrement. Et surtout, il faut faire connaître ton produit : vidéos, réseaux sociaux, bouche-à-oreille.",
         "Tu cherches encore quoi vendre ? Jette un œil aux 72 idées de produits classées par univers sur vigenia.com/idees-produits.",
       ] },
+      { heading: "Les étapes communes pour démarrer sans stock", paragraphs: ["Quelle que soit la méthode choisie, l'ordre est le même :"], list: ["Choisir un produit ou un thème et un public précis", "Trouver le fournisseur, l'imprimeur ou l'outil de vente numérique", "Commander un échantillon (sauf numérique) pour vérifier la qualité", "Créer une boutique claire avec des délais honnêtes", "Faire connaître la boutique et mesurer ce qui marche"] },
+      { heading: "Les risques de la vente sans stock", paragraphs: ["Ne pas avoir de stock réduit le risque financier, mais en crée d'autres : tu dépends de ton fournisseur pour la qualité et les délais, tu découvres parfois un problème en même temps que ton client, et la marge est souvent plus fine. La parade : un échantillon, un fournisseur de secours, et une communication honnête sur les délais."] },
       { heading: "Questions fréquentes sur la vente sans stock", paragraphs: [
         "Est-ce légal de vendre sans stock ? Oui, le dropshipping et l'impression à la demande sont légaux, à condition de respecter les règles de la vente en ligne (informations, délais, droit de rétractation).",
         "Quels sont les risques ? Les délais de livraison, la qualité variable et les ruptures chez le fournisseur : commande un échantillon et garde un fournisseur de secours.",
         "Peut-on passer au stock plus tard ? Oui : quand un produit se vend régulièrement, un petit stock permet souvent de livrer plus vite et d'améliorer la marge.",
+        "Quelle méthode sans stock est la plus simple pour débuter ? Le dropshipping et l'impression à la demande sont les plus courants ; les produits numériques sont simples à livrer mais demandent une vraie compétence à transmettre.",
+        "La précommande est-elle légale ? Oui, si tu annonces clairement la date de livraison prévue avant le paiement et que tu la respectes ; sinon ton client a des recours.",
       ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Vigenia crée ta boutique Shopify avec l'IA : tu décris ton produit ou tu colles le lien de ton fournisseur, et tu obtiens un aperçu gratuit avec le nom, le design, les textes et les photos. C'est fait pour le dropshipping comme pour tes propres produits.",
@@ -1273,13 +1324,22 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "quoi-vendre-en-ligne",
-    title: "Quoi vendre en ligne quand on débute ? La méthode simple pour trouver ton produit",
-    excerpt: "Tu veux lancer ta boutique mais tu ne sais pas quoi vendre ? Voici les critères d'un bon premier produit, des idées par univers et la méthode pour te décider sans y passer des semaines.",
+    title: "Quoi vendre en ligne quand on débute ? La méthode simple pour trouver ton produit (2026)",
+    excerpt: "Quoi vendre en ligne quand on débute ? Les critères d'un bon premier produit, ceux à éviter, des idées par univers, une méthode en 4 étapes pour te décider en une semaine et comment tester ton produit avant d'investir.",
     category: "Guide",
     date: "2026-11-26",
-    readingMinutes: 7,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/idees-produits", label: "72 idées de produits par univers" },
+      { href: "/blog/choisir-niche-ecommerce", label: "Choisir sa niche en e-commerce" },
+      { href: "/blog/trouver-produit-gagnant-dropshipping", label: "Trouver un produit gagnant" },
+      { href: "/questions/comment-trouver-un-produit-a-vendre-en-dropshipping", label: "Trouver un produit à vendre en dropshipping" },
+      { href: "/classements/meilleurs-produits-a-vendre-noel", label: "Les meilleurs produits à vendre pour Noël" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : pour débuter, vends un seul produit léger, solide, facile à montrer en vidéo, qui règle un petit problème ou fait plaisir, et qui te laisse une marge après tous les frais. Évite les marques, les produits fragiles et les promesses santé, puis teste vite avec quelques vidéos.",
         "« Quoi vendre ? » est la question qui bloque le plus de débutants. On ouvre AliExpress, on voit des milliers de produits, on regarde des vidéos qui parlent de « produit gagnant »… et au bout d'une semaine, on n'a toujours rien choisi.",
         "La bonne nouvelle : tu n'as pas besoin du produit parfait pour commencer. Tu as besoin d'un produit correct, que tu comprends, et que tu sais montrer. Voici une méthode simple pour le trouver.",
       ] },
@@ -1315,10 +1375,14 @@ export const POSTS: BlogPost[] = [
       { heading: "Quoi vendre en ligne quand on débute ?", paragraphs: [
         "Un seul produit léger, solide, qui règle un problème précis et se montre bien en vidéo. Nos classements S, A, B, C et le quiz de Vigenia t'aident à choisir selon ton profil, puis l'aperçu gratuit te montre la boutique avec ce produit.",
       ] },
+      { heading: "Vérifier la demande sans dépenser", paragraphs: ["Avant de commander quoi que ce soit, quelques vérifications gratuites :"], list: ["Tape le nom du produit sur TikTok et Instagram : y a-t-il des vidéos qui font réagir ?", "Lis les commentaires : les gens demandent-ils où l'acheter ?", "Regarde les avis des vendeurs existants : quelles plaintes reviennent ?", "Vérifie que le produit n'est pas vendu partout à très bas prix en magasin", "Calcule ta marge avec tous les frais avant d'aller plus loin"] },
+      { heading: "Un exemple de raisonnement", paragraphs: ["Imaginons que tu hésites entre une gourde isotherme, un organiseur de tiroir et un jouet pour chat. La gourde est très vendue partout : il faudra un angle original. L'organiseur se montre très bien en vidéo avant/après. Le jouet pour chat parle à un public passionné qui partage beaucoup. Tu notes chacun sur la demande, la marge et la facilité à montrer, et tu gardes le meilleur des trois pour ton premier test."] },
       { heading: "Questions fréquentes sur le choix du produit", paragraphs: [
         "Quels produits éviter au début ? Les contrefaçons, les produits sous licence, les produits fragiles ou très réglementés comme les compléments alimentaires.",
         "Faut-il vendre un produit à la mode ? Un produit tendance attire vite, mais la concurrence suit aussi vite : un angle précis ou un public bien choisi tient plus longtemps.",
         "Combien de produits mettre au départ ? Un produit phare et quelques produits complémentaires suffisent pour tester.",
+        "Quel est le produit le plus vendu en ligne ? Il n'y a pas de réponse fiable qui vaille pour tout le monde, et les produits très vendus sont aussi les plus concurrencés. Mieux vaut un produit adapté à un public précis.",
+        "Faut-il vendre un produit qu'on aime ? Ça aide beaucoup à en parler et à faire des vidéos, mais ce n'est pas obligatoire : ce qui compte, c'est de comprendre le client.",
       ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Si tu n'as pas encore d'idée, le quiz de Vigenia te propose des produits selon ce qui t'attire, ton budget et tes clients, puis crée l'aperçu de ta boutique Shopify gratuitement. Tu vois tout de suite à quoi ressemblerait ta boutique avec ce produit, avant de dépenser quoi que ce soit.",
@@ -1428,13 +1492,21 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "preparer-boutique-en-ligne-noel",
-    title: "Préparer sa boutique en ligne pour Noël : la checklist complète",
-    excerpt: "Livraison, offres, page produit, service client : tout ce qu'il faut vérifier sur ta boutique en ligne avant les fêtes pour ne rater aucune commande.",
+    title: "Préparer sa boutique en ligne pour Noël : la checklist complète (2026)",
+    excerpt: "Comment préparer sa boutique en ligne pour Noël ? La checklist complète : délais et date limite de commande, produit présenté comme un cadeau, offre honnête, fiche produit pour téléphone, service client, faire connaître la boutique et préparer l'après-Noël.",
     category: "Guide",
     date: "2026-11-25",
-    readingMinutes: 7,
+    readingMinutes: 9,
+    updated: "2026-12-02",
+    links: [
+      { href: "/blog/idees-produits-noel-boutique-en-ligne", label: "Idées de produits à vendre pour Noël" },
+      { href: "/classements/meilleurs-produits-a-vendre-noel", label: "Tier list des produits de Noël" },
+      { href: "/blog/delais-livraison-dropshipping", label: "Annoncer ses délais de livraison" },
+      { href: "/blog/livraison-gratuite-boutique-en-ligne", label: "Offrir la livraison sans perdre d'argent" },
+    ],
     sections: [
       { paragraphs: [
+        "En résumé : avant Noël, vérifie tes vrais délais et affiche une date limite de commande, présente ton produit comme un cadeau, prépare une offre honnête, teste ta boutique sur téléphone et commence à publier tes vidéos tôt, avant que tout le monde fasse ses achats.",
         "Noël, c'est la période où beaucoup de gens achètent en ligne : des cadeaux, souvent au dernier moment, et souvent sur téléphone. Pour une petite boutique, c'est une belle occasion… à condition d'être prêt avant que tout le monde commence ses achats.",
         "Voici une checklist simple pour préparer ta boutique en ligne pour Noël, étape par étape. Tu n'as pas besoin de tout faire : commence par ce qui a le plus d'impact pour toi.",
       ] },
@@ -1489,10 +1561,14 @@ export const POSTS: BlogPost[] = [
         "Réponses types prêtes pour le service client",
         "Vidéos publiées tôt, plusieurs semaines avant Noël",
       ] },
+      { heading: "Le calendrier type des fêtes", paragraphs: ["Adapte-le à tes propres délais de livraison :"], list: ["Plusieurs semaines avant : choisir le produit, commander l'échantillon, mesurer le délai", "Ensuite : préparer la fiche produit « cadeau », les photos et l'offre", "Dès que la boutique est prête : publier des vidéos régulièrement", "Quelques jours avant la date limite : rappeler la date limite de commande", "Après la date limite : proposer une carte cadeau", "Après le 25 : soldes, échanges et produits pour la nouvelle année"] },
+      { heading: "Les erreurs fréquentes à Noël", paragraphs: ["Ce sont celles qui coûtent le plus cher pendant les fêtes :"], list: ["Promettre une livraison avant Noël sans l'avoir vérifiée", "Lancer la boutique trop tard, quand la concurrence est au plus haut", "Afficher un faux compte à rebours ou une fausse rupture de stock", "Oublier de répondre aux messages pendant les jours chargés"] },
       { heading: "Questions fréquentes sur la boutique de Noël", paragraphs: [
         "Est-il trop tard pour lancer une boutique de Noël en décembre ? Pas forcément : choisis des produits livrés rapidement, affiche une date limite de commande réaliste et propose des cartes cadeaux après cette date.",
         "Que faire des invendus après Noël ? Garde les produits d'hiver pour janvier, fais une vraie promotion limitée ou prépare-les pour l'année suivante si c'est un produit de saison.",
         "Faut-il faire une offre pour Noël ? Seulement si ta marge le permet, avec des dates et des conditions vraies.",
+        "Quand commencer à préparer sa boutique pour Noël ? Le plus tôt possible : il faut le temps de tester le produit, mesurer les délais et publier des vidéos avant le pic d'achats.",
+        "Faut-il faire des promotions à Noël ? Ce n'est pas obligatoire ; une offre honnête (lot, livraison offerte dès un montant) suffit souvent. Les prix barrés doivent respecter les règles sur les réductions.",
       ] },
       { heading: "Être prêt à temps avec Vigenia", paragraphs: [
         "Si ta boutique n'est pas encore prête, Vigenia peut te faire gagner beaucoup de temps : à partir de ton produit (ou d'un lien fournisseur), elle crée en quelques minutes une boutique Shopify complète avec photos, textes, vrais avis et offres par lot. Tu peux ensuite tout modifier, par exemple pour ajouter ton message de Noël. L'aperçu de ta boutique est gratuit sur vigenia.com.",
