@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 72,
+    "next": 78,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -234,7 +234,13 @@
       "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
       "/questions/comment-creer-une-carte-cadeau-sur-shopify",
       "/questions/comment-passer-une-commande-aliexpress-pour-un-client-de-sa-boutique",
-      "/questions/comment-creer-un-formulaire-de-contact-sur-shopify"
+      "/questions/comment-creer-un-formulaire-de-contact-sur-shopify",
+      "/questions/comment-creer-une-newsletter-pour-sa-boutique",
+      "/questions/quels-outils-d-ia-utiliser-pour-un-business-en-ligne",
+      "/questions/comment-creer-une-offre-2-achetes-1-offert-sur-shopify",
+      "/questions/comment-creer-une-marque-a-partir-d-un-produit-de-dropshipping",
+      "/questions/est-ce-que-shopify-est-payant",
+      "/questions/comment-ajouter-un-produit-sur-shopify"
     ]
   }
 }
