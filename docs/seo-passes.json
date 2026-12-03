@@ -299,6 +299,23 @@
       "fixes": "",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 05:58",
+      "type": "seo-nuit",
+      "priority": [
+        "/questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "/questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "/questions/peut-on-utiliser-les-photos-aliexpress-sur-sa-boutique",
+        "/questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "/questions/comment-creer-une-collection-automatique-sur-shopify",
+        "/questions/quels-sont-les-autres-fournisseurs-que-aliexpress-pour-le-dropshipping"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": null
     }
   ]
 }
