@@ -4,10 +4,12 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { IDEA_PAGES } from "@/lib/content/product-ideas";
 import { NICHES } from "@/lib/niches";
+import { productSlug } from "@/lib/content/product-pages";
+import { KeyGuides } from "@/components/site/KeyGuides";
 
 export const metadata: Metadata = {
-  title: "Idées de produits à vendre en ligne (2026) : 72 idées en 12 univers pour débuter",
-  description: "Quoi vendre sur ta boutique en ligne ? 72 idées de produits classées en 12 univers (maison, beauté, animaux, sport…), avec à qui les vendre, à quel prix, les critères d'un bon produit, ceux à éviter et la méthode pour tester.",
+  title: "72 idées de produits à vendre en ligne pour débuter",
+  description: "Quoi vendre en ligne ? 72 idées de produits en 12 univers (maison, beauté, animaux, sport…), avec à qui vendre, à quel prix et l'erreur à éviter.",
   alternates: { canonical: "/idees-produits" },
 };
 
@@ -18,13 +20,41 @@ const FAQ = [
   { q: "Quels produits vendre pour Noël ?", a: "Des idées cadeaux faciles à offrir, légères et livrables à temps : regarde notre tier list des meilleurs produits à vendre pour Noël, et commande tôt pour tenir les délais avant les fêtes." },
   { q: "Faut-il vendre un seul produit ou plusieurs ?", a: "Pour débuter, un produit phare bien présenté suffit souvent. Ajoute ensuite deux ou trois produits complémentaires du même univers, quand le premier commence à se vendre." },
   { q: "Comment créer une boutique autour d'une de ces idées ?", a: "Choisis ton idée, puis réponds au quiz de Vigenia ou colle le lien d'un produit : l'IA crée l'aperçu complet de ta boutique Shopify en quelques minutes, gratuitement." },
+  { q: "Ces 72 idées sont-elles des produits gagnants garantis ?", a: "Non. Personne ne peut garantir qu'un produit se vendra. Ces idées sont des points de départ choisis pour leurs qualités (faciles à montrer, légers, sans marque) ; c'est ton test, ton accroche et ta fiche produit qui feront la différence." },
+  { q: "Peut-on vendre ces produits sans avoir de stock ?", a: "Oui, la plupart se trouvent chez des fournisseurs qui expédient directement au client (dropshipping). Commande quand même un échantillon pour vérifier la qualité et le délai réel avant de les mettre en vente." },
+  { q: "Quels produits se vendent le mieux en ligne ?", a: "Il n'existe pas de liste valable pour tout le monde. Pour une petite boutique, ce sont souvent des produits qui règlent un problème visible, se comprennent en vidéo et ne se trouvent pas au même prix en magasin. Le bon produit dépend aussi du public que tu sais toucher." },
+  { q: "Combien de ces idées mettre dans ma boutique ?", a: "Une seule pour commencer, avec deux ou trois produits complémentaires du même univers au maximum. Mélanger plusieurs univers brouille le message et rend la boutique moins crédible." },
+];
+
+// Sélections transversales : les mêmes 72 idées, regroupées selon le profil de la personne qui débute.
+const PICKS: { title: string; why: string; items: string[] }[] = [
+  { title: "Pour démarrer avec un petit budget", why: "Petits, légers et peu fragiles : l'échantillon coûte peu, l'envoi aussi, et une erreur de choix ne te ruine pas.", items: ["Patchs anti-boutons", "Pinces à cheveux", "Bavoirs en silicone", "Organisateur de câbles", "Pochette anti-RFID", "Bagues ajustables"] },
+  { title: "Les plus faciles à montrer en vidéo", why: "Le résultat se voit en moins de cinq secondes : idéal pour TikTok, les Reels et les vidéos sans visage.", items: ["Lampe coucher de soleil", "Ruban LED musical", "Robot lave-vitres", "Brosse vapeur anti-poils", "Mini imprimante photo", "Hachoir électrique"] },
+  { title: "Les meilleures idées cadeaux", why: "Faciles à offrir, sans question de taille, avec un effet « waouh » à l'ouverture : parfaits pour Noël et les fêtes.", items: ["Veilleuse étoilée", "Mini projecteur", "Montre minimaliste", "Coussin de voyage", "Pistolet de massage", "Diffuseur effet flamme"] },
+  { title: "Ceux qui règlent un problème précis", why: "Le client sait exactement pourquoi il en a besoin : la fiche produit est plus simple à écrire et l'achat plus rapide.", items: ["Fontaine à eau chat", "Harnais anti-traction", "Rangement sous l'évier", "Organisateur de coffre", "Repose-poignet ergonomique", "Balance à bagages"] },
+];
+
+const STEPS = [
+  "Choisis deux univers que tu comprends : tu sauras mieux parler à leurs clients.",
+  "Note trois produits de ces univers sur les six critères ci-dessous, et garde le mieux noté.",
+  "Calcule ta marge avec tous les frais (produit, livraison, paiement, publicité) avant de dépenser quoi que ce soit.",
+  "Commande un échantillon pour juger la qualité, l'emballage et le vrai délai de livraison.",
+  "Publie quelques vidéos et une fiche produit claire, puis observe les réactions pendant deux semaines.",
+];
+
+const AVOID = [
+  "Les produits de marque, les imitations et les produits sous licence (personnages, logos) : c'est interdit sans autorisation.",
+  "L'électronique sans marquage CE ni notice en français.",
+  "Les compléments alimentaires, cosmétiques à promesse santé et produits médicaux : très encadrés.",
+  "Les objets lourds, encombrants ou fragiles : livraison chère et casse fréquente.",
+  "Les vêtements à tailles multiples pour un premier produit : beaucoup de retours pour une question de taille.",
 ];
 
 // Sommaire des pages « Idées de produits » (une par univers du quiz).
 export default function IdeasIndex() {
   return (
     <>
-      <PageHero eyebrow="Idées de produits" title="Quoi vendre sur ta boutique en ligne ?" subtitle="72 idées de produits, rangées en 12 univers. Pour chacun : à qui vendre, à quel prix, comment trouver tes clients et l'erreur à éviter." />
+      <PageHero eyebrow="Quoi vendre en ligne ?" title="72 idées de produits à vendre en ligne" subtitle="72 idées de produits, rangées en 12 univers. Pour chacun : à qui vendre, à quel prix, comment trouver tes clients et l'erreur à éviter." />
       <Container className="max-w-[1000px]">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {IDEA_PAGES.map((p) => {
@@ -39,6 +69,40 @@ export default function IdeasIndex() {
             );
           })}
         </div>
+        <section className="mt-14">
+          <h2 className="text-2xl font-semibold">Les 72 idées de produits à vendre, univers par univers</h2>
+          <p className="mt-2 text-[16px] leading-relaxed text-fg-muted">Chaque idée a sa fiche : à quoi sert le produit, à qui le vendre, comment le présenter et les questions à se poser avant de le choisir. Clique sur un produit pour la lire.</p>
+          <div className="mt-6 grid gap-x-8 gap-y-6 sm:grid-cols-2">
+            {IDEA_PAGES.map((p) => {
+              const n = NICHES.find((x) => x.id === p.niche)!;
+              return (
+                <div key={p.slug}>
+                  <h3 className="font-semibold text-fg"><Link href={`/idees-produits/${p.slug}`} className="hover:text-accent">{n.label}</Link></h3>
+                  <ul className="mt-2 flex flex-wrap gap-2 text-[14px]">
+                    {n.products.map(([name]) => (
+                      <li key={name}><Link href={`/vendre/${productSlug(name)}`} className="inline-block rounded-full border border-white/10 px-3 py-1 text-fg-muted hover:border-white/25 hover:text-fg">{name}</Link></li>
+                    ))}
+                  </ul>
+                  <p className="mt-2 text-[13px]"><Link href={`/classements/meilleurs-produits-${p.niche}-a-vendre`} className="text-accent hover:underline">Classement {n.label.toLowerCase()}</Link></p>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+        <section className="mt-14">
+          <h2 className="text-2xl font-semibold">Quelle idée choisir selon ta situation ?</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {PICKS.map((k) => (
+              <div key={k.title} className="surface rounded-card p-5">
+                <h3 className="font-semibold">{k.title}</h3>
+                <p className="mt-1 text-[15px] text-fg-muted">{k.why}</p>
+                <ul className="mt-3 space-y-1 text-[15px]">
+                  {k.items.map((name) => <li key={name}><Link href={`/vendre/${productSlug(name)}`} className="text-accent hover:underline">{name}</Link></li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
         <section className="mt-14 space-y-4 text-[16px] leading-relaxed text-fg-muted">
           <h2 className="text-2xl font-semibold text-fg">Comment choisir un produit à vendre en ligne ?</h2>
           <p>Un bon produit pour débuter règle un problème concret, se comprend en quelques secondes de vidéo, se livre facilement et laisse une vraie marge après tous les frais. Pars d'un univers que tu connais, choisis un public précis, puis compare deux ou trois produits avec les mêmes critères avant de commander un échantillon.</p>
@@ -51,6 +115,16 @@ export default function IdeasIndex() {
             <li>Il laisse une vraie marge une fois tous les frais payés.</li>
             <li>Il ne pose pas de problème légal (pas de marque, pas de promesse santé).</li>
           </ul>
+          <h3 className="pt-2 text-lg font-semibold text-fg">La méthode en 5 étapes pour choisir parmi ces idées</h3>
+          <ol className="list-decimal space-y-1 pl-5">
+            {STEPS.map((t) => <li key={t}>{t}</li>)}
+          </ol>
+          <p>Pour l&apos;étape 3, suis notre méthode pour <Link href="/blog/calculer-prix-de-vente-dropshipping" className="text-accent hover:underline">calculer ton prix de vente</Link>. Et si tu veux vendre sans stock, lis d&apos;abord <Link href="/blog/vendre-en-ligne-sans-stock" className="text-accent hover:underline">les 4 façons de vendre en ligne sans stock</Link>.</p>
+          <h3 className="pt-2 text-lg font-semibold text-fg">Les produits à éviter quand on débute</h3>
+          <ul className="list-disc space-y-1 pl-5">
+            {AVOID.map((t) => <li key={t}>{t}</li>)}
+          </ul>
+          <p>Le détail des règles sur les marques est dans notre réponse : <Link href="/questions/peut-on-vendre-des-produits-de-marque-en-dropshipping" className="text-accent hover:underline">peut-on vendre des produits de marque en dropshipping ?</Link></p>
           <h3 className="pt-2 text-lg font-semibold text-fg">Tester un produit avant d&apos;y passer des semaines</h3>
           <p>Commande un échantillon, crée une fiche produit simple, publie trois ou quatre vidéos courtes du produit en action et regarde les réactions pendant une à deux semaines. Si personne ne réagit, change d&apos;abord d&apos;accroche ou de public avant de changer de produit. Pour les fêtes, vois aussi la <Link href="/classements/meilleurs-produits-a-vendre-noel" className="text-accent hover:underline">tier list des produits à vendre pour Noël</Link> et notre méthode pour <Link href="/blog/trouver-produit-gagnant-dropshipping" className="text-accent hover:underline">trouver un produit gagnant</Link>.</p>
           <p>Pour aller plus loin : les <Link href="/classements" className="text-accent hover:underline">classements de produits par univers</Link>, le guide <Link href="/blog/choisir-niche-ecommerce" className="text-accent hover:underline">choisir sa niche en e-commerce</Link>, ou directement le <Link href="/quiz" className="text-accent hover:underline">quiz qui te propose des produits selon ton profil</Link>.</p>
@@ -66,6 +140,7 @@ export default function IdeasIndex() {
             ))}
           </div>
         </section>
+        <KeyGuides exclude="/idees-produits" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       </Container>
     </>

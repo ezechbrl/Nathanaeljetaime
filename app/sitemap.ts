@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   return [
     ...pages.map(([path, priority]) => ({ url: `${base}${path}`, changeFrequency: "weekly" as const, priority })),
-    ...POSTS.map((p) => ({ url: `${base}/blog/${p.slug}`, lastModified: p.date, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...POSTS.map((p) => ({ url: `${base}/blog/${p.slug}`, lastModified: p.updated ?? p.date, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...FREE_TOOL_PAGES.map((t) => ({ url: `${base}/outils-gratuits/${t.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...IDEA_PAGES.map((p) => ({ url: `${base}/idees-produits/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...[...PRODUCT_PAGES, ...EXTRA_PRODUCTS].map((p) => ({ url: `${base}/vendre/${productSlug(p.name)}`, changeFrequency: "monthly" as const, priority: 0.6 })),

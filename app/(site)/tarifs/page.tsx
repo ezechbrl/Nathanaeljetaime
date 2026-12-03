@@ -8,7 +8,7 @@ import { ArrowRight } from "lucide-react";
 import { PricingCards } from "@/components/site/Pricing";
 import { PhoneDemo } from "@/components/site/PhoneDemo";
 
-export const metadata: Metadata = { title: { absolute: "Vigenia : tarifs et aperçu gratuit de ta boutique Shopify IA" }, alternates: { canonical: "/tarifs" }, description: "Teste Vigenia gratuitement : l'aperçu de ta boutique Shopify est offert. Ensuite, choisis la formule qui te va : une boutique unique ou un abonnement sans engagement." };
+export const metadata: Metadata = { title: { absolute: "Vigenia : tarifs et aperçu gratuit de ta boutique Shopify IA" }, alternates: { canonical: "/tarifs" }, description: "Tarifs Vigenia : l'aperçu de ta boutique Shopify est gratuit. Ensuite, une boutique unique ou un abonnement sans engagement, au choix." };
 
 const PRICING_FAQ = [
   { q: "Comment je paie ?", a: "Par carte bancaire, sur une page de paiement sécurisée (Stripe). Tes factures sont disponibles dans ton espace Abonnement, et tu peux arrêter quand tu veux." },

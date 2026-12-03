@@ -16,7 +16,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const x = find(slug);
-  return x ? { title: x.title ?? x.q, description: x.description ?? x.a.slice(0, 155), alternates: { canonical: `/questions/${slug}` } } : {};
+  if (!x) return {};
+  // Titre long : on retire « · Vigenia » pour que Google ne coupe pas la fin du titre.
+  const t = x.title ?? x.q;
+  return { title: t.length > 52 ? { absolute: t } : t, description: x.description ?? x.a.slice(0, 155), alternates: { canonical: `/questions/${slug}` } };
 }
 
 // Une question, sa réponse courte, les étapes et les conseils ; puis d'autres questions du même thème.
@@ -26,9 +29,16 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
   if (!x) notFound();
   const same = QUESTIONS.filter((o) => o.cat === x.cat && o.q !== x.q).slice(0, 8);
   const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: [x.a, ...(x.details ?? []).map((d) => d.p), ...(x.steps ?? []), ...(x.tips ?? [])].join(" ") } }, ...(x.faq ?? []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))] };
+  // Fil d'Ariane (Accueil › Questions › question) pour Google.
+  const crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Accueil", item: "https://vigenia.com" },
+    { "@type": "ListItem", position: 2, name: "Questions", item: "https://vigenia.com/questions" },
+    { "@type": "ListItem", position: 3, name: x.q, item: `https://vigenia.com/questions/${slug}` },
+  ] };
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd) }} />
       <PageHero eyebrow={`Questions · ${x.cat}`} title={x.q} />
       <Container className="max-w-[760px]">
         <div className="rounded-[18px] border border-[#3dff9a]/30 bg-[#3dff9a]/[0.05] p-5 text-[17px] leading-relaxed"><b>La réponse : </b>{x.a}</div>

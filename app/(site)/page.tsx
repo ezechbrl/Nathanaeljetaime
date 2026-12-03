@@ -11,6 +11,7 @@ import { PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 export const metadata: Metadata = {
   title: { absolute: "Vigenia : créer une boutique Shopify avec l'IA en 3 minutes" },
   alternates: { canonical: "/" },
+  description: "Crée ta boutique Shopify avec l'IA en 3 minutes : étude de marché, textes, photos et design, à installer en 2 étapes guidées. Aperçu gratuit, sans carte.",
 };
 
 // Les avis approuvés sont relus toutes les 10 minutes.

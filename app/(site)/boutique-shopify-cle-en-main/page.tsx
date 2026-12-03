@@ -12,9 +12,9 @@ import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 
 export const metadata: Metadata = {
-  title: { absolute: "Boutique Shopify clé en main : prix, contenu, que choisir (agence ou IA) · Vigenia" },
+  title: { absolute: "Boutique Shopify clé en main : prix et que choisir · Vigenia" },
   alternates: { canonical: "/boutique-shopify-cle-en-main" },
-  description: "Boutique Shopify clé en main : ce qu'elle doit contenir, combien elle coûte (agence, freelance ou IA), la checklist pour bien la choisir et les pièges à éviter. Vois gratuitement l'aperçu de ta boutique créée par l'IA en 3 minutes.",
+  description: "Boutique Shopify clé en main : ce qu'elle contient, combien elle coûte (agence, freelance ou IA), la checklist pour bien choisir et les pièges à éviter.",
 };
 
 const INCLUDED = [
@@ -59,7 +59,7 @@ const COMPARE = [
 export default function TurnkeyPage() {
   return (
     <>
-      <PageHero eyebrow="Boutique prête à vendre" title={<>Une boutique Shopify <span className="serif-accent">prête à vendre</span> en 3 minutes</>} subtitle="Stratégie, textes, visuels, pages et SEO : ce qui prend trois semaines à la main est prêt en quelques minutes, à importer dans ta boutique Shopify.">
+      <PageHero eyebrow="Boutique prête à vendre" title={<>Boutique Shopify clé en main, <span className="serif-accent">prête à vendre</span> en 3 minutes</>} subtitle="Stratégie, textes, visuels, pages et SEO : ce qui prend trois semaines à la main est prêt en quelques minutes, à importer dans ta boutique Shopify.">
         <PromptBox />
       </PageHero>
 

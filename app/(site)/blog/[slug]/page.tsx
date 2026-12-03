@@ -17,7 +17,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const p = POSTS.find((x) => x.slug === slug);
-  return p ? { title: p.title, description: p.excerpt, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title: p.title, description: p.excerpt, publishedTime: p.date } } : {};
+  if (!p) return {};
+  const title = p.seoTitle ?? p.title;
+  const description = p.seoDescription ?? p.excerpt;
+  return { title, description, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title, description, publishedTime: p.date, modifiedTime: p.updated ?? p.date } };
 }
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -29,12 +32,20 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   // Données structurées lues par Google (titre, date, auteur) pour mieux présenter l'article.
   const ld = { "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.excerpt, datePublished: post.date, dateModified: post.updated ?? post.date, inLanguage: "fr-FR", author: { "@type": "Organization", name: "Vigenia", url: "https://vigenia.com" }, publisher: { "@type": "Organization", name: "Vigenia", logo: { "@type": "ImageObject", url: "https://vigenia.com/brand/icon-512.png" } }, mainEntityOfPage: `https://vigenia.com/blog/${post.slug}` };
 
+  // Fil d'Ariane (Accueil › Blog › article) pour Google.
+  const crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Accueil", item: "https://vigenia.com" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://vigenia.com/blog" },
+    { "@type": "ListItem", position: 3, name: post.seoTitle ?? post.title, item: `https://vigenia.com/blog/${post.slug}` },
+  ] };
+
   const faq = postFaq(post);
   const faqLd = faq.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <article>
         <header className="relative pb-12 pt-36 sm:pt-44">
