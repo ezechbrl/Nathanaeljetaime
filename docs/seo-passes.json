@@ -248,6 +248,23 @@
       "fixes": "pages questions : titre, description, FAQ et « À lire aussi » possibles ; étapes d'installation Vigenia → Shopify corrigées (2 imports guidés)",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 02:56",
+      "type": "seo-nuit",
+      "priority": [
+        "/questions/combien-de-temps-faut-il-pour-creer-une-boutique-shopify",
+        "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "/questions/comment-changer-le-theme-de-sa-boutique-shopify",
+        "/questions/combien-de-produits-mettre-sur-sa-boutique-de-dropshipping",
+        "/questions/comment-changer-la-devise-de-sa-boutique-shopify",
+        "/questions/comment-modifier-le-menu-de-sa-boutique-shopify"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "chemin des menus Shopify mis à jour (Contenu > Menus)",
+      "ok": true,
+      "error": null
     }
   ]
 }
