@@ -265,6 +265,23 @@
       "fixes": "chemin des menus Shopify mis à jour (Contenu > Menus)",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 03:58",
+      "type": "seo-nuit",
+      "priority": [
+        "/questions/comment-traduire-sa-boutique-shopify-en-anglais",
+        "/questions/comment-fermer-temporairement-sa-boutique-shopify",
+        "/questions/amazon-ou-boutique-shopify-que-choisir",
+        "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
+        "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify",
+        "/questions/comment-ajouter-un-collaborateur-sur-sa-boutique-shopify"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "étapes Amazon/Shopify remplacées par de vraies étapes ; chemin du blog Shopify mis à jour",
+      "ok": true,
+      "error": null
     }
   ]
 }

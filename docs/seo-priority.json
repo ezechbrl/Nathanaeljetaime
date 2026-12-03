@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 48,
+    "next": 54,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -210,7 +210,13 @@
       "/questions/comment-changer-le-theme-de-sa-boutique-shopify",
       "/questions/combien-de-produits-mettre-sur-sa-boutique-de-dropshipping",
       "/questions/comment-changer-la-devise-de-sa-boutique-shopify",
-      "/questions/comment-modifier-le-menu-de-sa-boutique-shopify"
+      "/questions/comment-modifier-le-menu-de-sa-boutique-shopify",
+      "/questions/comment-traduire-sa-boutique-shopify-en-anglais",
+      "/questions/comment-fermer-temporairement-sa-boutique-shopify",
+      "/questions/amazon-ou-boutique-shopify-que-choisir",
+      "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
+      "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify",
+      "/questions/comment-ajouter-un-collaborateur-sur-sa-boutique-shopify"
     ]
   }
 }
