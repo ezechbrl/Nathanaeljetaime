@@ -367,6 +367,33 @@
       "fixes": "",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 17:20",
+      "type": "seo-nuit",
+      "priority": [
+        "/questions/quelle-est-la-difference-entre-dropshipping-et-e-commerce-classique",
+        "/questions/comment-gerer-les-retours-en-dropshipping",
+        "/questions/faut-il-un-statut-pour-faire-du-dropshipping",
+        "/questions/quelles-pages-faut-il-sur-une-boutique-en-ligne",
+        "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne",
+        "/questions/combien-coute-une-boutique-en-ligne-pour-demarrer",
+        "/questions/comment-avoir-ses-premieres-ventes-sur-shopify",
+        "/questions/comment-vendre-sur-tiktok-avec-sa-boutique",
+        "/questions/comment-recevoir-les-paiements-sur-sa-boutique-en-ligne",
+        "/questions/quelles-mentions-legales-mettre-sur-sa-boutique",
+        "/questions/faut-il-declarer-les-ventes-de-sa-boutique-en-ligne",
+        "/questions/peut-on-vendre-des-produits-de-marque-en-dropshipping",
+        "/questions/comment-ajouter-une-page-a-propos-sur-shopify",
+        "/questions/comment-ajouter-un-pixel-tiktok-sur-shopify",
+        "/questions/comment-faire-une-page-de-remerciement-apres-achat-sur-shopify",
+        "/questions/comment-supprimer-optimise-par-shopify-du-pied-de-page"
+      ],
+      "reinforced_count": 16,
+      "created": [],
+      "fixes": "fin du 1er tour : 100 pages renforcées ; 2e tour lancé",
+      "ok": true,
+      "error": null
     }
   ]
 }

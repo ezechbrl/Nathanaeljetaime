@@ -160,8 +160,8 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 84,
-    "round": 1,
+    "next": 0,
+    "round": 2,
     "done": [
       "/boutique-shopify-cle-en-main",
       "/blog/combien-coute-boutique-shopify",
@@ -246,7 +246,23 @@
       "/questions/comment-ajouter-des-avis-clients-sur-shopify",
       "/questions/comment-faire-une-reduction-sur-shopify",
       "/questions/comment-commencer-le-dropshipping-sans-argent",
-      "/questions/le-dropshipping-est-il-encore-rentable"
+      "/questions/le-dropshipping-est-il-encore-rentable",
+      "/questions/quelle-est-la-difference-entre-dropshipping-et-e-commerce-classique",
+      "/questions/comment-gerer-les-retours-en-dropshipping",
+      "/questions/faut-il-un-statut-pour-faire-du-dropshipping",
+      "/questions/quelles-pages-faut-il-sur-une-boutique-en-ligne",
+      "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne",
+      "/questions/combien-coute-une-boutique-en-ligne-pour-demarrer",
+      "/questions/comment-avoir-ses-premieres-ventes-sur-shopify",
+      "/questions/comment-vendre-sur-tiktok-avec-sa-boutique",
+      "/questions/comment-recevoir-les-paiements-sur-sa-boutique-en-ligne",
+      "/questions/quelles-mentions-legales-mettre-sur-sa-boutique",
+      "/questions/faut-il-declarer-les-ventes-de-sa-boutique-en-ligne",
+      "/questions/peut-on-vendre-des-produits-de-marque-en-dropshipping",
+      "/questions/comment-ajouter-une-page-a-propos-sur-shopify",
+      "/questions/comment-ajouter-un-pixel-tiktok-sur-shopify",
+      "/questions/comment-faire-une-page-de-remerciement-apres-achat-sur-shopify",
+      "/questions/comment-supprimer-optimise-par-shopify-du-pied-de-page"
     ]
   }
 }
