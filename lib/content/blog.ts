@@ -306,7 +306,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-28",
     readingMinutes: 9,
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     links: [
       { href: "/idees-produits", label: "72 idées de produits classées en 12 univers" },
       { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
@@ -347,6 +347,9 @@ export const POSTS: BlogPost[] = [
       { heading: "La grille pour comparer tes idées de niche", paragraphs: ["Quand tu hésites entre plusieurs niches, note chacune de 1 à 3 sur ces critères, puis additionne. Ce n'est pas une science exacte, mais ça évite de choisir sur un coup de cœur."], list: ["Je comprends ce public et je sais lui parler", "Le problème est concret et facile à montrer en vidéo", "Il existe déjà des vendeurs et des contenus (preuve qu'il y a des acheteurs)", "Je peux me différencier par l'angle, le public ou la présentation", "Le produit est léger, solide et simple à livrer", "La marge reste correcte après tous les frais", "La niche n'est pas très réglementée (santé, enfants en bas âge, électrique)"] },
       { heading: "Niche large, sous-niche ou micro-niche : jusqu'où aller ?", paragraphs: ["Une niche large (« les animaux ») attire beaucoup de monde mais ne dit rien de précis. Une sous-niche (« les chats d'appartement ») parle déjà à quelqu'un. Une micro-niche (« les chats d'appartement qui s'ennuient seuls la journée ») permet des textes et des vidéos très ciblés.", "Pour débuter, vise la sous-niche : assez précise pour avoir une identité, assez large pour trouver des clients et ajouter plus tard des produits complémentaires."] },
       { heading: "Où trouver des idées de niche", paragraphs: ["Les meilleures idées viennent souvent de ce que tu observes autour de toi. Quelques sources simples à explorer :"], list: ["Les commentaires sous les vidéos TikTok et Instagram de ton univers : on y lit les vrais problèmes", "Les avis négatifs des produits existants : chaque plainte est une piste d'amélioration", "Les forums et groupes de passionnés (jardinage, vélo, aquariophilie…)", "Les saisons et fêtes : rentrée, Noël, été, Saint-Valentin", "Ta propre vie : ce qui t'agace au quotidien en agace sûrement d'autres"] },
+      { heading: "Les niches à éviter quand on débute", paragraphs: [], list: ["La santé et les compléments alimentaires : très encadrés, avec des promesses interdites", "Les produits pour tout-petits soumis à des normes strictes (sièges auto, jouets de premier âge), si tu ne les maîtrises pas", "Les produits de marque ou sous licence, impossibles à vendre sans autorisation", "L'électronique grand public, dominée par de très gros vendeurs aux prix serrés", "Une niche qui ne vit que quelques jours par an, pour un tout premier lancement"] },
+      { heading: "Vérifier si ta niche est saisonnière", paragraphs: ["Tape le nom de ton produit ou de ton univers dans Google Trends et regarde la courbe sur cinq ans. Une courbe plate montre une demande régulière. Des pics au même moment chaque année montrent une niche saisonnière : ce n'est pas un défaut, mais il faut le savoir pour lancer au bon moment et prévoir les mois creux."] },
+      { heading: "Valider ta niche avec du contenu gratuit", paragraphs: ["Avant de choisir un produit, publie quelques vidéos ou posts sur le problème que ta niche règle : astuces, erreurs fréquentes, avant/après. Si les gens commentent, posent des questions et partagent, tu tiens un public. Si personne ne réagit après plusieurs essais avec des accroches différentes, cherche un autre angle avant d'investir."] },
       { heading: "Questions fréquentes sur le choix d'une niche", paragraphs: [
         "Peut-on changer de niche après le lancement ? Oui. Beaucoup de vendeurs changent de produit ou de public après les premiers tests. Garde ce qui a marché (photos, textes, méthode) et adapte-le.",
         "Faut-il être passionné par sa niche ? Ce n'est pas obligatoire, mais comprendre son public aide énormément à écrire de bons textes et à faire de bonnes vidéos.",
@@ -354,6 +357,7 @@ export const POSTS: BlogPost[] = [
         "Combien de produits pour une boutique de niche ? Un produit phare et deux ou trois produits complémentaires suffisent pour commencer.",
         "Comment trouver une niche rentable en dropshipping ? Cherche un public précis avec un problème qu'un produit léger règle bien, vérifie qu'il existe déjà des acheteurs, puis calcule ta marge avec tous les frais. La rentabilité se confirme seulement en testant.",
         "Peut-on avoir plusieurs niches sur une même boutique ? C'est possible, mais la boutique perd vite son identité. Mieux vaut une boutique par niche, quitte à en tester deux en parallèle.",
+        "Une niche peut-elle être trop petite ? Oui : si presque personne ne cherche ce produit ou ce problème, tu auras du mal à trouver assez de clients. Vérifie qu'il existe des recherches, des groupes ou des vidéos sur le sujet.",
       ] },
       { heading: "Exemple : choisir une niche en 30 minutes", paragraphs: [
         "Imaginons que tu aimes les animaux. Tu notes trois publics : propriétaires de chats en appartement, chiens qui tirent en laisse, animaux âgés. Pour chacun, tu cherches un problème et un produit : jouet d'occupation, harnais anti-traction, coussin orthopédique.",
@@ -1348,7 +1352,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Créer ta boutique en ligne quand tu débutes : les étapes dans l'ordre, du produit à la première commande, avec le budget à prévoir et les erreurs à éviter.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     readingMinutes: 11,
     links: [
       { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
@@ -1356,6 +1360,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/quelles-pages-faut-il-sur-une-boutique-en-ligne", label: "Quelles pages faut-il sur une boutique en ligne ?" },
       { href: "/questions/comment-creer-une-boutique-en-ligne-gratuitement", label: "Peut-on créer une boutique en ligne gratuitement ?" },
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
+      { href: "/questions/peut-on-vendre-en-ligne-quand-on-est-mineur", label: "Peut-on vendre en ligne quand on est mineur ?" },
+      { href: "/outils-gratuits", label: "Outils gratuits pour ta boutique" },
     ],
     sections: [
       { paragraphs: [
@@ -1437,6 +1443,9 @@ export const POSTS: BlogPost[] = [
       { heading: "Aller plus vite avec Vigenia", paragraphs: [
           "Les étapes 3 et 4 sont souvent celles qui prennent le plus de temps. Avec Vigenia, tu réponds à quelques questions ou tu colles le lien de ton produit, et l'IA crée ta boutique Shopify : nom, design, textes, photos et pages. L'aperçu est gratuit, sans carte bancaire, et tu peux tout modifier ensuite en discutant avec l'IA.",
         ] },
+      { heading: "Les outils gratuits pour démarrer", paragraphs: ["Tu peux lancer ta première boutique avec presque uniquement des outils gratuits :"], list: ["Ton téléphone, pour les photos et les vidéos du produit", "Un outil de design en ligne comme Canva, pour tes visuels et ton logo texte", "Google Trends, pour voir si l'intérêt pour ton produit monte ou baisse", "Un tableur, pour calculer ta marge avec tous les frais", "L'application Shopify, pour suivre tes commandes depuis ton téléphone", "Nos générateurs gratuits de nom de boutique, de slogan et de description produit"] },
+      { heading: "Exemple : créer sa boutique en un week-end", paragraphs: ["Si ton produit est déjà choisi et ton échantillon reçu, voici un planning réaliste :"], list: ["Samedi matin : créer ton compte, choisir un thème gratuit, régler couleurs et polices", "Samedi après-midi : faire les photos et écrire la fiche produit", "Dimanche matin : créer les pages livraison, retours, contact et informations légales, puis régler paiement et livraison", "Dimanche après-midi : passer une commande test, vérifier tout sur téléphone et préparer tes premières vidéos"] },
+      { heading: "Créer sa boutique en ligne quand on est mineur", paragraphs: ["En France, un mineur peut créer et faire vivre une boutique en ligne, mais avec l'accord de ses parents : certains comptes (paiement, statut) se font avec eux ou à leur nom. Parles-en avec eux avant de te lancer, et lisez ensemble les règles officielles sur service-public.fr. Le reste, choisir un produit, écrire, filmer, répondre aux clients, tu peux le faire toi-même."] },
       { heading: "Questions fréquentes pour créer sa boutique en ligne", paragraphs: [
           "Peut-on créer une boutique en ligne sans savoir coder ? Oui. Les plateformes comme Shopify se règlent avec des menus et des boutons, et un outil comme Vigenia prépare même les textes, le design et les photos.",
           "Quelle plateforme choisir pour une première boutique ? Une plateforme simple qui gère le paiement et les commandes pour toi ; Shopify est la plus utilisée, et la plus simple pour démarrer sans technique.",
@@ -1444,7 +1453,8 @@ export const POSTS: BlogPost[] = [
           "Combien de produits pour commencer ? Un produit phare bien présenté suffit souvent, avec éventuellement deux ou trois produits complémentaires.",
           "Peut-on créer sa boutique en ligne depuis son téléphone ? Oui, en grande partie : Shopify et Vigenia s'utilisent sur téléphone. Un ordinateur reste plus confortable pour relire les pages et régler les paiements.",
           "Combien de temps avant la première vente ? Personne ne peut te le promettre : ça dépend du produit, de la boutique et de ta façon de la faire connaître. Publier régulièrement des vidéos et améliorer ta fiche produit chaque semaine augmente tes chances.",
-        ] },
+          "Quelle est la toute première chose à faire pour créer sa boutique en ligne ? Choisir ce que tu vas vendre et à qui : le nom, le design et les textes en découlent.",
+      ] },
     ],
   },
   {
@@ -1530,7 +1540,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Le dropshipping, c'est quoi ? Vendre sans stock, ton fournisseur expédie au client : fonctionnement, exemple, coûts, avantages, limites et règles en France.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     readingMinutes: 10,
     links: [
       { href: "/questions/est-ce-que-le-dropshipping-est-legal-en-france", label: "Le dropshipping est-il légal en France ?" },
@@ -1538,6 +1548,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/dropshipping-ou-print-on-demand-que-choisir", label: "Dropshipping ou print on demand : que choisir ?" },
       { href: "/blog/trouver-fournisseur-dropshipping", label: "Trouver un fournisseur de dropshipping fiable" },
       { href: "/blog/lancer-boutique-dropshipping-debutant", label: "Lancer sa boutique de dropshipping quand on débute" },
+      { href: "/lexique", label: "Lexique du e-commerce" },
     ],
     sections: [
       { paragraphs: [
@@ -1614,6 +1625,9 @@ export const POSTS: BlogPost[] = [
           "La création de la boutique est souvent l'étape la plus longue pour un débutant. Avec Vigenia, tu colles le lien de ton produit (AliExpress par exemple) ou tu réponds à quelques questions, et l'IA crée l'aperçu de ta boutique Shopify : nom, design, textes, photos et vrais avis du produit. L'aperçu est gratuit.",
           "Tu restes le vendeur : c'est toi qui choisis ton produit, ton fournisseur et tes prix. Vigenia te fait gagner du temps sur la boutique pour que tu te concentres sur tes clients.",
         ] },
+      { heading: "Le vocabulaire du dropshipping", paragraphs: ["Les mots que tu croiseras partout en te lançant :"], list: ["Fournisseur : l'entreprise qui stocke le produit et l'expédie à ton client", "Délai de préparation : le temps avant l'expédition, qui s'ajoute au transport", "Numéro de suivi : le code qui permet de suivre le colis jusqu'au client", "Marge : ce qu'il te reste après avoir payé le produit, la livraison et les frais", "Panier moyen : le montant moyen d'une commande sur ta boutique", "Échantillon : le produit que tu commandes pour toi, pour vérifier la qualité", "Entrepôt local : un stock du fournisseur plus proche de tes clients, pour livrer plus vite"] },
+      { heading: "La TVA sur les colis venant de l'étranger", paragraphs: ["Depuis juillet 2021, la TVA est due sur tous les colis qui entrent dans l'Union européenne, même les plus petits. Selon la façon dont ton fournisseur expédie, cette TVA est réglée au moment de la commande ou réclamée à ton client à la livraison. Vérifie-le avant de vendre : un client qui doit payer des frais surprise à sa porte est un client mécontent. Pour ta propre situation fiscale, renseigne-toi sur impots.gouv.fr ou auprès d'un comptable."] },
+      { heading: "Les applications qui relient fournisseur et boutique", paragraphs: ["Sur Shopify, des applications relient le catalogue d'un fournisseur à ta boutique : elles importent les fiches produits et peuvent transmettre les commandes au fournisseur. Elles font gagner du temps, mais relis toujours ce qu'elles importent : les textes et les photos sont les mêmes chez tous les vendeurs du produit, et il vaut mieux les réécrire pour te démarquer."] },
       { heading: "Questions fréquentes sur le dropshipping", paragraphs: [
           "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
           "Faut-il beaucoup d'argent pour commencer le dropshipping ? Moins qu'avec du stock : un abonnement de boutique, un domaine et un échantillon suffisent pour démarrer. La publicité est facultative au début.",
@@ -1621,7 +1635,8 @@ export const POSTS: BlogPost[] = [
           "Le dropshipping est-il encore rentable ? Il peut l'être quand le produit, le prix et la boutique sont bien choisis, mais aucun résultat n'est garanti : calcule ta marge réelle avant de dépenser en publicité.",
           "Peut-on faire du dropshipping sans site ? Il faut un endroit où vendre : ta propre boutique (le plus courant) ou une place de marché qui l'autorise, en respectant ses règles.",
           "Peut-on créer une boutique de dropshipping avec l'IA ? Oui : Vigenia crée l'aperçu complet de ta boutique Shopify à partir d'un lien produit, gratuitement.",
-        ] },
+          "Le dropshipping est-il autorisé sur Shopify ? Oui, Shopify l'autorise et propose des applications pour ça ; ce sont tes produits et tes pratiques qui doivent respecter les règles.",
+      ] },
     ],
   },
   {
@@ -2324,7 +2339,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Prix Shopify : combien coûte vraiment une boutique ? Abonnement, frais de paiement, thème, applications, domaine, publicité et budget type pour débuter.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-02",
+    updated: "2026-12-03",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2407,6 +2422,9 @@ export const POSTS: BlogPost[] = [
           "Oublier les frais de paiement dans le calcul du prix de vente",
           "Payer une boutique « déjà rentable » vendue avec des promesses de gains",
         ] },
+      { heading: "Payer Shopify moins cher : 6 réglages simples", paragraphs: ["Sans rien sacrifier d'important, tu peux souvent réduire la facture :"], list: ["Choisis le paiement à l'année seulement si tu es sûr de continuer : Shopify le propose moins cher par mois que le paiement mensuel", "Utilise le système de paiement intégré de Shopify quand il est disponible dans ton pays : avec un prestataire externe, des frais de transaction peuvent s'ajouter", "Reste sur un thème gratuit tant que tu n'as pas un besoin précis", "Fais le tri dans tes applications chaque mois et désinstalle celles que tu n'utilises plus", "Compare le prix de renouvellement du nom de domaine, pas seulement celui de la première année", "Ne passe à un forfait supérieur que lorsque tes ventes le justifient"] },
+      { heading: "Coûts fixes et coûts variables : la différence qui compte", paragraphs: ["Les coûts fixes tombent chaque mois, que tu vendes ou non : l'abonnement, les applications payantes, le nom de domaine. Les coûts variables n'existent que lorsque tu vends : le produit, la livraison, les frais de paiement. Quand tu débutes, ce sont les coûts fixes qu'il faut surveiller de près, car ils s'accumulent même pendant les semaines sans vente.", "Une bonne règle : garde tes coûts fixes aussi bas que possible tant que ta boutique n'a pas prouvé qu'elle vend, puis investis au fur et à mesure."] },
+      { heading: "Shopify, WooCommerce ou Wix : où va ton argent ?", paragraphs: ["Avec Shopify, tu paies un abonnement qui comprend l'hébergement, la sécurité et les mises à jour. WooCommerce, l'extension e-commerce de WordPress, est gratuite à installer, mais il faut payer un hébergement, souvent des extensions, et y consacrer du temps de maintenance. Wix fonctionne aussi par abonnement, avec ses propres forfaits pour vendre. Compare toujours les prix sur les sites officiels, et compte ton temps : une solution moins chère qui te prend tes soirées n'est pas forcément la plus économique."] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
           "Shopify est-il gratuit ? Non : Shopify propose en général une période d'essai, puis un abonnement payant pour vendre. Il n'existe pas de formule gratuite pour tenir une boutique dans la durée ; vérifie les offres du moment sur le site officiel.",
           "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis, plus le domaine divisé sur l'année. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
@@ -2414,7 +2432,9 @@ export const POSTS: BlogPost[] = [
           "Vaut-il mieux payer Shopify au mois ou à l'année ? Au mois pour tester, puisque tu peux arrêter quand tu veux. À l'année une fois que ta boutique vend, car le prix par mois est plus bas.",
           "Pourquoi le prix de Shopify change selon les pays ? Shopify affiche ses tarifs dans la devise et avec les taxes de chaque pays. En France, regarde le prix toutes taxes comprises sur la page officielle.",
           "Quel est le prix d'un site e-commerce Shopify fait par une agence ? Il dépend du travail demandé (nombre de pages, textes, photos, réglages) : demande plusieurs devis détaillés. Avec Vigenia, l'aperçu est gratuit et la boutique se débloque dès 39 € une fois.",
-        ] },
+          "Le prix de Shopify comprend-il l'hébergement ? Oui, l'hébergement de la boutique et le certificat de sécurité (le cadenas https) sont compris dans l'abonnement.",
+        "Faut-il payer Shopify avant de pouvoir vendre ? Tu peux préparer ta boutique pendant la période d'essai quand Shopify en propose une, mais il faut choisir un abonnement pour l'ouvrir au public.",
+      ] },
       { heading: "Garder un budget de départ raisonnable", paragraphs: [
           "Commence avec la formule de base payée au mois, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos gratuites avant de payer de la publicité. Et calcule ta marge avec tous les frais avant de fixer ton prix.",
           "Pour ne pas payer la création au prix d'une agence, Vigenia crée l'aperçu complet de ta boutique Shopify gratuitement, en quelques minutes : tu vois le résultat avant de dépenser quoi que ce soit.",
