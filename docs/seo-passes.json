@@ -231,6 +231,23 @@
       "fixes": "budget pub chiffré non sourcé retiré de /blog/premiere-vente-shopify",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 01:55",
+      "type": "seo-nuit",
+      "priority": [
+        "/blog/boutique-de-marque-vs-generaliste",
+        "/blog/ameliorer-taux-de-conversion-shopify",
+        "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "/questions/comment-relier-sa-boutique-vigenia-a-shopify",
+        "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "/questions/comment-creer-une-boutique-shopify-quand-on-debute"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "pages questions : titre, description, FAQ et « À lire aussi » possibles ; étapes d'installation Vigenia → Shopify corrigées (2 imports guidés)",
+      "ok": true,
+      "error": null
     }
   ]
 }

@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const x = find(slug);
-  return x ? { title: x.q, description: x.a.slice(0, 155), alternates: { canonical: `/questions/${slug}` } } : {};
+  return x ? { title: x.title ?? x.q, description: x.description ?? x.a.slice(0, 155), alternates: { canonical: `/questions/${slug}` } } : {};
 }
 
 // Une question, sa réponse courte, les étapes et les conseils ; puis d'autres questions du même thème.
@@ -25,7 +25,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
   const x = find(slug);
   if (!x) notFound();
   const same = QUESTIONS.filter((o) => o.cat === x.cat && o.q !== x.q).slice(0, 8);
-  const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: [x.a, ...(x.details ?? []).map((d) => d.p), ...(x.steps ?? []), ...(x.tips ?? [])].join(" ") } }] };
+  const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: [x.a, ...(x.details ?? []).map((d) => d.p), ...(x.steps ?? []), ...(x.tips ?? [])].join(" ") } }, ...(x.faq ?? []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))] };
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
@@ -53,6 +53,25 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
             <h2 className="text-xl font-semibold">Nos conseils</h2>
             <ul className="mt-3 list-disc space-y-1.5 pl-5 text-[15px] text-fg-muted">{x.tips.map((t) => <li key={t}>{t}</li>)}</ul>
           </section>
+        )}
+        {x.faq && x.faq.length > 0 && (
+          <section className="mt-8">
+            <h2 className="text-xl font-semibold">Questions fréquentes</h2>
+            <div className="mt-3 space-y-4 text-[15px] leading-relaxed text-fg-muted">
+              {x.faq.map((f) => (
+                <div key={f.q}>
+                  <h3 className="font-semibold text-fg">{f.q}</h3>
+                  <p className="mt-1">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+        {x.links && x.links.length > 0 && (
+          <nav className="mt-8" aria-label="À lire aussi">
+            <h2 className="text-xl font-semibold">À lire aussi</h2>
+            <ul className="mt-3 space-y-1.5 text-[15px]">{x.links.map((l) => <li key={l.href}><Link href={l.href} className="text-accent hover:underline">{l.label}</Link></li>)}</ul>
+          </nav>
         )}
         <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>

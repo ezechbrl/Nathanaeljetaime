@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 36,
+    "next": 42,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -198,7 +198,13 @@
       "/blog/creer-boutique-shopify-avec-ia",
       "/blog/creer-boutique-shopify-sans-coder",
       "/blog/creer-boutique-shopify-etapes",
-      "/blog/fiche-produit-qui-convertit"
+      "/blog/fiche-produit-qui-convertit",
+      "/blog/boutique-de-marque-vs-generaliste",
+      "/blog/ameliorer-taux-de-conversion-shopify",
+      "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+      "/questions/comment-relier-sa-boutique-vigenia-a-shopify",
+      "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+      "/questions/comment-creer-une-boutique-shopify-quand-on-debute"
     ]
   }
 }
