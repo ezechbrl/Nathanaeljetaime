@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 54,
+    "next": 60,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -216,7 +216,13 @@
       "/questions/amazon-ou-boutique-shopify-que-choisir",
       "/questions/comment-ameliorer-le-referencement-de-sa-boutique-shopify",
       "/questions/comment-ajouter-un-blog-sur-sa-boutique-shopify",
-      "/questions/comment-ajouter-un-collaborateur-sur-sa-boutique-shopify"
+      "/questions/comment-ajouter-un-collaborateur-sur-sa-boutique-shopify",
+      "/questions/pourquoi-ma-boutique-shopify-est-lente",
+      "/questions/comment-ajouter-paypal-sur-sa-boutique-shopify",
+      "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+      "/questions/comment-faire-des-photos-produit-avec-l-ia",
+      "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+      "/questions/comment-voir-les-statistiques-de-sa-boutique-shopify"
     ]
   }
 }
