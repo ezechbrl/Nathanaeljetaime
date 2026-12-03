@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 78,
+    "next": 84,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -240,7 +240,13 @@
       "/questions/comment-creer-une-offre-2-achetes-1-offert-sur-shopify",
       "/questions/comment-creer-une-marque-a-partir-d-un-produit-de-dropshipping",
       "/questions/est-ce-que-shopify-est-payant",
-      "/questions/comment-ajouter-un-produit-sur-shopify"
+      "/questions/comment-ajouter-un-produit-sur-shopify",
+      "/questions/comment-connecter-un-nom-de-domaine-a-shopify",
+      "/questions/quel-theme-shopify-choisir-pour-debuter",
+      "/questions/comment-ajouter-des-avis-clients-sur-shopify",
+      "/questions/comment-faire-une-reduction-sur-shopify",
+      "/questions/comment-commencer-le-dropshipping-sans-argent",
+      "/questions/le-dropshipping-est-il-encore-rentable"
     ]
   }
 }

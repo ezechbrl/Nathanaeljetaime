@@ -350,6 +350,23 @@
       "fixes": "",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 08:58",
+      "type": "seo-nuit",
+      "priority": [
+        "/questions/comment-connecter-un-nom-de-domaine-a-shopify",
+        "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "/questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "/questions/comment-faire-une-reduction-sur-shopify",
+        "/questions/comment-commencer-le-dropshipping-sans-argent",
+        "/questions/le-dropshipping-est-il-encore-rentable"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": null
     }
   ]
 }
