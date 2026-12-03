@@ -316,6 +316,23 @@
       "fixes": "",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 06:58",
+      "type": "seo-nuit",
+      "priority": [
+        "/questions/comment-fixer-son-prix-en-dropshipping",
+        "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique",
+        "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "/questions/comment-creer-une-carte-cadeau-sur-shopify",
+        "/questions/comment-passer-une-commande-aliexpress-pour-un-client-de-sa-boutique",
+        "/questions/comment-creer-un-formulaire-de-contact-sur-shopify"
+      ],
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": null
     }
   ]
 }

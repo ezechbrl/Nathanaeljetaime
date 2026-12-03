@@ -160,7 +160,7 @@
     "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
   ],
   "night": {
-    "next": 66,
+    "next": 72,
     "round": 1,
     "done": [
       "/boutique-shopify-cle-en-main",
@@ -228,7 +228,13 @@
       "/questions/peut-on-utiliser-les-photos-aliexpress-sur-sa-boutique",
       "/questions/comment-creer-une-boutique-en-ligne-gratuitement",
       "/questions/comment-creer-une-collection-automatique-sur-shopify",
-      "/questions/quels-sont-les-autres-fournisseurs-que-aliexpress-pour-le-dropshipping"
+      "/questions/quels-sont-les-autres-fournisseurs-que-aliexpress-pour-le-dropshipping",
+      "/questions/comment-fixer-son-prix-en-dropshipping",
+      "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique",
+      "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+      "/questions/comment-creer-une-carte-cadeau-sur-shopify",
+      "/questions/comment-passer-une-commande-aliexpress-pour-un-client-de-sa-boutique",
+      "/questions/comment-creer-un-formulaire-de-contact-sur-shopify"
     ]
   }
 }
