@@ -152,6 +152,22 @@ export default function TurnkeyPage() {
             <li>Vérifie la boutique sur téléphone : c&apos;est là que la plupart de tes clients achèteront.</li>
             <li>Publie tes premières vidéos du produit avec le lien de ta boutique (<Link href="/blog/trouver-premiers-clients-boutique-en-ligne" className="text-accent hover:underline">trouver ses premiers clients</Link>).</li>
           </ol>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique mono-produit ou multi-produits : laquelle demander ?</h2>
+          <p>Une boutique mono-produit est construite autour d&apos;un seul produit phare : la page d&apos;accueil, les arguments et les visuels parlent tous de lui. C&apos;est le format le plus simple pour tester une idée, car ton message est clair et tes vidéos renvoient toutes vers la même page. Une boutique multi-produits présente une petite gamme dans un même univers, par exemple tout pour les chats : elle rassure les visiteurs qui reviennent, mais demande plus de photos, plus de fiches et un choix de produits cohérent.</p>
+          <p>Pour un premier lancement, pars plutôt d&apos;un produit phare et de deux ou trois compléments du même univers. Tu élargiras quand tu sauras ce que tes clients achètent vraiment. Avec Vigenia, colle le lien de ton produit phare : la boutique est construite autour de lui. Pas encore d&apos;idée ? Parcours nos <Link href="/idees-produits" className="text-accent hover:underline">72 idées de produits à vendre</Link>.</p>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Ce qu&apos;une boutique clé en main ne comprend jamais</h2>
+          <p>Même la boutique la plus complète laisse des frais et des tâches de ton côté. Mieux vaut les connaître avant de commander, quel que soit le prestataire :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>L&apos;abonnement Shopify, payé directement à Shopify : vérifie le prix à jour sur leur site officiel.</li>
+            <li>Le produit lui-même : l&apos;échantillon, puis le coût de chaque commande chez ton fournisseur.</li>
+            <li>Le nom de domaine, s&apos;il n&apos;est pas prévu dans l&apos;offre que tu choisis.</li>
+            <li>La publicité, si tu décides d&apos;en faire.</li>
+            <li>Les démarches pour vendre en règle (statut, déclaration des ventes) : le site service-public.fr donne les règles officielles.</li>
+            <li>Le temps pour faire connaître ta boutique : vidéos, réseaux sociaux, réponses aux clients.</li>
+          </ul>
+          <p>Pour les démarches, commence par notre réponse : <Link href="/questions/faut-il-un-statut-pour-faire-du-dropshipping" className="text-accent hover:underline">faut-il un statut pour vendre en ligne ?</Link> Et pour le budget complet, lis <Link href="/blog/combien-coute-boutique-shopify" className="text-accent hover:underline">combien coûte vraiment une boutique Shopify</Link>.</p>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Voir des exemples avant de te décider</h2>
+          <p>Le plus simple pour juger une boutique clé en main, c&apos;est d&apos;en voir. Parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques créées avec Vigenia</Link>, puis <Link href="/quiz" className="text-accent hover:underline">génère gratuitement l&apos;aperçu de la tienne</Link> pour comparer avec ton idée avant de payer quoi que ce soit.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Clé en main ou créer sa boutique soi-même ?</h2>
           <p>Créer seul ne coûte que ton temps, mais il faut écrire les textes, faire ou retoucher les photos, choisir le thème et tout régler : pour un débutant, ça peut prendre plusieurs semaines. Une boutique clé en main te fait gagner cette construction, pour passer directement au test du produit. On compare les deux en détail dans <Link href="/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir" className="text-accent hover:underline">boutique clé en main ou créer soi-même : que choisir ?</Link>, et les étapes à la main sont dans <Link href="/blog/creer-boutique-shopify-etapes" className="text-accent hover:underline">créer une boutique Shopify en 7 étapes</Link>.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Clé en main ne veut pas dire « rien à faire »</h2>

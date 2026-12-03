@@ -10,6 +10,9 @@ import { POSTS, postFaq } from "@/lib/content/blog";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { formatDate } from "@/lib/format";
 
+// Ancre d'un intertitre (pour le sommaire et les liens « aller à la section » de Google).
+const anchor = (h: string) => h.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
 export function generateStaticParams() {
   return POSTS.map((p) => ({ slug: p.slug }));
 }
@@ -58,10 +61,21 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </Container>
         </header>
         <Container className="max-w-[760px]">
+          {/* Sommaire : liens vers chaque partie de l'article (utile aux lecteurs et à Google). */}
+          {post.sections.filter((s) => s.heading).length >= 5 && (
+            <nav aria-label="Sommaire" className="mb-10 rounded-card border border-white/10 p-5">
+              <p className="text-sm font-semibold text-fg">Sommaire</p>
+              <ol className="mt-3 space-y-1.5 text-[15px]">
+                {post.sections.filter((s) => s.heading).map((s) => (
+                  <li key={s.heading}><a href={`#${anchor(s.heading!)}`} className="text-fg-muted hover:text-accent">{s.heading}</a></li>
+                ))}
+              </ol>
+            </nav>
+          )}
           <div className="space-y-10 text-[17px] leading-[1.75] text-fg-muted">
             {post.sections.map((s, i) => (
               <section key={i}>
-                {s.heading && <h2 className="mb-4 text-2xl tracking-tight text-fg">{s.heading}</h2>}
+                {s.heading && <h2 id={anchor(s.heading)} className="mb-4 scroll-mt-28 text-2xl tracking-tight text-fg">{s.heading}</h2>}
                 {s.paragraphs.map((p, j) => <p key={j} className="mb-4">{p}</p>)}
                 {s.list && <ul className="mt-2 space-y-2 border-l border-accent/30 pl-5">{s.list.map((l) => <li key={l}>{l}</li>)}</ul>}
               </section>
