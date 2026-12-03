@@ -394,6 +394,20 @@
       "fixes": "fin du 1er tour : 100 pages renforcées ; 2e tour lancé",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-03 19:30",
+      "type": "seo-nuit",
+      "priority": [
+        "/blog/trouver-nom-boutique-en-ligne",
+        "/blog/trouver-fournisseur-dropshipping",
+        "/questions (38 dernières du top 100)"
+      ],
+      "reinforced_count": 40,
+      "created": [],
+      "fixes": "fin du 2e tour : titres et descriptions Google pour les 38 articles, sommaire et fil d'Ariane sur les articles et les questions, 36 articles et 62 questions du top 100 approfondis (nouvelles parties et questions fréquentes, sans doublon), pages clé en main et idées de produits enrichies",
+      "ok": true,
+      "error": null
     }
   ]
 }
