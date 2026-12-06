@@ -8,7 +8,7 @@ type FooterLink = readonly [href: string, label: string, only?: "d" | "m"];
 const COLUMNS: { title: string; desktopOnly?: boolean; links: FooterLink[] }[] = [
   {
     title: "Produit",
-    links: [["/demo", "Comment ça marche"], ["/tarifs", "Tarifs"], ["/exemples", "Exemples"], ["/produit", "Fonctionnalités"], ["/nouveautes", "Nouveautés", "d"]],
+    links: [["/demo", "Comment ça marche"], ["/tarifs", "Tarifs"], ["/exemples", "Exemples"], ["/produit", "Fonctionnalités"], ["/nouveautes", "Nouveautés", "d"], ["/connexion", "Connexion", "m"]],
   },
   {
     title: "Ressources",
@@ -26,7 +26,7 @@ const LEGAL: FooterLink[] = [
   ["/legal/confidentialite", "Confidentialité"],
   ["/legal/cgv", "CGV"],
   ["/legal/cgu", "CGU"],
-  ["/legal/conditions-affiliation", "Conditions d'affiliation"],
+  ["/legal/conditions-affiliation", "Conditions d'affiliation", "d"],
 ];
 
 const visibility = (only?: "d" | "m") => (only === "d" ? "hidden sm:block" : only === "m" ? "sm:hidden" : undefined);
@@ -34,7 +34,7 @@ const visibility = (only?: "d" | "m") => (only === "d" ? "hidden sm:block" : onl
 export function Footer() {
   return (
     <footer className="relative mt-12 border-t border-white/[0.06] sm:mt-24">
-      <div className="mx-auto max-w-[1200px] px-5 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto max-w-[1200px] px-5 pb-24 pt-10 sm:px-6 sm:py-14">
         <div className="flex flex-col gap-9 sm:flex-row sm:justify-between">
           <div>
             <Logo />
@@ -57,17 +57,14 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-10 border-t border-white/[0.06] pt-6 sm:mt-12">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-xs">
-              {LEGAL.map(([href, label]) => (
-                <li key={href}><Link href={href} className="text-fg-muted transition-colors hover:text-fg">{label}</Link></li>
-              ))}
-            </ul>
-            <p className="text-xs text-fg-faint">© {new Date().getFullYear()} {site.name} · Fait en France</p>
-          </div>
-          <p className="mt-4 max-w-2xl text-[11px] leading-relaxed text-fg-faint">
-            Shopify est une marque de Shopify Inc. {site.name} est un service indépendant, non approuvé par Shopify, et membre de son programme d&apos;affiliation.
+        <div className="mt-8 border-t border-white/[0.06] pt-5 sm:mt-12 sm:pt-6">
+          <ul className="flex flex-wrap gap-x-3.5 gap-y-1 text-[11px] sm:gap-x-4 sm:text-xs">
+            {LEGAL.map(([href, label, only]) => (
+              <li key={href} className={visibility(only)}><Link href={href} className="text-fg-faint transition-colors hover:text-fg">{label}</Link></li>
+            ))}
+          </ul>
+          <p className="mt-2.5 max-w-2xl text-[10.5px] leading-relaxed text-fg-faint sm:text-[11px]">
+            © {new Date().getFullYear()} {site.name} · Fait en France. Shopify est une marque de Shopify Inc. {site.name}, service indépendant non approuvé par Shopify, est membre de son programme d&apos;affiliation.
           </p>
         </div>
       </div>

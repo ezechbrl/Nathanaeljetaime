@@ -4,7 +4,7 @@ import { Check, Link2, PenLine } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 
-// Démo de l'accueil : deux vrais enregistrements de l'app. Les deux onglets sont sous la vidéo ; une ligne verte avance pendant
+// Démo de l'accueil : deux vrais enregistrements de l'app. Les deux onglets sont sous la vidéo, une ligne verte avance dessous pendant
 // la lecture (environ 12 s par démo), une liste se coche au fil de la vidéo, puis on passe à l'autre démo.
 const DEMOS = [
   { id: "start", label: "Décrire", icon: PenLine, title: "Une phrase, une boutique", steps: ["Tu décris ton idée en une phrase", "L'IA écrit les textes et crée les photos", "Ta boutique est prête", "Tu modifies tout en parlant à l'IA"] },
@@ -65,10 +65,6 @@ export function LpDemo() {
         </ul>
       </div>
       <div className="mx-auto mt-6 w-full max-w-[560px]">
-        {/* Ligne vert électrique au-dessus des deux onglets : elle avance avec la démo. */}
-        <div className="mb-4 h-[3px] overflow-hidden rounded-full bg-white/10">
-          <div className="h-full rounded-full bg-[#3dff9a] shadow-[0_0_12px_#3dff9a] transition-[width] duration-200 ease-linear" style={{ width: `${p * 100}%` }} />
-        </div>
         <div role="tablist" aria-label="Démonstrations" className="grid grid-cols-2 gap-3">
           {DEMOS.map((x, k) => {
             const on = k === i; const I = x.icon;
@@ -78,6 +74,10 @@ export function LpDemo() {
               </button>
             );
           })}
+        </div>
+        {/* Ligne vert électrique sous les deux onglets : elle avance avec la démo (comme avant). */}
+        <div className="mt-3 h-[3px] overflow-hidden rounded-full bg-white/10">
+          <div className="h-full rounded-full bg-[#3dff9a] shadow-[0_0_12px_#3dff9a] transition-[width] duration-200 ease-linear" style={{ width: `${p * 100}%` }} />
         </div>
       </div>
       <p className="mt-4 text-center text-[13px] text-fg-faint">Vrai enregistrement de l'app, accéléré.</p>
