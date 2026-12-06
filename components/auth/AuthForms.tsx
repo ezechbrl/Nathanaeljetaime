@@ -7,6 +7,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Button, Spinner } from "@/components/ui/Button";
 import * as api from "@/lib/api/client";
+import { EmailDomainHelp } from "@/components/ui/EmailDomainHelp";
 
 const ERRORS: Record<string, string> = {
   signature: "La connexion Shopify n'a pas pu être vérifiée. Réessaie.",
@@ -167,6 +168,7 @@ export function ShopifyForm({ next, cta = "Connecter", onBeforeRedirect, withEma
             <>
               <label htmlFor="shop-email" className="mt-3 block text-sm font-medium">Ton e-mail</label>
               <input id="shop-email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="toi@exemple.com" className="field mt-2" />
+              <EmailDomainHelp value={email} onPick={setEmail} />
             </>
           )}
           {error && <p role="alert" className="mt-2 text-sm text-bad">{error}</p>}
@@ -296,6 +298,7 @@ function EmailOption({ next, startOpen = false, primary = false }: { next: strin
     <form onSubmit={submit} className="space-y-3">
       <label htmlFor="email" className="block text-sm font-medium text-white">Ton adresse e-mail</label>
       <input id="email" type="email" required autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="toi@exemple.com" className="field h-14 text-[16px]" />
+      <EmailDomainHelp value={email} onPick={setEmail} />
       {error && <p role="alert" className="text-sm text-bad">{error}</p>}
       <Button type="submit" variant={primary ? "primary" : "secondary"} size="lg" className="h-14 w-full text-[16px]" disabled={state === "loading"}>
         {state === "loading" ? <Spinner /> : <>Continuer <ArrowRight className="h-4 w-4" /></>}

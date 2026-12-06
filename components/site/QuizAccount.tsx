@@ -4,6 +4,7 @@ import { ArrowRight, Check, Lock } from "lucide-react";
 import { useState } from "react";
 import { Spinner } from "@/components/ui/Button";
 import * as api from "@/lib/api/client";
+import { EmailDomainHelp } from "@/components/ui/EmailDomainHelp";
 
 // Étape « compte » du quiz : l'e-mail suffit, sans code. Nouvelle adresse : le compte est créé et connecté
 // tout de suite. Adresse déjà inscrite sur un autre appareil : on ne demande rien ici, le quiz continue
@@ -36,6 +37,7 @@ export function QuizAccount({ onDone }: { onDone: (loggedIn: boolean) => void })
       <form onSubmit={submit}>
         <label htmlFor="quiz-email" className="block text-sm font-semibold text-white">Ton adresse e-mail</label>
         <input id="quiz-email" type="email" required autoFocus autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="toi@exemple.com" className="field mt-2 h-14 text-[16px]" />
+        <EmailDomainHelp value={email} onPick={setEmail} />
         <button type="submit" disabled={loading} className="mt-3 flex h-14 w-full items-center justify-center gap-2 rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] glow-hover text-[16px] font-semibold text-white disabled:opacity-60">
           {loading ? <Spinner /> : <>Voir ma boutique <ArrowRight className="h-5 w-5" /></>}
         </button>

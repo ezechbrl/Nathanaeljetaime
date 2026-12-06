@@ -11,6 +11,8 @@ import type { StorePlan } from "@/lib/store-schema";
 
 export const maxDuration = 300;
 
+const TEST_ACCOUNT = /^(ezechiel\.barrellon|zouzou\.barrellon)|@shopify\.com$/i;
+
 // Tâche quotidienne (Vercel Cron, voir vercel.json) : statistiques Shopify + recommandations de l'IA.
 export async function GET(req: Request) {
   const secret = env.cronSecret();
@@ -31,8 +33,10 @@ export async function GET(req: Request) {
       if (rows.length) await db().from("metrics_daily").upsert(rows, { onConflict: "store_id,date" });
 
       // Sans abonnement : statistiques seulement, pas de recommandations (pas de coût d'IA).
-      const owner = must(await db().from("users").select("plan").eq("id", s.user_id).maybeSingle()) as { plan: string } | null;
+      const owner = must(await db().from("users").select("plan, email").eq("id", s.user_id).maybeSingle()) as { plan: string; email: string | null } | null;
       if (!owner || owner.plan === "free") { report[s.id] = "sans abonnement"; continue; }
+      // Comptes de test du fondateur : pas de recommandations (environ 0,68 $ d'IA par jour économisés).
+      if (TEST_ACCOUNT.test(owner.email ?? "")) { report[s.id] = "compte de test"; continue; }
       // Client bloqué (budget d'IA atteint) : on enregistre les stats mais pas de nouvelles recommandations.
       if ((await aiBlock(s.user_id))?.reason === "week") { report[s.id] = "budget IA de la semaine atteint"; continue; }
       const previous = (must(await db().from("recommendations").select("title").eq("store_id", s.id).order("created_at", { ascending: false }).limit(15)) as { title: string }[]).map((r) => r.title);

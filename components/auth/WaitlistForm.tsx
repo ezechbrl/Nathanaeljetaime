@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
+import { EmailDomainHelp } from "@/components/ui/EmailDomainHelp";
 import { ApiClientError, joinWaitlist } from "@/lib/api/client";
 import { PLANS, WAITLIST_PRICES, euro, withOffer } from "@/lib/content/pricing";
 
@@ -62,6 +63,7 @@ export function WaitlistForm() {
           <Mail className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-fg-faint" />
           <input id="wl-email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="toi@exemple.fr" className="field pl-10" />
         </div>
+        <EmailDomainHelp value={email} onPick={setEmail} />
       </div>
       <div>
         <label htmlFor="wl-brief" className="text-sm text-fg-muted">Ce que tu veux vendre <span className="text-fg-faint">(facultatif)</span></label>
