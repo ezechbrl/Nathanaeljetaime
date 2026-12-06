@@ -17,6 +17,17 @@ function sourceOf(src: string) {
   return known.find(([r]) => r.test(host))?.[1] ?? host.slice(0, 40);
 }
 
+// Lien cliqué dans une appli (bio TikTok, story Instagram…) : l'appli n'envoie souvent pas d'où l'on vient,
+// la visite semblait « directe ». Son navigateur intégré se reconnaît à sa signature.
+function inAppSource(ua: string) {
+  if (/musical_ly|BytedanceWebview|TikTok|trill_/i.test(ua)) return "tiktok";
+  if (/Instagram/.test(ua)) return "instagram";
+  if (/FBAN|FBAV|FB_IAB/.test(ua)) return "facebook";
+  if (/Snapchat/i.test(ua)) return "snapchat";
+  if (/LinkedInApp/.test(ua)) return "linkedin";
+  return null;
+}
+
 // Visiteur connecté : sa visite (et celles d'avant l'inscription, même navigateur) est reliée à son compte.
 // On ne lit la session de connexion que si son cookie est là, et une seule fois par visite.
 async function linkUser(req: Request, sid: string, vid?: string) {
@@ -44,7 +55,8 @@ export const POST = route(async (req) => {
     if (!row.user_id) await linkUser(req, sid, vid);
     return noContent();
   }
-  const source = sourceOf(src ?? "");
+  const fromLink = sourceOf(src ?? "");
+  const source = fromLink === "direct" ? inAppSource(ua) ?? "direct" : fromLink;
   await db().from("site_sessions").upsert({
     id: sid, path: page, entry: page, last_seen: now, source,
     device: /iPad|Tablet/i.test(ua) ? "tablette" : /Mobi|Android|iPhone/i.test(ua) ? "mobile" : "ordinateur",

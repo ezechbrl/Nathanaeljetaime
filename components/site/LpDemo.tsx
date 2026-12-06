@@ -16,12 +16,24 @@ export function LpDemo() {
   const [i, setI] = useState(0);
   const [p, setP] = useState(0);
   const ref = useRef<HTMLVideoElement>(null);
+  const box = useRef<HTMLDivElement>(null);
+  // La vidéo (plus d'1 Mo) ne se charge qu'en approchant de la démo : sur téléphone, le haut de l'accueil s'affiche
+  // et répond plus vite, et ceux qui repartent tout de suite ne la téléchargent pas.
+  const [near, setNear] = useState(false);
   const d = DEMOS[i];
 
-  // Lecture automatique dès l'arrivée sur la page (sans son), sans rien toucher ; on enchaîne les deux démos.
+  useEffect(() => {
+    const el = box.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setNear(true); io.disconnect(); } }, { rootMargin: "0px 0px -100px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  // Lecture automatique (sans son) dès que la démo est proche de l'écran, sans rien toucher ; on enchaîne les deux démos.
   useEffect(() => {
     const v = ref.current;
-    if (!v) return;
+    if (!v || !near) return;
     v.muted = true;
     setP(0);
     const speed = () => { if (v.duration) v.playbackRate = Math.max(1, Math.min(2.5, v.duration / SECONDS)); };
@@ -29,19 +41,18 @@ export function LpDemo() {
     v.addEventListener("loadedmetadata", start);
     start();
     return () => v.removeEventListener("loadedmetadata", start);
-  }, [i]);
+  }, [i, near]);
 
   const step = Math.min(d.steps.length - 1, Math.floor(p * d.steps.length));
   return (
-    <div className="mx-auto w-full max-w-[1000px]">
+    <div ref={box} className="mx-auto w-full max-w-[1000px]">
       <div className="overflow-hidden rounded-[24px] border border-[#3dff9a]/25 bg-[#0b1512] p-1.5 shadow-[0_40px_120px_-40px_rgb(20_184_134/0.55)]">
         <video
           key={d.id}
           ref={ref}
           muted
-          autoPlay
           playsInline
-          preload="auto"
+          preload={near ? "auto" : "none"}
           poster={`/videos/demo-${d.id}-end.jpg`}
           onTimeUpdate={(e) => { const v = e.currentTarget; if (v.duration) setP(v.currentTime / v.duration); }}
           onEnded={() => setI((k) => (k + 1) % DEMOS.length)}
