@@ -18,7 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = IDEA_PAGES.find((x) => x.slug === slug);
   if (!p) return {};
-  return { title: p.title, description: p.description, alternates: { canonical: `/idees-produits/${p.slug}` } };
+  const description = p.description.length < 120 ? `${p.description} Prix de vente : ${p.price.charAt(0).toLowerCase()}${p.price.slice(1)}` : p.description;
+  return { title: p.title, description, alternates: { canonical: `/idees-produits/${p.slug}` } };
 }
 
 const quizLink = (brief: string) => `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;

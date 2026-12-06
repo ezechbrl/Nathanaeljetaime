@@ -17,7 +17,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const t = find(slug);
   if (!t) return {};
-  return { title: `${t.term} : définition simple (e-commerce)`, description: `${t.def} Exemple concret et conseil pour ta boutique en ligne.`, alternates: { canonical: `/lexique/${slug}` } };
+  const title = `${t.term} : définition simple et exemple (e-commerce)`;
+  const ex = /^[A-ZÀ-Ý][a-zà-ÿ]/.test(t.example) ? t.example.charAt(0).toLowerCase() + t.example.slice(1) : t.example;
+  let description = `${t.def} Exemple : ${ex}`;
+  if (description.length < 120) description += ` Conseil : ${t.tip}`;
+  return { title: title.length > 55 ? { absolute: title } : title, description, alternates: { canonical: `/lexique/${slug}` } };
 }
 
 // Une page par mot du lexique : définition, exemple, conseil, mots liés.

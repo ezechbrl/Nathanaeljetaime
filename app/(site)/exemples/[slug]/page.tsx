@@ -16,7 +16,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const s = SHOWCASE.find((x) => x.slug === slug);
-  return s ? { title: `${s.name} : exemple de boutique Shopify créée avec l'IA`, description: s.brief, alternates: { canonical: `/exemples/${s.slug}` } } : {};
+  if (!s) return {};
+  let description = `${s.brief} Boutique ${s.name} créée avec l'IA de Vigenia`;
+  for (const h of s.highlights) { const next = `${description}${description.includes(" : ") ? ", " : " : "}${h.charAt(0).toLowerCase()}${h.slice(1)}`; if (next.length > 158) break; description = next; }
+  return { title: `${s.name} : exemple de boutique Shopify créée avec l'IA`, description: `${description}.`, alternates: { canonical: `/exemples/${s.slug}` } };
 }
 
 export default async function ExamplePage({ params }: { params: Promise<{ slug: string }> }) {

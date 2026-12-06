@@ -30,7 +30,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
     slug: "generateur-de-slogan", tool: "slogan",
     title: "Générateur de slogan gratuit pour ta boutique (IA)",
     h1: "Générateur de slogan gratuit",
-    description: "Trouve un slogan court et percutant pour ta marque ou ta boutique en ligne. Gratuit, sans inscription.",
+    description: "Trouve un slogan court et percutant pour ta marque ou ta boutique en ligne : l'IA te propose 6 slogans de moins de 8 mots à tester. Gratuit, sans inscription.",
     intro: "Donne le nom de ta marque et ce que tu vends : l'IA écrit 6 slogans de moins de 8 mots, à mettre en haut de ta boutique, sur ta bio Instagram ou sur ton emballage.",
     steps: ["Écris le nom de ta marque.", "Dis en quelques mots ce que tu vends.", "Clique sur « Générer » et copie le slogan qui te ressemble."],
     faq: [
@@ -43,7 +43,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
     slug: "generateur-description-produit", tool: "product-description",
     title: "Générateur de description produit gratuit (Shopify, IA)",
     h1: "Générateur de description produit gratuit",
-    description: "Écris une description produit qui donne envie d'acheter, prête à coller dans Shopify. Gratuit, sans inscription.",
+    description: "Écris une description produit qui donne envie d'acheter, avec une accroche et 3 à 5 bénéfices, prête à coller dans Shopify. Gratuit, sans inscription.",
     intro: "Colle le nom de ton produit et ses caractéristiques : l'IA écrit une description claire avec une accroche et une liste de bénéfices, prête à coller dans ta fiche produit Shopify.",
     steps: ["Écris le nom de ton produit.", "Ajoute ses caractéristiques (matière, taille, usage…).", "Clique sur « Générer » et copie le texte ou le HTML pour Shopify."],
     faq: [
@@ -56,7 +56,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
     slug: "generateur-faq-produit", tool: "faq",
     title: "Générateur de FAQ produit gratuit (IA)",
     h1: "Générateur de FAQ produit gratuit",
-    description: "Les questions que tes clients se posent avant d'acheter, avec les réponses. Gratuit, sans inscription.",
+    description: "Génère la FAQ de ta fiche produit : 6 questions que tes clients se posent avant d'acheter, avec des réponses claires à copier. Gratuit, sans inscription.",
     intro: "Une bonne FAQ rassure et évite les questions par message. Décris ton produit : l'IA écrit 6 questions-réponses que tes clients se posent avant d'acheter.",
     steps: ["Écris le nom de ton produit.", "Ajoute ses caractéristiques principales.", "Clique sur « Générer », relis et copie les réponses."],
     faq: [
@@ -82,7 +82,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
     slug: "generateur-legende-instagram", tool: "instagram-caption",
     title: "Générateur de légende Instagram gratuit (IA)",
     h1: "Générateur de légende Instagram gratuit",
-    description: "Des légendes Instagram courtes avec emojis et hashtags pour tes posts et stories produit. Gratuit, sans inscription.",
+    description: "4 légendes Instagram courtes avec emojis et hashtags pour tes posts et stories produit, prêtes à copier-coller. Gratuit, sans inscription.",
     intro: "Décris ton produit et ce que tu veux mettre en avant : l'IA écrit 4 légendes courtes avec quelques emojis et des hashtags, prêtes à copier.",
     steps: ["Écris le nom de ton produit.", "Dis ce que tu veux mettre en avant (nouveauté, offre…).", "Clique sur « Générer » et copie la légende."],
     faq: [

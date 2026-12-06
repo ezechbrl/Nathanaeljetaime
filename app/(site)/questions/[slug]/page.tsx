@@ -18,8 +18,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const x = find(slug);
   if (!x) return {};
   // Titre long : on retire « · Vigenia » pour que Google ne coupe pas la fin du titre.
-  const t = x.title ?? x.q;
-  return { title: t.length > 52 ? { absolute: t } : t, description: x.description ?? x.a.slice(0, 155), alternates: { canonical: `/questions/${slug}` } };
+  // Question courte : on précise ce que la page apporte (étapes ou conseils réellement présents sur la page).
+  const n = x.steps?.length ?? 0, k = x.tips?.length ?? 0;
+  const extra = n > 1 ? `Réponse en ${n} étapes` : k > 1 ? `Réponse et ${k} conseils` : k === 1 ? "Réponse et un conseil" : "La réponse simple";
+  const t = x.title ?? (x.q.length < 40 ? `${x.q}${x.q.endsWith("?") ? " " : " : "}${x.q.endsWith("?") ? extra : extra.toLowerCase()}` : x.q);
+  // Réponse courte : on ajoute le premier conseil pour une description plus utile.
+  const d = x.description ?? (x.a.length < 120 && x.tips?.[0] ? `${x.a} ${x.tips[0]}${/[.!?…]$/.test(x.tips[0]) ? "" : "."}` : x.a);
+  return { title: t.length > 52 ? { absolute: t } : t, description: d.length > 160 ? `${d.slice(0, 157).replace(/\s+\S*$/, "")}…` : d, alternates: { canonical: `/questions/${slug}` } };
 }
 
 // Une question, sa réponse courte, les étapes et les conseils ; puis d'autres questions du même thème.

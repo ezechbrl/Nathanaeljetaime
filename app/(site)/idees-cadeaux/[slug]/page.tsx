@@ -18,7 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const g = GIFT_GUIDES.find((x) => x.slug === slug);
   if (!g) return {};
-  return { title: `Idée cadeau pour ${g.who} : ${g.picks.length} idées`, description: `${g.intro} Notre sélection de ${g.picks.length} idées cadeaux pour ${g.who}.`, alternates: { canonical: `/idees-cadeaux/${slug}` } };
+  const title = `Idée cadeau pour ${g.who} : ${g.picks.length} idées à offrir et notre conseil`;
+  return { title: title.length > 55 ? { absolute: title } : title, description: `${g.intro} Notre sélection de ${g.picks.length} idées cadeaux pour ${g.who}.`, alternates: { canonical: `/idees-cadeaux/${slug}` } };
 }
 
 // Une sélection d'idées cadeaux par personne, avec un lien vers la page de chaque produit.

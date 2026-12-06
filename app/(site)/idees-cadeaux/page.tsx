@@ -6,7 +6,7 @@ import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 
 export const metadata: Metadata = {
   title: "Idées cadeaux : trouve le bon cadeau pour chaque personne",
-  description: "Idées cadeaux pour maman, papa, ado, gamer, sportif, amoureux des animaux, naissance, Noël et petits budgets.",
+  description: "Idées cadeaux pour maman, papa, ado, gamer, sportif, amoureux des animaux, naissance, Noël et petits budgets. Des sélections simples, avec un conseil pour chaque personne.",
   alternates: { canonical: "/idees-cadeaux" },
 };
 
