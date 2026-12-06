@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) return {};
   const title = p.seoTitle ?? p.title;
   const description = p.seoDescription ?? p.excerpt;
-  return { title, description, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title, description, publishedTime: p.date, modifiedTime: p.updated ?? p.date } };
+  return { title, description, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title, description, publishedTime: p.date, modifiedTime: p.updated ?? p.date, siteName: "Vigenia", locale: "fr_FR", url: `/blog/${p.slug}`, images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Vigenia : ta boutique Shopify prête à vendre en 3 minutes" }] } };
 }
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {

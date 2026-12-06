@@ -59,6 +59,31 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   const [menuOpen, setMenuOpen] = useState(false);
   const [cart, setCart] = useState<{ qty: number; unit: number; label: string } | null>(null);
   const [cartOpen, setCartOpen] = useState(false);
+  const cartRef = useRef<HTMLElement>(null);
+  // Le panier prend exactement la hauteur visible de l'aperçu (cadre qui défile ou fenêtre) : le total et le
+  // bouton « Passer commande » restent toujours visibles, même dans un petit cadre.
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!cartOpen || !root) return;
+    let sc: HTMLElement | null = root.parentElement;
+    while (sc && sc !== document.body) {
+      const o = getComputedStyle(sc).overflowY;
+      if ((o === "auto" || o === "scroll") && sc.scrollHeight > sc.clientHeight) break;
+      sc = sc.parentElement;
+    }
+    const box = sc && sc !== document.body ? sc : null;
+    const fit = () => {
+      const r = root.getBoundingClientRect();
+      const b = box ? box.getBoundingClientRect() : { top: 0, bottom: window.innerHeight };
+      const h = Math.min(r.bottom, b.bottom) - Math.max(r.top, b.top);
+      if (cartRef.current) cartRef.current.style.height = `${Math.max(300, Math.round(h))}px`;
+    };
+    fit();
+    const target: HTMLElement | Window = box ?? window;
+    target.addEventListener("scroll", fit, { passive: true });
+    window.addEventListener("resize", fit);
+    return () => { target.removeEventListener("scroll", fit); window.removeEventListener("resize", fit); };
+  }, [cartOpen]);
   const go = (p: PreviewPage) => {
     setPageState(p);
     setMenuOpen(false);
@@ -127,6 +152,10 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   const offers = plan.strategy.offers;
   const shipOffer = offers.find((o) => /livraison|shipping/i.test(o));
   const returnOffer = offers.find((o) => /retour|return|échange/i.test(o));
+  // Livraison et retours, sans doublon (l'IA met parfois les deux dans la même phrase).
+  const trustOffers = [...new Set([shipOffer, returnOffer].filter((t): t is string => !!t))];
+  const shipFree = !!shipOffer && /offert|gratuit|free/i.test(shipOffer);
+  const freeFrom = shipFree ? Number(shipOffer!.match(/(\d+(?:[.,]\d{1,2})?)\s*€/)?.[1]?.replace(",", ".")) || 0 : 0;
 
   const Img = ({ a, className: c, ratio }: { a?: Asset; className?: string; ratio?: string }) => (
     <div className={cn("relative overflow-hidden rounded-[18px]", c)} style={{ aspectRatio: ratio, background: `linear-gradient(150deg, ${tint}, ${mix(background, accent, 0.35)})` }}>
@@ -369,7 +398,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
                 <h2 className={cn("text-[2.1rem] leading-[1.04]", H)}>{heroTitle(true)}</h2>
                 <p className="mt-3 text-[15px] opacity-85">{home.heroSubtitle}</p>
                 <div className="mt-6"><Btn light>{home.ctaLabel}</Btn></div>
-                <div className="mt-5 flex flex-col gap-2 text-[13px] opacity-90">{[shipOffer, returnOffer].filter(Boolean).map((t) => <span key={t} className="flex items-start gap-1.5"><Check className="mt-0.5 h-3.5 w-3.5 shrink-0" />{t}</span>)}</div>
+                <div className="mt-5 flex flex-col gap-2 text-[13px] opacity-90">{trustOffers.map((t) => <span key={t} className="flex items-start gap-1.5"><Check className="mt-0.5 h-3.5 w-3.5 shrink-0" />{t}</span>)}</div>
               </div>
             </section>
           ) : imgs.hero ? (
@@ -383,7 +412,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
                 <h2 className={cn("text-[2.9rem] leading-[1.02]", H, mobile && "text-[2.2rem]")}>{heroTitle(true)}</h2>
                 <p className={cn("mt-4 max-w-[36ch] text-[16px] opacity-90", !mobile && layout === "center" && "mx-auto", !mobile && layout === "right" && "ml-auto")}>{home.heroSubtitle}</p>
                 <div className="mt-7"><Btn light>{home.ctaLabel}</Btn></div>
-                <div className={cn("mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[13px] opacity-95", !mobile && layout === "right" && "justify-end", !mobile && layout === "center" && "justify-center")}>{[shipOffer, returnOffer].filter(Boolean).map((t) => <span key={t} className="flex items-center gap-1.5"><Check className="h-3.5 w-3.5" />{t}</span>)}</div>
+                <div className={cn("mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[13px] opacity-95", !mobile && layout === "right" && "justify-end", !mobile && layout === "center" && "justify-center")}>{trustOffers.map((t) => <span key={t} className="flex items-center gap-1.5"><Check className="h-3.5 w-3.5" />{t}</span>)}</div>
               </div></div>
             </section>
           ) : (
@@ -487,34 +516,62 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
       {cartOpen && (
         <div className="absolute inset-0 z-40 flex items-start justify-end" data-no-reveal>
           <button type="button" aria-label="Fermer" onClick={() => setCartOpen(false)} className="absolute inset-0 bg-black/45" />
-          <aside className="sticky top-0 flex h-[min(100vh,820px)] w-full max-w-[380px] flex-col overflow-auto shadow-2xl" style={{ background, color: primary }}>
-            <div className="flex items-center justify-between border-b px-5 py-4" style={{ borderColor: `${primary}1a` }}><p className={cn("text-xl", H)}>Ton panier</p><button type="button" onClick={() => setCartOpen(false)} aria-label="Fermer"><X className="h-5 w-5" /></button></div>
-            {cart ? (
-              <>
-                {shipOffer && <p className="mx-5 mt-4 rounded-[12px] px-3 py-2 text-[12.5px]" style={{ background: tint }}><Truck className="mr-1.5 inline h-3.5 w-3.5" />{shipOffer}</p>}
-                <div className="flex gap-3 px-5 py-4">
-                  <span className="h-20 w-20 shrink-0 overflow-hidden rounded-[12px]"><Img a={imgs.gallery[0]} className="h-full rounded-[12px]" /></span>
-                  <div className="min-w-0 flex-1">
-                    <p className="text-[14px] font-semibold leading-snug">{prod.title}</p>
-                    {cart.label !== prod.title && <p className="text-xs opacity-60">{cart.label}</p>}
-                    <div className="mt-2 flex items-center justify-between">
-                      <span className="inline-flex items-center rounded-full border" style={{ borderColor: `${primary}29` }}>
-                        <button type="button" aria-label="Moins" onClick={() => setCart((c) => (c && c.qty > 1 ? { ...c, qty: c.qty - 1 } : null))} className="grid h-8 w-8 place-items-center"><Minus className="h-3.5 w-3.5" /></button>
-                        <span className="w-6 text-center text-sm tabular-nums">{cart.qty}</span>
-                        <button type="button" aria-label="Plus" onClick={() => setCart((c) => (c ? { ...c, qty: c.qty + 1 } : c))} className="grid h-8 w-8 place-items-center"><Plus className="h-3.5 w-3.5" /></button>
-                      </span>
-                      <strong className="text-sm">{eur(cart.unit * cart.qty)}</strong>
+          <aside ref={cartRef} className="sticky top-0 flex h-[min(100vh,820px)] w-full max-w-[380px] flex-col shadow-2xl" style={{ background, color: primary }}>
+            <div className="flex shrink-0 items-center justify-between border-b px-5 py-4" style={{ borderColor: `${primary}1a` }}><p className={cn("text-xl", H)}>Ton panier</p><button type="button" onClick={() => setCartOpen(false)} aria-label="Fermer"><X className="h-5 w-5" /></button></div>
+            {cart ? (() => {
+              const total = cart.unit * cart.qty;
+              const left = freeFrom - total;
+              const nextPack = bundles.find((b) => b.quantity > cart.qty && b.discountPercent > 0);
+              const perks = [
+                { I: Lock, t: "Paiement sécurisé et chiffré" },
+                // Si la phrase des retours est la même que celle de la livraison, on ne la montre qu'une fois.
+                ...(returnOffer && (returnOffer !== shipOffer || freeFrom > 0) ? [{ I: RotateCcw, t: returnOffer }] : []),
+                ...(prod.guarantee ? [{ I: ShieldCheck, t: prod.guarantee }] : []),
+              ];
+              return (
+                <>
+                  <div className="min-h-0 flex-1 overflow-y-auto">
+                    {freeFrom > 0 ? (
+                      <div className="mx-5 mt-4 rounded-[12px] px-3.5 py-3 text-[12.5px]" style={{ background: tint }}>
+                        <p className="flex items-center gap-1.5"><Truck className="h-3.5 w-3.5 shrink-0" />{left > 0 ? <>Plus que <strong>{eur(left)}</strong> pour la livraison offerte</> : <strong>Livraison offerte débloquée !</strong>}</p>
+                        <div className="mt-2 h-1.5 overflow-hidden rounded-full" style={{ background: `${primary}1f` }}><div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${Math.min(100, (total / freeFrom) * 100)}%`, background: accent }} /></div>
+                      </div>
+                    ) : shipOffer && <p className="mx-5 mt-4 rounded-[12px] px-3 py-2 text-[12.5px]" style={{ background: tint }}><Truck className="mr-1.5 inline h-3.5 w-3.5" />{shipOffer}</p>}
+                    <div className="flex gap-3 px-5 py-4">
+                      <span className="h-20 w-20 shrink-0 overflow-hidden rounded-[12px]"><Img a={imgs.gallery[0]} className="h-full rounded-[12px]" /></span>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-[14px] font-semibold leading-snug">{prod.title}</p>
+                        {cart.label !== prod.title && <p className="text-xs opacity-60">{cart.label}</p>}
+                        <div className="mt-2 flex items-center justify-between">
+                          <span className="inline-flex items-center rounded-full border" style={{ borderColor: `${primary}29` }}>
+                            <button type="button" aria-label="Moins" onClick={() => setCart((c) => (c && c.qty > 1 ? { ...c, qty: c.qty - 1 } : null))} className="grid h-8 w-8 place-items-center"><Minus className="h-3.5 w-3.5" /></button>
+                            <span className="w-6 text-center text-sm tabular-nums">{cart.qty}</span>
+                            <button type="button" aria-label="Plus" onClick={() => setCart((c) => (c ? { ...c, qty: c.qty + 1 } : c))} className="grid h-8 w-8 place-items-center"><Plus className="h-3.5 w-3.5" /></button>
+                          </span>
+                          <strong className="text-sm">{eur(total)}</strong>
+                        </div>
+                      </div>
                     </div>
+                    {nextPack && (
+                      <div className="mx-5 flex items-center justify-between gap-3 rounded-[12px] border border-dashed px-3.5 py-3 text-[12.5px]" style={{ borderColor: `${accent}80` }}>
+                        <p>Économise <strong>{nextPack.discountPercent} %</strong> en prenant « {nextPack.label} »</p>
+                        <button type="button" onClick={() => setCart({ qty: nextPack.quantity, unit: price * (1 - nextPack.discountPercent / 100), label: nextPack.label })} className="shrink-0 rounded-full px-3.5 py-2 text-[12px] font-semibold" style={{ background: accent, color: onAccent }}>Choisir</button>
+                      </div>
+                    )}
+                    <ul className="mx-5 my-4 space-y-2.5 text-[12.5px] leading-snug">
+                      {perks.map(({ I, t }) => <li key={t} className="flex items-start gap-2 opacity-80"><I className="mt-px h-4 w-4 shrink-0" style={{ color: accent }} />{t}</li>)}
+                    </ul>
                   </div>
-                </div>
-                <div className="mt-auto border-t px-5 py-4" style={{ borderColor: `${primary}1a` }}>
-                  <p className="flex justify-between text-[15px]"><span>Total</span><strong>{eur(cart.unit * cart.qty)}</strong></p>
-                  <span className="mt-3 flex items-center justify-center gap-2 rounded-full py-3.5 text-sm font-semibold" style={{ background: accent, color: onAccent }}><Lock className="h-4 w-4" />Passer commande</span>
-                  <PayBadges />
-                  <p className="mt-2 text-center text-[11px] opacity-55">Aperçu : le vrai paiement se fait sur ta boutique Shopify.</p>
-                </div>
-              </>
-            ) : (
+                  <div className="shrink-0 border-t px-5 pb-4 pt-3.5" style={{ borderColor: `${primary}1a` }}>
+                    {shipFree && <p className="flex justify-between text-[13px] opacity-70"><span>Livraison</span><span>{!freeFrom || left <= 0 ? "Offerte" : "Calculée à la commande"}</span></p>}
+                    <p className="mt-1 flex justify-between text-[15px]"><span>Total</span><strong>{eur(total)}</strong></p>
+                    <span className="mt-3 flex items-center justify-center gap-2 rounded-full py-3.5 text-sm font-semibold" style={{ background: accent, color: onAccent }}><Lock className="h-4 w-4" />Passer commande</span>
+                    <PayBadges />
+                    <p className="mt-2 text-center text-[11px] opacity-55">Aperçu : le vrai paiement se fait sur ta boutique Shopify.</p>
+                  </div>
+                </>
+              );
+            })() : (
               <div className="grid flex-1 place-items-center p-6 text-center"><div><p className="text-sm opacity-70">Ton panier est vide.</p><button type="button" onClick={() => { setCartOpen(false); go("produit"); }} className="mt-4 rounded-full px-5 py-3 text-sm font-semibold" style={{ background: accent, color: onAccent }}>Voir le produit</button></div></div>
             )}
           </aside>

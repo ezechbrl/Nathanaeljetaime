@@ -61,6 +61,7 @@ const LAYOUT = `<!doctype html>
       <div class="cart-total"><span>${L("total")}</span><span data-total></span></div>
       <a class="btn btn--block" href="/checkout">${L("checkout")} {% render 'icon', name: 'arrow' %}</a>
       <div class="pays pays--center">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'pay' }}{%- endfor -%}</div>
+      <p class="drawer__secure">{% render 'icon', name: 'lock' %}${L("secure")}</p>
     </div>
   </aside>
   <div class="toast" data-toast role="status" aria-live="polite"></div>
@@ -367,6 +368,8 @@ p{margin:0}
 .drawer__lines{flex:1;overflow:auto;padding:4px 24px}
 .drawer__foot{padding:18px 24px 22px;border-top:1px solid color-mix(in srgb,var(--c-primary) 12%,transparent)}
 .drawer__foot .cart-total{margin:0 0 14px}
+.drawer__secure{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 0 0;font-size:13px;opacity:.7}
+.drawer__secure svg{width:15px;height:15px}
 .line{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--c-primary) 10%,transparent);animation:line-in .4s ease both}
 .line img,.line__ph{width:76px;height:76px;border-radius:14px;object-fit:cover;background:var(--c-tint)}
 .line__t{font-weight:600;font-size:15px;line-height:1.3}

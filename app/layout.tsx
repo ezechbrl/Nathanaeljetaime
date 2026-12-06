@@ -27,7 +27,9 @@ export const metadata: Metadata = {
   description: site.description,
   // Code de validation Google Search Console (balise HTML), à mettre dans Vercel.
   verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
-  openGraph: { title: site.name, description: site.description, type: "website", locale: "fr_FR" },
+  // L'image de partage (logo Vigenia) vient de app/opengraph-image.png et app/twitter-image.png.
+  openGraph: { title: site.name, description: site.description, type: "website", locale: "fr_FR", siteName: site.name, url: "/" },
+  twitter: { card: "summary_large_image", title: site.name, description: site.description },
   appleWebApp: { capable: true, title: site.name, statusBarStyle: "black" },
 };
 
