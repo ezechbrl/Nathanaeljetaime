@@ -2147,6 +2147,7 @@ export const POSTS: BlogPost[] = [
     readingMinutes: 10,
     updated: "2026-12-03",
     links: [
+      { href: "/", label: "Vigenia : créer ta boutique Shopify avec l'IA" },
       { href: "/blog/creer-boutique-shopify-avec-ia", label: "Créer une boutique Shopify avec l'IA" },
       { href: "/boutique-shopify-cle-en-main", label: "Boutique Shopify clé en main" },
       { href: "/questions/comment-creer-une-boutique-shopify-quand-on-debute", label: "Créer une boutique Shopify quand on débute" },
@@ -2249,6 +2250,7 @@ export const POSTS: BlogPost[] = [
     readingMinutes: 10,
     updated: "2026-12-03",
     links: [
+      { href: "/", label: "Vigenia : créer ta boutique Shopify avec l'IA" },
       { href: "/blog/generateur-boutique-shopify-ia", label: "Bien choisir un générateur de boutique IA" },
       { href: "/blog/creer-boutique-shopify-sans-coder", label: "Créer une boutique Shopify sans coder" },
       { href: "/boutique-shopify-cle-en-main", label: "Boutique Shopify clé en main" },
@@ -2297,7 +2299,7 @@ export const POSTS: BlogPost[] = [
     slug: "creer-boutique-shopify-sans-coder",
     title: "Créer une boutique Shopify sans savoir coder : le guide débutant en 7 étapes",
     excerpt: "Comment créer une boutique Shopify sans savoir coder ? Les 7 étapes dans l'ordre (produit, compte, fiche produit, thème, pages, paiements, test), où cliquer dans Shopify, le vocabulaire à connaître, ce qu'il faut préparer, les erreurs de débutant et comment aller plus vite.",
-    seoTitle: "Créer une boutique Shopify sans coder : 7 étapes",
+    seoTitle: "Créer une boutique Shopify sans coder : guide débutant",
     seoDescription: "Créer ta boutique Shopify sans savoir coder : le guide débutant en 7 étapes, du compte au premier produit, avec thème, pages, paiement et livraison.",
     category: "Shopify",
     date: "2026-11-06",

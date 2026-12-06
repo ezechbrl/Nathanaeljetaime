@@ -8,7 +8,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Globe2, Languages, Layers, Lock, Search, Smartphone } from "lucide-react";
 
-export const metadata: Metadata = { title: "Créer une boutique Shopify avec l'IA : ce que fait Vigenia", alternates: { canonical: "/produit" }, description: "Stratégie, boutique, éditeur par chat, studio d'images et idées pour vendre plus : tout ce que fait l'IA pour ta boutique Shopify." };
+export const metadata: Metadata = { title: { absolute: "IA pour Shopify : ce que Vigenia fait pour ta boutique" }, alternates: { canonical: "/produit" }, description: "Stratégie, textes, photos, design, modifications en une phrase et idées pour vendre plus : tout ce que l'IA de Vigenia fait pour ta boutique Shopify." };
 
 const SMALL = [
   { icon: Languages, title: "Écrit dans ta langue", text: "Pas une traduction : les textes sont écrits directement pour ton marché." },
@@ -23,7 +23,7 @@ export default function ProductPage() {
   return (
     <>
       <PageHero
-        eyebrow="Fonctionnalités"
+        eyebrow="L'IA pour ta boutique Shopify"
         title={<>Tout ce qu'une agence ferait. <span className="serif-accent">En une conversation.</span></>}
         subtitle="Stratégie, textes, visuels, mise en ligne, puis un suivi chaque matin : voici ce que Vigenia fait pour ta boutique Shopify."
       >
