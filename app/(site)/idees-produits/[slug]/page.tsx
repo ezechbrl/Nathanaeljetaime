@@ -9,6 +9,7 @@ import { NICHES } from "@/lib/niches";
 import { productSlug } from "@/lib/content/product-pages";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
+import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 export function generateStaticParams() {
   return IDEA_PAGES.map((p) => ({ slug: p.slug }));
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = IDEA_PAGES.find((x) => x.slug === slug);
   if (!p) return {};
   const description = p.description.length < 120 ? `${p.description} Prix de vente : ${p.price.charAt(0).toLowerCase()}${p.price.slice(1)}` : p.description;
-  return { title: p.title, description, alternates: { canonical: `/idees-produits/${p.slug}` } };
+  return { title: p.title, description: fitDescription(description), alternates: { canonical: `/idees-produits/${p.slug}` } };
 }
 
 const quizLink = (brief: string) => `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;

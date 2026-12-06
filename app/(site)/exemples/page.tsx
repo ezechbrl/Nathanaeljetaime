@@ -8,7 +8,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { StoreFrame } from "@/components/site/StoreFrame";
 import { SHOWCASE } from "@/lib/content/showcase";
 
-export const metadata: Metadata = { title: "Exemples de boutiques Shopify créées avec l'IA", description: "Des boutiques Shopify générées par l'IA à partir d'un brief de deux lignes : design, textes, photos et fiche produit. De vraies boutiques créées avec Vigenia, avec leurs photos et textes d'origine.", alternates: { canonical: "/exemples" } };
+export const metadata: Metadata = { title: "Exemples de boutiques Shopify créées avec l'IA", description: "De vraies boutiques Shopify créées par l'IA de Vigenia à partir de deux lignes : design, textes, photos et fiche produit, montrés tels quels.", alternates: { canonical: "/exemples" } };
 
 export default function ExamplesPage() {
   return (

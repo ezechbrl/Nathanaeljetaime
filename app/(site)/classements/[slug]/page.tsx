@@ -10,6 +10,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { ALL_RANKINGS as RANKINGS } from "@/lib/content/rankings";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
+import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 const ALL_PRODUCTS = [...PRODUCT_PAGES, ...EXTRA_PRODUCTS];
 // Raison affichée : celle du classement, ou à défaut celle de la page du produit.
@@ -22,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const r = RANKINGS.find((x) => x.slug === slug);
-  return r ? { title: r.title, description: r.description, alternates: { canonical: `/classements/${slug}` } } : {};
+  return r ? { title: fitTitle(r.title, r.title.replace(/ en ligne( quand on débute)?$/, "")), description: fitDescription(r.description), alternates: { canonical: `/classements/${slug}` } } : {};
 }
 
 // Tier list : une rangée par niveau (S, A, B, C), puis le détail de chaque élément avec sa raison.

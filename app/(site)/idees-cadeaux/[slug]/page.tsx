@@ -7,6 +7,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
+import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 const ALL = [...PRODUCT_PAGES, ...EXTRA_PRODUCTS];
 
@@ -18,8 +19,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const g = GIFT_GUIDES.find((x) => x.slug === slug);
   if (!g) return {};
-  const title = `Idée cadeau pour ${g.who} : ${g.picks.length} idées à offrir et notre conseil`;
-  return { title: title.length > 55 ? { absolute: title } : title, description: `${g.intro} Notre sélection de ${g.picks.length} idées cadeaux pour ${g.who}.`, alternates: { canonical: `/idees-cadeaux/${slug}` } };
+  const title = fitTitle(`Idée cadeau pour ${g.who} : ${g.picks.length} idées à offrir et notre conseil`, `Idée cadeau pour ${g.who} : ${g.picks.length} idées à offrir`, `Cadeau pour ${g.who} : ${g.picks.length} idées à offrir`);
+  // Description entre 120 et 160 caractères : la fin se raccourcit si l'introduction est longue.
+  const options = [`Notre sélection de ${g.picks.length} idées cadeaux pour ${g.who}.`, `Notre sélection de ${g.picks.length} idées pour ${g.who}.`, `${g.picks.length} idées pour ${g.who}.`].map((end) => `${g.intro} ${end}`);
+  const description = fitDescription(options.find((d) => d.length >= 120 && d.length <= 160) ?? options[0]);
+  return { title, description, alternates: { canonical: `/idees-cadeaux/${slug}` } };
 }
 
 // Une sélection d'idées cadeaux par personne, avec un lien vers la page de chaque produit.

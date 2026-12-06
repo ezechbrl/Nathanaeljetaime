@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { QUESTIONS, QUESTION_CATS, questionSlug } from "@/lib/content/questions";
 
-export const metadata: Metadata = { title: "Questions sur Shopify, AliExpress et le e-commerce : nos réponses", description: "Créer sa boutique Shopify, importer un produit AliExpress, dropshipping, paiement, livraison, légal : les réponses simples aux questions qu'on se pose.", alternates: { canonical: "/questions" } };
+export const metadata: Metadata = { title: "Questions sur Shopify, AliExpress et le e-commerce", description: "Créer sa boutique Shopify, importer un produit AliExpress, dropshipping, paiement, livraison, légal : les réponses simples aux questions qu'on se pose.", alternates: { canonical: "/questions" } };
 
 export default function QuestionsIndex() {
   const cats = [...QUESTION_CATS, ...new Set(QUESTIONS.map((q) => q.cat).filter((c) => !(QUESTION_CATS as readonly string[]).includes(c)))];

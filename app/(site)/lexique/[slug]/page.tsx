@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { GLOSSARY, termSlug } from "@/lib/content/glossary";
+import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 const find = (slug: string) => GLOSSARY.find((t) => termSlug(t.term) === slug);
 
@@ -17,11 +18,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const t = find(slug);
   if (!t) return {};
-  const title = `${t.term} : définition simple et exemple (e-commerce)`;
+  const title = fitTitle(`${t.term} : définition simple et exemple (e-commerce)`, `${t.term} : définition simple et exemple`, `${t.term} : définition et exemple`);
   const ex = /^[A-ZÀ-Ý][a-zà-ÿ]/.test(t.example) ? t.example.charAt(0).toLowerCase() + t.example.slice(1) : t.example;
   let description = `${t.def} Exemple : ${ex}`;
   if (description.length < 120) description += ` Conseil : ${t.tip}`;
-  return { title: title.length > 55 ? { absolute: title } : title, description, alternates: { canonical: `/lexique/${slug}` } };
+  // Définition trop longue pour une description : seule, si elle tient, sinon coupée proprement.
+  if (description.length > 160) description = t.def.length >= 120 && t.def.length <= 160 ? t.def : fitDescription(description);
+  return { title, description, alternates: { canonical: `/lexique/${slug}` } };
 }
 
 // Une page par mot du lexique : définition, exemple, conseil, mots liés.

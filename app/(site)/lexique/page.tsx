@@ -5,7 +5,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { GLOSSARY, termSlug } from "@/lib/content/glossary";
 
 export const metadata: Metadata = {
-  title: "Lexique de l'e-commerce : les mots à connaître pour vendre en ligne",
+  title: "Lexique de l'e-commerce : les mots pour vendre en ligne",
   description: "Dropshipping, taux de conversion, panier moyen, SEO, CGV… Tous les mots de l'e-commerce expliqués simplement, avec un exemple et un conseil.",
   alternates: { canonical: "/lexique" },
 };

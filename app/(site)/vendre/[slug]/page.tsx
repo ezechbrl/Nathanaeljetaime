@@ -9,6 +9,7 @@ import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { NICHES } from "@/lib/niches";
+import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 // Une page par produit du quiz : pourquoi il plaît, l'idée de vidéo, le point de vigilance (propres au produit),
 // puis à qui le vendre, à quel prix et où trouver ses clients (conseils de son univers).
@@ -31,8 +32,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const f = find(slug);
   if (!f) return {};
   return {
-    title: `${f.p.name} : le vendre en ligne (guide et idées)`,
-    description: `${f.brief}. Pourquoi ce produit plaît, à qui le vendre, à quel prix, une idée de vidéo et le point à vérifier avant de te lancer.`,
+    title: fitTitle(`${f.p.name} : le vendre en ligne (guide et idées)`, `${f.p.name} : le vendre en ligne`),
+    // Description longue : la fin plus courte, pour rester sous 160 caractères sans couper de mot.
+    description: fitDescription([
+      `${f.brief}. Pourquoi ce produit plaît, à qui le vendre, à quel prix, une idée de vidéo et le point à vérifier avant de te lancer.`,
+      `${f.brief}. À qui le vendre, à quel prix, quelle vidéo faire et quoi vérifier avant de te lancer.`,
+      `${f.brief}. À qui le vendre, à quel prix et quoi vérifier.`,
+      `${f.brief}. Le guide pour bien le vendre en ligne.`,
+    ].find((d) => d.length <= 160) ?? `${f.brief}.`),
     alternates: { canonical: `/vendre/${slug}` },
   };
 }
