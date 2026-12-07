@@ -2347,7 +2347,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Prix Shopify : combien coûte vraiment une boutique ? Abonnement, frais de paiement, thème, applications, domaine, publicité et budget type pour débuter.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-03",
+    updated: "2026-12-07",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2433,6 +2433,10 @@ export const POSTS: BlogPost[] = [
       { heading: "Payer Shopify moins cher : 6 réglages simples", paragraphs: ["Sans rien sacrifier d'important, tu peux souvent réduire la facture :"], list: ["Choisis le paiement à l'année seulement si tu es sûr de continuer : Shopify le propose moins cher par mois que le paiement mensuel", "Utilise le système de paiement intégré de Shopify quand il est disponible dans ton pays : avec un prestataire externe, des frais de transaction peuvent s'ajouter", "Reste sur un thème gratuit tant que tu n'as pas un besoin précis", "Fais le tri dans tes applications chaque mois et désinstalle celles que tu n'utilises plus", "Compare le prix de renouvellement du nom de domaine, pas seulement celui de la première année", "Ne passe à un forfait supérieur que lorsque tes ventes le justifient"] },
       { heading: "Coûts fixes et coûts variables : la différence qui compte", paragraphs: ["Les coûts fixes tombent chaque mois, que tu vendes ou non : l'abonnement, les applications payantes, le nom de domaine. Les coûts variables n'existent que lorsque tu vends : le produit, la livraison, les frais de paiement. Quand tu débutes, ce sont les coûts fixes qu'il faut surveiller de près, car ils s'accumulent même pendant les semaines sans vente.", "Une bonne règle : garde tes coûts fixes aussi bas que possible tant que ta boutique n'a pas prouvé qu'elle vend, puis investis au fur et à mesure."] },
       { heading: "Shopify, WooCommerce ou Wix : où va ton argent ?", paragraphs: ["Avec Shopify, tu paies un abonnement qui comprend l'hébergement, la sécurité et les mises à jour. WooCommerce, l'extension e-commerce de WordPress, est gratuite à installer, mais il faut payer un hébergement, souvent des extensions, et y consacrer du temps de maintenance. Wix fonctionne aussi par abonnement, avec ses propres forfaits pour vendre. Compare toujours les prix sur les sites officiels, et compte ton temps : une solution moins chère qui te prend tes soirées n'est pas forcément la plus économique."] },
+      { heading: "Prix d'un site Shopify ou d'un site e-commerce sur mesure", paragraphs: [
+          "Un site e-commerce sur mesure, développé à partir de zéro, demande un budget de développement puis de maintenance. Avec Shopify, la technique est déjà faite : tu paies l'abonnement, et le prix de ton site dépend surtout de ce que tu ajoutes (thème, applications, aide pour la création).",
+          "Pour une première boutique avec quelques produits, Shopify revient presque toujours moins cher et plus vite en ligne qu'un site sur mesure. Le sur mesure se justifie plutôt pour des besoins très particuliers, quand l'activité tourne déjà.",
+        ] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
           "Shopify est-il gratuit ? Non : Shopify propose en général une période d'essai, puis un abonnement payant pour vendre. Il n'existe pas de formule gratuite pour tenir une boutique dans la durée ; vérifie les offres du moment sur le site officiel.",
           "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis, plus le domaine divisé sur l'année. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
