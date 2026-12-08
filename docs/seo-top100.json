@@ -1,0 +1,511 @@
+{
+ "note": "Les ~100 recherches les plus proches de Vigenia (demandé par Ezechiel le 8 déc.) : objectif top 10 Google. Les recherches suivies de la tâche SEO se renforcent dans cet ordre. 'page' = page qui vise la recherche (remplie par la tâche SEO au 1er passage ; null si aucune n'existe encore : il faut la créer). 'passes' = nombre de renforcements.",
+ "next": 0,
+ "queries": [
+  {
+   "q": "créer une boutique shopify avec l'ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur de boutique shopify ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer sa boutique shopify automatiquement",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "création boutique shopify en 3 minutes",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "ia dropshipping",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur de boutique e-commerce",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique en ligne avec l'ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique en ligne ia gratuite",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "site e-commerce ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer un site e-commerce avec l'ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "ia pour créer un site e-commerce",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "ia shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify magic",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique shopify clé en main",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique clé en main",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique dropshipping clé en main",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "acheter une boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique shopify prête à vendre",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique shopify gratuitement",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "comment créer une boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique shopify étape par étape",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique shopify sans coder",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique shopify débutant",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique en ligne",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique en ligne gratuit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique en ligne débutant",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "comment créer une boutique en ligne",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer un site e-commerce",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique dropshipping",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une boutique dropshipping shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "lancer une boutique dropshipping",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "comment faire du dropshipping",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "dropshipping débutant",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "dropshipping c'est quoi",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "le dropshipping est-il rentable",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "dropshipping avec l'ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "dropshipping aliexpress shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "importer un produit aliexpress sur shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "importer avis aliexpress shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique one product",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique mono produit shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "one product store",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur de fiche produit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur fiche produit ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "fiche produit shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "fiche produit qui convertit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "rédiger une fiche produit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "description produit ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur description produit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "photos produit ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer des photos produit avec l'ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "photo produit ia gratuit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shooting produit ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "visuels publicitaires ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer une publicité avec l'ia",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "générateur nom de boutique",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "trouver un nom de boutique en ligne",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "idée nom boutique en ligne",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "créer un logo de boutique",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "thème shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "meilleur thème shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "thème shopify gratuit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "thème shopify pour un seul produit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "personnaliser thème shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "page produit shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "page d'accueil shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "avis clients shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "ajouter des avis sur shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "prix shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "combien coûte shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "combien coûte une boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "prix site shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify c'est quoi",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify gratuit",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify ou wix",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify ou woocommerce",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "shopify ou etsy",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "alternative shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "produit gagnant",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "trouver un produit gagnant",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "idée de produit à vendre",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "quoi vendre en ligne",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "produit tendance à vendre",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "trouver un fournisseur dropshipping",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "fournisseur dropshipping france",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "première vente shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "trouver ses premiers clients",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "vendre sur tiktok",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "tiktok shop dropshipping",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "vendre sur instagram",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "augmenter les ventes shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "taux de conversion shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "améliorer sa boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "refonte boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "audit boutique shopify",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "business en ligne jeune",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "gagner de l'argent en ligne ado",
+   "page": null,
+   "passes": 0
+  },
+  {
+   "q": "boutique en ligne rentable",
+   "page": null,
+   "passes": 0
+  }
+ ]
+}
