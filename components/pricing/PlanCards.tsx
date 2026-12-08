@@ -286,6 +286,14 @@ export function SingleCard({ left, action }: { left?: Left | null; action: React
   );
 }
 
+// Réponses aux doutes les plus fréquents (« trop cher », « est-ce que ça marche ? »). Pas de prix Shopify : on renvoie au site officiel.
+const BEFORE_PAYING: [string, string][] = [
+  ["Shopify est-il compris ?", "Non. Vigenia crée ta boutique ; l'abonnement Shopify se prend à part, chez Shopify (prix sur shopify.com)."],
+  ["Qu'est-ce que je reçois ?", "Ta boutique complète : textes, photos, fiche produit, FAQ, design à tes couleurs, et l'éditeur IA pour tout modifier."],
+  ["Comment elle arrive sur Shopify ?", "Tu relies ton Shopify, puis on t'y envoie le produit et les pages ; le design s'installe pas à pas, avec un guide."],
+  ["Et si j'arrête ?", "Ce qui est déjà sur ton Shopify reste à toi. Tu perds seulement l'accès à l'éditeur IA de Vigenia."],
+];
+
 export function TrustRow() {
   return (
     <>
@@ -305,6 +313,15 @@ export function TrustRow() {
       <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5 text-[#3dff9a]" /> Paiement sécurisé par carte (Stripe)</span>
       <span className="inline-flex items-center gap-1.5"><CreditCard className="h-3.5 w-3.5 text-[#3dff9a]" /> Carte, Apple Pay, Google Pay</span>
       <span className="inline-flex items-center gap-1.5"><Headphones className="h-3.5 w-3.5 text-[#3dff9a]" /> Support humain</span>
+    </div>
+    {/* Les questions qu'on se pose juste avant de payer, avec des réponses vraies et courtes. */}
+    <div className="mx-auto mt-6 max-w-[640px] rounded-[16px] border border-white/10 bg-black/20 p-4 text-left sm:p-5">
+      <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-fg-faint">Avant de payer</p>
+      <dl className="mt-2 space-y-2.5 text-[13.5px]">
+        {BEFORE_PAYING.map(([q, a]) => (
+          <div key={q}><dt className="font-semibold text-white">{q}</dt><dd className="text-fg-muted">{a}</dd></div>
+        ))}
+      </dl>
     </div>
     </>
   );

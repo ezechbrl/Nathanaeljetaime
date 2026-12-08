@@ -4,12 +4,12 @@ import { ListChecks } from "lucide-react";
 import { useEffect, useState } from "react";
 import * as api from "@/lib/api/client";
 
-// Les questions du quiz, dans l'ordre (sans idée de produit), avec la création du compte au milieu.
+// Les questions du quiz, dans l'ordre (sans idée de produit), avec la création du compte à la fin.
+// 8 déc. : le revenu visé n'est plus un curseur en 1re question, mais un choix simple après le produit.
 const STEPS: [string, string][] = [
-  ["income", "1. Revenu visé (curseur)"], ["idea", "2. A-t-il une idée ?"],
-  ["big", "3. Grande catégorie"], ["sub", "4. Petite catégorie"], ["product", "5. Choix du produit"],
+  ["idea", "1. A-t-il une idée ?"], ["big", "2. Grande catégorie"], ["sub", "3. Petite catégorie"], ["product", "4. Choix du produit"],
+  ["income", "5. Objectif par mois (choix)"], ["audience", "6. À qui vendre"], ["market", "7. Pays de vente"], ["price", "8. Prix de vente"], ["channel", "9. Où trouver ses clients"],
   ["account", "Création du compte (e-mail)"],
-  ["audience", "6. À qui vendre"], ["supply", "7. Livraison + fournisseur"], ["market", "8. Pays de vente"], ["price", "9. Prix de vente"], ["channel", "10. Où trouver ses clients (dernière)"],
 ];
 
 // Ventes : où les visiteurs s'arrêtent dans le quiz (7 derniers jours).
@@ -48,7 +48,7 @@ export function QuizFunnel() {
               );
             })}
           </div>
-          <p className="mt-2 text-xs text-[#8a8a8a]">Avec une idée de produit, le quiz saute les questions 3 à 5.</p>
+          <p className="mt-2 text-xs text-[#8a8a8a]">Avec une idée de produit, le quiz saute les questions 2 à 4.</p>
         </>
       ) : <p className="mt-2 text-sm text-[#8a8a8a]">Personne n&apos;a encore commencé le quiz sur cette période.</p>)}
     </section>

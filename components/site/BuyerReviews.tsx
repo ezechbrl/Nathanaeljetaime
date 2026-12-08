@@ -14,7 +14,7 @@ export function BuyerReviews() {
           <span className="flex gap-0.5">{[0, 1, 2, 3, 4].map((k) => <Star key={k} className="h-3.5 w-3.5 fill-[#f5b301] text-[#f5b301]" />)}</span> Avis importés automatiquement
         </Reveal>
         <Reveal delay={60} as="h2" className="mt-5 text-h2">Tes clients voient de <span className="ink-green">vrais</span> avis</Reveal>
-        <Reveal delay={100} as="p" className="mx-auto mt-4 max-w-xl text-fg-muted">Vigenia récupère les avis des acheteurs de ton produit chez le fournisseur, les traduit et les affiche sur ta boutique. Exemples tirés de boutiques créées avec Vigenia.</Reveal>
+        <Reveal delay={100} as="p" className="mx-auto mt-4 max-w-xl text-fg-muted">Vigenia récupère les avis des acheteurs de ton produit chez le fournisseur, les traduit et les affiche sur ta boutique. Ce sont des avis sur le produit chez le fournisseur, pas des achats faits dans ta boutique : c'est écrit clairement. Exemples tirés de boutiques créées avec Vigenia.</Reveal>
       </div>
       {/* Bande d'avis qui défile en continu (s'arrête au survol). */}
       <div className="group mt-12 [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]">
@@ -26,7 +26,7 @@ export function BuyerReviews() {
                 <span className="text-lg" title={r.country}>{flag(r.country)}</span>
               </div>
               <blockquote className="mt-3 text-[15px] leading-relaxed text-fg/90">« {r.text} »</blockquote>
-              <figcaption className="mt-4 text-[12.5px] text-fg-faint"><span className="text-fg-muted">{r.author || "Acheteur vérifié"}</span> · {r.product} · boutique {r.store}</figcaption>
+              <figcaption className="mt-4 text-[12.5px] text-fg-faint"><span className="text-fg-muted">{r.author || "Acheteur"}</span> · avis fournisseur sur « {r.product} » · affiché sur {r.store}</figcaption>
             </figure>
           ))}
         </div>
