@@ -35,4 +35,5 @@ api_version = "2026-10"
 # Sites que l'app utilise sur les boutiques et dans l'admin (obligatoire depuis le 8 décembre 2026) :
 # polices Google des sections Vigenia, et la page de l'app (vigenia.com/shopify).
 [network_access]
+allowed_navigation_hosts = []
 allowed_sources = ["https://fonts.googleapis.com", "https://fonts.gstatic.com", "https://vigenia.com"]
