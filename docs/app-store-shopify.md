@@ -38,7 +38,7 @@ Pas de faux chiffres de ventes dans la vidéo.
 
 ## 5. Fiche App Store (à copier dans le tableau de bord → Distribution → Fiche)
 
-**Nom :** Vigenia ‑ AI Store Builder
+**Nom :** Vigenia (le même nom que dans l'app)
 
 **Accroche (EN, ≤ 100 caractères) :** Create a complete product store with AI: product page, texts, photos and theme sections.
 
