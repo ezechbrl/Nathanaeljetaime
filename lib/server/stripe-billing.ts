@@ -133,7 +133,7 @@ async function createSession(user: UserRow, plan: PaidPlan, interval: BillingInt
 }
 
 const LEGAL = "En payant, tu demandes que ta commande soit exécutée tout de suite et tu renonces à ton droit de rétractation (article L221-28 du Code de la consommation).";
-type OneTime = "single" | "lifetime" | "extend";
+export type OneTime = "single" | "lifetime" | "extend";
 const line = (name: string, description: string, euros: number) => ({
   quantity: 1,
   price_data: { currency: "eur", unit_amount: euros * 100, product_data: { name, description, images: [`${env.appUrl()}/brand/icon-512.png`] } },
@@ -181,9 +181,14 @@ export async function singleCheckoutUrl(user: UserRow, storeId: string | null, k
 // « À vie » (droits permanents) ou +7 jours de retouches. Vente enregistrée.
 export async function singlePaid(s: Stripe.Checkout.Session) {
   const userId = s.metadata?.user_id;
-  const storeId = s.metadata?.store_id;
   const kind = s.metadata?.kind as OneTime | undefined;
   if (!kind || !["single", "lifetime", "extend"].includes(kind) || !userId || s.payment_status !== "paid") return;
+  await applyOneTimePurchase({ userId, kind, storeId: s.metadata?.store_id ?? null, adPack: s.metadata?.ad_pack === "1", amountCents: s.amount_total ?? 0, currency: "EUR", live: s.livemode, externalId: `${kind}:${s.id}` });
+}
+
+// Droits d'un paiement unique, quel que soit le moyen de paiement (Stripe sur le site, Shopify dans l'app).
+export async function applyOneTimePurchase(p: { userId: string; kind: OneTime; storeId: string | null; adPack: boolean; amountCents: number; currency: string; live: boolean; externalId: string }) {
+  const { userId, kind, storeId } = p;
   const now = new Date().toISOString();
   const user = must(await db().from("users").select("email, single_until").eq("id", userId).maybeSingle()) as { email: string; single_until: string | null } | null;
   let label = "Ma boutique (paiement unique)";
@@ -191,8 +196,8 @@ export async function singlePaid(s: Stripe.Checkout.Session) {
     const until = new Date(Date.now() + SINGLE.days * 86_400_000).toISOString();
     await db().from("users").update({ single_until: until, single_store_id: storeId ?? null }).eq("id", userId);
     // La boutique reste marquée comme payée, même si le client en achète une autre plus tard.
-    if (storeId) await db().from("stores").update({ single_paid_at: now, ...(s.metadata?.ad_pack === "1" ? { ad_pack_paid_at: now } : {}) }).eq("id", storeId).eq("user_id", userId);
-    if (s.metadata?.ad_pack === "1") label += ` + ${ADPACK.count} visuels pub`;
+    if (storeId) await db().from("stores").update({ single_paid_at: now, ...(p.adPack ? { ad_pack_paid_at: now } : {}) }).eq("id", storeId).eq("user_id", userId);
+    if (p.adPack) label += ` + ${ADPACK.count} visuels pub`;
   } else if (kind === "lifetime") {
     await db().from("users").update({ lifetime_since: now }).eq("id", userId);
     label = "À vie (paiement unique)";
@@ -201,11 +206,10 @@ export async function singlePaid(s: Stripe.Checkout.Session) {
     await db().from("users").update({ single_until: new Date(from + EXTEND.days * 86_400_000).toISOString() }).eq("id", userId);
     label = `+${EXTEND.days} jours de retouches`;
   }
-  const amount = s.amount_total ?? 0;
-  await notifyOwner(`💰 Nouvelle vente Vigenia${s.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", label, formatMoney(amount, "EUR")));
-  if (s.livemode) {
-    await logRevenue({ user_id: userId, kind: "payment", plan: kind as PlanId, amount_cents: amount, currency: "EUR", external_id: `${kind}:${s.id}` });
-    await referralPaid(userId, amount);
+  await notifyOwner(`💰 Nouvelle vente Vigenia${p.live ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", label, formatMoney(p.amountCents, p.currency)));
+  if (p.live) {
+    await logRevenue({ user_id: userId, kind: "payment", plan: kind as PlanId, amount_cents: p.amountCents, currency: p.currency, external_id: p.externalId });
+    await referralPaid(userId, p.amountCents);
   }
 }
 

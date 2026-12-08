@@ -8,6 +8,8 @@ export function shopifyLinks(liveUrl: string | null | undefined) {
     storefront: `https://${domain}`,
     admin,
     themes: `${admin}/themes`,
+    // App Vigenia dans l'admin Shopify (sections Vigenia à ajouter au thème, pour les installations App Store).
+    app: `${admin}/apps/${process.env.NEXT_PUBLIC_SHOPIFY_APP_HANDLE ?? "vitrio"}`,
     // Où trouver (ou retirer) le mot de passe d'une boutique protégée.
     password: `${admin}/online_store/preferences`,
     // Réglages à faire par le marchand dans Shopify avant de vendre.

@@ -3,7 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Service worker de l'app « Vigenia Ventes » : jamais mis en cache, pour que les mises à jour arrivent tout de suite.
   async headers() {
-    return [{ source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }, { key: "Content-Type", value: "application/javascript; charset=utf-8" }] }];
+    return [
+      { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }, { key: "Content-Type", value: "application/javascript; charset=utf-8" }] },
+      // App Vigenia ouverte dans l'admin Shopify : la page peut être affichée dans l'admin, et nulle part ailleurs.
+      { source: "/shopify", headers: [{ key: "Content-Security-Policy", value: "frame-ancestors https://admin.shopify.com https://*.myshopify.com;" }] },
+    ];
   },
   async redirects() {
     return [

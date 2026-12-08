@@ -14,6 +14,7 @@ export type UserRow = {
   free_store_used?: boolean;
   waitlist_member?: boolean;
   shop_domain?: string | null;
+  channel?: "shopify_app" | null; // arrivé par l'app Shopify (App Store) : paiement par Shopify
   created_at: string;
   // Paiement unique « Ma boutique » : accès comme un abonné Starter, pour cette boutique, jusqu'à cette date.
   single_until?: string | null;

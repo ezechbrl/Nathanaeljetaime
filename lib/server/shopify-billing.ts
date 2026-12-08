@@ -1,7 +1,8 @@
 import "server-only";
 import type { Invoice, PlanId, Subscription } from "@/lib/api/types";
 import { formatMoney } from "@/lib/format";
-import { LAUNCH_OFFER, PLANS, WAITLIST_PRICES } from "@/lib/content/pricing";
+import { ADPACK, EXTEND, LAUNCH_OFFER, LIFETIME, PLANS, SINGLE, WAITLIST_PRICES } from "@/lib/content/pricing";
+import { applyOneTimePurchase, type OneTime } from "./stripe-billing";
 import { env } from "./env";
 import { HttpError } from "./http";
 import { notifyOwner, saleMessage } from "./notify";
@@ -58,7 +59,7 @@ export async function checkoutUrl(user: UserRow, plan: PaidPlan, interval: "mont
     }`,
     {
       name: NAMES[plan],
-      returnUrl: `${env.appUrl()}/api/billing/shopify/return`,
+      returnUrl: adminAppUrl(conn.shop, "?billing=1"),
       test,
       lineItems: [{ plan: { appRecurringPricingDetails: {
         price: { amount, currencyCode: eur ? "EUR" : "USD" },
@@ -172,4 +173,62 @@ export async function billingFor(user: UserRow): Promise<{ subscription: Subscri
   // Les factures sont celles de Shopify : lien direct vers la page Facturation de l'admin.
   const handle = String(row?.shop_domain ?? "").replace(".myshopify.com", "");
   return { subscription, invoices: [], billingUrl: handle ? `https://admin.shopify.com/store/${handle}/settings/billing` : null };
+}
+
+// Page de l'app Vigenia dans l'admin Shopify (après un paiement, Shopify y ramène le marchand).
+export function adminAppUrl(shop: string, query = "") {
+  const store = shop.replace(/\.myshopify\.com$/, "");
+  return `https://admin.shopify.com/store/${store}/apps/${env.shopifyAppHandle() ?? "vitrio"}${query}`;
+}
+
+// Paiements uniques par Shopify (règle 1.2 de l'App Store) : Ma boutique, À vie, +7 jours de retouches.
+const ONE_TIME: Record<OneTime, { name: string; price: number }> = {
+  single: { name: "Vigenia · Ma boutique", price: SINGLE.price },
+  lifetime: { name: "Vigenia · À vie", price: LIFETIME.price },
+  extend: { name: `Vigenia · +${EXTEND.days} jours de retouches`, price: EXTEND.price },
+};
+const oneTimeName = (kind: OneTime, adPack: boolean) => (kind === "single" && adPack ? `${ONE_TIME.single.name} + ${ADPACK.count} visuels pub` : ONE_TIME[kind].name);
+
+async function shopBilling(shop: string, token: string) {
+  const d = await graphql<{ shop: { plan: { partnerDevelopment: boolean } }; shopBillingPreferences: { currency: string } | null }>(shop, token,
+    `{ shop { plan { partnerDevelopment } } shopBillingPreferences { currency } }`).catch(() => null);
+  const eur = !d?.shopBillingPreferences || d.shopBillingPreferences.currency === "EUR";
+  return { eur, test: process.env.SHOPIFY_BILLING_TEST === "1" || Boolean(d?.shop.plan.partnerDevelopment) };
+}
+
+export async function oneTimeCheckoutUrl(user: UserRow, kind: OneTime, storeId: string | null, adPack = false) {
+  const conn = await connectionFor(user.id, null);
+  const { eur, test } = await shopBilling(conn.shop, conn.token);
+  const base = ONE_TIME[kind].price + (kind === "single" && adPack ? ADPACK.price : 0);
+  const amount = eur ? base : Math.round(base * USD_PER_EUR);
+  const q = new URLSearchParams({ purchase: kind, ...(storeId ? { store: storeId } : {}), ...(adPack ? { ad: "1" } : {}) });
+  const res = await graphql<{ appPurchaseOneTimeCreate: { confirmationUrl: string | null; userErrors: { message: string }[] } }>(conn.shop, conn.token,
+    `mutation ($name: String!, $price: MoneyInput!, $returnUrl: URL!, $test: Boolean) {
+      appPurchaseOneTimeCreate(name: $name, price: $price, returnUrl: $returnUrl, test: $test) { confirmationUrl userErrors { message } }
+    }`,
+    { name: oneTimeName(kind, adPack), price: { amount, currencyCode: eur ? "EUR" : "USD" }, returnUrl: adminAppUrl(conn.shop, `?${q}`), test });
+  const err = res.appPurchaseOneTimeCreate.userErrors[0];
+  if (err || !res.appPurchaseOneTimeCreate.confirmationUrl) throw new HttpError(502, "billing_failed", `Shopify n'a pas pu préparer le paiement : ${err?.message ?? "réessaie dans un instant"}.`);
+  return res.appPurchaseOneTimeCreate.confirmationUrl;
+}
+
+// Retour du paiement unique : on relit l'achat chez Shopify (il doit être accepté et correspondre à l'offre),
+// puis on donne les droits une seule fois.
+export async function confirmOneTime(userId: string, chargeId: string, kind: OneTime, storeId: string | null, adPack: boolean) {
+  if (!/^\d+$/.test(chargeId)) throw new HttpError(400, "invalid_input", "Paiement introuvable.");
+  const conn = await connectionFor(userId, null);
+  const d = await graphql<{ node: { status: string; name: string; test: boolean; price: { amount: string; currencyCode: string } } | null }>(conn.shop, conn.token,
+    `query ($id: ID!) { node(id: $id) { ... on AppPurchaseOneTime { status name test price { amount currencyCode } } } }`,
+    { id: `gid://shopify/AppPurchaseOneTime/${chargeId}` });
+  const p = d.node;
+  if (!p || p.status !== "ACTIVE") return false;
+  if (p.name !== oneTimeName(kind, adPack)) throw new HttpError(400, "invalid_input", "Ce paiement ne correspond pas à cette offre.");
+  const { error } = await db().from("webhook_events").insert({ id: `shopify-charge:${chargeId}` });
+  if (error) return true; // déjà pris en compte
+  if (storeId) {
+    const own = must(await db().from("stores").select("id").eq("id", storeId).eq("user_id", userId).maybeSingle());
+    if (!own) throw new HttpError(404, "not_found", "Boutique introuvable.");
+  }
+  await applyOneTimePurchase({ userId, kind, storeId, adPack, amountCents: Math.round(Number(p.price.amount) * 100), currency: p.price.currencyCode, live: !p.test, externalId: `${kind}:shopify:${chargeId}` });
+  return true;
 }

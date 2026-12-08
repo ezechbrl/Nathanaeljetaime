@@ -22,6 +22,7 @@ export const toUser = (u: UserRow & { email_verified?: boolean }): User => ({
   singleStoreId: u.single_store_id ?? null,
   lifetime: u.lifetime ?? false,
   lite: u.lite ?? false,
+  shopifyApp: u.channel === "shopify_app",
 });
 
 const DEFAULT_THEME: StoreTheme = { colors: { primary: "#1d1d22", accent: "#0f8f86", background: "#faf8f5" }, headingFont: "Instrument Serif", bodyFont: "DM Sans" };

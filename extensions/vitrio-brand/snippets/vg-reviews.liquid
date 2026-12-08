@@ -1,0 +1,8 @@
+{%- comment -%} Avis réels relevés chez le fournisseur (jamais inventés). Rien n'est affiché s'il n'y en a pas. {%- endcomment -%}
+{%- if d.reviews.items.size > 0 -%}
+<section class="vg-sec"><div class="vg-wrap">
+  <h2 class="vg-h2">{{ d.reviews.title | default: 'Ils l’ont adopté' | escape }}</h2>
+  {%- if d.reviews.average > 0 -%}<p class="vg-sub"><span class="vg-stars">★★★★★</span> {{ d.reviews.average }}/5{% if d.reviews.total > 0 %} · {{ d.reviews.total }} avis{% endif %}{% if d.reviews.source != blank %} · {{ d.reviews.source | escape }}{% endif %}</p>{%- endif -%}
+  <div class="vg-grid">{%- for r in d.reviews.items limit: 6 -%}<div class="vg-card vg-review"><div class="vg-stars">{%- for i in (1..5) -%}{%- if i <= r.rating -%}★{%- else -%}☆{%- endif -%}{%- endfor -%}</div><p>{{ r.text | escape }}</p><strong>{{ r.author | escape }}{% if r.flag != blank %} {{ r.flag }}{% endif %}</strong></div>{%- endfor -%}</div>
+</div></section>
+{%- endif -%}

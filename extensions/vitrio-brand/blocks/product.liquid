@@ -1,0 +1,23 @@
+{%- comment -%} Fiche produit Vigenia : points forts, garantie et rubriques dépliables, dans la colonne d'infos du produit. {%- endcomment -%}
+{%- assign d = app.metafields.vitrio.store.value -%}
+{%- render 'vg-fonts', b: app.metafields.vitrio.brand.value -%}
+{%- if d == blank -%}{%- render 'vg-empty' -%}{%- else -%}
+<div class="vg vg-pdp" style="{% render 'vg-vars', b: app.metafields.vitrio.brand.value, bg: false %}">
+  {%- if block.settings.highlights and d.highlights.size > 0 -%}<div class="vg-hl">{%- for h in d.highlights limit: 3 -%}<div>{%- render 'vg-icon', name: h.icon -%}{{ h.title | escape }}</div>{%- endfor -%}</div>{%- endif -%}
+  {%- if block.settings.guarantee and d.guarantee != blank -%}<div class="vg-guar">{%- render 'vg-icon', name: 'shield' -%}<span>{{ d.guarantee | escape }}</span></div>{%- endif -%}
+  {%- if block.settings.details and d.details.size > 0 -%}<div class="vg-faq">{%- for x in d.details -%}<details><summary>{{ x.title | escape }}</summary><div class="vg-faq__a">{{ x.html }}</div></details>{%- endfor -%}</div>{%- endif -%}
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Fiche produit Vigenia",
+  "target": "section",
+  "stylesheet": "vigenia.css",
+  "settings": [
+    { "type": "checkbox", "id": "highlights", "label": "Points forts", "default": true },
+    { "type": "checkbox", "id": "guarantee", "label": "Garantie", "default": true },
+    { "type": "checkbox", "id": "details", "label": "Rubriques dépliables", "default": true }
+  ]
+}
+{% endschema %}

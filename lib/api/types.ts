@@ -24,6 +24,7 @@ export type User = {
   singleStoreId?: string | null; // boutique achetée avec « Ma boutique » (téléchargeable pour toujours)
   lifetime?: boolean; // offre « À vie »
   lite?: boolean; // « À vie » après 3 mois : limites réduites
+  shopifyApp?: boolean; // arrivé par l'app Shopify : sections Vigenia (pas de thème à télécharger), paiement par Shopify
 };
 
 export type Usage = {

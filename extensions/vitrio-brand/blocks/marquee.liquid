@@ -1,0 +1,14 @@
+{%- comment -%} Bandeau défilant Vigenia, à placer en haut de toutes les pages (groupe d'en-tête). {%- endcomment -%}
+{%- assign d = app.metafields.vitrio.store.value -%}
+{%- if d.announcements.size > 0 -%}
+<div class="vg" style="{% render 'vg-vars', b: app.metafields.vitrio.brand.value, bg: false %}"><div class="vg-marquee" aria-label="Annonces"><div class="vg-marquee__track">{%- for i in (1..2) -%}{%- for a in d.announcements -%}<span>{{ a | escape }}</span>{%- endfor -%}{%- endfor -%}</div></div></div>
+{%- else -%}{%- render 'vg-empty' -%}{%- endif -%}
+
+{% schema %}
+{
+  "name": "Bandeau Vigenia",
+  "target": "section",
+  "stylesheet": "vigenia.css",
+  "settings": []
+}
+{% endschema %}

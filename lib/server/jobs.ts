@@ -8,7 +8,7 @@ import { UnreadablePageError, readPublicStore, type ProductPage } from "@/lib/fe
 import { supplierReviews } from "./reviews";
 import { cachedProductPage } from "./link-cache";
 import { editImage, generateImage, slotOf, storeImage, storeSupplierVideo, type AspectRatio, type Slot } from "./images";
-import { connectionFor, installTheme, publish, readStoreContent, uploadSceneFiles, type ShopifyIds } from "./shopify";
+import { connectionFor, installTheme, publish, readStoreContent, saveStoreForBlocks, uploadSceneFiles, type ShopifyIds } from "./shopify";
 import { themeZipUrl } from "./theme/link";
 import { db, must } from "./supabase";
 import type { StoreRow } from "./auth";
@@ -482,6 +482,8 @@ export async function runPublish(job: Record<string, any>, store: StoreRow) {
       console.warn("Visuels du thème non envoyés :", errorMessage(e));
       return ids.files ?? {};
     });
+    // Sections Vigenia de l'extension de thème (sans effet tant que le marchand ne les a pas ajoutées).
+    await saveStoreForBlocks(conn.shop, conn.token, plan0, store.theme as StoreTheme | undefined, ids).catch((e) => console.warn("Sections Vigenia non envoyées :", errorMessage(e)));
     const liveUrl = `https://${conn.shop}`;
     await db().from("stores").update({ shopify: ids, status: "published", live_url: liveUrl, shop_connection_id: conn.id, updated_at: new Date().toISOString() }).eq("id", store.id);
 

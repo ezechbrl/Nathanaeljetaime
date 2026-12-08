@@ -24,6 +24,29 @@ export const POST = route(async (req) => {
     logOpened(user.id, input.plan, input.interval);
     return noContent();
   }
+  // Compte arrivé par l'app Shopify : tout se paie par Shopify (règle 1.2 de l'App Store).
+  if (user.channel === "shopify_app") {
+    const shopify = await import("@/lib/server/shopify-billing");
+    let url: string;
+    if (input.plan === "pro" || input.plan === "agency") {
+      if (input.interval === "quarter") throw new HttpError(400, "invalid_input", "Avec Shopify, choisis le paiement au mois ou à l'année.");
+      url = await shopify.checkoutUrl(user, input.plan, input.interval);
+    } else if (input.plan === "single") {
+      if (!input.storeId) throw new HttpError(400, "invalid_input", "Choisis d'abord la boutique à débloquer.");
+      const store = await ownedStore(user.id, input.storeId);
+      if (store.status !== "locked") throw new HttpError(409, "conflict", "Cette boutique est déjà débloquée.");
+      url = await shopify.oneTimeCheckoutUrl(user, "single", store.id, !!input.adPack);
+    } else if (input.plan === "lifetime") {
+      if (user.lifetime_since) throw new HttpError(409, "conflict", "Tu as déjà l'offre « À vie ».");
+      if (user.plan !== "free" && !user.single) throw new HttpError(409, "conflict", "Tu as déjà un abonnement en cours.");
+      url = await shopify.oneTimeCheckoutUrl(user, "lifetime", null);
+    } else if (input.plan === "extend") {
+      if (!user.single_store_id) throw new HttpError(409, "conflict", "Cette option est réservée aux acheteurs de « Ma boutique ».");
+      url = await shopify.oneTimeCheckoutUrl(user, "extend", user.single_store_id);
+    } else throw new HttpError(409, "conflict", "Cette offre n'est pas disponible avec l'app Shopify.");
+    if (!input.prefetch) logOpened(user.id, input.plan, input.plan === "pro" || input.plan === "agency" ? input.interval : undefined);
+    return json({ url });
+  }
   // Paiement unique « Ma boutique » : pour une boutique d'aperçu (pas encore débloquée).
   if (input.plan === "single") {
     if (!input.storeId) throw new HttpError(400, "invalid_input", "Choisis d'abord la boutique à débloquer.");

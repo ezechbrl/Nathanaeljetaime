@@ -1,0 +1,15 @@
+{%- comment -%} Avis clients Vigenia (avis réels du fournisseur), à placer sous le produit. {%- endcomment -%}
+{%- assign d = app.metafields.vitrio.store.value -%}
+{%- render 'vg-fonts', b: app.metafields.vitrio.brand.value -%}
+{%- if d == blank -%}{%- render 'vg-empty' -%}{%- else -%}
+<div class="vg" style="{% render 'vg-vars', b: app.metafields.vitrio.brand.value, bg: false %}">{%- render 'vg-reviews', d: d -%}</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Avis clients Vigenia",
+  "target": "section",
+  "stylesheet": "vigenia.css",
+  "settings": []
+}
+{% endschema %}

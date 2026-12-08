@@ -1,0 +1,107 @@
+{%- comment -%}
+  Accueil Vigenia : les sections de la boutique créée par Vigenia (contenu dans le métachamp d'app vitrio.store).
+  Ajouté par le marchand dans l'éditeur de thème ; rien n'est modifié dans les fichiers du thème.
+{%- endcomment -%}
+{%- assign d = app.metafields.vitrio.store.value -%}
+{%- render 'vg-fonts', b: app.metafields.vitrio.brand.value -%}
+{%- if d == blank -%}{%- render 'vg-empty' -%}{%- else -%}
+<div class="vg" style="{% render 'vg-vars', b: app.metafields.vitrio.brand.value, bg: true %}">
+  {%- if block.settings.marquee and d.announcements.size > 0 -%}
+    <div class="vg-marquee" aria-label="Annonces"><div class="vg-marquee__track">{%- for i in (1..2) -%}{%- for a in d.announcements -%}<span>{{ a | escape }}</span>{%- endfor -%}{%- endfor -%}</div></div>
+  {%- endif -%}
+
+  {%- if block.settings.hero -%}
+    {%- assign title = d.heroTitle | escape -%}
+    {%- if d.heroAccent != blank -%}{%- assign acc = d.heroAccent | escape -%}{%- assign rep = '<em class="vg-accent">' | append: acc | append: '</em>' -%}{%- assign title = title | replace_first: acc, rep -%}{%- endif -%}
+    <section class="vg-hero vg-hero--{{ d.heroLayout | default: 'left' }}"><div class="vg-wrap vg-hero__grid">
+      <div>
+        <h1>{{ title }}</h1>
+        {%- if d.heroSubtitle != blank -%}<p class="vg-hero__sub">{{ d.heroSubtitle | escape }}</p>{%- endif -%}
+        <div class="vg-hero__cta"><a class="vg-btn" href="{{ d.productUrl | default: '/collections/all' }}">{{ d.ctaLabel | default: 'Découvrir' | escape }} →</a></div>
+      </div>
+      {%- if d.heroImage != blank -%}<div class="vg-hero__media"><div class="vg-hero__img"><img src="{{ d.heroImage }}" alt="{{ d.name | escape }}" width="1200" height="1500" fetchpriority="high"></div></div>{%- endif -%}
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.features and d.features.size > 0 -%}
+    <section class="vg-sec"><div class="vg-wrap">
+      {%- if d.featuresTitle != blank -%}<h2 class="vg-h2">{{ d.featuresTitle | escape }}</h2>{%- endif -%}
+      {%- if d.featuresSubtitle != blank -%}<p class="vg-sub">{{ d.featuresSubtitle | escape }}</p>{%- endif -%}
+      <div class="vg-grid">{%- for f in d.features -%}<div class="vg-card">{%- render 'vg-icon', name: f.icon -%}<h3>{{ f.title | escape }}</h3>{%- if f.text != blank -%}<p>{{ f.text | escape }}</p>{%- endif -%}</div>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.benefits and d.benefits.size > 0 -%}
+    <section class="vg-sec"><div class="vg-wrap" style="text-align:center">
+      {%- if d.benefitsEyebrow != blank -%}<span class="vg-eyebrow">{{ d.benefitsEyebrow | escape }}</span>{%- endif -%}
+      <h2 class="vg-h2">{{ d.benefitsTitle | default: 'Ce que ça change pour toi' | escape }}</h2>
+      <div class="vg-grid" style="text-align:left">{%- for f in d.benefits -%}<div class="vg-card">{%- render 'vg-icon', name: f.icon -%}<h3>{{ f.title | escape }}</h3><p>{{ f.text | escape }}</p></div>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.moments and d.moments.items.size > 0 -%}
+    <section class="vg-sec vg-moments"><div class="vg-wrap">
+      <h2 class="vg-h2">{{ d.moments.title | escape }}</h2>
+      <div class="vg-grid">{%- for m in d.moments.items -%}<div class="vg-card">{%- if m.image != blank -%}<img src="{{ m.image }}" alt="{{ m.title | escape }}" loading="lazy" width="800" height="1000">{%- endif -%}<div><h3>{{ m.title | escape }}</h3>{%- if m.text != blank -%}<p>{{ m.text | escape }}</p>{%- endif -%}</div></div>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.how and d.how.steps.size > 0 -%}
+    <section class="vg-sec"><div class="vg-wrap">
+      <h2 class="vg-h2">{{ d.how.title | escape }}</h2>
+      <div class="vg-grid">{%- for s in d.how.steps -%}<div class="vg-card"><div class="vg-step__n">0{{ forloop.index }}</div><h3>{{ s.title | escape }}</h3><p>{{ s.text | escape }}</p></div>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.comparison and d.comparison.rows.size > 0 -%}
+    <section class="vg-sec"><div class="vg-wrap">
+      <h2 class="vg-h2">{{ d.comparison.title | escape }}</h2>
+      {%- if d.comparison.text != blank -%}<p class="vg-sub">{{ d.comparison.text | escape }}</p>{%- endif -%}
+      <div class="vg-cmp"><div class="vg-cmp__row vg-cmp__head"><div>{{ d.comparison.usLabel | escape }}</div><div>{{ d.comparison.themLabel | escape }}</div></div>{%- for r in d.comparison.rows -%}<div class="vg-cmp__row"><div>✓ {{ r.us | escape }}</div><div>{{ r.them | escape }}</div></div>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.story and d.story.title != blank -%}
+    <section class="vg-sec vg-story"><div class="vg-wrap vg-story__grid">
+      {%- if d.story.image != blank -%}<img src="{{ d.story.image }}" alt="{{ d.story.title | escape }}" loading="lazy" width="1200" height="900">{%- endif -%}
+      <div>{%- if d.story.eyebrow != blank -%}<span class="vg-eyebrow">{{ d.story.eyebrow | escape }}</span>{%- endif -%}<h2 style="font-size:clamp(26px,3.4vw,38px)">{{ d.story.title | escape }}</h2>{%- for para in d.story.paragraphs -%}<p>{{ para | escape }}</p>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.reviews -%}{%- render 'vg-reviews', d: d -%}{%- endif -%}
+
+  {%- if block.settings.faq and d.faq.size > 0 -%}
+    <section class="vg-sec"><div class="vg-wrap">
+      <h2 class="vg-h2">{{ block.settings.faq_title | escape }}</h2>
+      <div class="vg-faq">{%- for f in d.faq -%}<details><summary>{{ f.q | escape }}</summary><div class="vg-faq__a">{{ f.a | escape | newline_to_br }}</div></details>{%- endfor -%}</div>
+    </div></section>
+  {%- endif -%}
+
+  {%- if block.settings.final and d.finalCta.title != blank -%}
+    <section class="vg-sec"><div class="vg-final"><h2 style="font-size:clamp(26px,3.6vw,40px)">{{ d.finalCta.title | escape }}</h2>{%- if d.finalCta.text != blank -%}<p>{{ d.finalCta.text | escape }}</p>{%- endif -%}<a class="vg-btn" href="{{ d.productUrl | default: '/collections/all' }}">{{ d.ctaLabel | default: 'Découvrir' | escape }} →</a></div></section>
+  {%- endif -%}
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Accueil Vigenia",
+  "target": "section",
+  "stylesheet": "vigenia.css",
+  "settings": [
+    { "type": "paragraph", "content": "Le contenu vient de ta boutique Vigenia. Pour le modifier, utilise l'éditeur Vigenia puis republie." },
+    { "type": "checkbox", "id": "marquee", "label": "Bandeau défilant", "default": true },
+    { "type": "checkbox", "id": "hero", "label": "Haut de page", "default": true },
+    { "type": "checkbox", "id": "features", "label": "Atouts", "default": true },
+    { "type": "checkbox", "id": "benefits", "label": "Bénéfices", "default": true },
+    { "type": "checkbox", "id": "moments", "label": "Pour qui", "default": true },
+    { "type": "checkbox", "id": "how", "label": "Comment ça marche", "default": true },
+    { "type": "checkbox", "id": "comparison", "label": "Comparatif", "default": true },
+    { "type": "checkbox", "id": "story", "label": "Notre histoire", "default": true },
+    { "type": "checkbox", "id": "reviews", "label": "Avis clients", "default": true },
+    { "type": "checkbox", "id": "faq", "label": "Questions fréquentes", "default": true },
+    { "type": "text", "id": "faq_title", "label": "Titre des questions", "default": "Questions fréquentes" },
+    { "type": "checkbox", "id": "final", "label": "Appel final", "default": true }
+  ]
+}
+{% endschema %}

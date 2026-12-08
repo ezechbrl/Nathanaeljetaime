@@ -50,7 +50,8 @@ export default function InstallPage() {
   }
 
   // Un seul clic : le fichier se télécharge et Shopify s'ouvre dans un nouvel onglet, à la bonne page.
-  function sendTo(file: string, open: string) {
+  function sendTo(file: string | null, open: string) {
+    if (!file) { window.open(open, "_blank", "noopener"); return; }
     const a = document.createElement("a");
     a.href = file;
     a.download = "";
@@ -69,7 +70,15 @@ export default function InstallPage() {
       open: `${admin}/products`,
       how: ["Clique sur « Importer » (en haut à droite)", "Choisis le fichier qui vient de se télécharger, et coche la case qui remplace les produits ayant la même ancre (utile si tu l'avais déjà importé)", "Clique sur « Importer les produits »"],
     },
-    {
+    // Installation depuis l'App Store Shopify : pas de thème à télécharger (règle Shopify), on ajoute les sections Vigenia.
+    user.shopifyApp ? {
+      id: "theme",
+      title: "Ajoute les sections Vigenia",
+      button: "Ouvrir Vigenia dans Shopify",
+      file: null,
+      open: links?.app ?? `${admin}/apps`,
+      how: ["Dans l'app Vigenia, clique sur « Activer les couleurs Vigenia », puis « Enregistrer »", "Reviens dans l'app et clique sur « Page d'accueil », puis « Fiche produit »", "Dans l'éditeur de thème, clique sur « Enregistrer » à chaque fois"],
+    } : {
       id: "theme",
       title: "Installe ton design",
       button: "Envoyer mon design dans Shopify",

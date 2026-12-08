@@ -1,6 +1,6 @@
 import "server-only";
 import type { StoreTheme } from "@/lib/api/types";
-import type { StorePlan } from "@/lib/store-schema";
+import { toIcon, type StorePlan } from "@/lib/store-schema";
 import { bundleLabel } from "./theme/build";
 import { decrypt, encrypt, hmacHex, safeEqual } from "./crypto";
 import { env } from "./env";
@@ -31,10 +31,10 @@ export function authorizeUrl(shop: string, state: string) {
 
 // Jetons hors ligne « expirants » (obligatoires pour les nouvelles apps) : un jeton d'accès valable 1 h
 // et un jeton de renouvellement valable 90 jours, renouvelés automatiquement avant expiration.
-type TokenResponse = { access_token: string; scope: string; expires_in?: number; refresh_token?: string; refresh_token_expires_in?: number };
+export type TokenResponse = { access_token: string; scope: string; expires_in?: number; refresh_token?: string; refresh_token_expires_in?: number };
 type StoredTokens = { a: string; r?: string; e?: number };
 
-async function tokenRequest(shop: string, params: Record<string, string>): Promise<TokenResponse> {
+export async function tokenRequest(shop: string, params: Record<string, string>): Promise<TokenResponse> {
   const res = await fetch(`https://${shop}/admin/oauth/access_token`, {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded", accept: "application/json" },
@@ -183,6 +183,48 @@ export async function saveBrandForTheme(shop: string, token: string, theme: Stor
   const d = await graphql<{ metafieldsSet: { userErrors: UserError[] } }>(shop, token,
     `mutation ($metafields: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $metafields) { metafields { id } userErrors { field message } } }`,
     { metafields: [{ ownerId: currentAppInstallation.id, namespace: "vitrio", key: "brand", type: "json", value: JSON.stringify(value) }] });
+  check(d.metafieldsSet.userErrors);
+}
+
+// Contenu de la boutique pour les sections Vigenia de l'extension de thème (métachamp d'app vitrio.store) :
+// le marchand garde son thème Shopify et ajoute nos sections, sans qu'aucun fichier du thème soit modifié.
+const FLAG = (code?: string) => (code && /^[A-Za-z]{2}$/.test(code) ? String.fromCodePoint(...[...code.toUpperCase().replace("UK", "GB")].map((c) => 0x1f1a5 + c.charCodeAt(0))) : "");
+export function storeBlocksContent(plan: StorePlan, theme: StoreTheme | undefined, ids: ShopifyIds) {
+  const h = plan.homepage;
+  const img = (...slots: string[]) => slots.map((x) => ids.files?.[x]?.url).find(Boolean) ?? "";
+  const icon = (v?: string) => toIcon(v);
+  const reviews = plan.reviews;
+  return {
+    name: plan.brand.name,
+    productUrl: ids.productHandle ? `/products/${ids.productHandle}` : "/collections/all",
+    heroTitle: h.heroTitle, heroAccent: h.heroAccent ?? "", heroSubtitle: h.heroSubtitle, ctaLabel: h.ctaLabel,
+    heroLayout: theme?.heroLayout ?? "left", heroImage: img("hero", "moment1", "packshot"),
+    announcements: (h.announcements ?? []).slice(0, 4),
+    featuresTitle: h.featuresTitle ?? "", featuresSubtitle: h.featuresSubtitle ?? "",
+    features: (h.features ?? []).slice(0, 6).map((f) => ({ icon: icon(f.icon), title: f.title, text: f.text })),
+    benefitsEyebrow: h.benefitsEyebrow ?? "", benefitsTitle: h.benefitsTitle ?? "",
+    benefits: h.benefits.slice(0, 6).map((b, i) => ({ icon: icon(h.benefitIcons?.[i]), title: b.title, text: b.text })),
+    moments: h.moments ? { title: h.moments.title, items: h.moments.items.slice(0, 3).map((m, i) => ({ title: m.title, text: m.text ?? "", image: img(`life${i + 1}`, `moment${i + 1}`) })) } : { title: "", items: [] },
+    how: h.howItWorks ? { title: h.howItWorks.title, steps: h.howItWorks.steps.slice(0, 3) } : { title: "", steps: [] },
+    comparison: h.comparison ?? { title: "", text: "", usLabel: "", themLabel: "", rows: [] },
+    story: h.story ? { eyebrow: h.story.eyebrow, title: h.story.title, paragraphs: h.story.paragraphs.slice(0, 3), image: img("story", "moment2") } : { eyebrow: "", title: "", paragraphs: [], image: "" },
+    // Avis réels relevés chez le fournisseur uniquement (jamais inventés).
+    reviews: reviews?.items.length
+      ? { average: Math.round(reviews.average * 10) / 10, total: reviews.total, source: reviews.source, items: [...reviews.items].filter((r) => r.rating >= 4).sort((a, b) => b.rating - a.rating).slice(0, 6).map((r) => ({ author: r.author || "—", flag: FLAG(r.country), rating: Math.min(5, Math.max(1, Math.round(r.rating))), text: r.text.slice(0, 400) })) }
+      : { average: 0, total: 0, source: "", items: [] },
+    faq: plan.faq.slice(0, 10).map((f) => ({ q: f.question, a: f.answer })),
+    finalCta: h.finalCta ?? { title: "", text: "" },
+    highlights: (plan.product.highlights ?? []).slice(0, 3).map((x) => ({ icon: icon(x.icon), title: x.title })),
+    guarantee: plan.product.guarantee ?? "",
+    details: (plan.product.details ?? []).slice(0, 4),
+  };
+}
+
+export async function saveStoreForBlocks(shop: string, token: string, plan: StorePlan, theme: StoreTheme | undefined, ids: ShopifyIds) {
+  const { currentAppInstallation } = await graphql<{ currentAppInstallation: { id: string } }>(shop, token, `{ currentAppInstallation { id } }`);
+  const d = await graphql<{ metafieldsSet: { userErrors: UserError[] } }>(shop, token,
+    `mutation ($metafields: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $metafields) { metafields { id } userErrors { field message } } }`,
+    { metafields: [{ ownerId: currentAppInstallation.id, namespace: "vitrio", key: "store", type: "json", value: JSON.stringify(storeBlocksContent(plan, theme, ids)) }] });
   check(d.metafieldsSet.userErrors);
 }
 

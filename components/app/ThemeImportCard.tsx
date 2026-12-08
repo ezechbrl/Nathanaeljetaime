@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { API_MODE } from "@/lib/api/client";
 import type { Store } from "@/lib/api/types";
 import { shopifyLinks } from "@/lib/shopify-links";
+import { useApp } from "./AppContext";
 
 // Shopify n'autorise pas Vigenia à installer le thème tout seul : le marchand l'importe lui-même en 3 étapes (vidéo tuto à l'appui).
 const doneKey = (store: Store) => `vitrio-theme-imported-${store.id}-${store.updatedAt}`;
@@ -18,7 +19,21 @@ export function useThemeImported(store: Store) {
 }
 
 export function ThemeImportCard({ store, compact = false, onDone }: { store: Store; compact?: boolean; onDone?: () => void }) {
+  const { user } = useApp();
   const links = shopifyLinks(store.liveUrl);
+  // Installation depuis l'App Store Shopify : pas de thème à télécharger (règle Shopify 1.1.3),
+  // le marchand ajoute les sections Vigenia à son thème depuis l'app dans son admin.
+  if (user.shopifyApp) {
+    return (
+      <section className={compact ? "mt-6 rounded-card border border-accent/30 bg-accent-deep/25 p-5 text-left" : "mx-5 mt-5 rounded-card border border-accent/30 bg-accent-deep/25 p-5 sm:mx-8 sm:p-6"}>
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Dernière étape</p>
+        <h2 className="mt-1 text-lg font-medium tracking-tight">Ajoute les sections Vigenia à ton thème</h2>
+        <p className="mt-1 text-sm text-fg-muted">Ouvre l&apos;app Vigenia dans ton admin Shopify : un clic ajoute la page d&apos;accueil, la fiche produit et les avis, avec tes textes et tes photos. Clique ensuite sur « Enregistrer » dans l&apos;éditeur de thème.</p>
+        {links && <a href={links.app} target="_blank" rel="noreferrer" className="mt-4 inline-flex h-10 items-center gap-2 rounded-ctl border border-[#14b886]/60 bg-[linear-gradient(180deg,#14b886,#00876a)] px-4 text-sm font-medium text-white glow-hover">Ouvrir Vigenia dans Shopify <ExternalLink className="h-4 w-4" /></a>}
+        {onDone && <button type="button" onClick={onDone} className="ml-2 mt-4 inline-flex h-10 items-center gap-2 rounded-ctl border border-white/15 px-4 text-sm text-fg hover:bg-white/5"><Check className="h-4 w-4" /> C&apos;est fait</button>}
+      </section>
+    );
+  }
   const download = API_MODE === "live" ? `/api/stores/${store.id}/theme` : undefined;
   const steps = [
     { title: "Télécharge ton thème", text: "Un fichier .zip avec ton design, tes couleurs et tes photos.", action: download && <a href={download} download className="inline-flex h-10 items-center gap-2 rounded-ctl border border-[#14b886]/60 bg-[linear-gradient(180deg,#14b886,#00876a)] px-4 text-sm font-medium text-white glow-hover"><Download className="h-4 w-4" /> Télécharger le thème</a> },
