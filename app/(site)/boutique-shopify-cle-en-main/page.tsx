@@ -14,7 +14,7 @@ import { KeyGuides } from "@/components/site/KeyGuides";
 export const metadata: Metadata = {
   title: { absolute: "Boutique Shopify clé en main : prix et que choisir · Vigenia" },
   alternates: { canonical: "/boutique-shopify-cle-en-main" },
-  description: "Boutique Shopify clé en main : ce qu'elle contient, combien elle coûte (agence, freelance ou IA), la checklist pour bien choisir et les pièges à éviter.",
+  description: "Boutique Shopify clé en main, prête à vendre : ce qu'elle contient, son prix (agence, freelance ou IA), la checklist pour bien choisir et les pièges.",
 };
 
 const INCLUDED = [
@@ -136,6 +136,16 @@ export default function TurnkeyPage() {
           <h2 className="text-2xl tracking-tight text-fg">Combien coûte une boutique Shopify clé en main ?</h2>
           <p>Il faut séparer deux coûts. Le premier, c&apos;est la création de la boutique : il dépend de qui la fait (agence, freelance, boutique toute faite ou outil d&apos;IA). Le second, c&apos;est Shopify lui-même : l&apos;abonnement à la plateforme, les frais sur les paiements et les éventuelles applications payantes. Ces tarifs changent : vérifie-les toujours sur le site officiel de Shopify (on détaille tous les frais dans notre guide <Link href="/blog/combien-coute-boutique-shopify" className="text-accent hover:underline">Prix Shopify : combien ça coûte ?</Link>).</p>
           <p>Avec Vigenia, l&apos;aperçu de ta boutique est gratuit et sans carte bancaire. Pour la débloquer, tu paies 39 € une fois (« Ma boutique »), ou tu prends un abonnement si tu veux créer et retoucher plusieurs boutiques : Starter à 29 € par mois, Pro à 59 € par mois. Détails sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify prête à vendre : ce que ça veut dire vraiment</h2>
+          <p>« Prête à vendre » ne veut pas dire que les commandes arrivent seules : ça veut dire que plus rien ne bloque un achat. Avant d&apos;envoyer tes premiers visiteurs, une boutique Shopify prête à vendre coche toutes ces cases :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Les paiements sont activés et une commande test est passée de bout en bout</li>
+            <li>Les zones et les frais de livraison sont réglés, avec des délais conformes à ceux de ton fournisseur</li>
+            <li>Les pages conditions de vente, retours, mentions légales et contact sont remplies avec tes vraies informations</li>
+            <li>La boutique est publiée (le mot de passe de la vitrine est retiré) et ton nom de domaine est relié</li>
+            <li>Tout s&apos;affiche correctement sur téléphone, du premier écran jusqu&apos;au paiement</li>
+          </ul>
+          <p>Avec Vigenia, le contenu arrive prêt : design, textes, photos et pages. Les réglages qui t&apos;engagent (paiement, livraison, informations légales) se font dans ton administration Shopify, et on te guide pour chacun d&apos;eux.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Les pièges à éviter</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">
             <li>Une boutique « déjà rentable » ou des promesses de gains, sans preuve vérifiable</li>
@@ -144,6 +154,7 @@ export default function TurnkeyPage() {
             <li>Une boutique copiée à des centaines d&apos;exemplaires, avec les mêmes textes</li>
             <li>Une boutique qui n&apos;est pas sur ton propre compte Shopify</li>
           </ul>
+          <p>Tu hésites à racheter une boutique déjà construite ? Lis d&apos;abord <Link href="/questions/faut-il-acheter-une-boutique-shopify-toute-faite" className="text-accent hover:underline">faut-il acheter une boutique Shopify toute faite ?</Link> Et pour un projet de dropshipping, nos conseils sont dans <Link href="/questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee" className="text-accent hover:underline">une boutique dropshipping clé en main, est-ce une bonne idée ?</Link></p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Une fois ta boutique livrée : les 5 étapes pour la lancer</h2>
           <ol className="list-decimal space-y-2 pl-5">
             <li>Relis chaque page à voix haute et corrige ce qui ne te ressemble pas.</li>

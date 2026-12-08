@@ -1357,6 +1357,7 @@ export const POSTS: BlogPost[] = [
     links: [
       { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
       { href: "/blog/creer-boutique-shopify-etapes", label: "Créer une boutique Shopify : les 7 étapes qui comptent" },
+      { href: "/questions/comment-creer-un-site-e-commerce-avec-l-ia", label: "Créer un site e-commerce avec l'IA" },
       { href: "/questions/quelles-pages-faut-il-sur-une-boutique-en-ligne", label: "Quelles pages faut-il sur une boutique en ligne ?" },
       { href: "/questions/comment-creer-une-boutique-en-ligne-gratuitement", label: "Peut-on créer une boutique en ligne gratuitement ?" },
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
@@ -2102,6 +2103,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/faut-il-un-statut-pour-faire-du-dropshipping", label: "Faut-il un statut pour faire du dropshipping ?" },
       { href: "/questions/peut-on-vendre-en-ligne-quand-on-est-mineur", label: "Peut-on vendre en ligne quand on est mineur ?" },
       { href: "/blog/creer-boutique-shopify-etapes", label: "Créer une boutique Shopify étape par étape" },
+      { href: "/questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee", label: "Boutique dropshipping clé en main : bonne idée ?" },
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
       { href: "/blog/premiere-vente-shopify", label: "Faire sa première vente sur Shopify" },
       { href: "/questions/comment-voir-les-statistiques-de-sa-boutique-shopify", label: "Voir les statistiques de sa boutique Shopify" },
@@ -2257,6 +2259,7 @@ export const POSTS: BlogPost[] = [
       { href: "/boutique-shopify-cle-en-main", label: "Boutique Shopify clé en main" },
       { href: "/questions/quels-outils-d-ia-utiliser-pour-un-business-en-ligne", label: "Quels outils d'IA pour un business en ligne ?" },
       { href: "/questions/peut-on-creer-sa-boutique-shopify-automatiquement", label: "Créer sa boutique Shopify automatiquement" },
+      { href: "/questions/quelle-ia-utiliser-avec-shopify", label: "Quelle IA utiliser avec Shopify ?" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit", label: "L'IA peut-elle écrire mes fiches produit ?" },
     ],

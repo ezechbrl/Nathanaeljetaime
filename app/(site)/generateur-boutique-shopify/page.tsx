@@ -85,6 +85,7 @@ export default function ShopifyStoreGeneratorPage() {
           <h2 className="text-2xl tracking-tight text-fg">Générateur de boutique e-commerce : pourquoi passer par Shopify ?</h2>
           <p>Un générateur de boutique e-commerce peut fonctionner de deux façons. Soit il héberge la boutique chez lui, sur son propre système : c&apos;est simple au départ, mais tu dépends entièrement de cet outil pour vendre. Soit il prépare la boutique pour une plateforme reconnue, sur laquelle tu gardes la main.</p>
           <p>Vigenia a choisi la seconde voie : ta boutique est installée sur ton compte Shopify. Tu profites des paiements, des applications et des réglages de Shopify, et si tu arrêtes Vigenia un jour, ta boutique et tes clients restent chez toi. L&apos;abonnement Shopify se paie à part, directement à Shopify : vérifie son prix à jour sur le site officiel.</p>
+          <p>Tu veux la méthode complète, du choix de l&apos;outil à la mise en ligne ? Elle est détaillée dans <Link href="/questions/comment-creer-un-site-e-commerce-avec-l-ia" className="text-accent hover:underline">comment créer un site e-commerce avec l&apos;IA</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur, thème vide ou boutique faite à la main</h2>
           <p>Avec un thème vide, tu as une mise en page, mais chaque texte, chaque photo et chaque page reste à produire. À la main, tu contrôles tout, au prix de longues soirées d&apos;écriture et de réglages. Le générateur te donne un premier jet complet en quelques minutes : ton travail se déplace de « tout écrire » à « relire et corriger », ce qui est beaucoup plus rapide quand on débute.</p>
@@ -104,6 +105,7 @@ export default function ShopifyStoreGeneratorPage() {
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Pour aller plus loin</h2>
           <p>Si tu préfères comprendre chaque étape avant de te lancer, lis <Link href="/blog/creer-boutique-shopify-avec-ia" className="text-accent hover:underline">créer une boutique Shopify avec l&apos;IA</Link> et <Link href="/questions/peut-on-creer-sa-boutique-shopify-automatiquement" className="text-accent hover:underline">peut-on créer sa boutique Shopify automatiquement ?</Link> Tu veux un résultat livré prêt à vendre ? Regarde la page <Link href="/boutique-shopify-cle-en-main" className="text-accent hover:underline">boutique Shopify clé en main</Link>, ou parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques générées</Link>.</p>
+          <p>Une fois ta boutique en ligne, d&apos;autres IA prennent le relais au quotidien, comme Shopify Magic et Sidekick : on les présente dans <Link href="/questions/quelle-ia-utiliser-avec-shopify" className="text-accent hover:underline">quelle IA utiliser avec Shopify ?</Link></p>
         </Container>
       </section>
 
