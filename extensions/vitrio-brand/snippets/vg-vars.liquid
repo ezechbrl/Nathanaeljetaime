@@ -1,4 +1,4 @@
 {%- comment -%} Variables de couleur et de police d'une section Vigenia (métachamp d'app vitrio.brand). {%- endcomment -%}
 {%- assign p = b.primaryRgb | default: '20,20,20' -%}
 {%- assign t = b.textRgb | default: '24,24,24' -%}
---vg-primary:rgb({{ p }});--vg-primary-rgb:{{ p }};--vg-on-primary:rgb({{ b.onPrimaryRgb | default: '255,255,255' }});--vg-accent:rgb({{ b.accentRgb | default: p }});--vg-bg:{% if bg %}rgb({{ b.backgroundRgb | default: '255,255,255' }}){% else %}transparent{% endif %};--vg-text:rgb({{ t }});--vg-text-rgb:{{ t }};--vg-heading:"{{ b.headingFont | default: 'inherit' }}";--vg-body:"{{ b.bodyFont | default: 'inherit' }}";
+;--vg-primary:rgb({{ p }});--vg-primary-rgb:{{ p }};--vg-on-primary:rgb({{ b.onPrimaryRgb | default: '255,255,255' }});--vg-accent:rgb({{ b.accentRgb | default: p }});--vg-bg:{% if bg %}rgb({{ b.backgroundRgb | default: '255,255,255' }}){% else %}transparent{% endif %};--vg-text:rgb({{ t }});--vg-text-rgb:{{ t }};--vg-heading:{% if b.headingFont != blank %}'{{ b.headingFont | escape }}',serif{% else %}inherit{% endif %};--vg-body:{% if b.bodyFont != blank %}'{{ b.bodyFont | escape }}',sans-serif{% else %}inherit{% endif %};
