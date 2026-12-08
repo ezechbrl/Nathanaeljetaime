@@ -12,7 +12,7 @@ const COLUMNS: { title: string; desktopOnly?: boolean; links: FooterLink[] }[] =
   },
   {
     title: "Ressources",
-    links: [["/blog", "Blog"], ["/idees-produits", "Idées de produits"], ["/outils-gratuits", "Outils gratuits"], ["/questions", "Questions", "d"], ["/boutique-shopify-cle-en-main", "Boutique clé en main", "d"], ["/contact", "Contact", "m"]],
+    links: [["/blog", "Blog"], ["/idees-produits", "Idées de produits"], ["/outils-gratuits", "Outils gratuits"], ["/questions", "Questions", "d"], ["/boutique-shopify-cle-en-main", "Boutique clé en main", "d"], ["/generateur-boutique-shopify", "Générateur de boutique", "d"], ["/contact", "Contact", "m"]],
   },
   {
     title: site.name,

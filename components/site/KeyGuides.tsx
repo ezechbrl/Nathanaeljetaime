@@ -5,6 +5,8 @@ const GUIDES = [
   ["/boutique-shopify-cle-en-main", "Boutique Shopify clé en main", "Ce qu'elle contient, son prix, agence ou IA"],
   ["/blog/creer-boutique-shopify-avec-ia", "Créer une boutique Shopify avec l'IA", "Les étapes, ce que l'IA fait et ses limites"],
   ["/blog/generateur-boutique-shopify-ia", "Générateur de boutique Shopify IA", "7 critères pour bien le choisir"],
+  ["/generateur-boutique-shopify", "Le générateur de boutique Shopify", "Ta boutique créée à partir d'un produit"],
+  ["/questions/comment-creer-un-site-e-commerce-avec-l-ia", "Créer un site e-commerce avec l'IA", "Quelle IA, les étapes, le budget"],
   ["/blog/combien-coute-boutique-shopify", "Prix Shopify : combien ça coûte ?", "Abonnement, frais, applications, domaine"],
   ["/blog/creer-boutique-en-ligne-debutant", "Créer sa boutique en ligne", "La méthode pas à pas pour débuter"],
   ["/blog/dropshipping-c-est-quoi", "Le dropshipping, c'est quoi ?", "Le fonctionnement, les avantages, les pièges"],

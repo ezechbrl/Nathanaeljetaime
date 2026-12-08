@@ -408,6 +408,31 @@
       "fixes": "fin du 2e tour : titres et descriptions Google pour les 38 articles, sommaire et fil d'Ariane sur les articles et les questions, 36 articles et 62 questions du top 100 approfondis (nouvelles parties et questions fréquentes, sans doublon), pages clé en main et idées de produits enrichies",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-08 21:37",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique shopify avec l'ia",
+        "générateur de boutique shopify ia",
+        "générateur boutique shopify",
+        "créer sa boutique shopify automatiquement",
+        "création boutique shopify en 3 minutes",
+        "ia dropshipping",
+        "générateur de boutique e-commerce",
+        "créer une boutique en ligne avec l'ia",
+        "boutique en ligne ia gratuite",
+        "site e-commerce ia"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/generateur-boutique-shopify",
+        "/questions/peut-on-creer-sa-boutique-shopify-automatiquement",
+        "/questions/comment-creer-un-site-e-commerce-avec-l-ia"
+      ],
+      "fixes": "1er passage : les 101 recherches reliées à leur page (18 pages à créer notées « A CREER ») ; titres et descriptions dropshipping IA et boutique en ligne IA ; +5 questions fréquentes ; question d'accueil sur la création en 3 minutes ; liens depuis le pied de page, les guides essentiels et 4 pages",
+      "ok": true,
+      "error": null
     }
   ]
 }

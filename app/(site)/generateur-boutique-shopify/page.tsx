@@ -1,0 +1,116 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Check } from "lucide-react";
+import { ButtonLink } from "@/components/ui/Button";
+import { Container, SectionHeading } from "@/components/ui/Section";
+import { Reveal } from "@/components/ui/Reveal";
+import { FaqSection } from "@/components/site/Faq";
+import { FinalCta } from "@/components/site/FinalCta";
+import { NumberedList } from "@/components/site/NumberedList";
+import { PageHero } from "@/components/site/PageHero";
+import { PromptBox } from "@/components/site/PromptBox";
+import { KeyGuides } from "@/components/site/KeyGuides";
+
+// Page outil pour les recherches « générateur boutique shopify » et « générateur de boutique e-commerce ».
+// Le guide pour choisir un générateur reste sur /blog/generateur-boutique-shopify-ia (autre intention).
+export const metadata: Metadata = {
+  title: { absolute: "Générateur boutique Shopify : ta boutique créée par l'IA · Vigenia" },
+  alternates: { canonical: "/generateur-boutique-shopify" },
+  description: "Générateur boutique Shopify : colle le lien d'un produit, l'IA crée le nom, le design, les textes, les photos et les pages. Aperçu gratuit, sans carte.",
+};
+
+const OUTPUT = [
+  "Un nom de marque et un slogan", "Un style choisi selon ta niche", "La page d'accueil complète", "La fiche produit rédigée",
+  "Photos studio et mises en situation", "Offres par lot (1, 2 ou 3 unités)", "Une FAQ sur ton produit", "Pages livraison, retours et contact",
+  "Titres et descriptions pour Google", "Menus et pied de page", "Bannières aux couleurs de ta marque", "Un thème prêt à installer sur Shopify",
+];
+
+const FAQ = [
+  { q: "C'est quoi, un générateur de boutique Shopify ?", a: "C'est un outil qui fabrique pour toi le contenu et le design d'une boutique Shopify à partir d'une idée ou d'un lien produit. Au lieu de partir d'un thème vide, tu pars d'une boutique déjà remplie, que tu relis et que tu ajustes." },
+  { q: "Le générateur est-il gratuit ?", a: "L'aperçu l'est : tu vois ta boutique générée sans payer et sans carte bancaire. Pour l'installer sur Shopify, il faut une offre Vigenia (39 € une fois, ou un abonnement dès 29 € par mois) et un compte Shopify, dont les tarifs sont sur son site officiel." },
+  { q: "Combien de temps prend la génération ?", a: "Environ 1 à 3 minutes pour créer l'aperçu. Prévois ensuite du temps pour tout relire, puis quelques minutes pour l'installation guidée dans ton compte Shopify." },
+  { q: "Le générateur marche-t-il avec un lien AliExpress ?", a: "Oui. Colle le lien de la page produit (AliExpress, Amazon ou un autre site) : l'IA lit la page et construit la boutique autour de ce produit, avec ses propres textes et visuels. Vérifie quand même le produit avec un échantillon." },
+  { q: "Puis-je modifier ce que le générateur a créé ?", a: "Oui. Tu demandes les changements en une phrase (« fond plus clair », « ton plus sérieux ») avant l'installation, et tout reste modifiable ensuite dans ton administration Shopify." },
+  { q: "Le générateur garantit-il des ventes ?", a: "Non. Il te fait gagner le temps de construction. Les ventes dépendent du produit, de son prix et de la façon dont tu fais connaître ta boutique." },
+  { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
+];
+
+export default function ShopifyStoreGeneratorPage() {
+  return (
+    <>
+      <PageHero eyebrow="Générateur de boutique Shopify" title={<>Le générateur de boutique Shopify qui part <span className="serif-accent">de ton produit</span></>} subtitle="Colle un lien ou décris ton idée : l'IA génère une boutique Shopify complète, que tu vois gratuitement avant de décider.">
+        <PromptBox />
+      </PageHero>
+
+      {/* Réponse directe à la recherche, dès le haut de la page. */}
+      <section className="pt-16">
+        <Container className="max-w-[760px]">
+          <div className="rounded-[20px] border border-accent/25 bg-accent/[0.06] p-6 text-[17px] leading-[1.7] text-fg-muted">
+            <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent">En bref</p>
+            <p className="mt-2"><strong className="text-fg">Vigenia est un générateur de boutique Shopify par IA</strong> : à partir du lien d&apos;un produit ou d&apos;une simple description, il prépare le nom, le design, les textes, les photos et les pages de ta boutique en 1 à 3 minutes. Tu regardes l&apos;aperçu sans payer, tu demandes tes retouches, puis tu installes la boutique sur ton propre compte Shopify en 2 étapes guidées.</p>
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading title="Ce que le générateur crée pour toi" subtitle="Une boutique remplie, pas un modèle vide : tout est écrit pour ton produit." />
+          <div className="mx-auto mt-12 grid max-w-4xl gap-x-10 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {OUTPUT.map((x, i) => (
+              <Reveal key={x} delay={(i % 3) * 50} className="flex gap-3 border-b border-white/[0.06] py-3 text-[15px]">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" /> {x}
+              </Reveal>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading title="Le générateur en 4 étapes" />
+          <div className="mt-12">
+            <NumberedList items={[
+              { title: "Donne ton produit", text: "Le lien de sa page, ou deux lignes pour le décrire." },
+              { title: "L'IA génère la boutique", text: "Nom, style, textes, photos et pages, en 1 à 3 minutes." },
+              { title: "Tu ajustes en une phrase", text: "« Fond noir », « ton plus doux » : l'IA applique." },
+              { title: "Tu l'installes sur Shopify", text: "2 étapes guidées, sur ton propre compte." },
+            ]} />
+          </div>
+          <Reveal className="mt-12 text-center"><ButtonLink href="/quiz" size="lg">Générer l&apos;aperçu gratuit</ButtonLink></Reveal>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container className="max-w-[760px] space-y-6 text-[17px] leading-[1.75] text-fg-muted">
+          <h2 className="text-2xl tracking-tight text-fg">Générateur de boutique e-commerce : pourquoi passer par Shopify ?</h2>
+          <p>Un générateur de boutique e-commerce peut fonctionner de deux façons. Soit il héberge la boutique chez lui, sur son propre système : c&apos;est simple au départ, mais tu dépends entièrement de cet outil pour vendre. Soit il prépare la boutique pour une plateforme reconnue, sur laquelle tu gardes la main.</p>
+          <p>Vigenia a choisi la seconde voie : ta boutique est installée sur ton compte Shopify. Tu profites des paiements, des applications et des réglages de Shopify, et si tu arrêtes Vigenia un jour, ta boutique et tes clients restent chez toi. L&apos;abonnement Shopify se paie à part, directement à Shopify : vérifie son prix à jour sur le site officiel.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur, thème vide ou boutique faite à la main</h2>
+          <p>Avec un thème vide, tu as une mise en page, mais chaque texte, chaque photo et chaque page reste à produire. À la main, tu contrôles tout, au prix de longues soirées d&apos;écriture et de réglages. Le générateur te donne un premier jet complet en quelques minutes : ton travail se déplace de « tout écrire » à « relire et corriger », ce qui est beaucoup plus rapide quand on débute.</p>
+          <p>Pour comparer les outils entre eux (aperçu avant paiement, textes propres à ton produit, installation, prix), suis nos 7 critères dans le guide <Link href="/blog/generateur-boutique-shopify-ia" className="text-accent hover:underline">bien choisir un générateur de boutique Shopify IA</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Ce que le générateur ne fait pas à ta place</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Choisir un produit légal, sans marque déposée, et vérifier sa qualité avec un échantillon</li>
+            <li>Activer les paiements et régler la livraison dans ton administration Shopify</li>
+            <li>Contrôler chaque prix, délai et caractéristique affichés avant de publier</li>
+            <li>Faire venir des visiteurs : vidéos, réseaux sociaux, publicité si tu le décides</li>
+          </ul>
+          <p>Aucun faux avis, aucun faux compteur de stock et aucune promesse de gains ne sont ajoutés à ta boutique : ce qui est affiché doit être vrai.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
+          <p>L&apos;aperçu de ta boutique est gratuit, sans carte bancaire. Pour la débloquer, tu choisis entre « Ma boutique » à 39 € une seule fois, l&apos;abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Pour aller plus loin</h2>
+          <p>Si tu préfères comprendre chaque étape avant de te lancer, lis <Link href="/blog/creer-boutique-shopify-avec-ia" className="text-accent hover:underline">créer une boutique Shopify avec l&apos;IA</Link> et <Link href="/questions/peut-on-creer-sa-boutique-shopify-automatiquement" className="text-accent hover:underline">peut-on créer sa boutique Shopify automatiquement ?</Link> Tu veux un résultat livré prêt à vendre ? Regarde la page <Link href="/boutique-shopify-cle-en-main" className="text-accent hover:underline">boutique Shopify clé en main</Link>, ou parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques générées</Link>.</p>
+        </Container>
+      </section>
+
+      <FaqSection title="Questions fréquentes sur le générateur" items={FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
+      <Container className="max-w-[860px]"><KeyGuides exclude="/generateur-boutique-shopify" /></Container>
+      <FinalCta />
+    </>
+  );
+}

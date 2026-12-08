@@ -10,8 +10,8 @@ export const HOME_FAQ = [
     a: `Une boutique Shopify complète autour de ce produit : un nom de marque, une page d'accueil, une fiche produit avec photos studio et mises en situation, des offres par lot (1, 2 ou 3 unités), les vrais avis des acheteurs avec étoiles, une FAQ et un design aux couleurs de ta marque. Tu vois tout avant de publier.`,
   },
   {
-    q: "Ça prend combien de temps ?",
-    a: "Environ 1 à 3 minutes pour la création. Ensuite tu relis, tu ajustes en discutant avec l'IA si tu veux, puis tu télécharges ta boutique et tu l'importes dans Shopify en 2 étapes guidées (environ 2 minutes).",
+    q: "Création de la boutique Shopify en 3 minutes : c'est vrai ?",
+    a: "Oui pour la création : environ 1 à 3 minutes. Ensuite tu relis, tu ajustes en discutant avec l'IA si tu veux, puis tu télécharges ta boutique et tu l'importes dans Shopify en 2 étapes guidées (environ 2 minutes).",
   },
   {
     q: "Combien ça me coûte, au total ?",
