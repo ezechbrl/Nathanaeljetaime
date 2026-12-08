@@ -14,8 +14,8 @@ export function Costs({ mrr }: { mrr: number }) {
   const [error, setError] = useState("");
   const [edit, setEdit] = useState<Draft | null>(null);
   const [busy, setBusy] = useState(false);
-  const [extra, setExtra] = useState<{ usage?: Awaited<ReturnType<typeof api.getOwnerCosts>>["usage"]; recharges?: Awaited<ReturnType<typeof api.getOwnerCosts>>["recharges"] }>({});
-  useEffect(() => { api.cachedOwner("costs", api.getOwnerCosts, (r) => { setList(r.costs); setExtra({ usage: r.usage, recharges: r.recharges }); }, (e) => setError(e.message)); }, []);
+  const [extra, setExtra] = useState<{ usage?: Awaited<ReturnType<typeof api.getOwnerCosts>>["usage"]; recharges?: Awaited<ReturnType<typeof api.getOwnerCosts>>["recharges"]; month?: api.MonthBalance }>({});
+  useEffect(() => { api.cachedOwner("costs", api.getOwnerCosts, (r) => { setList(r.costs); setExtra({ usage: r.usage, recharges: r.recharges, month: r.month }); }, (e) => setError(e.message)); }, []);
   const usd = (n: number) => `${n.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} $`;
 
   // Total fixe par mois, par devise (l'année est divisée par 12 ; « à l'usage » n'est pas compté).
@@ -49,6 +49,26 @@ export function Costs({ mrr }: { mrr: number }) {
       {!list && !error && <p className="mt-2 text-sm text-[#8a8a8a]">Chargement…</p>}
       {list && (
         <>
+          {extra.month && (() => {
+            const m = extra.month;
+            const monthName = new Date().toLocaleDateString("fr-FR", { month: "long", timeZone: "Europe/Paris" });
+            const sign = (c: number) => (c >= 0 ? `+${money(c, "EUR")}` : `−${money(-c, "EUR")}`);
+            return (
+              <div className="mt-2 rounded-[14px] border border-[#eee] p-3">
+                <p className="text-[11.5px] font-semibold uppercase tracking-wide text-[#616161]">Bilan de {monthName} (vraiment payé)</p>
+                <div className="mt-1.5 grid grid-cols-3 gap-2 text-center">
+                  <div><p className="text-[11px] text-[#8a8a8a]">Encaissé</p><p className="text-[16px] font-bold tabular-nums text-[#0a8f5f]">{money(m.revenueCents, "EUR")}</p></div>
+                  <div><p className="text-[11px] text-[#8a8a8a]">Payé</p><p className="text-[16px] font-bold tabular-nums text-[#d72c0d]">−{money(m.paidEurCents, "EUR")}</p></div>
+                  <div><p className="text-[11px] text-[#8a8a8a]">{m.profitCents >= 0 ? "Bénéfice" : "Perte"}</p><p className={`text-[16px] font-bold tabular-nums ${m.profitCents >= 0 ? "text-[#0a8f5f]" : "text-[#d72c0d]"}`}>{sign(m.profitCents)}</p></div>
+                </div>
+                <ul className="mt-2 space-y-0.5 text-[11.5px] text-[#616161]">
+                  {m.paid.map((p) => <li key={p.name}>✓ {p.name} : −{money(p.cents, p.currency)}{p.auto ? " (prélèvement automatique, sans reçu)" : ""}</li>)}
+                  {m.upcoming.map((p) => <li key={p.name} className="text-[#8a8a8a]">⏳ {p.name} : −{money(p.cents, p.currency)} à venir{p.day ? ` vers le ${p.day}` : ""}</li>)}
+                </ul>
+                <p className="mt-1.5 text-[11px] text-[#8a8a8a]">Fin du mois si rien ne change : <b className={m.profitEndCents >= 0 ? "text-[#0a8f5f]" : "text-[#d72c0d]"}>{sign(m.profitEndCents)}</b>. Dollars convertis à environ {m.usdPerEur} $ pour 1 €. Les recharges sont ajoutées à chaque reçu reçu par mail (topo).</p>
+              </div>
+            );
+          })()}
           <p className="mt-2 text-[12.5px] text-[#616161]">Fixe par mois : <b className="text-[#d72c0d]">{Object.keys(fixed).length ? Object.entries(fixed).map(([cur, c]) => `−${money(Math.round(c), cur)}`).join(" ") : "—"}</b> · ton MRR : <b className="text-[#0a8f5f]">{money(mrr, "EUR")}</b></p>
           {extra.usage && (
             <div className="mt-2 grid grid-cols-2 gap-2">
@@ -56,7 +76,7 @@ export function Costs({ mrr }: { mrr: number }) {
                 <div key={label} className="rounded-[12px] bg-[#fff5f5] p-2.5">
                   <p className="text-[11.5px] font-semibold text-[#616161]">{label}</p>
                   <p className="mt-0.5 text-[16px] font-bold tabular-nums text-[#d72c0d]">−{usd(u.anthropicUsd + u.falUsd)}</p>
-                  <p className="text-[11px] leading-snug text-[#8a8a8a]">{u.previews} aperçu{u.previews > 1 ? "s" : ""} · {u.stores} boutique{u.stores > 1 ? "s" : ""}<br />IA texte {usd(u.anthropicUsd)} · images ≈ {usd(u.falUsd)}</p>
+                  <p className="text-[11px] leading-snug text-[#8a8a8a]">Aperçus ({u.stores + u.previews}) : ≈ {usd(u.apercuUsd ?? 0)}{u.stores + u.previews ? ` (${Math.round(((u.apercuUsd ?? 0) / (u.stores + u.previews)) * 1000) / 10} c chacun)` : ""}{(u.recoUsd ?? 0) > 0 ? <><br />Conseils du matin : {usd(u.recoUsd ?? 0)}</> : null}{(u.otherUsd ?? 0) > 0 ? <><br />Boutiques payées et éditeur : {usd(u.otherUsd ?? 0)}</> : null}</p>
                 </div>
               ))}
               <p className="col-span-2 text-[10.5px] text-[#8a8a8a]">{extra.usage.since ? `Compté depuis le ${new Date(extra.usage.since).toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}. ` : "Compté à partir des prochains aperçus. "}Texte : coût exact d'après l'usage. Images : estimation (fal ne donne pas le prix de chaque image).</p>

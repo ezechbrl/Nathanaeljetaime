@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { recommend } from "@/lib/server/ai";
+import { withCostPurpose } from "@/lib/server/costs";
 import { aiBlock } from "@/lib/server/budget";
 import { safeEqual } from "@/lib/server/crypto";
 import { env } from "@/lib/server/env";
@@ -41,7 +42,7 @@ export async function GET(req: Request) {
       if ((await aiBlock(s.user_id))?.reason === "week") { report[s.id] = "budget IA de la semaine atteint"; continue; }
       const previous = (must(await db().from("recommendations").select("title").eq("store_id", s.id).order("created_at", { ascending: false }).limit(15)) as { title: string }[]).map((r) => r.title);
       const metrics = rows.sort((a, b) => a.date.localeCompare(b.date)).map((r) => ({ date: r.date, sessions: r.sessions, orders: r.orders, revenue: r.revenue_cents }));
-      const out = await recommend({ plan: s.plan as StorePlan, metrics, previous, userId: s.user_id });
+      const out = await withCostPurpose("recommandations", () => recommend({ plan: s.plan as StorePlan, metrics, previous, userId: s.user_id }));
       await db().from("insights").insert({ store_id: s.id, summary: out.insight });
       await db().from("recommendations").update({ status: "dismissed" }).eq("store_id", s.id).eq("status", "proposed");
       await db().from("recommendations").insert(out.recommendations.map((r) => ({ store_id: s.id, title: r.title, rationale: r.rationale, area: r.area, expected_impact: r.expectedImpact, instruction: r.instruction })));

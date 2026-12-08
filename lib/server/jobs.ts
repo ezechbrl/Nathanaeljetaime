@@ -1,4 +1,5 @@
 import "server-only";
+import { withCostPurpose } from "./costs";
 import Anthropic from "@anthropic-ai/sdk";
 import type { StoreTheme } from "@/lib/api/types";
 import type { JobStepKey } from "@/lib/api/types";
@@ -229,7 +230,11 @@ function colorWord(hex: string, soft = false) {
 // après l'abonnement (runGeneration), à partir du même brief et du même lien.
 // Contenu de l'aperçu (nom, couleurs, accroche, photo du fournisseur), commun à l'aperçu d'un compte
 // et à l'aperçu créé sans compte depuis la page d'accueil.
-export async function buildTeaser(input: { mode: string; sourceUrl: string | null; brief: string; language: string; screenshots?: string[] }, onStep?: (k: "brand" | "pages", estMs?: number) => Promise<void>) {
+export function buildTeaser(input: { mode: string; sourceUrl: string | null; brief: string; language: string; screenshots?: string[] }, onStep?: (k: "brand" | "pages", estMs?: number) => Promise<void>) {
+  return withCostPurpose("apercu", () => buildTeaserInner(input, onStep));
+}
+
+async function buildTeaserInner(input: { mode: string; sourceUrl: string | null; brief: string; language: string; screenshots?: string[] }, onStep?: (k: "brand" | "pages", estMs?: number) => Promise<void>) {
   let sourceText: string | undefined;
   let image: string | null = null;
   if (input.mode === "link" && input.sourceUrl) {

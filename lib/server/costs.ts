@@ -1,11 +1,17 @@
 import "server-only";
+import { AsyncLocalStorage } from "node:async_hooks";
 import { db } from "./supabase";
+
+// À quoi sert la dépense (aperçu gratuit, recommandations du matin…), pour que Ventes sépare les coûts.
+export type CostPurpose = "apercu" | "recommandations";
+const purposeStore = new AsyncLocalStorage<CostPurpose>();
+export const withCostPurpose = <T>(purpose: CostPurpose, fn: () => Promise<T>) => purposeStore.run(purpose, fn);
 
 // Coût de chaque appel d'IA (Anthropic : calculé d'après l'usage réel ; fal.ai : estimé selon le modèle),
 // pour afficher dans Ventes ce que coûtent les aperçus et les boutiques. Ne bloque jamais l'appel.
 export function logCost(provider: "anthropic" | "fal", model: string, usdMicros: number, estimated = false) {
   if (!(usdMicros > 0)) return;
-  void Promise.resolve(db().from("ai_costs").insert({ provider, model, usd_micros: Math.round(usdMicros), estimated }))
+  void Promise.resolve(db().from("ai_costs").insert({ provider, model, usd_micros: Math.round(usdMicros), estimated, purpose: purposeStore.getStore() ?? null }))
     .then(() => {}, (e) => console.warn("Coût IA non enregistré", e));
 }
 
@@ -23,6 +29,8 @@ export function anthropicUsdMicros(model: string, u: Usage) {
 // fal.ai n'envoie pas le prix de chaque image : estimation par modèle (à recaler avec les vraies recharges).
 const FAL_USD: Record<string, number> = {
   "fal-ai/flux/dev": 0.025,
+  "fal-ai/flux/schnell": 0.003,
+  "fal-ai/flux-pro/v1.1": 0.04,
   "fal-ai/nano-banana/edit": 0.039,
   "fal-ai/flux-pro/kontext": 0.04,
   "fal-ai/flux-kontext/dev": 0.025,
