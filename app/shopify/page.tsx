@@ -102,6 +102,18 @@ export default function ShopifyApp() {
         <p className="mt-2 text-xs text-fg-muted">L&apos;éditeur s&apos;ouvre dans un nouvel onglet, déjà connecté à ton compte ({state.email}).</p>
       </Card>
 
+      <Card title="Ajouter les sections Vigenia à ton thème">
+        <p className="text-fg-muted">Après la publication, ajoute nos sections dans l&apos;éditeur de thème Shopify. Elles reprennent les textes, photos et avis de ta boutique Vigenia.</p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Button size="sm" variant="secondary" onClick={() => top(state.links.brand)}>1. Activer les couleurs Vigenia</Button>
+          <Button size="sm" variant="secondary" onClick={() => top(state.links.home)}>2. Page d&apos;accueil</Button>
+          <Button size="sm" variant="secondary" onClick={() => top(state.links.product)}>3. Fiche produit</Button>
+          <Button size="sm" variant="secondary" onClick={() => top(state.links.reviews)}>Avis clients</Button>
+          <Button size="sm" variant="secondary" onClick={() => top(state.links.marquee)}>Bandeau défilant</Button>
+        </div>
+        <p className="mt-3 text-xs text-fg-muted">Si un bouton n&apos;ouvre rien (par exemple sur téléphone) : Boutique en ligne → Thèmes → Personnaliser → « Ajouter une section » → onglet Applications → « Accueil Vigenia », puis Enregistrer.</p>
+      </Card>
+
       <Card title="Mes boutiques">
         {state.stores.length === 0 ? <p className="text-fg-muted">Aucune boutique pour l&apos;instant.</p> : (
           <ul className="divide-y divide-white/10">
@@ -127,17 +139,6 @@ export default function ShopifyApp() {
             ))}
           </ul>
         )}
-      </Card>
-
-      <Card title="Ajouter les sections Vigenia à ton thème">
-        <p className="text-fg-muted">Après la publication, ajoute nos sections dans l&apos;éditeur de thème Shopify. Elles reprennent les textes, photos et avis de ta boutique Vigenia.</p>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <Button size="sm" variant="secondary" onClick={() => top(state.links.brand)}>1. Activer les couleurs Vigenia</Button>
-          <Button size="sm" variant="secondary" onClick={() => top(state.links.home)}>2. Page d&apos;accueil</Button>
-          <Button size="sm" variant="secondary" onClick={() => top(state.links.product)}>3. Fiche produit</Button>
-          <Button size="sm" variant="secondary" onClick={() => top(state.links.reviews)}>Avis clients</Button>
-          <Button size="sm" variant="secondary" onClick={() => top(state.links.marquee)}>Bandeau défilant</Button>
-        </div>
       </Card>
 
       <Card title="Formules">
