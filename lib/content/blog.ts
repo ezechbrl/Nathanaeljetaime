@@ -1057,12 +1057,12 @@ export const POSTS: BlogPost[] = [
     slug: "shopify-c-est-quoi",
     title: "Shopify, c'est quoi ? Définition, fonctionnement, prix et avis pour débutant",
     excerpt: "Shopify, c'est quoi ? La plateforme qui permet de créer une boutique en ligne sans coder : ce qu'elle fait, comment elle marche étape par étape, ce qu'elle coûte, ses avantages et limites, les alternatives, et si c'est fait pour toi.",
-    seoTitle: "Shopify, c'est quoi ? Définition simple et avis",
+    seoTitle: "Shopify c'est quoi ? Définition simple et avis",
     seoDescription: "Shopify, c'est quoi ? Définition simple, fonctionnement, ce que tu peux vendre, comment se fait le paiement, avantages, limites et avis pour débutant.",
     category: "Shopify",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-03",
+    updated: "2026-12-09",
     links: [
       { href: "/blog/combien-coute-boutique-shopify", label: "Prix Shopify : combien coûte une boutique ?" },
       { href: "/questions/est-ce-que-shopify-est-payant", label: "Est-ce que Shopify est payant ?" },
@@ -1070,6 +1070,10 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/amazon-ou-boutique-shopify-que-choisir", label: "Amazon ou boutique Shopify ?" },
       { href: "/blog/creer-boutique-shopify-etapes", label: "Créer une boutique Shopify : les étapes" },
       { href: "/lexique", label: "Lexique du e-commerce" },
+      { href: "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne", label: "Shopify ou Wix : le comparatif" },
+      { href: "/questions/shopify-ou-woocommerce-que-choisir", label: "Shopify ou WooCommerce : le comparatif" },
+      { href: "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir", label: "Shopify ou Etsy : que choisir ?" },
+      { href: "/quiz", label: "Voir ta boutique Shopify en aperçu gratuit" },
     ],
     sections: [
       { paragraphs: [
@@ -1099,6 +1103,9 @@ export const POSTS: BlogPost[] = [
         "Shopify fonctionne avec un abonnement mensuel, auquel s'ajoutent des frais sur chaque paiement et, parfois, le prix de certaines applications ou d'un thème premium. Les tarifs changent régulièrement : vérifie toujours les prix à jour directement sur le site de Shopify avant de te lancer.",
         "Le temps est aussi un coût : créer une boutique propre (design, textes, photos, pages) peut prendre plusieurs jours quand on débute.",
       ] },
+      { heading: "À quoi sert Shopify ? 4 exemples concrets", paragraphs: ["Shopify sert à vendre en ligne sur ton propre site, quel que soit ce que tu vends. Quelques profils typiques :"], list: ["Une créatrice de bijoux qui vend ses pièces sous sa marque, avec sa propre boutique plutôt qu'une place de marché", "Un débutant en dropshipping qui vend un seul produit, expédié directement par son fournisseur", "Un artisan local qui vend en ligne et propose le retrait à l'atelier", "Une marque qui vend aussi sur les réseaux sociaux et sur des places de marché, en gérant tout depuis la même administration"] },
+      { heading: "Ce que voit ton client quand il achète", paragraphs: ["Ton client n'a pas besoin d'un compte Shopify, ni même de savoir que ta boutique en utilise : il voit ton nom, ton design et ton adresse web. Il ajoute un produit au panier, paie sur une page de paiement sécurisée, puis reçoit un e-mail de confirmation à tes couleurs et, plus tard, son numéro de suivi."] },
+      { heading: "Shopify est-il fiable et sûr ?", paragraphs: ["Shopify est une grande entreprise cotée en bourse, qui fait tourner les boutiques de nombreux vendeurs dans le monde. La page de paiement est hébergée par Shopify et respecte les normes de sécurité des cartes bancaires (PCI DSS) : tu ne manipules jamais les numéros de carte de tes clients.", "La sécurité de ton compte dépend aussi de toi : active la double authentification, utilise un mot de passe unique et n'ajoute que des applications que tu connais."] },
       { heading: "Les avantages", paragraphs: ["Pourquoi tant de vendeurs choisissent Shopify :"], list: [
         "Pas besoin de coder ni de gérer un serveur",
         "Le paiement et la sécurité sont gérés pour toi",
@@ -1122,7 +1129,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Ce qu'il faut savoir avant de s'inscrire", paragraphs: ["Garde ces points en tête avant d'ouvrir ton compte :"], list: ["Les tarifs et les offres d'essai sont sur la page officielle de Shopify, et ils changent", "Les applications payantes s'ajoutent à l'abonnement", "Il faut un statut pour vendre régulièrement (service-public.fr)", "Ta boutique doit avoir ses pages légales avant d'ouvrir", "Tu peux préparer la boutique avec un mot de passe et ne l'ouvrir qu'une fois prête"] },
       { heading: "Les mots de Shopify à connaître", paragraphs: ["Quelques termes reviennent partout dans Shopify. Les connaître t'évitera de te perdre au début :"], list: ["L'administration : l'espace où tu gères tout (produits, commandes, réglages)", "Le thème : le modèle qui donne son apparence à ta boutique", "Les applications : des modules à ajouter pour des fonctions en plus (avis, e-mails, traduction)", "Le checkout : la page de paiement, gérée par Shopify", "Une collection : un groupe de produits, par exemple « Nouveautés » ou « Pour les chats »", "Une variante : une version d'un même produit (taille, couleur)", "L'adresse en myshopify.com : l'adresse de départ de ta boutique, avant d'avoir ton propre nom de domaine"] },
       { heading: "Une journée type avec Shopify", paragraphs: ["Une fois la boutique lancée, le quotidien est assez simple. Tu reçois une notification à chaque commande, tu la traites (ou elle part automatiquement chez ton fournisseur), puis tu ajoutes le numéro de suivi. Tu réponds aux messages des clients, tu regardes tes statistiques du jour, et tu passes le reste de ton temps sur ce qui fait vraiment vendre : tes vidéos, tes fiches produits et tes offres.", "L'application Shopify sur téléphone suffit pour la plupart de ces tâches. L'ordinateur reste plus pratique pour modifier le design ou écrire de longs textes."] },
-      { heading: "Ce qui reste à ta charge, même avec Shopify", paragraphs: ["Shopify fournit les outils, mais c'est toi le vendeur. Tu restes responsable de tes pages obligatoires (mentions légales, conditions de vente, politique de retour), de la déclaration de tes ventes, du choix d'un statut quand ton activité devient régulière, et du respect des droits de tes clients. Les règles officielles sont expliquées sur service-public.fr."] },
+      { heading: "Ce qui reste à ta charge, même avec Shopify", paragraphs: ["Shopify fournit les outils, mais c'est toi le vendeur. Tu restes responsable de tes pages obligatoires (mentions légales, conditions de vente, politique de retour), de la déclaration de tes ventes, du choix d'un statut quand ton activité devient régulière, et du respect des droits de tes clients. Le détail des obligations est sur service-public.fr."] },
       { heading: "Questions fréquentes sur Shopify", paragraphs: [
         "Faut-il savoir coder pour utiliser Shopify ? Non : tout se fait depuis l'administration, avec des thèmes et un éditeur visuel.",
         "Peut-on faire du dropshipping avec Shopify ? Oui, c'est l'une des plateformes les plus utilisées pour ça, grâce aux applications qui relient la boutique aux fournisseurs.",
@@ -1131,6 +1138,8 @@ export const POSTS: BlogPost[] = [
         "Peut-on utiliser Shopify en français ? Oui, l'interface et la boutique peuvent être en français, et tu peux aussi traduire ta boutique dans d'autres langues.",
         "Shopify est-il une entreprise française ? Non, Shopify est une entreprise canadienne, mais l'administration, le centre d'aide et de nombreux thèmes sont disponibles en français.",
         "Peut-on avoir plusieurs boutiques avec un seul compte Shopify ? Oui, tu peux gérer plusieurs boutiques avec le même identifiant, mais chacune a son propre abonnement.",
+        "Faut-il une entreprise pour ouvrir un compte Shopify ? Non pour s'inscrire et préparer ta boutique. Pour vendre de façon régulière, il faut en revanche un statut ; les démarches sont expliquées sur service-public.fr.",
+        "À qui appartiennent la boutique et les clients ? À toi : ta marque, tes produits, la liste de tes clients et tes commandes. Tu peux les exporter en fichiers CSV depuis l'administration, par exemple pour les garder ou changer de solution.",
       ] },
       { heading: "Créer ta boutique Shopify plus vite avec Vigenia", paragraphs: [
         "L'étape la plus longue, c'est souvent de transformer une boutique vide en boutique qui donne envie d'acheter. Vigenia crée ta boutique Shopify avec l'IA : nom, design, textes, photos et fiche produit, à partir de ton idée ou du lien de ton produit. L'aperçu est gratuit sur vigenia.com.",
@@ -2379,11 +2388,11 @@ export const POSTS: BlogPost[] = [
     slug: "combien-coute-boutique-shopify",
     title: "Prix Shopify 2026 : combien coûte vraiment une boutique Shopify ? Tous les frais",
     excerpt: "Shopify prix : combien coûte une boutique Shopify au total ? Abonnement mensuel ou annuel, frais de paiement, thème, applications, domaine, publicité et création de la boutique : la liste complète des frais, un budget type pour débuter et les erreurs qui font exploser la facture.",
-    seoTitle: "Prix Shopify : combien coûte vraiment une boutique ?",
-    seoDescription: "Prix Shopify : combien coûte vraiment une boutique ? Abonnement, frais de paiement, thème, applications, domaine, publicité et budget type pour débuter.",
+    seoTitle: "Prix Shopify : combien coûte Shopify ? Tous les frais",
+    seoDescription: "Prix Shopify et tarifs : abonnement, frais sur chaque vente, thème, applications, domaine, pub. Combien coûte Shopify en vrai, et comment payer moins.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-07",
+    updated: "2026-12-09",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2391,6 +2400,10 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/combien-coute-une-boutique-en-ligne-pour-demarrer", label: "Combien coûte une boutique en ligne pour démarrer ?" },
       { href: "/boutique-shopify-cle-en-main", label: "Boutique Shopify clé en main : prix, contenu, agence ou IA" },
       { href: "/tarifs", label: "Les tarifs de Vigenia (aperçu gratuit)" },
+      { href: "/questions/shopify-ou-woocommerce-que-choisir", label: "Shopify ou WooCommerce : le comparatif" },
+      { href: "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne", label: "Shopify ou Wix : le comparatif" },
+      { href: "/blog/shopify-c-est-quoi", label: "Shopify, c'est quoi ?" },
+      { href: "/quiz", label: "Voir l'aperçu de ta boutique gratuitement" },
     ],
     sections: [
       { paragraphs: [
@@ -2436,6 +2449,9 @@ export const POSTS: BlogPost[] = [
           "Si tu ne crées pas ta boutique toi-même, il faut ajouter le prix de la création. Une agence fait un travail sur mesure avec un accompagnement, en général l'option la plus chère et la plus longue. Un freelance est souvent plus rapide et moins cher, avec un résultat qui dépend de son expérience : demande toujours plusieurs devis écrits et regarde ses boutiques déjà faites.",
           "Avec un outil d'IA comme Vigenia, l'aperçu de ta boutique (nom, design, textes, photos, fiche produit) est gratuit et prêt en quelques minutes. Pour la débloquer, c'est 39 € une fois avec « Ma boutique », ou un abonnement (Starter 29 € par mois) si tu veux créer et retoucher plusieurs boutiques. L'abonnement Shopify, lui, se paie toujours directement à Shopify.",
         ] },
+      { heading: "Les formules Shopify : laquelle choisir ?", paragraphs: ["Shopify range ses abonnements en plusieurs niveaux. Selon les pays, une formule d'entrée permet de vendre par des liens partagés sur les réseaux, sans boutique complète. Viennent ensuite la formule de base, qui donne une vraie boutique en ligne, puis des formules plus avancées avec davantage de comptes pour l'équipe, de rapports et de réglages. Shopify Plus, enfin, s'adresse aux grandes entreprises, à un tout autre niveau de prix.", "Pour une première boutique avec un ou quelques produits, la formule de base suffit presque toujours. Les noms, le contenu exact de chaque formule et leurs prix sont sur la page des tarifs de Shopify : relis-la au moment de t'inscrire, car ils évoluent."] },
+      { heading: "Exemple : ce que coûte une vente, ligne par ligne", paragraphs: ["Exemple fictif, pour montrer la méthode : une lampe vendue 34 €, achetée 9 € chez le fournisseur, avec 5 € de livraison jusqu'au client. Avant tout autre frais, il reste 20 €. Retire ensuite les frais de paiement de cette vente (le taux de ta formule, lu sur la page des tarifs de Shopify) et ce que t'a coûté, en moyenne, la publicité pour obtenir cette vente. Ce qui reste est ta marge réelle.", "C'est cette marge qui doit, mois après mois, couvrir tes frais fixes : l'abonnement, les applications et le domaine. Si elle ne les couvre pas avec un nombre de ventes réaliste, change ton prix, ton fournisseur ou ton produit avant de dépenser en publicité."] },
+      { heading: "Les frais Shopify auxquels on ne pense pas", paragraphs: ["Quelques frais n'apparaissent qu'une fois la boutique lancée :"], list: ["Le paiement d'un client dans une autre devise : une conversion peut entraîner des frais supplémentaires", "Les remboursements : selon le moyen de paiement, les frais déjà prélevés sur la vente peuvent ne pas être rendus", "Les contestations de paiement : un client qui conteste un achat auprès de sa banque peut entraîner des frais en plus du montant remboursé", "Les applications facturées à l'usage, dont le prix grimpe avec le nombre de commandes ou d'e-mails", "Les taxes ajoutées à ta facture Shopify, selon ta situation", "La vente en magasin ou sur un marché, qui demande un lecteur de carte et parfois une option en plus"] },
       { heading: "Combien coûte une boutique Shopify pour débuter : le budget type", paragraphs: [
           "Pour un premier lancement raisonnable, voici ce qu'on te conseille de prévoir, poste par poste, en notant toi-même les montants à jour :",
         ], list: [
@@ -2482,6 +2498,8 @@ export const POSTS: BlogPost[] = [
           "Quel est le prix d'un site e-commerce Shopify fait par une agence ? Il dépend du travail demandé (nombre de pages, textes, photos, réglages) : demande plusieurs devis détaillés. Avec Vigenia, l'aperçu est gratuit et la boutique se débloque dès 39 € une fois.",
           "Le prix de Shopify comprend-il l'hébergement ? Oui, l'hébergement de la boutique et le certificat de sécurité (le cadenas https) sont compris dans l'abonnement.",
         "Faut-il payer Shopify avant de pouvoir vendre ? Tu peux préparer ta boutique pendant la période d'essai quand Shopify en propose une, mais il faut choisir un abonnement pour l'ouvrir au public.",
+        "Combien coûte Shopify Plus ? Shopify Plus vise les grandes entreprises, avec un prix bien plus élevé que les formules classiques. Pour une première boutique, il n'est pas utile ; le prix officiel est indiqué par Shopify.",
+        "Shopify a-t-il des frais cachés ? Rien n'est caché, mais certains frais sont faciles à oublier : frais de paiement retirés de chaque vente, applications facturées à l'usage, conversion de devises et contestations de paiement. Ils sont tous décrits sur le site officiel.",
       ] },
       { heading: "Garder un budget de départ raisonnable", paragraphs: [
           "Commence avec la formule de base payée au mois, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos gratuites avant de payer de la publicité. Et calcule ta marge avec tous les frais avant de fixer ton prix.",

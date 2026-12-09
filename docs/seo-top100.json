@@ -1,6 +1,6 @@
 {
   "note": "Les ~100 recherches les plus proches de Vigenia (demandé par Ezechiel le 8 déc.) : objectif top 10 Google. Les recherches suivies de la tâche SEO se renforcent dans cet ordre. 'page' = page qui vise la recherche (remplie par la tâche SEO au 1er passage ; null si aucune n'existe encore : il faut la créer). 'passes' = nombre de renforcements.",
-  "next": 70,
+  "next": 80,
   "queries": [
     {
       "q": "créer une boutique shopify avec l'ia",
@@ -425,61 +425,61 @@
     {
       "q": "ajouter des avis sur shopify",
       "page": "/questions/comment-ajouter-des-avis-clients-sur-shopify",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "prix shopify",
       "page": "/blog/combien-coute-boutique-shopify",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "combien coûte shopify",
       "page": "/blog/combien-coute-boutique-shopify",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "combien coûte une boutique shopify",
       "page": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "prix site shopify",
       "page": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "shopify c'est quoi",
       "page": "/blog/shopify-c-est-quoi",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "shopify gratuit",
       "page": "/questions/est-ce-que-shopify-est-payant",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "shopify ou wix",
       "page": "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "shopify ou woocommerce",
       "page": "/questions/shopify-ou-woocommerce-que-choisir",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {
       "q": "shopify ou etsy",
       "page": "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
-      "passes": 0,
+      "passes": 1,
       "pos": null
     },
     {

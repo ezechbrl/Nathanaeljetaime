@@ -577,6 +577,27 @@
       "fixes": "Lexique : les mots peuvent maintenant avoir un guide, des questions fréquentes (données structurées FAQ) et des liens ; « Thème Shopify » devient un vrai guide (définition, gratuit ou payant, où le trouver, installation, personnalisation, référencement, 5 questions fréquentes) ; meilleur thème gratuit : titre et description sur les deux recherches, 5 sections (pas de thème unique, thèmes gratuits, comparer en 10 minutes, quand passer au payant, thèmes hors boutique officielle), +3 questions fréquentes ; 2 nouvelles pages : thème pour un seul produit et personnaliser son thème (éditeur, couleurs, textes du thème, CSS, code, mobile, erreurs) ; page d'accueil Shopify entièrement refaite (titre, ordre des sections, exemple, référencement, erreurs, 6 questions fréquentes) ; page produit : exemple complet, paiement accéléré, texte « Ajouter au panier » ; avis clients : application obligatoire, critères de choix, étoiles Google, import CSV, réponse AliExpress alignée sur la page dédiée, +2 questions fréquentes ; nom de boutique : idées par univers et pistes quand on bloque, titre et description avec « idées », +2 questions fréquentes ; logo : ajout sur Shopify pas à pas, logo avec l'IA, exemple complet, +2 questions fréquentes ; phrase en double corrigée sur la page avis ; 13 liens entrants",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 18:37",
+      "type": "seo-top10",
+      "priority": [
+        "ajouter des avis sur shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy → /questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "Avis Shopify : étoiles sous le titre, avis sur l'accueil, ajout d'un avis à la main, +2 questions fréquentes ; prix d'un site Shopify par mois (13e place) : titre « Prix d'un site Shopify », création et fonctionnement séparés, prix d'un freelance ou d'une agence (sans chiffre), première année, +3 questions fréquentes ; Shopify gratuit : titre et description sur « Shopify gratuit », ce qui est vraiment gratuit, offres « gratuites » à éviter, alternatives, +2 questions fréquentes ; Shopify ou Wix et Shopify ou WooCommerce entièrement refaites (comparatif, coûts réels, design, technique, profils, migration, 5 questions fréquentes chacune) ; Shopify ou Etsy : titre sur la recherche, comparatif point par point, frais, exemple, passage d'Etsy à Shopify ; article Prix Shopify (16e place) : titre « combien coûte Shopify », formules expliquées sans prix, exemple de calcul d'une vente, frais oubliés, Shopify Plus ; Shopify c'est quoi : 4 exemples, ce que voit le client, fiabilité et sécurité, +2 questions fréquentes ; 2 phrases en double corrigées ; 12 liens entrants",
+      "ok": true,
+      "error": null
     }
   ]
 }
