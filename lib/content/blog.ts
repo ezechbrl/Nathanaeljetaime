@@ -1542,7 +1542,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Le dropshipping, c'est quoi ? Vendre sans stock, ton fournisseur expédie au client : fonctionnement, exemple, coûts, avantages, limites et règles en France.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-03",
+    updated: "2026-12-09",
     readingMinutes: 10,
     links: [
       { href: "/questions/est-ce-que-le-dropshipping-est-legal-en-france", label: "Le dropshipping est-il légal en France ?" },
@@ -1551,6 +1551,9 @@ export const POSTS: BlogPost[] = [
       { href: "/blog/trouver-fournisseur-dropshipping", label: "Trouver un fournisseur de dropshipping fiable" },
       { href: "/blog/lancer-boutique-dropshipping-debutant", label: "Lancer sa boutique de dropshipping quand on débute" },
       { href: "/lexique", label: "Lexique du e-commerce" },
+      { href: "/creer-boutique-dropshipping", label: "Créer une boutique dropshipping Shopify" },
+      { href: "/questions/comment-faire-du-dropshipping-depuis-la-france", label: "Comment faire du dropshipping depuis la France ?" },
+      { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
     ],
     sections: [
       { paragraphs: [
@@ -1630,6 +1633,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Le vocabulaire du dropshipping", paragraphs: ["Les mots que tu croiseras partout en te lançant :"], list: ["Fournisseur : l'entreprise qui stocke le produit et l'expédie à ton client", "Délai de préparation : le temps avant l'expédition, qui s'ajoute au transport", "Numéro de suivi : le code qui permet de suivre le colis jusqu'au client", "Marge : ce qu'il te reste après avoir payé le produit, la livraison et les frais", "Panier moyen : le montant moyen d'une commande sur ta boutique", "Échantillon : le produit que tu commandes pour toi, pour vérifier la qualité", "Entrepôt local : un stock du fournisseur plus proche de tes clients, pour livrer plus vite"] },
       { heading: "La TVA sur les colis venant de l'étranger", paragraphs: ["Depuis juillet 2021, la TVA est due sur tous les colis qui entrent dans l'Union européenne, même les plus petits. Selon la façon dont ton fournisseur expédie, cette TVA est réglée au moment de la commande ou réclamée à ton client à la livraison. Vérifie-le avant de vendre : un client qui doit payer des frais surprise à sa porte est un client mécontent. Pour ta propre situation fiscale, renseigne-toi sur impots.gouv.fr ou auprès d'un comptable."] },
       { heading: "Les applications qui relient fournisseur et boutique", paragraphs: ["Sur Shopify, des applications relient le catalogue d'un fournisseur à ta boutique : elles importent les fiches produits et peuvent transmettre les commandes au fournisseur. Elles font gagner du temps, mais relis toujours ce qu'elles importent : les textes et les photos sont les mêmes chez tous les vendeurs du produit, et il vaut mieux les réécrire pour te démarquer."] },
+      { heading: "Dropshipping, affiliation, revente : ne pas confondre", paragraphs: ["Ces trois façons de vendre en ligne se ressemblent de loin, mais ne t'engagent pas de la même manière :"], list: ["Dropshipping : tu vends sur ta boutique, à ton prix, et ton fournisseur expédie ; tu es le vendeur responsable", "Affiliation : tu recommandes le produit d'un autre site et touches une commission, sans gérer ni commande ni client", "Revente avec stock : tu achètes d'abord les produits, tu les stockes et tu les expédies toi-même", "Print on demand : le fournisseur fabrique un article personnalisé à ton design au moment de la commande"] },
       { heading: "Questions fréquentes sur le dropshipping", paragraphs: [
           "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
           "Faut-il beaucoup d'argent pour commencer le dropshipping ? Moins qu'avec du stock : un abonnement de boutique, un domaine et un échantillon suffisent pour démarrer. La publicité est facultative au début.",
@@ -2092,14 +2096,14 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "lancer-boutique-dropshipping-debutant",
-    title: "Lancer sa boutique en dropshipping quand on débute : le plan semaine par semaine",
+    title: "Lancer une boutique dropshipping quand on débute : le plan semaine par semaine",
     excerpt: "Comment lancer une boutique de dropshipping quand on débute ? Le plan sur 4 semaines (produit, fournisseur, boutique Shopify, préparation, premiers visiteurs), le budget à prévoir, le statut, les erreurs qui font échouer un lancement et quoi faire après l'ouverture.",
-    seoTitle: "Lancer sa boutique en dropshipping : plan débutant",
-    seoDescription: "Lancer ta boutique en dropshipping quand tu débutes : le plan semaine par semaine, du choix du produit aux premières ventes, avec les pièges à éviter.",
+    seoTitle: "Lancer une boutique dropshipping : plan débutant",
+    seoDescription: "Dropshipping débutant : lancer une boutique dropshipping semaine par semaine, du choix du produit aux premières ventes, avec les pièges à éviter.",
     category: "Shopify",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-03",
+    updated: "2026-12-09",
     links: [
       { href: "/questions/faut-il-un-statut-pour-faire-du-dropshipping", label: "Faut-il un statut pour faire du dropshipping ?" },
       { href: "/questions/peut-on-vendre-en-ligne-quand-on-est-mineur", label: "Peut-on vendre en ligne quand on est mineur ?" },
@@ -2108,9 +2112,11 @@ export const POSTS: BlogPost[] = [
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
       { href: "/blog/premiere-vente-shopify", label: "Faire sa première vente sur Shopify" },
       { href: "/questions/comment-voir-les-statistiques-de-sa-boutique-shopify", label: "Voir les statistiques de sa boutique Shopify" },
+      { href: "/creer-boutique-dropshipping", label: "Créer une boutique dropshipping Shopify" },
+      { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
     ],
     sections: [
-      { paragraphs: ["En résumé : pour lancer ta boutique de dropshipping, choisis un produit et un fournisseur fiable, crée une boutique claire centrée sur ce produit, prépare paiements, livraison et pages légales, puis fais venir tes premiers visiteurs avec des vidéos gratuites. Compte quelques semaines, et souvent plusieurs tests avant un produit qui marche.", "Le dropshipping, c'est vendre un produit sans le stocker : quand un client commande sur ta boutique, ton fournisseur l'expédie directement chez lui. C'est une façon accessible de démarrer, mais ce n'est pas de l'argent facile. Voici un plan réaliste sur 4 semaines pour un débutant."] },
+      { paragraphs: ["En résumé : pour lancer une boutique dropshipping, choisis un produit et un fournisseur fiable, crée une boutique claire centrée sur ce produit, prépare paiements, livraison et pages légales, puis fais venir tes premiers visiteurs avec des vidéos gratuites. Compte quelques semaines, et souvent plusieurs tests avant un produit qui marche.", "Le dropshipping, c'est vendre un produit sans le stocker : quand un client commande sur ta boutique, ton fournisseur l'expédie directement chez lui. C'est une façon accessible de démarrer, mais ce n'est pas de l'argent facile. Voici un plan réaliste sur 4 semaines pour un débutant."] },
       { heading: "Semaine 1 : choisir ton produit et ton fournisseur", paragraphs: ["Fais une liste de 5 produits qui règlent un problème clair, puis garde-en un ou deux. Vérifie chez le fournisseur les avis, les délais de livraison vers la France et la qualité des photos. Commande un échantillon si tu peux."] },
       { heading: "Semaine 2 : créer ta boutique", paragraphs: ["Crée ton compte Shopify, puis ta boutique : nom de marque, design, fiche produit, pages légales. C'est l'étape la plus longue quand on la fait à la main.", "C'est là qu'un outil comme Vigenia fait gagner le plus de temps : à partir du lien de ton produit, il crée le nom, le design, les textes, les photos et la fiche produit. Tu relis, tu ajustes, puis tu l'importes dans Shopify en 2 étapes guidées."] },
       { heading: "Semaine 3 : préparer la vente", paragraphs: ["Avant d'ouvrir, vérifie ces points dans Shopify :"], list: [
@@ -2127,6 +2133,7 @@ export const POSTS: BlogPost[] = [
       { heading: "La checklist du jour de l'ouverture", paragraphs: ["Avant d'annoncer ta boutique, vérifie ces points un par un :"], list: ["Une commande test passée de bout en bout, jusqu'à l'e-mail de confirmation", "Les pages livraison, retours, contact, conditions de vente et mentions légales en ligne", "Le délai de livraison affiché sur la fiche produit, mesuré sur ton échantillon", "La boutique vérifiée sur téléphone : photos, bouton d'achat, menu", "Le mot de passe de la boutique retiré", "Tes premières vidéos prêtes à publier, avec le lien de la boutique"] },
       { heading: "Les chiffres à suivre le premier mois", paragraphs: ["Pas besoin de tableaux compliqués. Regarde chaque semaine :"], list: ["Le nombre de visiteurs et d'où ils viennent", "La part de visiteurs qui ajoutent le produit au panier", "La part de paniers qui deviennent des commandes", "Ce que te coûte chaque visiteur, si tu fais de la publicité", "Les questions qui reviennent dans tes messages", "Les délais réels de livraison de tes premières commandes"] },
       { heading: "Quand faut-il changer de produit ?", paragraphs: ["Ne change pas de produit au bout de trois jours. Regarde d'abord où les visiteurs s'arrêtent. Personne ne vient : le problème est la façon de faire connaître la boutique, pas forcément le produit. Des visiteurs mais aucun ajout au panier : retravaille la fiche, les photos ou le prix. Des ajouts au panier mais pas de commandes : regarde la livraison, les frais affichés tard et la confiance.", "Si, après avoir corrigé ces points et essayé plusieurs accroches, le produit n'intéresse toujours personne, alors oui : passe à une autre idée, en gardant tout ce que tu as appris."] },
+      { heading: "Dropshipping débutant : 5 questions à te poser avant de commencer", paragraphs: ["Avant la semaine 1, réponds honnêtement à ces questions : elles évitent la plupart des abandons."], list: ["Combien d'heures par semaine puis-je vraiment y consacrer ?", "Quel budget puis-je perdre sans que ce soit grave, si le premier produit ne marche pas ?", "Est-ce que je comprends le problème que règle mon produit, ou est-ce que je le choisis seulement parce qu'il est à la mode ?", "Suis-je prêt à répondre aux clients, y compris à ceux qui sont mécontents ?", "Si je suis mineur, mes parents sont-ils d'accord et impliqués dès le départ ?"] },
       { heading: "Questions fréquentes pour débuter en dropshipping", paragraphs: [
         "Quel budget pour débuter ? Prévois au minimum l'abonnement de ta plateforme et un échantillon du produit ; la publicité peut attendre que le produit ait fait ses preuves.",
         "Faut-il un statut pour commencer ? Oui dès que tu vends régulièrement ; les démarches sont expliquées sur service-public.fr.",

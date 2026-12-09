@@ -1,0 +1,122 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Check } from "lucide-react";
+import { ButtonLink } from "@/components/ui/Button";
+import { Container, SectionHeading } from "@/components/ui/Section";
+import { Reveal } from "@/components/ui/Reveal";
+import { FaqSection } from "@/components/site/Faq";
+import { FinalCta } from "@/components/site/FinalCta";
+import { NumberedList } from "@/components/site/NumberedList";
+import { PageHero } from "@/components/site/PageHero";
+import { PromptBox } from "@/components/site/PromptBox";
+import { KeyGuides } from "@/components/site/KeyGuides";
+
+// Page outil pour « créer une boutique dropshipping » et « créer une boutique dropshipping shopify ».
+// Le plan de lancement complet (semaine par semaine) reste sur /blog/lancer-boutique-dropshipping-debutant.
+export const metadata: Metadata = {
+  title: { absolute: "Créer une boutique dropshipping Shopify avec l'IA · Vigenia" },
+  alternates: { canonical: "/creer-boutique-dropshipping" },
+  description: "Créer une boutique dropshipping sur Shopify : colle le lien de ton produit fournisseur, l'IA prépare fiche, photos, pages livraison et retours. Aperçu gratuit.",
+};
+
+const RECEIVED = [
+  "Une fiche produit écrite à partir de la page fournisseur", "Des photos sans logo de marque", "Des offres par lot pour augmenter le panier",
+  "Une page livraison à compléter avec tes vrais délais", "Une page retours adaptée à la vente sans stock", "Une FAQ qui répond aux questions de livraison",
+  "Les avis du fournisseur, présentés clairement comme tels", "Un nom et un style choisis selon ta niche", "Des titres pensés pour Google",
+];
+
+const FAQ = [
+  { q: "Faut-il un compte Shopify pour créer une boutique dropshipping ?", a: "Pour vendre, oui : la boutique s'installe sur ton propre compte Shopify, dont l'abonnement se règle directement à Shopify (prix sur son site officiel). Pour voir l'aperçu de ta boutique Vigenia, aucun compte n'est nécessaire." },
+  { q: "Quels liens produit puis-je coller ?", a: "Le lien d'une page produit AliExpress, Amazon ou d'un autre site fournisseur. L'IA lit la page pour comprendre le produit, puis écrit ses propres textes et prépare ses propres visuels." },
+  { q: "Les commandes partent-elles automatiquement chez le fournisseur ?", a: "Pas avec Vigenia, qui crée la boutique. Pour transmettre les commandes, tu passes les achats toi-même chez le fournisseur ou tu installes une application de dropshipping depuis l'App Store Shopify." },
+  { q: "Combien de produits mettre au départ ?", a: "Un produit phare, éventuellement accompagné de deux ou trois compléments du même univers. Une boutique dropshipping trop large ressemble à un magasin d'objets au hasard et inspire moins confiance." },
+  { q: "Puis-je créer une boutique dropshipping quand je suis mineur ?", a: "Tu peux préparer la boutique, mais la vente engage : tes parents doivent être impliqués, pour le compte, les paiements et la déclaration de l'activité. Les règles officielles sont sur service-public.fr." },
+  { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
+];
+
+export default function DropshippingStorePage() {
+  return (
+    <>
+      <PageHero eyebrow="Boutique dropshipping" title={<>Créer une boutique dropshipping Shopify <span className="serif-accent">à partir d&apos;un lien produit</span></>} subtitle="Colle le lien de ton produit chez le fournisseur : l'IA prépare une boutique pensée pour la vente sans stock, que tu vois gratuitement.">
+        <PromptBox />
+      </PageHero>
+
+      {/* Réponse directe, dès le haut de la page. */}
+      <section className="pt-16">
+        <Container className="max-w-[760px]">
+          <div className="rounded-[20px] border border-accent/25 bg-accent/[0.06] p-6 text-[17px] leading-[1.7] text-fg-muted">
+            <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent">En bref</p>
+            <p className="mt-2"><strong className="text-fg">Pour créer une boutique dropshipping sur Shopify</strong>, il te faut un produit, un fournisseur qui expédie à tes clients et une boutique qui annonce honnêtement les délais. Avec Vigenia, tu colles le lien du produit chez le fournisseur : l&apos;IA construit la boutique autour de lui (fiche produit, photos, pages livraison et retours), tu vérifies l&apos;aperçu gratuit, puis tu l&apos;installes sur ton compte Shopify.</p>
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading title="Ce que tu reçois pour ta boutique dropshipping" subtitle="Une boutique centrée sur un produit, avec ce qu'il faut pour rassurer un acheteur qui attend son colis." />
+          <div className="mx-auto mt-12 grid max-w-4xl gap-x-10 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {RECEIVED.map((x, i) => (
+              <Reveal key={x} delay={(i % 3) * 50} className="flex gap-3 border-b border-white/[0.06] py-3 text-[15px]">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" /> {x}
+              </Reveal>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading title="Créer une boutique dropshipping Shopify en 4 étapes" />
+          <div className="mt-12">
+            <NumberedList items={[
+              { title: "Valide ton produit", text: "Commande un échantillon pour juger la qualité et le vrai délai." },
+              { title: "Colle le lien fournisseur", text: "L'IA lit la page et prépare la boutique autour du produit." },
+              { title: "Corrige délais et prix", text: "Aligne la page livraison sur ce que ton fournisseur tient vraiment." },
+              { title: "Installe et teste", text: "Sur ton compte Shopify, puis une commande test avant d'ouvrir." },
+            ]} />
+          </div>
+          <Reveal className="mt-12 text-center"><ButtonLink href="/quiz" size="lg">Créer l&apos;aperçu de ma boutique dropshipping</ButtonLink></Reveal>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container className="max-w-[760px] space-y-6 text-[17px] leading-[1.75] text-fg-muted">
+          <h2 className="text-2xl tracking-tight text-fg">Ce qui change dans une boutique dropshipping</h2>
+          <p>Ton client ne sait pas que le colis part de chez un fournisseur : pour lui, c&apos;est toi le vendeur, et c&apos;est vers toi qu&apos;il se tourne en cas de retard. Une boutique dropshipping réussie anticipe donc ses questions plutôt que de les subir.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Le délai de livraison est écrit sur la fiche produit, pas caché dans une page que personne ne lit</li>
+            <li>La page retours dit précisément où renvoyer un article et qui paie le retour</li>
+            <li>Le numéro de suivi est transmis au client dès que le fournisseur l&apos;envoie</li>
+            <li>Les photos montrent le produit tel qu&apos;il arrive, emballage compris si possible</li>
+            <li>Aucune mention de marque connue : un produit sous licence vendu sans autorisation est une contrefaçon</li>
+          </ul>
+          <p>Pour l&apos;emballage, tu peux demander un envoi sans facture ni publicité du vendeur : voir <Link href="/questions/comment-demander-un-emballage-neutre-a-un-fournisseur-aliexpress" className="text-accent hover:underline">demander un emballage neutre à un fournisseur</Link>. Et pour les colis qui reviennent, suis notre méthode pour <Link href="/questions/comment-gerer-les-retours-en-dropshipping" className="text-accent hover:underline">gérer les retours en dropshipping</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping avec AliExpress</h2>
+          <p>AliExpress est le point de départ de beaucoup de débutants, parce qu&apos;on peut commander un seul article à la fois. Copie le lien de la page produit, génère ta boutique, puis compare plusieurs vendeurs du même article avant de choisir celui qui expédiera tes commandes. Tout le fonctionnement (vendeur fiable, délais, TVA) est détaillé dans <Link href="/questions/peut-on-faire-du-dropshipping-avec-aliexpress" className="text-accent hover:underline">le dropshipping AliExpress sur Shopify</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs qui coulent une boutique dropshipping dès le départ</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Annoncer une livraison rapide que le fournisseur ne peut pas tenir</li>
+            <li>Ouvrir sans avoir tenu le produit en main</li>
+            <li>Remplir la boutique de dizaines d&apos;articles sans lien entre eux</li>
+            <li>Fixer un prix sans compter les frais de paiement, les retours et la publicité</li>
+            <li>Ajouter de faux avis ou un compte à rebours qui se relance : c&apos;est interdit et ça se voit</li>
+          </ul>
+          <p>Pour fixer ton prix sans te tromper, suis <Link href="/blog/calculer-prix-de-vente-dropshipping" className="text-accent hover:underline">le calcul du prix de vente en dropshipping</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte la création d&apos;une boutique dropshipping ?</h2>
+          <p>Côté Vigenia, l&apos;aperçu ne coûte rien. Tu débloques ta boutique pour 39 € une fois (« Ma boutique »), ou tu prends l&apos;abonnement Starter à 29 € par mois, ou Pro à 59 € par mois, si tu comptes tester plusieurs produits. Côté Shopify, l&apos;abonnement et les frais de paiement sont indiqués sur son site officiel. Ajoute l&apos;échantillon de ton produit, et la publicité si tu choisis d&apos;en faire.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Après la création : lancer ta boutique</h2>
+          <p>Une fois la boutique en place, le vrai travail commence : trouver tes premiers visiteurs et apprendre de leurs réactions. Notre <Link href="/blog/lancer-boutique-dropshipping-debutant" className="text-accent hover:underline">plan pour lancer une boutique dropshipping semaine par semaine</Link> t&apos;accompagne jusqu&apos;aux premières ventes. Si tu découvres le sujet, commence par <Link href="/blog/dropshipping-c-est-quoi" className="text-accent hover:underline">le dropshipping, c&apos;est quoi ?</Link>, et pour gagner du temps sur les textes et les vidéos, lis <Link href="/questions/peut-on-faire-du-dropshipping-avec-l-ia" className="text-accent hover:underline">ce que l&apos;IA fait vraiment en dropshipping</Link>.</p>
+        </Container>
+      </section>
+
+      <FaqSection title="Questions fréquentes sur la boutique dropshipping" items={FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
+      <Container className="max-w-[860px]"><KeyGuides /></Container>
+      <FinalCta />
+    </>
+  );
+}

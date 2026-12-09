@@ -481,6 +481,29 @@
       "fixes": "« shopify gratuit » relié à /questions/est-ce-que-shopify-est-payant (page existante oubliée au 1er passage) ; titres et descriptions des guides créer une boutique Shopify / en ligne ; planning sur une semaine, étapes avec l'IA, exemple sans code, méthode selon le profil ; boutique en ligne gratuite (position 13,8) : plateforme, exemple, erreurs, +4 questions fréquentes ; débutant Shopify : +2 sections, +3 questions fréquentes ; 4 liens entrants vers la nouvelle page",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 06:37",
+      "type": "seo-top10",
+      "priority": [
+        "créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping → /creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify → /creer-boutique-dropshipping",
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/creer-boutique-dropshipping"
+      ],
+      "fixes": "« comment faire du dropshipping » relié à la question dropshipping depuis la France (page très courte, entièrement complétée : titre, description, réponse, 8 étapes, 4 sections, 5 questions fréquentes, liens) ; « dropshipping aliexpress shopify » relié à la page AliExpress (titre, description, 3 sections, 3 questions fréquentes) ; plan débutant : titre, description, 5 questions avant de commencer ; dropshipping c'est quoi : dropshipping, affiliation, revente ; rentable : exemple de calcul, sans publicité, erreurs, 3 questions fréquentes ; IA : erreurs ; site e-commerce : méthodes sans IA ; 7 liens entrants vers la nouvelle page",
+      "ok": true,
+      "error": null
     }
   ]
 }
