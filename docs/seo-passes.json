@@ -621,6 +621,31 @@
       "fixes": "titres SEO tronqués corrigés (quoi vendre en ligne) ; 4 réponses très courtes réécrites en guides complets (produit gagnant, trouver un produit gagnant, produit tendance, fournisseur France) ; maillage : 5 comparatifs Shopify → alternatives, 2 pages fournisseurs → fournisseur France, guide dropshipping → produit gagnant et tendance",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-10 00:37",
+      "type": "seo-top10",
+      "priority": [
+        "vendre sur tiktok → /blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping → /questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram → /blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify → /blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify → /questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify → /questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify → /questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune → /questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "gagner de l'argent en ligne ado → /questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "boutique en ligne rentable → /blog/boutique-en-ligne-rentable"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "/questions/comment-ameliorer-sa-boutique-shopify",
+        "/questions/comment-refaire-sa-boutique-shopify"
+      ],
+      "fixes": "« audit boutique shopify » regroupé avec « améliorer sa boutique shopify » (même intention, une seule page forte) ; « augmenter les ventes shopify » ne correspondait pas à la page des premières ventes : déplacée en fin de liste, page dédiée à créer au prochain passage (limite de 3 créations) ; /refonte-boutique-shopify redirige vers la page clé en main, d'où une réponse dédiée à la refonte ; article Instagram : date de mise à jour et liens ajoutés ; phrase en double corrigée (mineur, service-public.fr)",
+      "ok": true,
+      "error": ""
     }
   ]
 }
