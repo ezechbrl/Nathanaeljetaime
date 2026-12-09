@@ -8,8 +8,8 @@ import { productSlug } from "@/lib/content/product-pages";
 import { KeyGuides } from "@/components/site/KeyGuides";
 
 export const metadata: Metadata = {
-  title: "72 idées de produits à vendre en ligne pour débuter",
-  description: "Quoi vendre en ligne ? 72 idées de produits en 12 univers (maison, beauté, animaux, sport…), avec à qui vendre, à quel prix et l'erreur à éviter.",
+  title: "Idées de produits à vendre en ligne : 72 idées pour débuter",
+  description: "Une idée de produit à vendre ? 72 idées en 12 univers (maison, beauté, animaux, sport…) : à qui vendre, à quel prix, comment choisir et tester.",
   alternates: { canonical: "/idees-produits" },
 };
 
@@ -23,6 +23,8 @@ const FAQ = [
   { q: "Ces 72 idées sont-elles des produits gagnants garantis ?", a: "Non. Personne ne peut garantir qu'un produit se vendra. Ces idées sont des points de départ choisis pour leurs qualités (faciles à montrer, légers, sans marque) ; c'est ton test, ton accroche et ta fiche produit qui feront la différence." },
   { q: "Peut-on vendre ces produits sans avoir de stock ?", a: "Oui, la plupart se trouvent chez des fournisseurs qui expédient directement au client (dropshipping). Commande quand même un échantillon pour vérifier la qualité et le délai réel avant de les mettre en vente." },
   { q: "Quels produits se vendent le mieux en ligne ?", a: "Il n'existe pas de liste valable pour tout le monde. Pour une petite boutique, ce sont souvent des produits qui règlent un problème visible, se comprennent en vidéo et ne se trouvent pas au même prix en magasin. Le bon produit dépend aussi du public que tu sais toucher." },
+  { q: "Où trouver d'autres idées de produits à vendre ?", a: "Regarde autour de toi : les objets qui te simplifient la vie, les questions de tes proches, les vidéos très commentées de ton univers et les meilleures ventes des places de marché. Note chaque idée, puis passe-la au crible des six critères de cette page." },
+  { q: "Quelle idée de produit à vendre avec très peu d'argent ?", a: "Un produit numérique, de l'impression à la demande ou un produit léger vendu sans stock : tu ne paies que l'échantillon et ton temps. Garde une petite réserve pour la commande test et quelques vidéos." },
   { q: "Combien de ces idées mettre dans ma boutique ?", a: "Une seule pour commencer, avec deux ou trois produits complémentaires du même univers au maximum. Mélanger plusieurs univers brouille le message et rend la boutique moins crédible." },
 ];
 
@@ -32,6 +34,13 @@ const PICKS: { title: string; why: string; items: string[] }[] = [
   { title: "Les plus faciles à montrer en vidéo", why: "Le résultat se voit en moins de cinq secondes : idéal pour TikTok, les Reels et les vidéos sans visage.", items: ["Lampe coucher de soleil", "Ruban LED musical", "Robot lave-vitres", "Brosse vapeur anti-poils", "Mini imprimante photo", "Hachoir électrique"] },
   { title: "Les meilleures idées cadeaux", why: "Faciles à offrir, sans question de taille, avec un effet « waouh » à l'ouverture : parfaits pour Noël et les fêtes.", items: ["Veilleuse étoilée", "Mini projecteur", "Montre minimaliste", "Coussin de voyage", "Pistolet de massage", "Diffuseur effet flamme"] },
   { title: "Ceux qui règlent un problème précis", why: "Le client sait exactement pourquoi il en a besoin : la fiche produit est plus simple à écrire et l'achat plus rapide.", items: ["Fontaine à eau chat", "Harnais anti-traction", "Rangement sous l'évier", "Organisateur de coffre", "Repose-poignet ergonomique", "Balance à bagages"] },
+];
+
+const WAYS: { title: string; text: string; href: string; link: string }[] = [
+  { title: "Sans stock", text: "Les idées légères de cette page se prêtent au dropshipping : le fournisseur envoie le colis à ton client, tu n'achètes qu'après la vente.", href: "/creer-boutique-dropshipping", link: "Créer une boutique dropshipping" },
+  { title: "Un produit tendance", text: "Une idée qui monte sur les réseaux attire vite du monde, mais aussi des concurrents. Vérifie que la hausse dure avant de t'y lancer.", href: "/questions/comment-savoir-si-un-produit-est-tendance", link: "Savoir si un produit est tendance" },
+  { title: "Un produit gagnant", text: "Une idée devient « gagnante » quand elle se vend de façon répétée avec une marge. Apprends à la reconnaître et à la tester sans gros budget.", href: "/questions/comment-trouver-un-produit-gagnant", link: "Trouver un produit gagnant" },
+  { title: "Fait main ou numérique", text: "Si tu crées toi-même ou si tu veux vendre des fichiers, d'autres pistes existent que les produits de fournisseurs.", href: "/blog/quoi-vendre-en-ligne", link: "Quoi vendre en ligne quand on débute" },
 ];
 
 const STEPS = [
@@ -54,7 +63,7 @@ const AVOID = [
 export default function IdeasIndex() {
   return (
     <>
-      <PageHero eyebrow="Quoi vendre en ligne ?" title="72 idées de produits à vendre en ligne" subtitle="72 idées de produits, rangées en 12 univers. Pour chacun : à qui vendre, à quel prix, comment trouver tes clients et l'erreur à éviter." />
+      <PageHero eyebrow="Quoi vendre en ligne ?" title="Idées de produits à vendre : 72 idées pour se lancer en ligne" subtitle="72 idées de produits, rangées en 12 univers. Pour chacun : à qui vendre, à quel prix, comment trouver tes clients et l'erreur à éviter." />
       <Container className="max-w-[1000px]">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {IDEA_PAGES.map((p) => {
@@ -99,6 +108,18 @@ export default function IdeasIndex() {
                 <ul className="mt-3 space-y-1 text-[15px]">
                   {k.items.map((name) => <li key={name}><Link href={`/vendre/${productSlug(name)}`} className="text-accent hover:underline">{name}</Link></li>)}
                 </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+        <section className="mt-14">
+          <h2 className="text-2xl font-semibold">Idées de produits à vendre selon ta façon de vendre</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {WAYS.map((w) => (
+              <div key={w.title} className="surface rounded-card p-5">
+                <h3 className="font-semibold">{w.title}</h3>
+                <p className="mt-1 text-[15px] text-fg-muted">{w.text}</p>
+                <Link href={w.href} className="mt-3 inline-block text-[15px] text-accent hover:underline">{w.link}</Link>
               </div>
             ))}
           </div>

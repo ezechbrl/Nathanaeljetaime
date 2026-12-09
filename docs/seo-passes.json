@@ -598,6 +598,29 @@
       "fixes": "Avis Shopify : étoiles sous le titre, avis sur l'accueil, ajout d'un avis à la main, +2 questions fréquentes ; prix d'un site Shopify par mois (13e place) : titre « Prix d'un site Shopify », création et fonctionnement séparés, prix d'un freelance ou d'une agence (sans chiffre), première année, +3 questions fréquentes ; Shopify gratuit : titre et description sur « Shopify gratuit », ce qui est vraiment gratuit, offres « gratuites » à éviter, alternatives, +2 questions fréquentes ; Shopify ou Wix et Shopify ou WooCommerce entièrement refaites (comparatif, coûts réels, design, technique, profils, migration, 5 questions fréquentes chacune) ; Shopify ou Etsy : titre sur la recherche, comparatif point par point, frais, exemple, passage d'Etsy à Shopify ; article Prix Shopify (16e place) : titre « combien coûte Shopify », formules expliquées sans prix, exemple de calcul d'une vente, frais oubliés, Shopify Plus ; Shopify c'est quoi : 4 exemples, ce que voit le client, fiabilité et sécurité, +2 questions fréquentes ; 2 phrases en double corrigées ; 12 liens entrants",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 21:37",
+      "type": "seo-top10",
+      "priority": [
+        "alternative shopify → /questions/quelles-alternatives-a-shopify",
+        "produit gagnant → /questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant → /questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre → /idees-produits",
+        "quoi vendre en ligne → /blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre → /questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping → /blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france → /questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify → /blog/premiere-vente-shopify",
+        "trouver ses premiers clients → /blog/trouver-premiers-clients-boutique-en-ligne"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quelles-alternatives-a-shopify"
+      ],
+      "fixes": "titres SEO tronqués corrigés (quoi vendre en ligne) ; 4 réponses très courtes réécrites en guides complets (produit gagnant, trouver un produit gagnant, produit tendance, fournisseur France) ; maillage : 5 comparatifs Shopify → alternatives, 2 pages fournisseurs → fournisseur France, guide dropshipping → produit gagnant et tendance",
+      "ok": true,
+      "error": ""
     }
   ]
 }
