@@ -515,13 +515,15 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-27",
     readingMinutes: 9,
-    updated: "2026-12-03",
+    updated: "2026-12-09",
     links: [
       { href: "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique", label: "Créer une identité visuelle pour sa boutique" },
       { href: "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne", label: "Choisir les couleurs de sa boutique" },
       { href: "/blog/trouver-nom-boutique-en-ligne", label: "Trouver un nom pour sa boutique" },
       { href: "/outils-gratuits/generateur-nom-de-boutique", label: "Générateur gratuit de nom de boutique" },
       { href: "/quiz", label: "Créer l'aperçu de ta boutique (nom et couleurs compris)" },
+      { href: "/questions/comment-ajouter-un-favicon-sur-shopify", label: "Ajouter un favicon sur Shopify" },
+      { href: "/questions/comment-personnaliser-son-theme-shopify", label: "Personnaliser son thème Shopify" },
     ],
     sections: [
       { paragraphs: [
@@ -558,6 +560,9 @@ export const POSTS: BlogPost[] = [
       { heading: "Logo texte, monogramme ou symbole : lequel choisir ?", paragraphs: ["Il existe trois grandes familles de logos. Le logo texte, c'est simplement le nom dans une police choisie : le plus simple et le plus lisible. Le monogramme garde seulement les initiales, pratique pour une icône mais peu parlant quand personne ne connaît encore ta marque. Le symbole est un petit dessin associé au nom : il marque les esprits, mais il est plus difficile à réussir seul.", "Pour une boutique qui démarre, le logo texte reste le meilleur choix. Tu pourras ajouter un symbole plus tard, quand ta marque sera connue de tes clients."] },
       { heading: "Où ton logo va apparaître", paragraphs: ["Avant de le valider, pense à tous les endroits où il sera vu, souvent en très petit :"], list: ["L'en-tête de ta boutique, sur ordinateur et sur téléphone", "L'icône de l'onglet du navigateur (le favicon)", "Les e-mails de confirmation de commande et d'expédition", "La page de paiement, que Shopify permet de personnaliser", "Ta photo de profil sur les réseaux sociaux, affichée dans un cercle", "Les cartes ou étiquettes glissées dans tes colis, si tu en fais"] },
       { heading: "Les fichiers à garder", paragraphs: ["Range ces versions dans un même dossier, tu en auras besoin tôt ou tard :"], list: ["Une version horizontale en couleur, en PNG transparent", "Une version blanche pour les fonds foncés et une version noire pour les fonds clairs", "Une icône carrée pour le favicon et les réseaux sociaux", "Une version vectorielle (SVG) si ton outil le permet : elle reste nette à toutes les tailles", "Le fichier source modifiable, pour faire évoluer ton logo sans tout recommencer"] },
+      { heading: "Ajouter ton logo sur Shopify, pas à pas", paragraphs: ["Une fois tes fichiers prêts, voici où les placer :"], list: ["Ouvre Boutique en ligne > Thèmes, puis clique sur Personnaliser", "Selon ton thème, le logo se règle dans la section d'en-tête ou dans les paramètres du thème, rubrique Logo", "Importe la version horizontale en PNG transparent, puis ajuste sa largeur en regardant l'aperçu sur ordinateur et sur téléphone", "Ajoute le favicon, la version carrée, au même endroit ou dans les paramètres du thème", "Dans les paramètres de ta boutique, la rubrique Marque permet aussi d'enregistrer ton logo et tes couleurs, que certains services Shopify réutilisent", "Ajoute enfin ton logo aux e-mails envoyés aux clients, depuis les paramètres des notifications, et à la page de paiement, depuis son éditeur"] },
+      { heading: "Créer un logo de boutique avec l'IA", paragraphs: ["Un générateur d'images peut proposer des pistes de symboles ou de lettrages. Décris l'univers, la forme et la simplicité voulue, par exemple : « logo minimaliste, une seule couleur, lettre M arrondie, style doux pour une marque de linge de lit ». Garde la meilleure piste comme inspiration et redessine-la proprement dans un outil de design : les images produites par une IA sont souvent trop détaillées, mal centrées et pas au format vectoriel.", "Avant d'adopter un logo né d'une IA, lis les conditions de l'outil sur l'usage commercial et vérifie qu'il ne ressemble pas au logo d'une marque existante."] },
+      { heading: "Exemple : le logo d'une boutique de bougies, de l'idée au fichier", paragraphs: ["Le nom est choisi : cinq lettres, un univers calme et chaleureux. Premier essai dans une police manuscrite très fine : jolie en grand, illisible dans l'onglet du navigateur. Deuxième essai dans une police à empattements plus épaisse, en brun chaud sur fond crème : lisible partout.", "L'icône carrée garde seulement l'initiale dans un cercle. Résultat : trois fichiers (horizontal, version blanche, icône carrée) prêts pour Shopify et les réseaux, sans rien dépenser."] },
       { heading: "Questions fréquentes sur le logo d'une boutique", paragraphs: [
         "Faut-il déposer son logo ? Ce n'est pas obligatoire pour démarrer, mais vérifie que personne n'utilise déjà un nom ou un logo proche. Les démarches de dépôt sont expliquées sur le site de l'INPI.",
         "Peut-on créer son logo avec l'IA ? Oui, des outils génèrent des propositions ; vérifie les conditions d'utilisation et retouche le résultat pour qu'il reste simple et lisible.",
@@ -567,6 +572,8 @@ export const POSTS: BlogPost[] = [
         "Quelle différence entre un logo et un favicon ? Le favicon est la petite icône de l'onglet du navigateur : une version carrée et simplifiée de ton logo, souvent juste l'initiale.",
         "Combien de temps faut-il pour créer son logo ? Une soirée suffit pour un logo texte propre ; ne retarde pas ton lancement de plusieurs semaines pour lui.",
         "Faut-il un logo différent pour Instagram et TikTok ? Non, garde le même, mais prévois une version qui tient dans un cercle, car les photos de profil sont rondes.",
+        "Faut-il payer un graphiste pour le logo de sa boutique ? Pas au début : un logo texte bien choisi suffit pour lancer. Un graphiste devient utile quand ta marque grandit et que tu veux un symbole unique, plus facile à protéger.",
+        "Le logo doit-il être carré ou rectangulaire ? Il te faut les deux : une version horizontale pour l'en-tête de la boutique et une version carrée pour le favicon et les photos de profil.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Quand Vigenia crée ta boutique, l'IA propose un nom de marque, des couleurs et une typographie cohérents avec ton produit. C'est une bonne base pour ton logo texte. Aperçu gratuit sur vigenia.com.",
@@ -1741,10 +1748,10 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "trouver-nom-boutique-en-ligne",
-    title: "Trouver un nom de boutique en ligne : 7 méthodes, exemples et vérifications avant de choisir",
+    title: "Trouver un nom de boutique en ligne : idées, 7 méthodes et vérifications avant de choisir",
     excerpt: "Comment trouver un nom de boutique en ligne qui marque ? Les critères d'un bon nom, 7 méthodes avec des exemples, comment vérifier qu'il est libre (domaine, réseaux, INPI), comment le tester sur ton entourage, faut-il le déposer et les erreurs à éviter.",
-    seoTitle: "Trouver un nom de boutique en ligne : 7 méthodes",
-    seoDescription: "Trouver le nom de ta boutique en ligne : 7 méthodes, exemples, vérifications de marque et de domaine avant de choisir, et erreurs à éviter.",
+    seoTitle: "Trouver un nom de boutique en ligne : idées et 7 méthodes",
+    seoDescription: "Idées de nom de boutique en ligne par univers, 7 méthodes pour trouver le tien, exemples, vérifications de marque et de domaine, et erreurs à éviter.",
     category: "Marque",
     date: "2026-11-24",
     readingMinutes: 8,
@@ -1777,6 +1784,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Méthode 5 : jouer sur les sons", paragraphs: ["Les noms qui se répètent (deux syllabes proches) ou qui riment restent plus facilement en tête. Teste-les sur des amis : s'ils s'en souviennent le lendemain, c'est bon signe."] },
       { heading: "Méthode 6 : t'inspirer de ton univers", paragraphs: ["Pense à l'ambiance de ta boutique : nature, sport, luxe, cocooning, technologie. Les mots de cet univers (matières, lieux, couleurs) donnent souvent de très bonnes pistes."] },
       { heading: "Méthode 7 : te faire aider par un générateur", paragraphs: ["Un générateur de noms te donne des dizaines d'idées en quelques secondes. Ne prends pas le premier résultat : sers-t'en pour débloquer ta créativité, puis garde trois ou quatre noms que tu préfères et passe-les au crible des vérifications ci-dessous."] },
+      { heading: "Idées de noms de boutique en ligne par univers", paragraphs: ["Voici des mots de départ classés par univers, à combiner avec les méthodes ci-dessus. Ce ne sont pas des noms prêts à l'emploi : ce sont des briques pour construire le tien, qui devra ensuite passer toutes les vérifications."], list: ["Maison et déco : nid, foyer, lin, cocon, lueur, atelier ; par exemple « atelier » suivi d'une matière, ou la fusion de « nid » avec un mot doux", "Beauté et bien-être : rosée, rituel, source, velours, peau, éclat ; des mots courts et lumineux, à marier avec un prénom ou une autre langue", "Sport et plein air : élan, cime, souffle, sommet, sentier, impulsion ; des sons brefs et énergiques, avec des consonnes marquées", "Animaux : patte, moustache, truffe, câlin, compagnon ; des noms affectueux et faciles à dire au téléphone", "Bébé et enfants : doudou, nuage, berceau, lune, coton, petit pas ; des sons ronds et doux, sans jeu de mots compliqué", "Cuisine : épice, comptoir, marmite, saveur, four, tablée ; des mots qui évoquent le goût et le partage", "Tech et accessoires : volt, pixel, onde, nomade, clic ; des noms courts, souvent avec une sonorité internationale", "Bijoux et mode : perle, soie, nuance, maille, ombre, orfèvre ; des mots élégants, parfois empruntés à une autre langue"] },
+      { heading: "Où trouver des idées de nom quand on bloque", paragraphs: ["Les meilleures pistes viennent souvent de tes futurs clients : lis les avis laissés sur des produits de ta niche et note les mots qu'ils emploient pour décrire le résultat qu'ils cherchent. Ouvre ensuite un dictionnaire des synonymes et un traducteur pour décliner tes trois mots préférés dans plusieurs langues.", "Regarde aussi autour de ton produit : les matières, les couleurs, les lieux et les moments où il sert. Quand ta liste stagne, passe-la dans un générateur de noms gratuit pour obtenir des combinaisons auxquelles tu n'aurais pas pensé."] },
       { heading: "Les vérifications avant de choisir", paragraphs: ["Une fois ta liste courte prête, vérifie pour chaque nom :"], list: [
         "Que le nom de domaine est disponible (en .com ou .fr)",
         "Que le nom est libre sur Instagram et TikTok",
@@ -1811,6 +1820,8 @@ export const POSTS: BlogPost[] = [
         "Peut-on utiliser son prénom comme nom de boutique ? Oui, c'est simple et personnel ; vérifie quand même qu'aucune marque proche n'existe dans ton domaine.",
         "Comment trouver un nom de boutique original ? Pars d'un mot de ton univers et transforme-le (raccourci, autre langue, fusion avec un second mot) : les noms purement descriptifs sont souvent déjà pris et se retiennent mal.",
         "Peut-on trouver un nom de boutique gratuitement ? Oui : une liste de mots, un générateur gratuit et les contrôles de base (Google, réseaux, base de l'INPI) ne coûtent rien. Seuls le nom de domaine et, plus tard, un éventuel dépôt de marque sont payants.",
+        "Combien d'idées de noms noter avant de choisir ? Note-en largement plus que nécessaire, une vingtaine par exemple : la plupart tomberont aux vérifications (domaine pris, marque proche, prononciation difficile), et il t'en restera quelques-unes à tester.",
+        "Un nom de boutique doit-il être en français ? Pas forcément. Si tu vends en France, un nom français ou facile à prononcer en français rassure ; un nom dans une autre langue marche aussi s'il reste simple à dire et à écrire.",
       ] },
       { heading: "Avec Vigenia", paragraphs: ["Quand tu crées ta boutique avec Vigenia, l'IA te propose un nom de marque adapté à ton produit, avec ton accroche et tes couleurs. Tu peux le garder, le modifier ou en demander d'autres. L'aperçu de ta boutique est gratuit sur vigenia.com : c'est un bon moyen de voir ton nom « en vrai » avant de te décider."] },
     ],

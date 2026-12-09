@@ -553,6 +553,30 @@
       "fixes": "Description produit IA : titre et description sur la recherche, exemple avant/après, version gratuite, 20 descriptions différentes, où coller dans Shopify, erreurs, +3 questions fréquentes ; outils gratuits : nouvelles sections de conseils et liens sous l'outil (modèle de page), description et nom de boutique enrichis (+7 questions fréquentes, limite réelle de 5 essais par jour) ; photos produit IA : nouvelle page outil (vraies prises de vue de Vigenia, fidélité au produit, comparatif photographe/téléphone/IA, gratuit) et question renforcée (exemple de demande, gratuit, usages, formats Shopify) ; « shooting produit ia » relié à la page outil au lieu d'une page en plus ; visuels publicitaires IA : nouvelle page (formats, exemple, accroches, image ou vidéo, règles, option réelle de Vigenia sans prix) ; « trouver un nom de boutique en ligne » relié à l'article qui porte déjà ce titre (déroulé en une soirée, IA, +2 questions fréquentes), question nom reliée à l'article et à l'outil ; 9 liens entrants",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 15:37",
+      "type": "seo-top10",
+      "priority": [
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique → /blog/creer-logo-boutique-en-ligne",
+        "thème shopify → /lexique/theme-shopify",
+        "meilleur thème shopify → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit → /questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify → /questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify → /questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quel-theme-shopify-pour-un-seul-produit",
+        "/questions/comment-personnaliser-son-theme-shopify"
+      ],
+      "fixes": "Lexique : les mots peuvent maintenant avoir un guide, des questions fréquentes (données structurées FAQ) et des liens ; « Thème Shopify » devient un vrai guide (définition, gratuit ou payant, où le trouver, installation, personnalisation, référencement, 5 questions fréquentes) ; meilleur thème gratuit : titre et description sur les deux recherches, 5 sections (pas de thème unique, thèmes gratuits, comparer en 10 minutes, quand passer au payant, thèmes hors boutique officielle), +3 questions fréquentes ; 2 nouvelles pages : thème pour un seul produit et personnaliser son thème (éditeur, couleurs, textes du thème, CSS, code, mobile, erreurs) ; page d'accueil Shopify entièrement refaite (titre, ordre des sections, exemple, référencement, erreurs, 6 questions fréquentes) ; page produit : exemple complet, paiement accéléré, texte « Ajouter au panier » ; avis clients : application obligatoire, critères de choix, étoiles Google, import CSV, réponse AliExpress alignée sur la page dédiée, +2 questions fréquentes ; nom de boutique : idées par univers et pistes quand on bloque, titre et description avec « idées », +2 questions fréquentes ; logo : ajout sur Shopify pas à pas, logo avec l'IA, exemple complet, +2 questions fréquentes ; phrase en double corrigée sur la page avis ; 13 liens entrants",
+      "ok": true,
+      "error": null
     }
   ]
 }
