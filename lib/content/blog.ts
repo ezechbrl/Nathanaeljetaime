@@ -451,6 +451,7 @@ export const POSTS: BlogPost[] = [
       { href: "/blog/fiche-produit-qui-convertit", label: "Anatomie d'une fiche produit qui convertit" },
       { href: "/outils-gratuits/generateur-description-produit", label: "Générateur gratuit de description produit" },
       { href: "/quiz", label: "Créer l'aperçu de ta boutique (photos comprises)" },
+      { href: "/creer-photos-produit-ia", label: "Photos produit IA : le shooting de Vigenia" },
     ],
     sections: [
       { paragraphs: [
@@ -1747,13 +1748,14 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-24",
     readingMinutes: 8,
-    updated: "2026-12-03",
+    updated: "2026-12-09",
     links: [
       { href: "/outils-gratuits/generateur-nom-de-boutique", label: "Générateur de noms de boutique gratuit" },
       { href: "/blog/nom-de-domaine-boutique-en-ligne", label: "Choisir le nom de domaine de ta boutique" },
       { href: "/questions/comment-connecter-un-nom-de-domaine-a-shopify", label: "Connecter un nom de domaine à Shopify" },
       { href: "/questions/comment-trouver-un-slogan-pour-sa-boutique", label: "Trouver un slogan pour sa boutique" },
       { href: "/blog/creer-logo-boutique-en-ligne", label: "Créer le logo de ta boutique" },
+      { href: "/questions/comment-trouver-un-nom-pour-sa-boutique-en-ligne", label: "Comment trouver un nom pour sa boutique ?" },
     ],
     sections: [
       { paragraphs: [
@@ -1797,6 +1799,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Faut-il déposer le nom de sa boutique ?", paragraphs: ["Ce n'est pas obligatoire pour commencer à vendre. Le dépôt d'une marque à l'INPI protège ton nom en France pour les catégories de produits que tu choisis, et il est payant. Beaucoup de vendeurs le font une fois que la boutique a trouvé son public, avant d'investir davantage dans la marque. Avant tout dépôt, et même sans dépôt, vérifie sur la base de l'INPI que personne n'a déjà protégé un nom identique ou proche pour des produits similaires."] },
       { heading: "Les mots à éviter dans un nom de boutique", paragraphs: ["Certains mots posent problème, même s'ils sonnent bien :"], list: ["Le nom ou un nom très proche d'une marque existante, même dans un autre domaine connu", "Des mots encadrés par la loi, comme « pharmacie », ou « bio » si tes produits ne sont pas certifiés", "Des promesses que tu ne pourras pas tenir, comme « le moins cher » ou « numéro 1 »", "Des mots difficiles à écrire, avec des lettres doublées ou des accents piégeux"] },
       { heading: "Changer de nom sans tout perdre", paragraphs: ["Si tu dois changer de nom après le lancement, garde l'ancien nom de domaine et redirige-le vers le nouveau, pour ne pas perdre tes visites ni ton référencement. Modifie le nom sur tous tes réseaux le même jour, mets à jour tes pages légales et tes e-mails, puis annonce le changement à tes clients avec une phrase simple qui explique pourquoi."] },
+      { heading: "Trouver un nom de boutique en ligne en une soirée : le déroulé", paragraphs: ["Pour ne pas y passer des semaines, découpe la recherche en courtes étapes :"], list: ["20 minutes : note une trentaine de mots liés à ton client, à ton produit et à son univers", "20 minutes : combine, raccourcis et traduis ces mots pour obtenir une quinzaine de pistes", "10 minutes : complète la liste avec un générateur de noms", "15 minutes : écarte tout ce qui est long, difficile à écrire ou trop lié à un seul produit", "15 minutes : contrôle domaine, réseaux et marques pour tes 5 favoris", "Le lendemain : fais le test à voix haute auprès de trois personnes"] },
+      { heading: "Trouver un nom de boutique avec l'IA", paragraphs: ["Une IA donne de meilleures idées quand tu lui décris ton client et l'ambiance, pas seulement ton produit. Exemple de demande : « Propose 20 noms de marque de deux syllabes pour une boutique de rangements pour petites cuisines, ambiance douce et pratique, faciles à prononcer en français. »", "Ne garde jamais un nom tel quel parce qu'il vient d'une IA : elle peut proposer un nom déjà utilisé par une marque. Il passe par les mêmes contrôles que les autres."] },
       { heading: "Questions fréquentes sur le nom de boutique", paragraphs: [
         "Un nom en anglais, c'est une bonne idée ? Oui s'il reste facile à prononcer et à écrire pour tes clients.",
         "Faut-il mettre le produit dans le nom ? Pas obligatoirement : un nom de marque laisse plus de liberté si tu ajoutes d'autres produits plus tard.",
@@ -1805,6 +1809,8 @@ export const POSTS: BlogPost[] = [
         "Combien de temps passer à chercher un nom ? Fixe-toi une limite courte : une soirée pour trouver des idées, puis une journée pour les vérifications. Un nom correct qui te permet de lancer vaut mieux qu'un nom parfait qui retarde tout.",
         "Le nom de la boutique et du compte TikTok doivent-ils être identiques ? C'est préférable : un client qui voit ta vidéo doit retrouver ta boutique sans effort. Si le nom exact est pris sur un réseau, ajoute un mot court plutôt que des chiffres.",
         "Peut-on utiliser son prénom comme nom de boutique ? Oui, c'est simple et personnel ; vérifie quand même qu'aucune marque proche n'existe dans ton domaine.",
+        "Comment trouver un nom de boutique original ? Pars d'un mot de ton univers et transforme-le (raccourci, autre langue, fusion avec un second mot) : les noms purement descriptifs sont souvent déjà pris et se retiennent mal.",
+        "Peut-on trouver un nom de boutique gratuitement ? Oui : une liste de mots, un générateur gratuit et les contrôles de base (Google, réseaux, base de l'INPI) ne coûtent rien. Seuls le nom de domaine et, plus tard, un éventuel dépôt de marque sont payants.",
       ] },
       { heading: "Avec Vigenia", paragraphs: ["Quand tu crées ta boutique avec Vigenia, l'IA te propose un nom de marque adapté à ton produit, avec ton accroche et tes couleurs. Tu peux le garder, le modifier ou en demander d'autres. L'aperçu de ta boutique est gratuit sur vigenia.com : c'est un bon moyen de voir ton nom « en vrai » avant de te décider."] },
     ],
@@ -1901,6 +1907,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-ecrire-une-bonne-accroche-pour-une-video", label: "Écrire une bonne accroche" },
       { href: "/questions/comment-ajouter-un-pixel-tiktok-sur-shopify", label: "Ajouter le pixel TikTok sur Shopify" },
       { href: "/questions/tiktok-ou-instagram-ou-vendre-ses-produits", label: "TikTok ou Instagram pour vendre ?" },
+      { href: "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia", label: "Créer des visuels publicitaires avec l'IA" },
     ],
     sections: [
       { paragraphs: [

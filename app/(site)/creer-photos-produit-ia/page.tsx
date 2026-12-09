@@ -1,0 +1,117 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Check } from "lucide-react";
+import { ButtonLink } from "@/components/ui/Button";
+import { Container, SectionHeading } from "@/components/ui/Section";
+import { Reveal } from "@/components/ui/Reveal";
+import { FaqSection } from "@/components/site/Faq";
+import { FinalCta } from "@/components/site/FinalCta";
+import { NumberedList } from "@/components/site/NumberedList";
+import { PageHero } from "@/components/site/PageHero";
+import { PromptBox } from "@/components/site/PromptBox";
+import { KeyGuides } from "@/components/site/KeyGuides";
+
+// Page outil pour les recherches « photos produit IA » et « shooting produit IA ».
+// La méthode générale (tous outils, version gratuite) reste sur /questions/comment-faire-des-photos-produit-avec-l-ia.
+export const metadata: Metadata = {
+  title: { absolute: "Photos produit IA : ton shooting produit créé par l'IA · Vigenia" },
+  alternates: { canonical: "/creer-photos-produit-ia" },
+  description: "Photos produit IA : à partir de la photo de ton fournisseur, l'IA crée packshot, fonds blancs, gros plan et mises en situation pour ta boutique Shopify.",
+};
+
+const SHOTS = [
+  "Packshot sur fond neutre, à partir de la vraie photo", "Vue de face sur fond blanc", "Vue de dos sur fond blanc",
+  "Profil posé dans un vrai décor", "Gros plan sur les matières", "Vue de dessus avec objets de son univers",
+  "Plongée sur une surface colorée", "Grande scène large pour l'accueil", "Bannière pour le haut de la boutique",
+  "Scènes de vie avec des personnes de ta cible",
+];
+
+const FAQ = [
+  { q: "C'est quoi, un shooting produit IA ?", a: "C'est une série de photos de ton produit créée par l'IA au lieu d'un photographe : plusieurs angles, plusieurs fonds et plusieurs décors, au même style. Bien fait, il part d'une vraie photo du produit pour que l'objet montré reste le même." },
+  { q: "Les photos montrent-elles vraiment mon produit ?", a: "C'est l'objectif : chaque image part de la photo du fournisseur avec la consigne de garder la même forme, les mêmes couleurs et les mêmes détails. L'IA peut quand même se tromper sur un détail ; compare les images à ton échantillon et écarte celles qui ne correspondent pas." },
+  { q: "Combien de photos sont créées ?", a: "Plus d'une dizaine par boutique : packshot, fonds blancs, gros plan, mises en situation, bannière et scènes de vie. Tu peux ensuite en créer d'autres en les décrivant dans le studio photo." },
+  { q: "Puis-je ajouter mes propres photos ?", a: "Oui. Dans le studio photo, tu importes tes photos (JPG, PNG ou WebP) à côté de celles de l'IA. Une vraie photo de ton échantillon rassure toujours les clients." },
+  { q: "Les photos sont-elles prêtes pour Shopify ?", a: "Elles sont créées aux formats utilisés par la boutique (carré pour la galerie, vertical pour les scènes de vie, large pour les bannières) et partent sur Shopify avec ton thème quand tu publies." },
+  { q: "Faut-il quand même commander un échantillon ?", a: "Oui. Il sert à vérifier la qualité, à prendre au moins une vraie photo et à comparer les images de l'IA au produit que ton client recevra." },
+];
+
+export default function ProductPhotosAiPage() {
+  return (
+    <>
+      <PageHero eyebrow="Photos produit IA" title={<>Un shooting produit par l&apos;IA, à partir <span className="serif-accent">de la vraie photo</span></>} subtitle="Colle le lien de ton produit : l'IA nettoie la photo du fournisseur, puis crée les fonds blancs, les détails et les mises en situation de ta boutique.">
+        <PromptBox />
+      </PageHero>
+
+      {/* Réponse directe à la recherche, dès le haut de la page. */}
+      <section className="pt-16">
+        <Container className="max-w-[760px]">
+          <div className="rounded-[20px] border border-accent/25 bg-accent/[0.06] p-6 text-[17px] leading-[1.7] text-fg-muted">
+            <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent">En bref</p>
+            <p className="mt-2"><strong className="text-fg">Vigenia crée les photos produit de ta boutique avec l&apos;IA</strong>, comme un shooting : la photo du fournisseur est d&apos;abord nettoyée de ses textes et logos, puis l&apos;IA produit un packshot sur fond neutre, des vues sur fond blanc, un gros plan sur les matières, des mises en scène dans de vrais décors, une bannière et des scènes de vie. Plus d&apos;une dizaine de photos au même style, créées avec ta boutique quand tu la débloques ; l&apos;aperçu de la boutique, lui, est gratuit.</p>
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading title="Les photos de ton shooting produit IA" subtitle="Des angles, des fonds et des décors différents, toujours le même produit." />
+          <div className="mx-auto mt-12 grid max-w-4xl gap-x-10 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {SHOTS.map((x, i) => (
+              <Reveal key={x} delay={(i % 3) * 50} className="flex gap-3 border-b border-white/[0.06] py-3 text-[15px]">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" /> {x}
+              </Reveal>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading title="Ton shooting en 4 étapes" />
+          <div className="mt-12">
+            <NumberedList items={[
+              { title: "Colle le lien du produit", text: "La photo du fournisseur sert de référence." },
+              { title: "La photo est nettoyée", text: "Textes, prix, logos et filigranes sont retirés." },
+              { title: "L'IA fait le shooting", text: "Angles, fonds et décors changent, pas le produit." },
+              { title: "Tu ajustes et tu publies", text: "Refais la série, importe tes photos, puis envoie tout sur Shopify." },
+            ]} />
+          </div>
+          <Reveal className="mt-12 text-center"><ButtonLink href="/quiz" size="lg">Créer l&apos;aperçu gratuit</ButtonLink></Reveal>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container className="max-w-[760px] space-y-6 text-[17px] leading-[1.75] text-fg-muted">
+          <h2 className="text-2xl tracking-tight text-fg">Shooting produit IA : comment le produit reste le même</h2>
+          <p>Le risque d&apos;une photo produit IA, c&apos;est de montrer un objet un peu différent de celui que ton client recevra. Pour l&apos;éviter, Vigenia part de la vraie photo du fournisseur, et chaque mise en scène reçoit la même consigne : même forme, mêmes proportions, mêmes couleurs, mêmes détails ; seuls l&apos;angle et le décor changent. Les logos et les textes du fournisseur sont retirés, et aucune marque n&apos;est ajoutée.</p>
+          <p>L&apos;IA reste une IA : il lui arrive de modifier un détail ou de rater une main. Regarde chaque photo à côté de ton échantillon et refais celles qui ne sont pas fidèles avant de publier.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Photos produit IA, photographe ou téléphone ?</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Photographe</strong> : des images parfaitement fidèles, mais il faut avoir le produit, un budget et du temps.</li>
+            <li><strong className="text-fg">Téléphone</strong> : gratuit et vrai, à condition d&apos;avoir une bonne lumière et un peu de pratique.</li>
+            <li><strong className="text-fg">IA</strong> : rapide et varié, sans matériel ; parfait pour les décors et les bannières, à compléter par au moins une vraie photo.</li>
+          </ul>
+          <p>Pour réussir tes photos toi-même, suis <Link href="/blog/photos-produit-telephone-boutique" className="text-accent hover:underline">faire de belles photos produit au téléphone</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Photo produit IA gratuite : ce qui est possible</h2>
+          <p>Avec Vigenia, l&apos;aperçu de ta boutique est gratuit et sans carte bancaire ; la série complète de photos est créée quand tu débloques ta boutique. D&apos;autres outils d&apos;image offrent quelques essais gratuits : lis leurs conditions (filigrane, définition, usage commercial) avant de mettre une image en vente. La méthode, quel que soit l&apos;outil, est détaillée dans <Link href="/questions/comment-faire-des-photos-produit-avec-l-ia" className="text-accent hover:underline">créer des photos produit avec l&apos;IA</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Des photos de boutique aux visuels pub</h2>
+          <p>Une photo de fiche produit n&apos;est pas une publicité : sur TikTok ou Instagram, il faut des images verticales avec une accroche. Avec l&apos;offre « Ma boutique », tu peux ajouter en option 5 visuels pub verticaux de ton produit. Pour en créer toi-même, lis <Link href="/questions/comment-creer-des-visuels-publicitaires-avec-l-ia" className="text-accent hover:underline">comment créer des visuels publicitaires avec l&apos;IA</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
+          <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Pour aller plus loin</h2>
+          <p>Les photos ne sont qu&apos;une partie de la page : le <Link href="/generateur-fiche-produit" className="text-accent hover:underline">générateur de fiche produit</Link> rédige aussi les textes, les lots et la FAQ, et le <Link href="/generateur-boutique-shopify" className="text-accent hover:underline">générateur de boutique Shopify</Link> construit toute la boutique autour. Avant d&apos;utiliser une image trouvée chez ton fournisseur, lis aussi <Link href="/questions/peut-on-utiliser-les-photos-aliexpress-sur-sa-boutique" className="text-accent hover:underline">peut-on utiliser les photos AliExpress sur sa boutique ?</Link></p>
+        </Container>
+      </section>
+
+      <FaqSection title="Questions fréquentes sur les photos produit IA" items={FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
+      <Container className="max-w-[860px]"><KeyGuides /></Container>
+      <FinalCta />
+    </>
+  );
+}

@@ -49,12 +49,32 @@ export default async function FreeToolPage({ params }: { params: Promise<{ slug:
           </ol>
         </section>
 
+        {t.guide && (
+          <section className="mt-14 max-w-[760px] space-y-8 text-[17px] leading-[1.75] text-fg-muted">
+            {t.guide.map((g) => (
+              <div key={g.h}>
+                <h2 className="text-2xl tracking-tight text-fg">{g.h}</h2>
+                <p className="mt-3">{g.p}</p>
+              </div>
+            ))}
+          </section>
+        )}
+
         <section className="mt-14">
           <h2 className="text-h2">Questions fréquentes</h2>
           <div className="mt-6 divide-y divide-white/[0.07] border-y border-white/[0.07]">
             {t.faq.map((f) => <div key={f.q} className="py-5"><h3 className="text-lg font-medium">{f.q}</h3><p className="mt-1.5 text-[15px] text-fg-muted">{f.a}</p></div>)}
           </div>
         </section>
+
+        {t.links && (
+          <section className="mt-14">
+            <h2 className="text-h2">Pour aller plus loin</h2>
+            <div className="mt-6 grid gap-3 sm:grid-cols-2">
+              {t.links.map((l) => <Link key={l.href} href={l.href} className="surface rounded-card p-4 text-[15px] transition-colors hover:text-accent">{l.label} →</Link>)}
+            </div>
+          </section>
+        )}
 
         <section className="mt-14">
           <h2 className="text-h2">Les autres outils gratuits</h2>

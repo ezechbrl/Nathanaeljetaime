@@ -529,6 +529,30 @@
       "fixes": "Import AliExpress : description, étape « relier le compte », 6 sections (application pas à pas, à la main, gratuit, checklist, erreurs, avis), 3 questions fréquentes, 3 liens ; avis AliExpress : nouvelle page (méthode, tri, loi avec renvoi à service-public.fr, mention d'origine, fonctionnement réel de Vigenia) ; one product store : page très courte entièrement refaite (titre et description avec les 3 variantes, réponse, 8 étapes, 9 sections dont exemple et comparatif, 6 questions fréquentes, liens) ; générateur de fiche produit : nouvelle page outil (ce qui est écrit, exemple, limites honnêtes, outils gratuits pour le texte seul) ; « fiche produit shopify » et « page produit shopify » reliés à une nouvelle page (modèle de produit, blocs, référencement, vitesse, erreurs) ; fiche produit qui convertit : titre et description « rédiger », méthode en 7 étapes, exemple complet, mots qui rassurent, IA, +2 questions fréquentes ; 10 liens entrants vers les nouvelles pages",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 12:37",
+      "type": "seo-top10",
+      "priority": [
+        "description produit ia → /questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit → /outils-gratuits/generateur-description-produit",
+        "photos produit ia → /creer-photos-produit-ia",
+        "créer des photos produit avec l'ia → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/creer-photos-produit-ia",
+        "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia"
+      ],
+      "fixes": "Description produit IA : titre et description sur la recherche, exemple avant/après, version gratuite, 20 descriptions différentes, où coller dans Shopify, erreurs, +3 questions fréquentes ; outils gratuits : nouvelles sections de conseils et liens sous l'outil (modèle de page), description et nom de boutique enrichis (+7 questions fréquentes, limite réelle de 5 essais par jour) ; photos produit IA : nouvelle page outil (vraies prises de vue de Vigenia, fidélité au produit, comparatif photographe/téléphone/IA, gratuit) et question renforcée (exemple de demande, gratuit, usages, formats Shopify) ; « shooting produit ia » relié à la page outil au lieu d'une page en plus ; visuels publicitaires IA : nouvelle page (formats, exemple, accroches, image ou vidéo, règles, option réelle de Vigenia sans prix) ; « trouver un nom de boutique en ligne » relié à l'article qui porte déjà ce titre (déroulé en une soirée, IA, +2 questions fréquentes), question nom reliée à l'article et à l'outil ; 9 liens entrants",
+      "ok": true,
+      "error": null
     }
   ]
 }
