@@ -262,8 +262,18 @@ function OfferNote({ offer }: { offer: Offer }) {
   return <> · {offer.lastCallAt ? "2 mails envoyés (12 h + dernière heure)" : offer.reminderAt ? "mail de 12 h envoyé · dernier à 23 h" : "mail de rappel à 12 h"}</>;
 }
 
-// Objectif d'Ezechiel : encaisser 200 € par mois (abonnements + « Ma boutique »), depuis le 28 nov. 2026.
-const MONTH_GOAL = 200;
+// Objectifs d'Ezechiel (fixés le 9 déc. 2026) : ce qu'il veut encaisser chaque mois (abonnements + paiements uniques).
+// Mars et mai n'ont pas d'objectif à eux : on garde celui du mois d'avant. Avant décembre : 200 € par mois.
+const GOALS: { ym: string; euros: number }[] = [
+  { ym: "2026-12", euros: 1_000 },
+  { ym: "2027-01", euros: 2_000 },
+  { ym: "2027-02", euros: 3_000 },
+  { ym: "2027-04", euros: 5_000 },
+  { ym: "2027-06", euros: 10_000 },
+];
+const goalFor = (ym: string) => [...GOALS].reverse().find((g) => g.ym <= ym)?.euros ?? 200;
+const parisYm = (d: Date) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit" }).format(d);
+const monthLabel = (ym: string) => new Intl.DateTimeFormat("fr-FR", { month: "short", timeZone: "UTC" }).format(new Date(`${ym}-15T12:00:00Z`));
 // Paliers de revenu mensuel à atteindre (en euros), pour voir le prochain objectif.
 const MILESTONES = [100, 500, 1_000, 2_500, 5_000, 10_000, 25_000, 50_000, 100_000];
 
@@ -287,17 +297,39 @@ function MoneyHero({ s }: { s: OwnerStats }) {
     <Card className="relative overflow-hidden bg-[linear-gradient(160deg,#ffffff,#effcf5)]">
       {/* Objectif du mois : tout ce qui a été encaissé depuis le 1er (abonnements + « Ma boutique »). */}
       {s.monthCollected !== undefined && (() => {
+        const now = new Date();
+        const ym = parisYm(now);
+        const goal = goalFor(ym);
         const got = s.monthCollected / 100;
-        const pct = Math.min(1, got / MONTH_GOAL);
-        const month = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", month: "long" }).format(new Date());
+        const pct = Math.min(1, got / goal);
+        const month = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", month: "long" }).format(now);
+        // Jours restants dans le mois (aujourd'hui compris), heure de Paris, et ce qu'il faut encaisser par jour.
+        const [y, m] = ym.split("-").map(Number);
+        const today = Number(new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", day: "2-digit" }).format(now));
+        const daysLeft = new Date(Date.UTC(y, m, 0)).getUTCDate() - today + 1;
+        const missing = Math.max(0, goal * 100 - s.monthCollected);
         return (
           <div className="mb-4 rounded-[14px] border border-[#cdeedd] bg-white/70 p-3">
             <div className="flex items-baseline justify-between gap-2">
-              <span className="text-[13px] font-semibold text-[#111]">Objectif de {month} : {eur(MONTH_GOAL * 100)}</span>
-              <span className="text-[13px] font-bold tabular-nums text-[#0a8f5f]">{eur(s.monthCollected)} {got >= MONTH_GOAL ? "✓" : ""}</span>
+              <span className="text-[13px] font-semibold text-[#111]">Objectif de {month} : {eur(goal * 100)}</span>
+              <span className="text-[13px] font-bold tabular-nums text-[#0a8f5f]">{eur(s.monthCollected)} {got >= goal ? "✓" : ""}</span>
             </div>
             <div className="mt-1.5 h-3 overflow-hidden rounded-full bg-[#e6f4ec]"><div className="h-full rounded-full bg-[linear-gradient(90deg,#14b886,#00876a)]" style={{ width: `${Math.max(3, pct * 100)}%` }} /></div>
-            <p className="mt-1 text-[11.5px] text-[#616161]">{got >= MONTH_GOAL ? "Objectif atteint 🎉" : `Encore ${eur(Math.max(0, MONTH_GOAL * 100 - s.monthCollected))} ce mois-ci`} · {s.monthSales ?? 0} vente{(s.monthSales ?? 0) > 1 ? "s" : ""}</p>
+            <p className="mt-1 text-[11.5px] text-[#616161]">{got >= goal ? "Objectif atteint 🎉" : `Encore ${eur(missing)} ce mois-ci · ${daysLeft} jour${daysLeft > 1 ? "s" : ""} restant${daysLeft > 1 ? "s" : ""}, soit ${eur(Math.ceil(missing / daysLeft))} par jour`} · {s.monthSales ?? 0} vente{(s.monthSales ?? 0) > 1 ? "s" : ""}</p>
+            {/* Feuille de route : les objectifs des prochains mois, avec ce qui a été encaissé pour les mois passés. */}
+            <div className="mt-2.5 flex flex-wrap gap-1.5">
+              {GOALS.map((g) => {
+                const done = (s.monthsCollected?.[g.ym] ?? 0) / 100;
+                const past = g.ym < ym, current = g.ym === ym;
+                const reached = done >= g.euros;
+                return (
+                  <span key={g.ym} title={past || current ? `Encaissé : ${eur(done * 100)}` : "À venir"} className={cn("rounded-full border px-2 py-0.5 text-[11px] tabular-nums",
+                    current ? "border-[#0a8f5f] bg-[#0a8f5f] font-semibold text-white" : past && reached ? "border-[#cdeedd] bg-[#e6f4ec] text-[#0a8f5f]" : past ? "border-[#f3d9c4] bg-[#fff7f0] text-[#b45309]" : "border-[#e5e5e5] bg-white text-[#616161]")}>
+                    {monthLabel(g.ym)} {eur(g.euros * 100)}{past ? (reached ? " ✓" : ` · ${eur(done * 100)}`) : ""}
+                  </span>
+                );
+              })}
+            </div>
           </div>
         );
       })()}

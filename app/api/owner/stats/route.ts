@@ -207,6 +207,9 @@ export const GET = route(async () => {
   const thisMonth = ym(new Date());
   const monthCollected = sum(events.filter((e) => e.kind === "payment" && ym(e.created_at as string) === thisMonth));
   const monthSales = events.filter((e) => e.kind === "payment" && ym(e.created_at as string) === thisMonth).length;
+  // Encaissé par mois (centimes), pour la feuille de route des objectifs dans Ventes.
+  const monthsCollected: Record<string, number> = {};
+  for (const e of events) if (e.kind === "payment") { const k = ym(e.created_at as string); monthsCollected[k] = (monthsCollected[k] ?? 0) + sum([e]); }
   // Aujourd'hui (heure de Paris), depuis le début, et nombre d'achats « Ma boutique » (paiement unique).
   const ymd = (d: string | Date) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(d));
   const todayParis = ymd(new Date());
@@ -279,6 +282,7 @@ export const GET = route(async () => {
     endingSubs,
     monthCollected,
     monthSales,
+    monthsCollected,
     money,
     arr: mrr * 12,
     subscribers: { total: active.length - ending.length, starter: active.filter((s) => s.plan === "pro" && !s.cancel_at_period_end).length, pro: active.filter((s) => s.plan === "agency" && !s.cancel_at_period_end).length },

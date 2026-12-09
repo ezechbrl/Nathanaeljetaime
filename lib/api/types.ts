@@ -203,6 +203,7 @@ export type OwnerStats = {
   endingSubs?: { amount: number; until: string | null }[]; // arrêts programmés (centimes par mois, date de fin)
   monthCollected?: number; // encaissé ce mois-ci (centimes), abonnements + « Ma boutique »
   monthSales?: number;
+  monthsCollected?: Record<string, number>; // encaissé par mois « AAAA-MM » (centimes, heure de Paris)
   money?: { todayCollected: number; todaySales: number; totalCollected: number; totalSales: number; singles: number; monthSingles: number }; // centimes
   arr: number;
   subscribers: { total: number; starter: number; pro: number };
