@@ -458,6 +458,29 @@
       "fixes": "« shopify magic » couvert par la nouvelle page IA Shopify (section dédiée) au lieu d'une page lexique ; clé en main : section « prête à vendre », description, liens ; clé en main ou soi-même : définition, questions à poser, +3 questions fréquentes ; site e-commerce IA : erreurs à éviter ; 6 liens entrants ajoutés",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 03:37",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique shopify → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement → /questions/peut-on-creer-une-boutique-shopify-gratuitement",
+        "comment créer une boutique shopify → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique shopify étape par étape → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify sans coder → /blog/creer-boutique-shopify-sans-coder",
+        "créer une boutique shopify débutant → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit → /questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant → /blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-gratuitement"
+      ],
+      "fixes": "« shopify gratuit » relié à /questions/est-ce-que-shopify-est-payant (page existante oubliée au 1er passage) ; titres et descriptions des guides créer une boutique Shopify / en ligne ; planning sur une semaine, étapes avec l'IA, exemple sans code, méthode selon le profil ; boutique en ligne gratuite (position 13,8) : plateforme, exemple, erreurs, +4 questions fréquentes ; débutant Shopify : +2 sections, +3 questions fréquentes ; 4 liens entrants vers la nouvelle page",
+      "ok": true,
+      "error": null
     }
   ]
 }
