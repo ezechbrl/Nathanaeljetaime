@@ -16,7 +16,7 @@ const base = (process.env.NEXT_PUBLIC_APP_URL ?? "https://vigenia.com").replace(
 // Plan du site lu par Google : toutes les pages publiques du site vitrine.
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: [string, number][] = [
-    ["", 1], ["/tarifs", 0.9], ["/produit", 0.9], ["/boutique-shopify-cle-en-main", 0.9], ["/generateur-boutique-shopify", 0.9], ["/creer-boutique-dropshipping", 0.9],
+    ["", 1], ["/tarifs", 0.9], ["/produit", 0.9], ["/boutique-shopify-cle-en-main", 0.9], ["/generateur-boutique-shopify", 0.9], ["/creer-boutique-dropshipping", 0.9], ["/generateur-fiche-produit", 0.8],
     ["/exemples", 0.8], ["/demo", 0.7], ["/blog", 0.7], ["/outils-gratuits", 0.7], ["/idees-produits", 0.8], ["/lexique", 0.6], ["/idees-cadeaux", 0.6], ["/classements", 0.7], ["/questions", 0.7], ["/affiliation", 0.5], ["/fondateurs", 0.5], ["/nouveautes", 0.5], ["/contact", 0.4],
   ];
   return [

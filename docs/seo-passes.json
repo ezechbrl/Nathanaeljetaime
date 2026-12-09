@@ -504,6 +504,31 @@
       "fixes": "« comment faire du dropshipping » relié à la question dropshipping depuis la France (page très courte, entièrement complétée : titre, description, réponse, 8 étapes, 4 sections, 5 questions fréquentes, liens) ; « dropshipping aliexpress shopify » relié à la page AliExpress (titre, description, 3 sections, 3 questions fréquentes) ; plan débutant : titre, description, 5 questions avant de commencer ; dropshipping c'est quoi : dropshipping, affiliation, revente ; rentable : exemple de calcul, sans publicité, erreurs, 3 questions fréquentes ; IA : erreurs ; site e-commerce : méthodes sans IA ; 7 liens entrants vers la nouvelle page",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-09 09:37",
+      "type": "seo-top10",
+      "priority": [
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit → /generateur-fiche-produit",
+        "générateur fiche produit ia → /generateur-fiche-produit",
+        "fiche produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit → /blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit → /blog/fiche-produit-qui-convertit"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "/generateur-fiche-produit",
+        "/questions/comment-faire-une-page-produit-shopify-qui-vend"
+      ],
+      "fixes": "Import AliExpress : description, étape « relier le compte », 6 sections (application pas à pas, à la main, gratuit, checklist, erreurs, avis), 3 questions fréquentes, 3 liens ; avis AliExpress : nouvelle page (méthode, tri, loi avec renvoi à service-public.fr, mention d'origine, fonctionnement réel de Vigenia) ; one product store : page très courte entièrement refaite (titre et description avec les 3 variantes, réponse, 8 étapes, 9 sections dont exemple et comparatif, 6 questions fréquentes, liens) ; générateur de fiche produit : nouvelle page outil (ce qui est écrit, exemple, limites honnêtes, outils gratuits pour le texte seul) ; « fiche produit shopify » et « page produit shopify » reliés à une nouvelle page (modèle de produit, blocs, référencement, vitesse, erreurs) ; fiche produit qui convertit : titre et description « rédiger », méthode en 7 étapes, exemple complet, mots qui rassurent, IA, +2 questions fréquentes ; 10 liens entrants vers les nouvelles pages",
+      "ok": true,
+      "error": null
     }
   ]
 }
