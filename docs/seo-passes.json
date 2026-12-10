@@ -1172,6 +1172,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:24",
+      "type": "seo-intensif",
+      "pages": [
+        "/lexique/cgv",
+        "/lexique/mentions-legales",
+        "/lexique/micro-entreprise",
+        "/lexique/droit-de-retractation",
+        "/lexique/garantie-legale-de-conformite",
+        "/lexique/tva",
+        "/lexique/douane",
+        "/lexique/rgpd",
+        "/lexique/cookie",
+        "/lexique/politique-de-confidentialite",
+        "/lexique/mediateur-de-la-consommation",
+        "/lexique/garantie-commerciale"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
