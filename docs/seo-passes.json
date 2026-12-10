@@ -1264,6 +1264,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:40",
+      "type": "seo-intensif",
+      "pages": [
+        "/lexique/fournisseur",
+        "/lexique/grossiste",
+        "/lexique/echantillon",
+        "/lexique/marketplace",
+        "/lexique/black-friday",
+        "/lexique/point-relais",
+        "/lexique/3d-secure",
+        "/lexique/sku",
+        "/lexique/trade-assurance",
+        "/lexique/shopify-payments",
+        "/lexique/paiement-fractionne",
+        "/lexique/google-merchant-center"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
