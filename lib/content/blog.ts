@@ -531,7 +531,7 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-27",
     readingMinutes: 9,
-    updated: "2026-12-09",
+    updated: "2026-12-10",
     links: [
       { href: "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique", label: "Créer une identité visuelle pour sa boutique" },
       { href: "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne", label: "Choisir les couleurs de sa boutique" },
@@ -540,6 +540,8 @@ export const POSTS: BlogPost[] = [
       { href: "/quiz", label: "Créer l'aperçu de ta boutique (nom et couleurs compris)" },
       { href: "/questions/comment-ajouter-un-favicon-sur-shopify", label: "Ajouter un favicon sur Shopify" },
       { href: "/questions/comment-personnaliser-son-theme-shopify", label: "Personnaliser son thème Shopify" },
+      { href: "/lexique/logo", label: "Logo : définition" },
+      { href: "/questions/quelle-police-choisir-pour-sa-boutique-en-ligne", label: "Quelle police choisir pour sa boutique ?" },
     ],
     sections: [
       { paragraphs: [
@@ -579,6 +581,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Ajouter ton logo sur Shopify, pas à pas", paragraphs: ["Une fois tes fichiers prêts, voici où les placer :"], list: ["Ouvre Boutique en ligne > Thèmes, puis clique sur Personnaliser", "Selon ton thème, le logo se règle dans la section d'en-tête ou dans les paramètres du thème, rubrique Logo", "Importe la version horizontale en PNG transparent, puis ajuste sa largeur en regardant l'aperçu sur ordinateur et sur téléphone", "Ajoute le favicon, la version carrée, au même endroit ou dans les paramètres du thème", "Dans les paramètres de ta boutique, la rubrique Marque permet aussi d'enregistrer ton logo et tes couleurs, que certains services Shopify réutilisent", "Ajoute enfin ton logo aux e-mails envoyés aux clients, depuis les paramètres des notifications, et à la page de paiement, depuis son éditeur"] },
       { heading: "Créer un logo de boutique avec l'IA", paragraphs: ["Un générateur d'images peut proposer des pistes de symboles ou de lettrages. Décris l'univers, la forme et la simplicité voulue, par exemple : « logo minimaliste, une seule couleur, lettre M arrondie, style doux pour une marque de linge de lit ». Garde la meilleure piste comme inspiration et redessine-la proprement dans un outil de design : les images produites par une IA sont souvent trop détaillées, mal centrées et pas au format vectoriel.", "Avant d'adopter un logo né d'une IA, lis les conditions de l'outil sur l'usage commercial et vérifie qu'il ne ressemble pas au logo d'une marque existante."] },
       { heading: "Exemple : le logo d'une boutique de bougies, de l'idée au fichier", paragraphs: ["Le nom est choisi : cinq lettres, un univers calme et chaleureux. Premier essai dans une police manuscrite très fine : jolie en grand, illisible dans l'onglet du navigateur. Deuxième essai dans une police à empattements plus épaisse, en brun chaud sur fond crème : lisible partout.", "L'icône carrée garde seulement l'initiale dans un cercle. Résultat : trois fichiers (horizontal, version blanche, icône carrée) prêts pour Shopify et les réseaux, sans rien dépenser."] },
+      { heading: "Un logo qui reste lisible sur fond clair et sur fond sombre", paragraphs: ["Ton logo ne s'affichera pas toujours sur du blanc : bannière photo, pied de page foncé, profil sur les réseaux en mode sombre. Prépare au moins deux versions de la même forme : une foncée pour les fonds clairs, une claire pour les fonds sombres.", "Pour vérifier, pose chaque version sur une photo de ton produit et sur un aplat noir. Si un détail disparaît, épaissis les traits ou retire-le. Garde aussi une version d'une seule couleur, utile pour un tampon, une étiquette ou une impression en noir et blanc."] },
+      { heading: "Les droits sur les éléments de ton logo", paragraphs: ["Un logo est souvent fait de pièces venues d'ailleurs. Avant de le publier, vérifie chacune :"], list: ["La police : sa licence doit autoriser un usage commercial dans un logo, ce qui n'est pas le cas de toutes les polices gratuites", "Les icônes et formes : certaines banques gratuites exigent de citer l'auteur ou interdisent l'usage dans une marque", "Les images créées par IA : lis les conditions de l'outil, et vérifie que le résultat ne ressemble pas au logo d'une marque existante", "Garde une trace de chaque source (lien, capture de la licence) dans le dossier de ton logo"] },
       { heading: "Questions fréquentes sur le logo d'une boutique", paragraphs: [
         "Faut-il déposer son logo ? Ce n'est pas obligatoire pour démarrer, mais vérifie que personne n'utilise déjà un nom ou un logo proche. Les démarches de dépôt sont expliquées sur le site de l'INPI.",
         "Peut-on créer son logo avec l'IA ? Oui, des outils génèrent des propositions ; vérifie les conditions d'utilisation et retouche le résultat pour qu'il reste simple et lisible.",
@@ -1813,7 +1817,7 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-24",
     readingMinutes: 8,
-    updated: "2026-12-09",
+    updated: "2026-12-10",
     links: [
       { href: "/outils-gratuits/generateur-nom-de-boutique", label: "Générateur de noms de boutique gratuit" },
       { href: "/blog/nom-de-domaine-boutique-en-ligne", label: "Choisir le nom de domaine de ta boutique" },
@@ -1821,6 +1825,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-trouver-un-slogan-pour-sa-boutique", label: "Trouver un slogan pour sa boutique" },
       { href: "/blog/creer-logo-boutique-en-ligne", label: "Créer le logo de ta boutique" },
       { href: "/questions/comment-trouver-un-nom-pour-sa-boutique-en-ligne", label: "Comment trouver un nom pour sa boutique ?" },
+      { href: "/lexique/marque", label: "Marque : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -1868,6 +1873,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Changer de nom sans tout perdre", paragraphs: ["Si tu dois changer de nom après le lancement, garde l'ancien nom de domaine et redirige-le vers le nouveau, pour ne pas perdre tes visites ni ton référencement. Modifie le nom sur tous tes réseaux le même jour, mets à jour tes pages légales et tes e-mails, puis annonce le changement à tes clients avec une phrase simple qui explique pourquoi."] },
       { heading: "Trouver un nom de boutique en ligne en une soirée : le déroulé", paragraphs: ["Pour ne pas y passer des semaines, découpe la recherche en courtes étapes :"], list: ["20 minutes : note une trentaine de mots liés à ton client, à ton produit et à son univers", "20 minutes : combine, raccourcis et traduis ces mots pour obtenir une quinzaine de pistes", "10 minutes : complète la liste avec un générateur de noms", "15 minutes : écarte tout ce qui est long, difficile à écrire ou trop lié à un seul produit", "15 minutes : contrôle domaine, réseaux et marques pour tes 5 favoris", "Le lendemain : fais le test à voix haute auprès de trois personnes"] },
       { heading: "Trouver un nom de boutique avec l'IA", paragraphs: ["Une IA donne de meilleures idées quand tu lui décris ton client et l'ambiance, pas seulement ton produit. Exemple de demande : « Propose 20 noms de marque de deux syllabes pour une boutique de rangements pour petites cuisines, ambiance douce et pratique, faciles à prononcer en français. »", "Ne garde jamais un nom tel quel parce qu'il vient d'une IA : elle peut proposer un nom déjà utilisé par une marque. Il passe par les mêmes contrôles que les autres."] },
+      { heading: "Faut-il un mot-clé dans le nom de sa boutique ?", paragraphs: ["Ce n'est pas nécessaire pour être trouvé sur Google : ce sont tes titres de produits, tes descriptions et tes pages qui portent les mots que les gens tapent. Un nom fait de mots génériques, comme « Meilleures Gourdes », se retient mal, ressemble à beaucoup d'autres et serait difficile à protéger, car un signe qui se contente de décrire le produit ne peut pas devenir une marque.", "Un compromis fonctionne bien : un nom court et distinctif, suivi d'une phrase qui dit ce que tu vends dans le titre de ta page d'accueil. Les clients retiennent le nom, Google lit la phrase."] },
+      { heading: "Garder le même nom sur la boutique et les réseaux", paragraphs: ["Le nom de ta boutique devient aussi ton identifiant sur TikTok et Instagram. Vérifie les deux en même temps que le domaine : un client qui voit ta vidéo doit retrouver la boutique sans hésiter.", "Si l'identifiant exact est pris, ajoute un mot court et neutre plutôt qu'une suite de chiffres :"], list: ["Le nom suivi de « shop » ou « store »", "Le nom suivi de « officiel » ou de « .fr », si c'est ton domaine", "Le même ajout partout, pour ne pas multiplier les variantes", "Évite les points et les tirets bas difficiles à dicter à l'oral"] },
       { heading: "Questions fréquentes sur le nom de boutique", paragraphs: [
         "Un nom en anglais, c'est une bonne idée ? Oui s'il reste facile à prononcer et à écrire pour tes clients.",
         "Faut-il mettre le produit dans le nom ? Pas obligatoirement : un nom de marque laisse plus de liberté si tu ajoutes d'autres produits plus tard.",

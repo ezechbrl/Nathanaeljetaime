@@ -1375,6 +1375,27 @@
       "fixes": "2e tour, recherches 50 à 59 : référencement de la fiche dans Shopify et fiche selon le type de produit (rédiger une fiche produit) ; description à partir d'une photo, mentions à ne jamais laisser l'IA ajouter, mots tapés par les clients, description depuis un lien (description produit IA) ; exemples de caractéristiques et erreurs à éviter (générateur de description) ; photos utiles selon le produit, erreurs à éviter, packshot ou mise en situation (photos produit IA) ; cas pratique d'un vase, photo de départ gratuite, exigences de Google Merchant Center, 2 nouvelles questions (photos produit avec l'IA) ; exemple complet de publicité, texte autour du visuel, lecture des résultats, 2 nouvelles questions (visuels publicitaires IA) ; exemples de demandes, tri des 8 noms, noms sans tiret (générateur de nom) ; maillage depuis 9 pages proches ; 4 reformulations de passages répétés entre pages",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-10 21:43",
+      "type": "seo-top10",
+      "priority": [
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique → /blog/creer-logo-boutique-en-ligne",
+        "thème shopify → /lexique/theme-shopify",
+        "meilleur thème shopify → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit → /questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify → /questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify → /questions/comment-faire-une-page-d-accueil-qui-vend"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 60 à 69 : mot-clé dans le nom et même nom sur les réseaux (nom de boutique) ; logo sur fond clair et sombre, droits sur la police, les icônes et les images IA (logo) ; mise à jour d'un thème, thème et applications, limites d'un thème gratuit (lexique thème Shopify) ; choisir selon ce que tu vends, lire la fiche d'un thème, où trouver les thèmes gratuits (meilleur thème) ; variantes et lots, vérifier l'ordre de la page, passer à plusieurs produits (un seul produit) ; ce qui se règle hors de l'éditeur, modèle pour une page particulière, mises à jour du thème (personnaliser) ; métachamps, informations demandées par la loi, guide des tailles (page produit) ; accueil sur téléphone, mesurer l'accueil, prix sur l'accueil (page d'accueil) ; maillage depuis 7 pages proches",
+      "ok": true,
+      "error": ""
     }
   ]
 }
