@@ -29,12 +29,15 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Combien de noms le générateur propose-t-il ?", a: "8 noms à chaque génération. Relance avec une autre ambiance ou une description plus précise pour obtenir d'autres pistes." },
       { q: "Les noms proposés sont-ils déjà déposés ?", a: "Le générateur ne le vérifie pas : il propose des idées. La vérification de marque et de nom de domaine reste à faire, avant de commander un logo ou des emballages." },
       { q: "Le générateur marche-t-il pour une boutique Etsy ou Instagram ?", a: "Oui : un nom de marque sert partout. Vérifie simplement qu'il est libre sur la plateforme où tu vends." },
+      { q: "Pourquoi les noms proposés n'ont-ils pas de tiret ?", a: "Un tiret se perd quand on dit le nom à voix haute et se tape mal dans une adresse web. Le générateur propose donc des noms courts, sans tiret." },
     ],
     guide: [
       { h: "Ce que fait le générateur de nom de boutique", p: "Tu décris ce que tu vends et l'ambiance voulue ; l'IA propose 8 noms courts, faciles à dire et à écrire. Tu peux relancer pour d'autres idées, dans la limite de 5 essais par jour sur l'ensemble des outils gratuits." },
       { h: "Bien décrire ta boutique pour obtenir de meilleurs noms", p: "Plus ta description est précise, plus les noms collent à ton projet : « rangements malins pour petites cuisines, ambiance douce et pratique » donne de meilleures pistes que « cuisine ». Indique aussi ton public et l'ambiance (douce, sportive, haut de gamme)." },
       { h: "Après le générateur : contrôler le nom", p: "Avant de t'attacher à un nom, fais trois contrôles : le nom de domaine en .fr ou .com, les comptes Instagram et TikTok, et la base des marques de l'INPI. Un nom déjà pris par une marque de ton secteur est à écarter, même s'il te plaît." },
       { h: "Générateur de nom ou nom trouvé seul ?", p: "Le générateur sert à débloquer les idées en quelques secondes. Les meilleurs noms naissent souvent d'un mélange entre une proposition et tes propres mots : garde ce qui sonne bien, change une syllabe, raccourcis. Les méthodes complètes sont dans notre guide pour trouver un nom de boutique en ligne." },
+      { h: "Exemples de demandes pour le générateur de nom", p: "Le générateur a deux champs : ce que tu vends et l'ambiance. Pour un même produit, l'ambiance change les résultats : « organisateurs de voiture » associé à « pratique, moderne » oriente l'IA vers des noms nets, alors qu'avec « famille, voyage » elle cherche des noms plus chaleureux. Essaie deux ou trois ambiances avant de choisir, et précise ton public dans le premier champ si tu le connais, par exemple « bijoux minimalistes pour adolescentes »." },
+      { h: "Trier les 8 noms proposés", p: "Barre d'abord ceux qui rappellent une marque connue, ceux qu'on ne sait pas écrire après les avoir entendus et ceux qui enferment la boutique dans un seul produit. Garde-en deux ou trois, écris chacun en grand comme s'il était déjà ton logo, puis fais les trois contrôles présentés plus haut avant de t'attacher à l'un d'eux." },
       { h: "Le nom de ta boutique avec Vigenia", p: "Quand tu crées ta boutique avec Vigenia, le nom fait partie de l'aperçu gratuit : l'IA propose une marque adaptée à ton produit, avec son accroche et ses couleurs, et tu peux la changer en une phrase." },
     ],
     links: [
@@ -42,6 +45,8 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { href: "/questions/comment-trouver-un-nom-pour-sa-boutique-en-ligne", label: "Comment trouver un nom pour sa boutique ?" },
       { href: "/outils-gratuits/generateur-de-slogan", label: "Générateur de slogan gratuit" },
       { href: "/questions/faut-il-deposer-sa-marque-a-l-inpi", label: "Faut-il déposer sa marque à l'INPI ?" },
+      { href: "/lexique/nom-de-domaine", label: "Nom de domaine : définition" },
+      { href: "/questions/comment-creer-un-logo-gratuitement", label: "Créer un logo gratuitement" },
     ],
   },
   {
@@ -78,6 +83,8 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { h: "Les informations qui donnent une bonne description", p: "Le générateur ne connaît que ce que tu lui écris. Donne-lui des faits : la matière, la taille, l'usage, pour qui c'est fait, ce qui est livré dans le colis. « Coussin de nuque en mousse à mémoire de forme, housse lavable en machine, pour les trajets en train et en avion » donne un bien meilleur texte que « coussin de voyage »." },
       { h: "Exemple de résultat possible", p: "Pour ce coussin de nuque, on peut obtenir une accroche comme « Dors enfin pendant tes trajets : la nuque soutenue, la tête qui ne tombe plus » et des bénéfices comme « Garde sa forme trajet après trajet » ou « Housse qui passe en machine ». C'est un exemple rédigé pour illustrer : chaque génération est différente." },
       { h: "Relire avant de publier", p: "Vérifie que chaque bénéfice correspond à ce que fait vraiment ton produit, retire tout ce que tu ne peux pas prouver, puis ajoute à la fin les caractéristiques précises. Une description vraie évite les retours et les mauvais avis." },
+      { h: "Exemples de caractéristiques à coller dans le générateur", p: "Pour un vêtement : « Pull en maille côtelée, 50 % laine et 50 % acrylique, coupe ample, lavage à la main, du S au XL ». Pour la maison : « Étagère murale en bambou, 60 × 15 cm, pour livres et plantes, vis et chevilles fournies ». Pour la voiture : « Support de téléphone à fixer sur la grille d'aération, rotation complète, pour écrans de 4,7 à 6,7 pouces ». Le champ Caractéristiques est lu jusqu'à 600 caractères environ : mets les faits importants en premier." },
+      { h: "Les erreurs à éviter avec un générateur de description", p: "Ne remplir que le nom du produit, coller tel quel le titre anglais du fournisseur, donner une liste de mots-clés au lieu de faits, ou réutiliser le même texte pour toutes les couleurs d'un produit. Regarde aussi la fiche dans Shopify après avoir collé le HTML : une liste mal fermée ou un intertitre de trop se repèrent tout de suite sur téléphone." },
       { h: "Description seule ou fiche produit complète ?", p: "Si ta boutique existe déjà, le générateur de description suffit pour remplacer un texte de fournisseur. Si tu pars de zéro, le générateur de fiche produit de Vigenia prépare toute la page autour de ton produit, avec les photos et la boutique." },
     ],
     links: [
@@ -85,6 +92,8 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { href: "/blog/fiche-produit-qui-convertit", label: "Rédiger une fiche produit qui convertit" },
       { href: "/generateur-fiche-produit", label: "Générateur de fiche produit IA" },
       { href: "/questions/comment-ecrire-une-bonne-description-de-produit", label: "Écrire une bonne description de produit" },
+      { href: "/outils-gratuits/generateur-faq-produit", label: "Générateur de FAQ produit gratuit" },
+      { href: "/lexique/description-produit", label: "Description produit : définition" },
     ],
   },
   {

@@ -1,6 +1,6 @@
 {
   "note": "Les ~100 recherches les plus proches de Vigenia (demandé par Ezechiel le 8 déc.) : objectif top 10 Google. Les recherches suivies de la tâche SEO se renforcent dans cet ordre. 'page' = page qui vise la recherche (remplie par la tâche SEO au 1er passage ; null si aucune n'existe encore : il faut la créer). 'passes' = nombre de renforcements.",
-  "next": 49,
+  "next": 59,
   "queries": [
     {
       "q": "créer une boutique shopify avec l'ia",
@@ -299,61 +299,61 @@
     {
       "q": "rédiger une fiche produit",
       "page": "/blog/fiche-produit-qui-convertit",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "description produit ia",
       "page": "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "générateur description produit",
       "page": "/outils-gratuits/generateur-description-produit",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "photos produit ia",
       "page": "/creer-photos-produit-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "créer des photos produit avec l'ia",
       "page": "/questions/comment-faire-des-photos-produit-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "photo produit ia gratuit",
       "page": "/questions/comment-faire-des-photos-produit-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "shooting produit ia",
       "page": "/creer-photos-produit-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "visuels publicitaires ia",
       "page": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "créer une publicité avec l'ia",
       "page": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "générateur nom de boutique",
       "page": "/outils-gratuits/generateur-nom-de-boutique",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {

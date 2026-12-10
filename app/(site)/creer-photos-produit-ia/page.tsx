@@ -33,6 +33,7 @@ const FAQ = [
   { q: "Puis-je ajouter mes propres photos ?", a: "Oui. Dans le studio photo, tu importes tes photos (JPG, PNG ou WebP) à côté de celles de l'IA. Une vraie photo de ton échantillon rassure toujours les clients." },
   { q: "Les photos sont-elles prêtes pour Shopify ?", a: "Elles sont créées aux formats utilisés par la boutique (carré pour la galerie, vertical pour les scènes de vie, large pour les bannières) et partent sur Shopify avec ton thème quand tu publies." },
   { q: "Faut-il quand même commander un échantillon ?", a: "Oui. Il sert à vérifier la qualité, à prendre au moins une vraie photo et à comparer les images de l'IA au produit que ton client recevra." },
+  { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
 ];
 
 export default function ProductPhotosAiPage() {
@@ -98,7 +99,20 @@ export default function ProductPhotosAiPage() {
           <p>Avec Vigenia, l&apos;aperçu de ta boutique est gratuit et sans carte bancaire ; la série complète de photos est créée quand tu débloques ta boutique. D&apos;autres outils d&apos;image offrent quelques essais gratuits : lis leurs conditions (filigrane, définition, usage commercial) avant de mettre une image en vente. La méthode, quel que soit l&apos;outil, est détaillée dans <Link href="/questions/comment-faire-des-photos-produit-avec-l-ia" className="text-accent hover:underline">créer des photos produit avec l&apos;IA</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Des photos de boutique aux visuels pub</h2>
-          <p>Une photo de fiche produit n&apos;est pas une publicité : sur TikTok ou Instagram, il faut des images verticales avec une accroche. Avec l&apos;offre « Ma boutique », tu peux ajouter en option 5 visuels pub verticaux de ton produit. Pour en créer toi-même, lis <Link href="/questions/comment-creer-des-visuels-publicitaires-avec-l-ia" className="text-accent hover:underline">comment créer des visuels publicitaires avec l&apos;IA</Link>.</p>
+          <p>Une photo de fiche produit n&apos;est pas une publicité : sur TikTok ou Instagram, il faut des images verticales avec une accroche. « Ma boutique » propose aussi, en option, 5 visuels pub verticaux de ton produit. Pour en créer toi-même, lis <Link href="/questions/comment-creer-des-visuels-publicitaires-avec-l-ia" className="text-accent hover:underline">comment créer des visuels publicitaires avec l&apos;IA</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Shooting produit IA : les photos utiles selon ton produit</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Bijou</strong> : un gros plan net sur le métal et la pierre, puis une vue portée pour juger la taille ; c&apos;est cette vue portée qu&apos;il faut surveiller de plus près.</li>
+            <li><strong className="text-fg">Cosmétique</strong> : le flacon sur fond neutre, la texture du produit, puis une scène de salle de bain ; vérifie que le texte de l&apos;étiquette n&apos;est pas déformé.</li>
+            <li><strong className="text-fg">Déco et maison</strong> : l&apos;objet seul, puis dans une pièce à côté d&apos;objets familiers (livre, tasse, plante) qui donnent l&apos;échelle.</li>
+            <li><strong className="text-fg">Vêtement</strong> : à plat ou sur cintre, puis porté ; la coupe et la couleur réelles comptent plus que le décor.</li>
+            <li><strong className="text-fg">High-tech</strong> : les ports, les boutons et les accessoires du colis en gros plan, et une vue en main pour la taille.</li>
+          </ul>
+          <p>Quel que soit le produit, la première image de la galerie le montre seul et en entier ; les décors viennent ensuite.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs à éviter avec des photos produit IA</h2>
+          <p>La première : une galerie faite uniquement d&apos;images d&apos;IA, sans aucune photo prise sur le vrai produit. Viennent ensuite les ambiances qui changent d&apos;un produit à l&apos;autre (lumière froide ici, chaude là), une mise en scène placée en tête de galerie à la place du produit seul, et des variantes dont l&apos;image ne correspond pas à la couleur choisie par le client. Enfin, donne un texte alternatif à chaque image : il la décrit aux personnes malvoyantes et aide Google à la comprendre.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>

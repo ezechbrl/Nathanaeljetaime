@@ -1354,6 +1354,27 @@
       "fixes": "2e tour, recherches 40 à 49 : dépenses avant la 1re vente, cas du vendeur qui annule, paiement des commandes avec les versements Shopify (dropshipping AliExpress) ; exemple de produit importé réécrit, vendeur de secours, import pendant l'essai (importer un produit) ; erreurs à éviter, avis importés et étoiles Google, traduction, avis qui signale un défaut (avis AliExpress) ; calcul avant de lancer, visites Google, nom de boutique (one product) ; erreurs à éviter et comparatif IA généraliste (générateur de fiche produit) ; améliorer après les premières visites, dupliquer une fiche (fiche produit Shopify) ; adapter au prix et diagnostic, date mise à jour (fiche produit qui convertit) ; maillage depuis 9 pages proches et 2 définitions du lexique ; 15 reformulations dans le lexique pour supprimer des fragments répétés",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-10 18:52",
+      "type": "seo-top10",
+      "priority": [
+        "rédiger une fiche produit → /blog/fiche-produit-qui-convertit",
+        "description produit ia → /questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit → /outils-gratuits/generateur-description-produit",
+        "photos produit ia → /creer-photos-produit-ia",
+        "créer des photos produit avec l'ia → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 50 à 59 : référencement de la fiche dans Shopify et fiche selon le type de produit (rédiger une fiche produit) ; description à partir d'une photo, mentions à ne jamais laisser l'IA ajouter, mots tapés par les clients, description depuis un lien (description produit IA) ; exemples de caractéristiques et erreurs à éviter (générateur de description) ; photos utiles selon le produit, erreurs à éviter, packshot ou mise en situation (photos produit IA) ; cas pratique d'un vase, photo de départ gratuite, exigences de Google Merchant Center, 2 nouvelles questions (photos produit avec l'IA) ; exemple complet de publicité, texte autour du visuel, lecture des résultats, 2 nouvelles questions (visuels publicitaires IA) ; exemples de demandes, tri des 8 noms, noms sans tiret (générateur de nom) ; maillage depuis 9 pages proches ; 4 reformulations de passages répétés entre pages",
+      "ok": true,
+      "error": ""
     }
   ]
 }
