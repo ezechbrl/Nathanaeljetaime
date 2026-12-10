@@ -146,6 +146,8 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   const [channel, setChannel] = useState<string | null>(null);
   // Objectif de revenu (choix simple, « je ne sais pas » possible) et lien du fournisseur trouvé pendant le quiz (facultatif).
   const [income, setIncome] = useState<string | null>(null);
+  // Démo vidéo : objectif choisi au curseur (le vrai quiz garde les choix simples).
+  const [incomeEur, setIncomeEur] = useState(3000);
   const [supplierUrl, setSupplierUrl] = useState("");
   // Compte : déjà connecté (pas d'étape compte) ou pas. null tant qu'on ne sait pas.
   const [logged, setLogged] = useState<boolean | null>(null);
@@ -217,7 +219,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
     setLevel(null); setGoal(null); setTime(null); setBudget(null); setShopify(null);
     setHasIdea(preset ? true : demo ? false : null); setIdea(preset && !preset.isLink ? preset.text : "");
     setBig(null); setNiche(null); setProduct(null); setAudience(null); setMarket(null); setSupply(null); setChannel(null); setPrice(null);
-    setIncome(null); setSupplierUrl(""); setError("");
+    setIncome(null); setIncomeEur(3000); setSupplierUrl(""); setError("");
     try { localStorage.removeItem(STATE_KEY); } catch { /* stockage indisponible */ }
     setHistory([firstStep0]);
   };
@@ -255,7 +257,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
 
   async function finish(style: string | null) {
     if (!chosen || (!audience && !demo)) return;
-    const brief = [`${chosen.replace(/[.\s]+$/, "")}.`, audience ? `Pour ${AUDIENCE_TEXT[audience]}.` : "", price ? PRICE_TEXT[price] : "", market ? MARKET_TEXT[market] : "", supply ? SUPPLY_TEXT[supply] : "", channel ? CHANNEL_TEXT[channel] : "", level ? LEVEL_TEXT[level] : "", shopify ? SHOPIFY_TEXT[shopify] : "", budget ? BUDGET_TEXT[budget] : "", income ? INCOME_TEXT[income] ?? "" : "", style ? STYLE_TEXT[style] : ""].filter(Boolean).join(" ");
+    const brief = [`${chosen.replace(/[.\s]+$/, "")}.`, audience ? `Pour ${AUDIENCE_TEXT[audience]}.` : "", price ? PRICE_TEXT[price] : "", market ? MARKET_TEXT[market] : "", supply ? SUPPLY_TEXT[supply] : "", channel ? CHANNEL_TEXT[channel] : "", level ? LEVEL_TEXT[level] : "", shopify ? SHOPIFY_TEXT[shopify] : "", budget ? BUDGET_TEXT[budget] : "", demo ? `Objectif du vendeur : environ ${incomeEur.toLocaleString("fr-FR")} € par mois.` : income ? INCOME_TEXT[income] ?? "" : "", style ? STYLE_TEXT[style] : ""].filter(Boolean).join(" ");
     setBusy(true);
     setError("");
     track("fin", plan.length, true);
@@ -271,7 +273,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
 
   // Question suivante pour chaque étape, une fois la réponse choisie.
   const ready: Record<Exclude<Step, "style" | "account">, boolean> = {
-    level: !!level, goal: !!goal, income: !!income, time: !!time, budget: !!budget, shopify: !!shopify,
+    level: !!level, goal: !!goal, income: demo || !!income, time: !!time, budget: !!budget, shopify: !!shopify,
     idea: hasIdea === false || (hasIdea === true && idea.trim().length >= 3),
     big: !!big, sub: !!niche, product: !!product,
     audience: !!audience, market: !!market, supply: !!supply, channel: !!channel, price: !!price,
@@ -280,7 +282,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   const titles: Record<Step, React.ReactNode> = {
     level: <>Où en es-tu en <span className="serif-accent">e-commerce</span> ou en <span className="serif-accent">dropshipping</span> ?</>,
     goal: <>Quel est ton <span className="mark-green">objectif</span> ?</>,
-    income: <>Ton <span className="serif-accent">objectif</span> par mois, à terme ?</>,
+    income: <span className="block text-[1.2em] leading-[1.15]">Ton <span className="font-accent italic font-medium text-[1.15em] tracking-[-0.02em] text-[#3dff9a] underline decoration-[#3dff9a] decoration-[0.07em] underline-offset-[0.14em]">objectif</span> <span className="font-serif italic font-normal">par mois</span>, à terme ?</span>,
     time: <>Combien de <span className="serif-accent">temps</span> peux-tu y consacrer ?</>,
     budget: <>Quel <span className="mark-green">budget</span> pour te lancer ?</>,
     shopify: <>Tu as déjà un compte <span className="serif-accent">Shopify</span> ?</>,
@@ -325,7 +327,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
       <div className="mt-8 [animation:fade-in_.35s_ease-out_both]" key={`${step}-body`}>
         {step === "level" && <Grid options={LEVELS} value={level} onPick={setLevel} />}
         {step === "goal" && <Grid options={GOALS} value={goal} onPick={setGoal} />}
-        {step === "income" && <Grid options={INCOMES} value={income} onPick={setIncome} />}
+        {step === "income" && (demo ? <IncomeSlider value={incomeEur} onChange={setIncomeEur} /> : <Grid options={INCOMES} value={income} onPick={setIncome} />)}
         {step === "time" && <Grid options={TIMES} value={time} cols={4} onPick={setTime} />}
         {step === "budget" && <Grid options={BUDGETS} value={budget} cols={4} onPick={setBudget} />}
         {step === "shopify" && <Grid options={SHOPIFY} value={shopify} cols={4} onPick={setShopify} />}
@@ -397,19 +399,36 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   );
 }
 
-// Objectif de revenu : des choix simples (plus de curseur), dont « je ne sais pas encore ».
+// Objectif de revenu : des choix simples dans le vrai quiz (le curseur faisait partir les gens), un curseur dans la démo.
+// 10 déc. : ajout de « plus de 10 000 € » et « plus de 20 000 € », « je ne sais pas encore » retiré.
 // C'est l'objectif du vendeur, jamais une promesse : il sert seulement à adapter la boutique.
 const INCOMES: Option[] = [
   { id: "i500", label: "Environ 500 €", hint: "Un petit complément", icon: PiggyBank },
   { id: "i1000", label: "Environ 1 000 €", hint: "Par mois", icon: Coins },
   { id: "i3000", label: "Environ 3 000 €", hint: "Par mois", icon: Wallet },
-  { id: "i5000", label: "5 000 € ou plus", hint: "Construire une vraie marque", icon: TrendingUp },
-  { id: "unknown", label: "Je ne sais pas encore", hint: "On verra en avançant", icon: CircleHelp },
+  { id: "i5000", label: "Environ 5 000 €", hint: "Construire une vraie marque", icon: TrendingUp },
+  { id: "i10000", label: "Plus de 10 000 €", hint: "En faire mon activité", icon: Rocket },
+  { id: "i20000", label: "Plus de 20 000 €", hint: "Viser très haut", icon: Crown },
 ];
 const INCOME_TEXT: Record<string, string> = {
   i500: "Objectif du vendeur : environ 500 € par mois.", i1000: "Objectif du vendeur : environ 1 000 € par mois.",
-  i3000: "Objectif du vendeur : environ 3 000 € par mois.", i5000: "Objectif du vendeur : 5 000 € par mois ou plus.", unknown: "",
+  i3000: "Objectif du vendeur : environ 3 000 € par mois.", i5000: "Objectif du vendeur : environ 5 000 € par mois.",
+  i10000: "Objectif du vendeur : plus de 10 000 € par mois.", i20000: "Objectif du vendeur : plus de 20 000 € par mois.",
 };
+
+// Curseur de la démo vidéo : le montant en gros, de 500 € à 30 000 € par mois.
+function IncomeSlider({ value, onChange }: { value: number; onChange: (v: number) => void }) {
+  return (
+    <div className="mx-auto max-w-[560px] rounded-[22px] border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+      <p className="text-[clamp(2.8rem,2rem+3vw,4rem)] font-semibold leading-none tracking-[-0.04em] tabular-nums">{value >= 30000 ? "30 000 € +" : `${value.toLocaleString("fr-FR")} €`}</p>
+      <p className="mt-1 font-serif text-[18px] italic text-fg-muted">par mois</p>
+      <input type="range" min={500} max={30000} step={500} value={value} onChange={(e) => onChange(Number(e.target.value))} aria-label="Objectif par mois"
+        className="mt-7 h-2 w-full cursor-pointer appearance-none rounded-full bg-white/15 accent-[#3dff9a] [&::-webkit-slider-thumb]:h-7 [&::-webkit-slider-thumb]:w-7 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-[#3dff9a] [&::-webkit-slider-thumb]:shadow-[0_0_18px_rgb(61_255_154/0.7)] [&::-moz-range-thumb]:h-7 [&::-moz-range-thumb]:w-7 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-[#3dff9a]" />
+      <div className="mt-2 flex justify-between text-sm text-fg-faint"><span>500 €</span><span>30 000 € +</span></div>
+      <p className="mt-5 text-xs text-fg-faint">C'est ton objectif, pas une promesse : tout dépend de ton produit, de ton prix et de ta pub.</p>
+    </div>
+  );
+}
 
 // Trouver un fournisseur pendant le quiz : recherche du produit chez les fournisseurs, puis le lien collé
 // relie la boutique à ce produit (photos, avis et prix importés depuis ce lien).
