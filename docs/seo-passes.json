@@ -1333,6 +1333,27 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 17:41",
+      "type": "seo-top10",
+      "priority": [
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit → /generateur-fiche-produit",
+        "générateur fiche produit ia → /generateur-fiche-produit",
+        "fiche produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit → /blog/fiche-produit-qui-convertit"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 40 à 49 : dépenses avant la 1re vente, cas du vendeur qui annule, paiement des commandes avec les versements Shopify (dropshipping AliExpress) ; exemple de produit importé réécrit, vendeur de secours, import pendant l'essai (importer un produit) ; erreurs à éviter, avis importés et étoiles Google, traduction, avis qui signale un défaut (avis AliExpress) ; calcul avant de lancer, visites Google, nom de boutique (one product) ; erreurs à éviter et comparatif IA généraliste (générateur de fiche produit) ; améliorer après les premières visites, dupliquer une fiche (fiche produit Shopify) ; adapter au prix et diagnostic, date mise à jour (fiche produit qui convertit) ; maillage depuis 9 pages proches et 2 définitions du lexique ; 15 reformulations dans le lexique pour supprimer des fragments répétés",
+      "ok": true,
+      "error": ""
     }
   ]
 }

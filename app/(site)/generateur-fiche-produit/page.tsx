@@ -102,6 +102,20 @@ export default function ProductPageGeneratorPage() {
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Rédiger sa fiche produit soi-même ou la générer ?</h2>
           <p>À la main, une fiche complète demande du temps : recherche, écriture, photos, mise en page. Le générateur te donne un premier jet entier en quelques minutes, que tu améliores. Pour apprendre la méthode et l&apos;écrire toi-même, suis <Link href="/blog/fiche-produit-qui-convertit" className="text-accent hover:underline">rédiger une fiche produit qui convertit</Link> ; pour les réglages de la page dans l&apos;éditeur de thème, lis <Link href="/questions/comment-faire-une-page-produit-shopify-qui-vend" className="text-accent hover:underline">comment faire une page produit Shopify qui vend</Link>.</p>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs à éviter avec une fiche produit générée par IA</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Publier sans relire : une mesure, une matière ou une compatibilité fausse finit en retour ou en litige</li>
+            <li>Laisser un délai de livraison ou des conditions de retour qui ne correspondent pas à ton fournisseur</li>
+            <li>Garder une promesse comme « imperméable » ou « incassable » sans l&apos;avoir vérifiée sur l&apos;échantillon</li>
+            <li>Utiliser le même texte pour toutes les variantes alors que la taille ou la couleur changent ce que reçoit le client</li>
+            <li>Oublier de vérifier que chaque photo correspond bien à la variante affichée</li>
+          </ul>
+          <p>Une relecture attentive, l&apos;échantillon en main, évite la plupart de ces erreurs avant qu&apos;un client ne les découvre.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de fiche produit IA ou IA généraliste ?</h2>
+          <p>Une IA généraliste écrit le texte que tu lui demandes : à toi ensuite de le découper, de le mettre en page dans Shopify, de créer les blocs, les lots et la FAQ, puis de trouver les visuels. Un générateur de fiche produit dédié part du lien de ton produit et livre la page entière, déjà assemblée, prête à relire puis à installer.</p>
+          <p>Dans les deux cas, la qualité dépend des informations de départ : un lien produit complet et tes propres remarques sur l&apos;échantillon donnent une fiche plus juste qu&apos;une simple phrase.</p>
+
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur de fiche produit ?</h2>
           <p>L&apos;aperçu est gratuit et sans carte bancaire : tu vois la fiche et la boutique générées avant de payer. Pour les installer sur Shopify, tu choisis « Ma boutique » à 39 € une seule fois, ou un abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;abonnement Shopify se paie à part : vérifie son prix sur le site officiel. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
 
