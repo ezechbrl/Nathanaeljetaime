@@ -1066,6 +1066,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:12",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-lancer-un-business-en-ligne-sans-argent",
+        "/questions/comment-ecrire-une-fiche-produit-avec-l-ia",
+        "/questions/comment-negocier-le-prix-sur-alibaba",
+        "/questions/quels-gadgets-vendre-en-ligne",
+        "/questions/comment-ajouter-google-analytics-a-sa-boutique-shopify",
+        "/questions/comment-verifier-sa-boutique-shopify-dans-google-search-console",
+        "/questions/comment-annuler-une-commande-sur-shopify",
+        "/questions/comment-faire-controler-la-qualite-d-une-commande-alibaba",
+        "/questions/comment-payer-un-fournisseur-alibaba-en-toute-securite",
+        "/questions/comment-faire-livrer-une-commande-alibaba-en-france",
+        "/questions/comment-utiliser-l-ia-pour-repondre-a-ses-clients",
+        "/questions/comment-faire-une-video-produit-avec-l-ia"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
