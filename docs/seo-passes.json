@@ -1396,6 +1396,27 @@
       "fixes": "2e tour, recherches 60 à 69 : mot-clé dans le nom et même nom sur les réseaux (nom de boutique) ; logo sur fond clair et sombre, droits sur la police, les icônes et les images IA (logo) ; mise à jour d'un thème, thème et applications, limites d'un thème gratuit (lexique thème Shopify) ; choisir selon ce que tu vends, lire la fiche d'un thème, où trouver les thèmes gratuits (meilleur thème) ; variantes et lots, vérifier l'ordre de la page, passer à plusieurs produits (un seul produit) ; ce qui se règle hors de l'éditeur, modèle pour une page particulière, mises à jour du thème (personnaliser) ; métachamps, informations demandées par la loi, guide des tailles (page produit) ; accueil sur téléphone, mesurer l'accueil, prix sur l'accueil (page d'accueil) ; maillage depuis 7 pages proches",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-11 00:41",
+      "type": "seo-top10",
+      "priority": [
+        "avis clients shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "ajouter des avis sur shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 70 à 79 : avis produit ou avis boutique, exemple de message de demande, réutiliser un avis avec accord, combien d'avis, avis qui semble faux (avis clients) ; factures Shopify, prix selon trois situations (prix Shopify) ; suivi mensuel des frais, prix selon la taille du catalogue, domaine non inclus (prix d'un site Shopify) ; Shopify, Shopify Payments, Shop Pay et Shop, création du compte (Shopify c'est quoi) ; ce que permet l'essai, préparer sa boutique sans abonnement, boutique protégée pendant l'essai (Shopify gratuit) ; exemple d'une créatrice, applications, site vitrine (Shopify ou Wix) ; temps de technique par mois, exemple d'une boutique de bougies, grande boutique (Shopify ou WooCommerce) ; maillage depuis 6 pages proches",
+      "ok": true,
+      "error": ""
     }
   ]
 }

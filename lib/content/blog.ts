@@ -1088,7 +1088,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-09",
+    updated: "2026-12-11",
     links: [
       { href: "/blog/combien-coute-boutique-shopify", label: "Prix Shopify : combien coûte une boutique ?" },
       { href: "/questions/est-ce-que-shopify-est-payant", label: "Est-ce que Shopify est payant ?" },
@@ -1101,6 +1101,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir", label: "Shopify ou Etsy : que choisir ?" },
       { href: "/quiz", label: "Voir ta boutique Shopify en aperçu gratuit" },
       { href: "/questions/quelles-alternatives-a-shopify", label: "Les alternatives à Shopify comparées" },
+      { href: "/lexique/shopify-payments", label: "Shopify Payments : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -1157,6 +1158,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Les mots de Shopify à connaître", paragraphs: ["Quelques termes reviennent partout dans Shopify. Les connaître t'évitera de te perdre au début :"], list: ["L'administration : l'espace où tu gères tout (produits, commandes, réglages)", "Le thème : le modèle qui donne son apparence à ta boutique", "Les applications : des modules à ajouter pour des fonctions en plus (avis, e-mails, traduction)", "Le checkout : la page de paiement, gérée par Shopify", "Une collection : un groupe de produits, par exemple « Nouveautés » ou « Pour les chats »", "Une variante : une version d'un même produit (taille, couleur)", "L'adresse en myshopify.com : l'adresse de départ de ta boutique, avant d'avoir ton propre nom de domaine"] },
       { heading: "Une journée type avec Shopify", paragraphs: ["Une fois la boutique lancée, le quotidien est assez simple. Tu reçois une notification à chaque commande, tu la traites (ou elle part automatiquement chez ton fournisseur), puis tu ajoutes le numéro de suivi. Tu réponds aux messages des clients, tu regardes tes statistiques du jour, et tu passes le reste de ton temps sur ce qui fait vraiment vendre : tes vidéos, tes fiches produits et tes offres.", "L'application Shopify sur téléphone suffit pour la plupart de ces tâches. L'ordinateur reste plus pratique pour modifier le design ou écrire de longs textes."] },
       { heading: "Ce qui reste à ta charge, même avec Shopify", paragraphs: ["Shopify fournit les outils, mais c'est toi le vendeur. Tu restes responsable de tes pages obligatoires (mentions légales, conditions de vente, politique de retour), de la déclaration de tes ventes, du choix d'un statut quand ton activité devient régulière, et du respect des droits de tes clients. Le détail des obligations est sur service-public.fr."] },
+      { heading: "Shopify, Shopify Payments, Shop Pay, Shop : ne pas confondre", paragraphs: ["Ces noms se ressemblent mais désignent des choses différentes :"], list: ["Shopify : la plateforme qui héberge et gère ta boutique", "Shopify Payments : la solution de paiement intégrée, qui encaisse les cartes bancaires sans passer par un prestataire externe", "Shop Pay : un bouton de paiement accéléré qui retient les coordonnées de l'acheteur pour ses prochains achats", "Shop : une application pour les acheteurs, qui sert notamment à suivre ses colis commandés sur des boutiques Shopify"] },
+      { heading: "Créer un compte Shopify : ce qu'on te demande", paragraphs: ["Pour commencer, il faut une adresse e-mail, le pays de ton activité et quelques réponses sur ton projet. Le nom de la boutique peut se changer plus tard.", "Avant de pouvoir encaisser, Shopify demande d'autres informations : statut de ton activité, coordonnées, compte bancaire pour recevoir les versements, et parfois une vérification d'identité. Prépare-les à l'avance pour ne pas bloquer l'ouverture. Pour les démarches de création d'activité, consulte service-public.fr."] },
       { heading: "Questions fréquentes sur Shopify", paragraphs: [
         "Faut-il savoir coder pour utiliser Shopify ? Non : tout se fait depuis l'administration, avec des thèmes et un éditeur visuel.",
         "Peut-on faire du dropshipping avec Shopify ? Oui, c'est l'une des plateformes les plus utilisées pour ça, grâce aux applications qui relient la boutique aux fournisseurs.",
@@ -2491,7 +2494,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Prix Shopify et tarifs : abonnement, frais sur chaque vente, thème, applications, domaine, pub. Combien coûte Shopify en vrai, et comment payer moins.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-09",
+    updated: "2026-12-11",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2503,6 +2506,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne", label: "Shopify ou Wix : le comparatif" },
       { href: "/blog/shopify-c-est-quoi", label: "Shopify, c'est quoi ?" },
       { href: "/quiz", label: "Voir l'aperçu de ta boutique gratuitement" },
+      { href: "/lexique/frais-de-transaction", label: "Frais de transaction : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -2588,6 +2592,8 @@ export const POSTS: BlogPost[] = [
           "Un site e-commerce sur mesure, développé à partir de zéro, demande un budget de développement puis de maintenance. Avec Shopify, la technique est déjà faite : tu paies l'abonnement, et le prix de ton site dépend surtout de ce que tu ajoutes (thème, applications, aide pour la création).",
           "Pour une première boutique avec quelques produits, Shopify revient presque toujours moins cher et plus vite en ligne qu'un site sur mesure. Le sur mesure se justifie plutôt pour des besoins très particuliers, quand l'activité tourne déjà.",
         ] },
+      { heading: "Où voir et payer ses factures Shopify", paragraphs: ["Toutes les sommes que Shopify te prélève apparaissent dans les paramètres de ton administration, rubrique facturation : l'abonnement, les applications facturées par Shopify, et certains frais liés à tes ventes. Tu y choisis aussi le moyen de paiement qui sera débité.", "Télécharge chaque facture et range-la avec ta comptabilité : elles te serviront pour tes déclarations. Les frais prélevés directement sur tes encaissements, eux, se lisent plutôt dans le détail de tes versements."] },
+      { heading: "Prix Shopify selon ton projet : trois situations", paragraphs: ["Le même abonnement peut mener à des factures très différentes, selon ce que tu ajoutes autour :"], list: ["Tester un seul produit : abonnement de base, thème gratuit, presque aucune application ; la dépense principale devient la publicité", "Vendre tes créations : quelques applications utiles (avis, e-mails), le temps des photos, des frais de livraison à bien calculer", "Faire grandir une marque : formule plus complète si tu as besoin de comptes pour une équipe ou de rapports détaillés, davantage d'applications, un budget pour le contenu", "Dans chaque cas, compare les formules sur la page des tarifs de Shopify au moment de t'inscrire"] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
           "Shopify est-il gratuit ? Non : Shopify propose en général une période d'essai, puis un abonnement payant pour vendre. Il n'existe pas de formule gratuite pour tenir une boutique dans la durée ; vérifie les offres du moment sur le site officiel.",
           "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis, plus le domaine divisé sur l'année. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
