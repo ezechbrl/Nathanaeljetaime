@@ -974,6 +974,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:57",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-personnaliser-les-e-mails-de-commande-shopify",
+        "/questions/comment-utiliser-l-application-mobile-shopify",
+        "/questions/comment-demander-un-emballage-neutre-a-un-fournisseur-aliexpress",
+        "/questions/comment-trouver-les-tailles-d-un-vetement-sur-aliexpress",
+        "/questions/comment-obtenir-un-remboursement-sur-aliexpress",
+        "/questions/que-faire-si-un-fournisseur-aliexpress-est-en-rupture-de-stock",
+        "/questions/que-faire-si-un-client-recoit-un-produit-casse-en-dropshipping",
+        "/questions/comment-rassurer-un-client-qui-attend-son-colis-depuis-longtemps",
+        "/questions/comment-automatiser-son-dropshipping",
+        "/questions/comment-passer-du-dropshipping-a-sa-propre-marque",
+        "/questions/comment-acheter-sur-alibaba-quand-on-debute",
+        "/questions/c-est-quoi-le-moq-sur-alibaba"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
