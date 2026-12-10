@@ -1149,6 +1149,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:22",
+      "type": "seo-intensif",
+      "pages": [
+        "/lexique/roas",
+        "/lexique/roi",
+        "/lexique/cpc",
+        "/lexique/cpm",
+        "/lexique/ctr",
+        "/lexique/taux-de-conversion",
+        "/lexique/panier-moyen",
+        "/lexique/cout-d-acquisition",
+        "/lexique/taux-de-rebond",
+        "/lexique/marge",
+        "/lexique/benefice",
+        "/lexique/chiffre-d-affaires"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
