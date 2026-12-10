@@ -711,6 +711,27 @@
       "fixes": "2e tour, recherches 20 à 29 : test « prête à vendre » en une minute (clé en main) ; récapitulatif temps/résultat par étape et 4 premières semaines après l'ouverture (blog étapes) ; pas-à-pas pour ajouter une section et comparatif seul/freelance/IA (blog sans coder) ; place de marché ou boutique et check-list du jour d'ouverture (blog créer une boutique en ligne) ; exemple fictif et erreurs qui font payer plus tôt + FAQ téléphone (Shopify gratuitement) ; exemple de première boutique et Shopify ou autre plateforme (débutant) ; outils gratuits et création sur téléphone (boutique en ligne gratuite) ; phrase en double corrigée (service-public) ; maillage depuis refaire sa boutique, personnaliser son thème, Shopify payant ; journal 06:37 complété (ok).",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 12:37",
+      "type": "seo-top10",
+      "priority": [
+        "comment créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping → /creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify → /creer-boutique-dropshipping",
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 30 à 39 : boutique en ligne qui inspire confiance (blog créer une boutique en ligne) ; 5 décisions avant de créer un site e-commerce ; exemple à partir d'un lien, comparatif seul/générateur, FAQ sans AliExpress (page créer une boutique dropshipping) ; journée type et quand passer à la publicité (blog lancer une boutique dropshipping) ; qui fait du dropshipping et est-ce fait pour toi (blog c'est quoi) ; exemple de première commande, 3 messages clients, France ou Europe + FAQ mineur et sans publicité (comment faire du dropshipping) ; 4 chiffres à suivre et quand arrêter un produit (rentable) ; IA ou sans IA + lien vers l'aperçu gratuit (IA dropshipping) ; phrase en double corrigée (statut).",
+      "ok": true,
+      "error": null
     }
   ]
 }

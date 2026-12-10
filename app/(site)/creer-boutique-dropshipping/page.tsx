@@ -31,6 +31,7 @@ const FAQ = [
   { q: "Les commandes partent-elles automatiquement chez le fournisseur ?", a: "Pas avec Vigenia, qui crée la boutique. Pour transmettre les commandes, tu passes les achats toi-même chez le fournisseur ou tu installes une application de dropshipping depuis l'App Store Shopify." },
   { q: "Combien de produits mettre au départ ?", a: "Un produit phare, éventuellement accompagné de deux ou trois compléments du même univers. Une boutique dropshipping trop large ressemble à un magasin d'objets au hasard et inspire moins confiance." },
   { q: "Puis-je créer une boutique dropshipping quand je suis mineur ?", a: "Tu peux préparer la boutique, mais la vente engage : tes parents doivent être impliqués, pour le compte, les paiements et la déclaration de l'activité. Les règles officielles sont sur service-public.fr." },
+  { q: "Peut-on créer une boutique dropshipping sans AliExpress ?", a: "Oui. Tu peux coller le lien d'un fournisseur européen, d'un grossiste ou d'un autre site marchand : l'IA construit la boutique autour de ce produit. Avec un fournisseur plus proche, tu pourras afficher des délais plus courts, à vérifier avec ta première commande." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
 ];
 
@@ -105,6 +106,15 @@ export default function DropshippingStorePage() {
           </ul>
           <p>Pour fixer ton prix sans te tromper, suis <Link href="/blog/calculer-prix-de-vente-dropshipping" className="text-accent hover:underline">le calcul du prix de vente en dropshipping</Link>.</p>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Exemple : une boutique dropshipping créée à partir d&apos;un lien</h2>
+          <p>Cas fictif : tu colles le lien d&apos;une brosse qui retire les poils d&apos;animaux des canapés, trouvée chez un fournisseur. L&apos;aperçu propose un nom de marque, une accroche sur un canapé propre sans rouleau adhésif, une fiche produit qui explique comment l&apos;utiliser et la vider, des photos dans un salon avec un chat, une offre à deux brosses et une FAQ sur les tissus compatibles. Ton échantillon met plus longtemps que prévu à arriver : tu corriges le délai sur la fiche et dans la page livraison avant d&apos;installer la boutique.</p>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer sa boutique dropshipping seul ou avec un générateur ?</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Seul sur Shopify</strong> : tu choisis un thème, tu écris la fiche produit, les pages livraison et retours, et tu prépares les visuels. Compte plusieurs jours, mais tu apprends chaque réglage.</li>
+            <li><strong className="text-fg">Avec Vigenia</strong> : tu colles le lien du produit, tu vois la boutique complète gratuitement en quelques minutes, puis tu corriges les délais et les prix avant de l&apos;installer sur ton compte.</li>
+            <li><strong className="text-fg">Dans les deux cas</strong> : le choix du produit, l&apos;échantillon, le passage des commandes chez le fournisseur et la recherche de clients restent à toi.</li>
+          </ul>
+          <p>Pour le fonctionnement complet d&apos;une vente, de la commande au suivi du colis, lis <Link href="/questions/comment-faire-du-dropshipping-depuis-la-france" className="text-accent hover:underline">comment faire du dropshipping depuis la France</Link>.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte la création d&apos;une boutique dropshipping ?</h2>
           <p>Côté Vigenia, l&apos;aperçu ne coûte rien. Tu débloques ta boutique pour 39 € une fois (« Ma boutique »), ou tu prends l&apos;abonnement Starter à 29 € par mois, ou Pro à 59 € par mois, si tu comptes tester plusieurs produits. Côté Shopify, l&apos;abonnement et les frais de paiement sont indiqués sur son site officiel. Ajoute l&apos;échantillon de ton produit, et la publicité si tu choisis d&apos;en faire.</p>
 
