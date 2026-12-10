@@ -1043,6 +1043,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:07",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-creer-un-compte-shopify",
+        "/questions/comment-creer-une-boutique-en-ligne-sans-site-web",
+        "/questions/quel-budget-pour-creer-une-boutique-en-ligne-avec-l-ia",
+        "/questions/comment-repondre-a-un-client-qui-demande-ou-est-son-colis",
+        "/questions/comment-trouver-des-clients-pour-sa-boutique-en-ligne-gratuitement",
+        "/questions/comment-vendre-sur-facebook-marketplace-avec-sa-boutique",
+        "/questions/comment-proposer-la-livraison-gratuite-sans-perdre-d-argent",
+        "/questions/comment-vendre-en-ligne-quand-on-est-etudiant",
+        "/questions/comment-faire-une-boutique-en-ligne-qui-inspire-le-luxe",
+        "/questions/shopify-ou-boutique-sur-instagram-que-choisir",
+        "/questions/comment-savoir-si-une-niche-est-saturee",
+        "/questions/que-vendre-pour-la-fete-des-grands-meres"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
