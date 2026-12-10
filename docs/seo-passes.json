@@ -687,7 +687,30 @@
       ],
       "reinforced_count": 10,
       "created": [],
-      "fixes": "2e tour, recherches 10 à 19 : vie du site après la mise en ligne, check-list technique et angle marque/artisan + FAQ traduction (site e-commerce IA) ; où trouver Shopify Magic et à quoi il sert, bien formuler sa demande, 5 questions à Sidekick + FAQ français (IA Shopify) ; correction d'une FAQ fausse (« connecter en deux clics » → installation en 2 étapes guidées), FAQ mot de passe, exemple concret et section installation (page clé en main) ; calcul du temps et tâches qui restent + FAQ apprendre ensuite (clé en main ou soi-même) ; questions propres au dropshipping, premiers jours après livraison + 2 FAQ (dropshipping clé en main) ; exemple de deux annonces, coûts cachés + 2 FAQ (acheter une boutique) ; maillage interne vers améliorer/refaire sa boutique."
+      "fixes": "2e tour, recherches 10 à 19 : vie du site après la mise en ligne, check-list technique et angle marque/artisan + FAQ traduction (site e-commerce IA) ; où trouver Shopify Magic et à quoi il sert, bien formuler sa demande, 5 questions à Sidekick + FAQ français (IA Shopify) ; correction d'une FAQ fausse (« connecter en deux clics » → installation en 2 étapes guidées), FAQ mot de passe, exemple concret et section installation (page clé en main) ; calcul du temps et tâches qui restent + FAQ apprendre ensuite (clé en main ou soi-même) ; questions propres au dropshipping, premiers jours après livraison + 2 FAQ (dropshipping clé en main) ; exemple de deux annonces, coûts cachés + 2 FAQ (acheter une boutique) ; maillage interne vers améliorer/refaire sa boutique.",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-10 09:37",
+      "type": "seo-top10",
+      "priority": [
+        "boutique shopify prête à vendre → /boutique-shopify-cle-en-main",
+        "créer une boutique shopify → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement → /questions/peut-on-creer-une-boutique-shopify-gratuitement",
+        "comment créer une boutique shopify → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique shopify étape par étape → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify sans coder → /blog/creer-boutique-shopify-sans-coder",
+        "créer une boutique shopify débutant → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit → /questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant → /blog/creer-boutique-en-ligne-debutant"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 20 à 29 : test « prête à vendre » en une minute (clé en main) ; récapitulatif temps/résultat par étape et 4 premières semaines après l'ouverture (blog étapes) ; pas-à-pas pour ajouter une section et comparatif seul/freelance/IA (blog sans coder) ; place de marché ou boutique et check-list du jour d'ouverture (blog créer une boutique en ligne) ; exemple fictif et erreurs qui font payer plus tôt + FAQ téléphone (Shopify gratuitement) ; exemple de première boutique et Shopify ou autre plateforme (débutant) ; outils gratuits et création sur téléphone (boutique en ligne gratuite) ; phrase en double corrigée (service-public) ; maillage depuis refaire sa boutique, personnaliser son thème, Shopify payant ; journal 06:37 complété (ok).",
+      "ok": true,
+      "error": null
     }
   ]
 }

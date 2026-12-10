@@ -1403,7 +1403,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Comment créer une boutique en ligne quand on débute : les 8 étapes dans l'ordre, du produit à la première commande, le budget à prévoir et les erreurs.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-09",
+    updated: "2026-12-10",
     readingMinutes: 11,
     links: [
       { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
@@ -1414,6 +1414,7 @@ export const POSTS: BlogPost[] = [
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
       { href: "/questions/peut-on-vendre-en-ligne-quand-on-est-mineur", label: "Peut-on vendre en ligne quand on est mineur ?" },
       { href: "/outils-gratuits", label: "Outils gratuits pour ta boutique" },
+      { href: "/questions/quelles-alternatives-a-shopify", label: "Shopify ou une autre plateforme ?" },
     ],
     sections: [
       { paragraphs: [
@@ -1499,6 +1500,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Exemple : créer sa boutique en un week-end", paragraphs: ["Si ton produit est déjà choisi et ton échantillon reçu, voici un planning réaliste :"], list: ["Samedi matin : créer ton compte, choisir un thème gratuit, régler couleurs et polices", "Samedi après-midi : faire les photos et écrire la fiche produit", "Dimanche matin : créer les pages livraison, retours, contact et informations légales, puis régler paiement et livraison", "Dimanche après-midi : passer une commande test, vérifier tout sur téléphone et préparer tes premières vidéos"] },
       { heading: "Créer sa boutique en ligne quand on est mineur", paragraphs: ["En France, un mineur peut créer et faire vivre une boutique en ligne, mais avec l'accord de ses parents : certains comptes (paiement, statut) se font avec eux ou à leur nom. Parles-en avec eux avant de te lancer, et lisez ensemble les règles officielles sur service-public.fr. Le reste, choisir un produit, écrire, filmer, répondre aux clients, tu peux le faire toi-même."] },
       { heading: "Comment créer une boutique en ligne selon ton profil ?", paragraphs: ["Il n'existe pas une seule bonne méthode : la meilleure dépend du temps que tu as et de ce que tu sais déjà faire."], list: ["Tu as une idée mais peu de temps : fais générer la boutique par l'IA, puis concentre-toi sur le produit et les vidéos", "Tu aimes comprendre chaque détail : construis-la toi-même sur Shopify en suivant les étapes une à une", "Tu fabriques tes produits : soigne surtout les photos et l'histoire de ta fabrication, qui feront la différence", "Tu veux juste tester une idée : un seul produit, une page claire et quelques vidéos suffisent pour mesurer l'intérêt", "Tu es mineur : implique tes parents dès le départ, pour le compte, les paiements et la déclaration"] },
+      { heading: "Boutique en ligne ou place de marché : que choisir pour débuter ?", paragraphs: ["Les places de marché comme Etsy ou Amazon t'apportent des visiteurs déjà présents, mais tu suis leurs règles, tu paies une commission sur chaque vente et tu gardes peu de lien avec tes clients. Une boutique en ligne à toi demande d'aller chercher tes visiteurs, mais te laisse libre de ton design, de tes prix et de ta relation avec les acheteurs. Beaucoup de débutants combinent les deux : la place de marché pour vendre vite, la boutique pour construire leur marque."] },
+      { heading: "La check-list du jour de l'ouverture", paragraphs: ["Le jour où tu retires le mot de passe de ta boutique, vérifie ces points dans l'ordre :"], list: ["Une commande test passée de bout en bout, avec le mode test des paiements ou une vraie commande annulée ensuite", "Les e-mails de confirmation reçus et relus", "La boutique ouverte sur ton téléphone, en navigation privée", "Les prix, les délais et les frais de port identiques sur toutes les pages", "Ta première vidéo prête à publier, avec le lien de la boutique", "Une boîte mail surveillée pour répondre vite aux premières questions"] },
       { heading: "Questions fréquentes pour créer sa boutique en ligne", paragraphs: [
           "Peut-on créer une boutique en ligne sans savoir coder ? Oui. Les plateformes comme Shopify se règlent avec des menus et des boutons, et un outil comme Vigenia prépare même les textes, le design et les photos.",
           "Quelle plateforme choisir pour une première boutique ? Une plateforme simple qui gère le paiement et les commandes pour toi ; Shopify est la plus utilisée, et la plus simple pour démarrer sans technique.",
@@ -2427,7 +2430,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-11-06",
     readingMinutes: 9,
-    updated: "2026-12-09",
+    updated: "2026-12-10",
     links: [
       { href: "/blog/creer-boutique-shopify-etapes", label: "Les 7 étapes qui comptent vraiment" },
       { href: "/questions/quel-theme-shopify-choisir-pour-debuter", label: "Quel thème Shopify choisir pour débuter ?" },
@@ -2454,6 +2457,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Quand faut-il vraiment du code ?", paragraphs: ["Rarement au début. Le code devient utile pour un design très particulier ou une fonction sur mesure qu'aucune application ne propose. Avant d'y penser, cherche dans les réglages du thème puis dans les applications : la plupart des besoins d'une jeune boutique y sont déjà couverts."] },
       { heading: "Modifier ta boutique sans prendre de risque", paragraphs: ["Avant une grosse modification, fais une copie de ton thème depuis la page des thèmes : si le résultat ne te plaît pas, tu republies la copie en un clic. Utilise l'aperçu avant de publier, et passe une commande avec le mode test des paiements pour vérifier le parcours d'achat sans débiter de vraie carte."] },
       { heading: "Exemple : une boutique de bougies créée sans une ligne de code", paragraphs: ["Inès vend des bougies parfumées qu'elle coule elle-même. Elle ouvre son compte, choisit un thème gratuit aux tons crème, ajoute trois parfums comme variantes d'un même produit, avec une photo par parfum. Elle crée ses pages livraison et retours, règle un tarif de livraison unique pour la France et passe une commande test. À aucun moment elle n'ouvre le code du thème : tout passe par l'éditeur et les paramètres."] },
+      { heading: "Pas à pas : ajouter une section sans coder", paragraphs: ["C'est le geste que tu répéteras le plus souvent dans l'éditeur de thème. Il fonctionne avec les thèmes gratuits récents de Shopify ; les noms des sections proposées varient selon le thème."], list: ["Dans l'administration, ouvre Boutique en ligne, puis Thèmes", "Sur ton thème, clique sur « Personnaliser » : l'éditeur s'ouvre avec l'aperçu de ta page", "Dans la colonne de gauche, clique sur « Ajouter une section » à l'endroit voulu", "Choisis un type de section : texte avec image, questions fréquentes, vidéo…", "Remplis ses champs, puis fais-la glisser dans la colonne de gauche pour la placer au bon endroit", "Vérifie le rendu sur mobile avec l'icône de téléphone, puis clique sur « Enregistrer »"] },
+      { heading: "Sans coder : seul, avec un freelance ou avec l'IA ?", paragraphs: ["Trois façons d'arriver au même résultat sans écrire toi-même une ligne de code :"], list: ["Seul dans l'éditeur : rien à payer en plus de l'abonnement Shopify, mais compte plusieurs jours pour tout écrire et régler ; tu apprends chaque réglage au passage", "Avec un freelance : tu décris ce que tu veux et tu valides, avec un devis et des allers-retours ; utile pour une demande très précise", "Avec un générateur IA comme Vigenia : la boutique complète arrive en quelques minutes, tu la vois gratuitement, puis tu la retouches dans l'éditeur ou en le demandant à l'IA"] },
       { heading: "Questions fréquentes : Shopify sans coder", paragraphs: [
         "Peut-on tout personnaliser sans code ? La plupart des réglages (couleurs, polices, sections, menus) se font dans l'éditeur visuel. Le code n'est utile que pour des besoins très particuliers.",
         "Les applications Shopify demandent-elles du code ? Non, elles s'installent en quelques clics depuis l'App Store Shopify.",
@@ -2597,7 +2602,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-09-22",
     readingMinutes: 10,
-    updated: "2026-12-09",
+    updated: "2026-12-10",
     links: [
       { href: "/blog/creer-boutique-shopify-sans-coder", label: "Les réglages Shopify, sans coder" },
       { href: "/blog/fiche-produit-qui-convertit", label: "Une fiche produit qui convertit" },
@@ -2606,6 +2611,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-creer-une-boutique-shopify-quand-on-debute", label: "Créer une boutique Shopify quand on débute" },
       { href: "/questions/peut-on-creer-une-boutique-shopify-gratuitement", label: "Créer une boutique Shopify gratuitement" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
+      { href: "/questions/comment-augmenter-ses-ventes-sur-shopify", label: "Augmenter ses ventes sur Shopify" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify qui vend, commence par le client et ce que tu lui promets, liste ses hésitations, construis ton offre, écris la fiche produit, et seulement ensuite choisis le design. Une fois la boutique ouverte, mesure chaque semaine et corrige un seul élément à la fois.", "La plupart des boutiques Shopify sont construites à l'envers : on choisit un thème, on remplit les blocs, puis on se demande à qui on vend. Résultat : des pages jolies qui ne convertissent pas. L'ordre ci-dessous part du client et finit par le design."] },
@@ -2623,6 +2629,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Ce que tu peux faire en parallèle", paragraphs: ["Certaines tâches prennent du temps sans te demander d'effort : lance-les tôt. Commande ton échantillon dès que ton produit est choisi, pour l'avoir en main au moment des photos. Pendant que tu écris tes textes, prépare déjà quelques idées de vidéos. Et crée tes comptes sur les réseaux sociaux en avance, avec le même nom que ta boutique, pour vérifier qu'il est disponible."] },
       { heading: "Créer une boutique Shopify étape par étape sur une semaine", paragraphs: ["Si tu avances un peu chaque jour, voici un rythme réaliste pour aller de l'idée à l'ouverture sans rien bâcler :"], list: ["Jour 1 : décrire ton client et écrire ta promesse en une phrase", "Jour 2 : lister ses hésitations et construire ton offre (lot, livraison, garantie)", "Jour 3 : rédiger la fiche produit et choisir tes photos", "Jour 4 : régler le design à partir de ton positionnement", "Jour 5 : créer les pages de confiance et activer paiements et livraison", "Jour 6 : passer des commandes test et faire relire la boutique à un proche", "Jour 7 : ouvrir la boutique et publier ta première vidéo"] },
       { heading: "Créer une boutique Shopify avec l'IA : les étapes qui changent", paragraphs: ["Avec un générateur comme Vigenia, les étapes 5 et 6 (fiche produit et design) arrivent déjà faites : tu passes de l'écriture à la relecture. Les étapes 1 à 4 restent les tiennes, parce que l'IA ne connaît pas ton client mieux que toi ; elle t'aide seulement à formuler ce que tu as décidé.", "Les réglages dans Shopify, eux, ne changent pas : c'est toujours toi qui actives les paiements, règles la livraison et passes la commande test. Le gain de temps est réel, mais l'ordre des étapes reste le même."] },
+      { heading: "Récapitulatif : chaque étape, son temps et ce que tu dois obtenir", paragraphs: ["Garde ce récapitulatif sous la main pendant la création : tant qu'une étape n'a pas donné son résultat, ne passe pas à la suivante. Les durées sont des ordres de grandeur pour une boutique construite autour d'un seul produit."], list: ["Client précis : environ 30 minutes, pour une phrase qui décrit ton acheteur et son problème", "Promesse : environ 15 minutes, pour une phrase que tu pourrais dire à voix haute dans une vidéo", "Objections : environ 30 minutes, pour cinq doutes avec une réponse à chacun", "Offre : environ 30 minutes, pour un prix, un lot et une garantie clairs", "Fiche produit : une à deux heures, pour un texte complet et cinq photos vérifiées", "Design : une à deux heures, pour un thème réglé et lisible sur téléphone", "Mesure : un quart d'heure par semaine, pour suivre trois chiffres : visites, ajouts au panier, commandes"] },
+      { heading: "Après l'ouverture : les quatre premières semaines", paragraphs: ["Créer la boutique n'est que la moitié du chemin. La première semaine, publie chaque jour une courte vidéo du produit en situation et réponds à chaque commentaire. La deuxième, ouvre tes statistiques Shopify pour voir d'où viennent les visiteurs et où ils s'arrêtent. La troisième, corrige un seul élément de la fiche produit, celui qui semble bloquer le plus. La quatrième, ajoute une offre par lot ou un petit cadeau, puis compare avec les semaines précédentes avant de décider de la suite."] },
       { heading: "Questions fréquentes sur les étapes de création", paragraphs: [
         "Par quelle étape commencer ? Par le client et la promesse : le design vient après, quand tu sais à qui tu parles.",
         "Combien de pages faut-il au minimum ? Une page d'accueil, une fiche produit, et les pages livraison, retours, contact, conditions de vente et confidentialité.",

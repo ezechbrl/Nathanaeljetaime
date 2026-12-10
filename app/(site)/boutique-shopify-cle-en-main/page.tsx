@@ -147,6 +147,7 @@ export default function TurnkeyPage() {
             <li>Tout s&apos;affiche correctement sur téléphone, du premier écran jusqu&apos;au paiement</li>
           </ul>
           <p>Avec Vigenia, le contenu arrive prêt : design, textes, photos et pages. Les réglages qui t&apos;engagent (paiement, livraison, informations légales) se font dans ton administration Shopify, et on te guide pour chacun d&apos;eux.</p>
+          <p>Un test simple pour savoir si ta boutique est prête à vendre : tends ton téléphone à un proche, ouvre la boutique et demande-lui de trouver en moins d&apos;une minute le prix, le délai de livraison et la façon de te renvoyer le produit. S&apos;il hésite sur l&apos;un des trois, c&apos;est la page à clarifier avant d&apos;envoyer tes premiers visiteurs.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Les pièges à éviter</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">
             <li>Une boutique « déjà rentable » ou des promesses de gains, sans preuve vérifiable</li>
