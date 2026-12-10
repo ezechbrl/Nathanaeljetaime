@@ -882,6 +882,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:44",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-gerer-le-service-client-en-dropshipping",
+        "/questions/combien-de-temps-par-jour-pour-faire-du-dropshipping",
+        "/questions/comment-ecrire-le-titre-d-un-produit",
+        "/questions/que-mettre-dans-le-pied-de-page-d-une-boutique-en-ligne",
+        "/questions/comment-presenter-une-offre-par-lot-sur-sa-boutique",
+        "/questions/comment-rendre-sa-boutique-en-ligne-accessible",
+        "/questions/faut-il-un-blog-sur-sa-boutique-en-ligne",
+        "/questions/comment-vendre-sur-snapchat",
+        "/questions/comment-repondre-a-un-avis-negatif",
+        "/questions/comment-ecrire-une-bonne-accroche-pour-une-video",
+        "/questions/comment-faire-un-live-tiktok-pour-vendre",
+        "/questions/comment-mettre-en-place-l-affiliation-pour-sa-boutique"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
