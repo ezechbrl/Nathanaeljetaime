@@ -1089,6 +1089,30 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:15",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-choisir-un-fournisseur-de-print-on-demand",
+        "/questions/faut-il-un-compte-bancaire-separe-pour-sa-boutique-en-ligne",
+        "/questions/comment-ecrire-des-textes-de-boutique-qui-ne-font-pas-ecrits-par-une-ia",
+        "/questions/comment-ajouter-un-bouton-acheter-maintenant-sur-shopify",
+        "/questions/comment-reconnaitre-une-contrefacon-sur-aliexpress",
+        "/questions/comment-annuler-une-commande-aliexpress-passee-pour-un-client",
+        "/questions/que-faire-si-un-client-dit-que-le-produit-ne-ressemble-pas-aux-photos",
+        "/questions/comment-se-demarquer-quand-d-autres-vendent-le-meme-produit",
+        "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier",
+        "/questions/combien-de-temps-garder-un-produit-qui-ne-se-vend-pas",
+        "/questions/peut-on-revendre-un-produit-aliexpress-plus-cher",
+        "/questions/que-repondre-a-un-client-qui-trouve-le-produit-moins-cher-ailleurs",
+        "/questions/comment-savoir-si-un-produit-aliexpress-se-vend-bien"
+      ],
+      "reinforced_count": 13,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
