@@ -1,59 +1,59 @@
 {
   "note": "Les ~100 recherches les plus proches de Vigenia (demandé par Ezechiel le 8 déc.) : objectif top 10 Google. Les recherches suivies de la tâche SEO se renforcent dans cet ordre. 'page' = page qui vise la recherche (remplie par la tâche SEO au 1er passage ; null si aucune n'existe encore : il faut la créer). 'passes' = nombre de renforcements.",
-  "next": 100,
+  "next": 9,
   "queries": [
     {
       "q": "créer une boutique shopify avec l'ia",
       "page": "/blog/creer-boutique-shopify-avec-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "générateur de boutique shopify ia",
       "page": "/blog/generateur-boutique-shopify-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "générateur boutique shopify",
       "page": "/generateur-boutique-shopify",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "créer sa boutique shopify automatiquement",
       "page": "/questions/peut-on-creer-sa-boutique-shopify-automatiquement",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "création boutique shopify en 3 minutes",
       "page": "/",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "ia dropshipping",
       "page": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "générateur de boutique e-commerce",
       "page": "/generateur-boutique-shopify",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "créer une boutique en ligne avec l'ia",
       "page": "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
       "q": "boutique en ligne ia gratuite",
       "page": "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
-      "passes": 1,
+      "passes": 2,
       "pos": null
     },
     {
@@ -604,10 +604,10 @@
     },
     {
       "q": "augmenter les ventes shopify",
-      "page": "A CREER: /questions/comment-augmenter-ses-ventes-sur-shopify",
-      "passes": 0,
+      "page": "/questions/comment-augmenter-ses-ventes-sur-shopify",
+      "passes": 1,
       "pos": null
     }
   ],
-  "round": 1
+  "round": 2
 }

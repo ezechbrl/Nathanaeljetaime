@@ -11,7 +11,7 @@ export const HOME_FAQ = [
   },
   {
     q: "Création de la boutique Shopify en 3 minutes : c'est vrai ?",
-    a: "Oui pour la création : environ 1 à 3 minutes. Ensuite tu relis, tu ajustes en discutant avec l'IA si tu veux, puis tu télécharges ta boutique et tu l'importes dans Shopify en 2 étapes guidées (environ 2 minutes).",
+    a: "Oui pour la création : environ 1 à 3 minutes, le temps que l'IA lise la page du produit, choisisse un style, écrive l'accueil et la fiche produit et prépare les photos. Ensuite tu relis, tu ajustes en discutant avec l'IA si tu veux, puis tu télécharges ta boutique et tu l'importes dans Shopify en 2 étapes guidées (environ 2 minutes).",
   },
   {
     q: "Combien ça me coûte, au total ?",

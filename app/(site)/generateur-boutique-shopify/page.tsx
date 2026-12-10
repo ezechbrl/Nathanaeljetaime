@@ -32,6 +32,8 @@ const FAQ = [
   { q: "Le générateur marche-t-il avec un lien AliExpress ?", a: "Oui. Colle le lien de la page produit (AliExpress, Amazon ou un autre site) : l'IA lit la page et construit la boutique autour de ce produit, avec ses propres textes et visuels. Vérifie quand même le produit avec un échantillon." },
   { q: "Puis-je modifier ce que le générateur a créé ?", a: "Oui. Tu demandes les changements en une phrase (« fond plus clair », « ton plus sérieux ») avant l'installation, et tout reste modifiable ensuite dans ton administration Shopify." },
   { q: "Le générateur garantit-il des ventes ?", a: "Non. Il te fait gagner le temps de construction. Les ventes dépendent du produit, de son prix et de la façon dont tu fais connaître ta boutique." },
+  { q: "Quelle différence entre un générateur de boutique et une boutique clé en main ?", a: "Avec un générateur, tu pilotes : tu donnes ton produit, tu demandes les retouches et tu installes toi-même. Une boutique clé en main est livrée déjà terminée. Vigenia combine les deux : le générateur crée la boutique, que tu reçois prête à installer et à vendre." },
+  { q: "Peut-on utiliser le générateur sur téléphone ?", a: "Oui pour créer la boutique et parcourir l'aperçu. L'installation dans Shopify se fait plus facilement depuis un ordinateur, en suivant le guide pas à pas." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -90,6 +92,17 @@ export default function ShopifyStoreGeneratorPage() {
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur, thème vide ou boutique faite à la main</h2>
           <p>Avec un thème vide, tu as une mise en page, mais chaque texte, chaque photo et chaque page reste à produire. À la main, tu contrôles tout, au prix de longues soirées d&apos;écriture et de réglages. Le générateur te donne un premier jet complet en quelques minutes : ton travail se déplace de « tout écrire » à « relire et corriger », ce qui est beaucoup plus rapide quand on débute.</p>
           <p>Pour comparer les outils entre eux (aperçu avant paiement, textes propres à ton produit, installation, prix), suis nos 7 critères dans le guide <Link href="/blog/generateur-boutique-shopify-ia" className="text-accent hover:underline">bien choisir un générateur de boutique Shopify IA</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Exemple : ce que génère l&apos;outil pour une lampe d&apos;ambiance</h2>
+          <p>Tu colles le lien d&apos;une lampe coucher de soleil. Le générateur propose un nom de marque court, un style sombre et chaleureux adapté à la déco, une page d&apos;accueil qui montre l&apos;ambiance obtenue dans une chambre, une fiche produit qui explique l&apos;installation et les réglages, des offres pour 1, 2 ou 3 lampes et une FAQ sur l&apos;alimentation et la livraison. Tu changes ce qui ne te plaît pas en une phrase, puis tu installes la boutique : c&apos;est ce que permet une <Link href="/" className="text-accent hover:underline">création de boutique Shopify en 3 minutes</Link>, relecture en plus.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs à éviter avec un générateur de boutique</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Publier la boutique telle quelle, sans relire chaque phrase</li>
+            <li>Garder des délais ou des caractéristiques que ton fournisseur n&apos;a pas confirmés</li>
+            <li>Ajouter dix produits sans rapport au lieu de soigner un produit phare</li>
+            <li>Juger le générateur sur ses couleurs plutôt que sur la clarté de la fiche produit</li>
+          </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Ce que le générateur ne fait pas à ta place</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">

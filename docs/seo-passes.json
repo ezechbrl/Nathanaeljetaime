@@ -646,6 +646,29 @@
       "fixes": "« audit boutique shopify » regroupé avec « améliorer sa boutique shopify » (même intention, une seule page forte) ; « augmenter les ventes shopify » ne correspondait pas à la page des premières ventes : déplacée en fin de liste, page dédiée à créer au prochain passage (limite de 3 créations) ; /refonte-boutique-shopify redirige vers la page clé en main, d'où une réponse dédiée à la refonte ; article Instagram : date de mise à jour et liens ajoutés ; phrase en double corrigée (mineur, service-public.fr)",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-10 03:37",
+      "type": "seo-top10",
+      "priority": [
+        "augmenter les ventes shopify → /questions/comment-augmenter-ses-ventes-sur-shopify",
+        "créer une boutique shopify avec l'ia → /blog/creer-boutique-shopify-avec-ia",
+        "générateur de boutique shopify ia → /blog/generateur-boutique-shopify-ia",
+        "générateur boutique shopify → /generateur-boutique-shopify",
+        "créer sa boutique shopify automatiquement → /questions/peut-on-creer-sa-boutique-shopify-automatiquement",
+        "création boutique shopify en 3 minutes → /",
+        "ia dropshipping → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "générateur de boutique e-commerce → /generateur-boutique-shopify",
+        "créer une boutique en ligne avec l'ia → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "boutique en ligne ia gratuite → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-augmenter-ses-ventes-sur-shopify"
+      ],
+      "fixes": "fin du 1er tour (recherche 101 : page « augmenter les ventes Shopify » créée, 4 leviers, exemple chiffré fictif, plan 30 jours) puis début du 2e tour (recherches 1 à 9) : comparatif ChatGPT / IA Shopify / générateur, coût et première heure (boutique Shopify IA) ; grille de comparaison et questions avant de payer (générateur IA) ; exemple concret et erreurs à éviter + 2 questions fréquentes (page outil générateur) ; gratuit ou payant, IA de Shopify, outil sérieux (création automatique) ; 4 demandes types à une IA, coût, TikTok Shop (IA dropshipping) ; comparatif des IA par tâche, exemple bijoux faits main, jusqu'où sans payer (boutique en ligne IA) ; accueil : réponse « 3 minutes » plus concrète et lien « création de boutique Shopify en 3 minutes » depuis la page outil ; phrase en double corrigée (service-public.fr) ; dates mises à jour. À noter : le prix annuel Starter du site est 243 € (lib/content/pricing.ts), pas 249 € : aucun prix annuel n'est écrit dans le contenu SEO.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
