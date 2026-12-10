@@ -2234,7 +2234,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Dropshipping débutant : quand passer à la publicité ?", paragraphs: ["La publicité payante accélère ce qui marche déjà ; elle ne répare pas une boutique qui ne convertit pas. Attends d'avoir réuni trois conditions : ta marge réelle est calculée avec tous les frais, tes vidéos gratuites ont déjà amené quelques commandes, et tu as fixé à l'avance un budget de test que tu acceptes de perdre. Sans ces trois points, chaque euro dépensé t'apprend peu de choses."] },
       { heading: "Questions fréquentes pour débuter en dropshipping", paragraphs: [
         "Quel budget pour débuter ? Prévois au minimum l'abonnement de ta plateforme et un échantillon du produit ; la publicité peut attendre que le produit ait fait ses preuves.",
-        "Faut-il un statut pour commencer ? Oui dès que tu vends régulièrement ; les démarches sont expliquées sur service-public.fr.",
+        "Faut-il un statut pour commencer ? Oui dès que tu vends régulièrement ; service-public.fr détaille les démarches.",
         "Peut-on aller plus vite que 4 semaines ? Oui : avec Vigenia, la boutique complète est prête en quelques minutes, ce qui te laisse plus de temps pour les vidéos et les tests.",
         "Combien de produits mettre dans sa boutique au départ ? Un seul, avec éventuellement quelques variantes. Une boutique centrée sur un produit est plus simple à présenter, à tester et à faire connaître.",
         "Shopify est-il obligatoire pour faire du dropshipping ? Non, d'autres solutions existent. Shopify est très utilisé parce qu'il se relie facilement aux fournisseurs, aux moyens de paiement et aux applications de dropshipping.",
