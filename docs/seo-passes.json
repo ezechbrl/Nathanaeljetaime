@@ -1218,6 +1218,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 14:31",
+      "type": "seo-intensif",
+      "pages": [
+        "/lexique/panier-abandonne",
+        "/lexique/checkout",
+        "/lexique/prix-barre",
+        "/lexique/code-promo",
+        "/lexique/offre-par-lot",
+        "/lexique/upsell",
+        "/lexique/cross-sell",
+        "/lexique/preuve-sociale",
+        "/lexique/retargeting",
+        "/lexique/pixel-de-suivi",
+        "/lexique/backlink",
+        "/lexique/meta-description"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
