@@ -825,6 +825,40 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:35",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/peut-on-vendre-des-jouets-en-dropshipping",
+        "/questions/comment-rediger-une-politique-de-confidentialite",
+        "/questions/comment-creer-un-logo-gratuitement",
+        "/questions/comment-trouver-un-slogan-pour-sa-boutique",
+        "/questions/faut-il-un-emballage-personnalise-pour-sa-boutique",
+        "/questions/comment-choisir-le-ton-de-sa-boutique-en-ligne",
+        "/questions/shopify-ou-prestashop-que-choisir",
+        "/questions/dropshipping-ou-stock-que-choisir-pour-debuter",
+        "/questions/boutique-generaliste-ou-boutique-de-niche-que-choisir",
+        "/questions/tiktok-ou-instagram-ou-vendre-ses-produits",
+        "/questions/quels-produits-eviter-quand-on-debute",
+        "/questions/comment-trouver-sa-niche",
+        "/questions/quand-ont-lieu-les-soldes-d-hiver",
+        "/questions/que-vendre-pour-halloween",
+        "/questions/que-vendre-pour-la-fete-des-peres",
+        "/questions/que-vendre-en-ete-sur-sa-boutique-en-ligne",
+        "/questions/comment-calculer-son-seuil-de-rentabilite",
+        "/questions/comment-calculer-son-roas",
+        "/questions/comment-calculer-son-panier-moyen",
+        "/questions/quel-budget-prevoir-pour-tester-une-publicite",
+        "/questions/comment-ajouter-un-favicon-sur-shopify",
+        "/questions/comment-cacher-un-produit-sur-shopify-sans-le-supprimer",
+        "/questions/comment-ajouter-des-variantes-avec-photos-sur-shopify"
+      ],
+      "reinforced_count": 23,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
