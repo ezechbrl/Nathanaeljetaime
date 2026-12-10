@@ -928,6 +928,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:52",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/micro-entreprise-ou-societe-pour-l-e-commerce",
+        "/questions/google-ads-ou-publicite-meta-que-choisir",
+        "/questions/carte-bancaire-ou-paypal-que-proposer-sur-sa-boutique",
+        "/questions/quels-produits-vendre-en-hiver",
+        "/questions/comment-vendre-des-produits-personnalises",
+        "/questions/est-ce-que-les-produits-ecologiques-se-vendent-bien-en-ligne",
+        "/questions/comment-trouver-un-produit-sur-tiktok",
+        "/questions/c-est-quoi-le-cyber-monday",
+        "/questions/que-vendre-pour-paques",
+        "/questions/que-faire-sur-sa-boutique-en-janvier-apres-noel",
+        "/questions/quelle-est-la-date-limite-d-envoi-pour-noel",
+        "/questions/comment-calculer-son-cout-d-acquisition-client"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
