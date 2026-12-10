@@ -669,6 +669,25 @@
       "fixes": "fin du 1er tour (recherche 101 : page « augmenter les ventes Shopify » créée, 4 leviers, exemple chiffré fictif, plan 30 jours) puis début du 2e tour (recherches 1 à 9) : comparatif ChatGPT / IA Shopify / générateur, coût et première heure (boutique Shopify IA) ; grille de comparaison et questions avant de payer (générateur IA) ; exemple concret et erreurs à éviter + 2 questions fréquentes (page outil générateur) ; gratuit ou payant, IA de Shopify, outil sérieux (création automatique) ; 4 demandes types à une IA, coût, TikTok Shop (IA dropshipping) ; comparatif des IA par tâche, exemple bijoux faits main, jusqu'où sans payer (boutique en ligne IA) ; accueil : réponse « 3 minutes » plus concrète et lien « création de boutique Shopify en 3 minutes » depuis la page outil ; phrase en double corrigée (service-public.fr) ; dates mises à jour. À noter : le prix annuel Starter du site est 243 € (lib/content/pricing.ts), pas 249 € : aucun prix annuel n'est écrit dans le contenu SEO.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-10 06:37",
+      "type": "seo-top10",
+      "priority": [
+        "site e-commerce ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer un site e-commerce avec l'ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic → /questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main → /boutique-shopify-cle-en-main",
+        "boutique clé en main → /questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main → /questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify → /questions/faut-il-acheter-une-boutique-shopify-toute-faite"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "2e tour, recherches 10 à 19 : vie du site après la mise en ligne, check-list technique et angle marque/artisan + FAQ traduction (site e-commerce IA) ; où trouver Shopify Magic et à quoi il sert, bien formuler sa demande, 5 questions à Sidekick + FAQ français (IA Shopify) ; correction d'une FAQ fausse (« connecter en deux clics » → installation en 2 étapes guidées), FAQ mot de passe, exemple concret et section installation (page clé en main) ; calcul du temps et tâches qui restent + FAQ apprendre ensuite (clé en main ou soi-même) ; questions propres au dropshipping, premiers jours après livraison + 2 FAQ (dropshipping clé en main) ; exemple de deux annonces, coûts cachés + 2 FAQ (acheter une boutique) ; maillage interne vers améliorer/refaire sa boutique."
     }
   ]
 }
