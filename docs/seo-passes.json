@@ -951,6 +951,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:54",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-passer-d-un-prix-ht-a-un-prix-ttc",
+        "/questions/comment-fixer-un-prix-a-partir-de-la-marge-voulue",
+        "/questions/combien-de-visites-faut-il-pour-faire-une-vente",
+        "/questions/que-vendre-pour-la-fete-des-meres",
+        "/questions/que-vendre-pour-la-rentree-scolaire",
+        "/questions/comment-calculer-sa-marge-sur-un-produit",
+        "/questions/comment-savoir-si-un-produit-est-rentable",
+        "/questions/comment-calculer-son-taux-de-conversion",
+        "/questions/comment-faire-une-redirection-d-url-sur-shopify",
+        "/questions/comment-configurer-les-zones-de-livraison-sur-shopify",
+        "/questions/comment-ajouter-une-video-sur-une-fiche-produit-shopify",
+        "/questions/comment-gerer-le-stock-sur-shopify"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
