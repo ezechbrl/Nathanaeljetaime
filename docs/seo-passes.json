@@ -997,6 +997,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:59",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-reconnaitre-un-bon-fournisseur-sur-alibaba",
+        "/questions/alibaba-ou-aliexpress-pour-se-lancer",
+        "/questions/comment-mettre-son-logo-sur-un-produit-alibaba",
+        "/questions/quel-business-en-ligne-lancer-avec-peu-d-argent",
+        "/questions/comment-trouver-une-idee-de-business-en-ligne",
+        "/questions/combien-de-temps-pour-reussir-un-business-en-ligne",
+        "/questions/quels-produits-se-vendent-le-mieux-en-ligne",
+        "/questions/comment-savoir-si-un-produit-va-se-vendre",
+        "/questions/comment-faire-une-bonne-video-produit-avec-son-telephone",
+        "/questions/comment-ajouter-des-produits-lies-sur-une-fiche-shopify",
+        "/questions/comment-ajouter-une-banniere-d-annonce-sur-shopify",
+        "/questions/comment-ecrire-au-fournisseur-pour-un-produit-defectueux"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
