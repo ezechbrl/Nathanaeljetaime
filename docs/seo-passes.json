@@ -859,6 +859,29 @@
       "fixes": [],
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-10 13:40",
+      "type": "seo-intensif",
+      "pages": [
+        "/questions/comment-mettre-un-produit-en-precommande-sur-shopify",
+        "/questions/comment-ajouter-un-tableau-des-tailles-sur-shopify",
+        "/questions/comment-vendre-un-produit-numerique-sur-shopify",
+        "/questions/comment-importer-des-produits-en-csv-sur-shopify",
+        "/questions/comment-dupliquer-un-produit-sur-shopify",
+        "/questions/comment-gerer-la-tva-dans-shopify",
+        "/questions/pourquoi-ma-commande-aliexpress-a-ete-annulee",
+        "/questions/comment-changer-l-adresse-d-une-commande-aliexpress",
+        "/questions/c-est-quoi-aliexpress-choice",
+        "/questions/quelles-erreurs-eviter-en-dropshipping",
+        "/questions/comment-tester-un-produit-en-dropshipping",
+        "/questions/c-est-quoi-un-agent-de-sourcing"
+      ],
+      "reinforced_count": 12,
+      "created": 0,
+      "fixes": [],
+      "ok": true,
+      "error": null
     }
   ]
 }
