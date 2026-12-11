@@ -114,6 +114,15 @@ export default function ProductPhotosAiPage() {
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs à éviter avec des photos produit IA</h2>
           <p>La première : une galerie faite uniquement d&apos;images d&apos;IA, sans aucune photo prise sur le vrai produit. Viennent ensuite les ambiances qui changent d&apos;un produit à l&apos;autre (lumière froide ici, chaude là), une mise en scène placée en tête de galerie à la place du produit seul, et des variantes dont l&apos;image ne correspond pas à la couleur choisie par le client. Enfin, donne un texte alternatif à chaque image : il la décrit aux personnes malvoyantes et aide Google à la comprendre.</p>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Avant de publier ton shooting IA : la vérification photo par photo</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>La forme, la couleur et les boutons du produit sont identiques à ceux de l&apos;échantillon</li>
+            <li>Aucun texte, logo ou filigrane ne reste visible</li>
+            <li>La taille du produit paraît crédible à côté des objets du décor</li>
+            <li>Aucune main, aucun objet n&apos;est déformé dans les mises en situation</li>
+          </ul>
+          <p>Une image qui ne passe pas l&apos;un de ces points se refait ou se retire : mieux vaut cinq photos justes que dix photos dont une trompe le client.</p>
+
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
 

@@ -1564,6 +1564,27 @@
       "fixes": "3e tour (recherches 39 à 48) : comparer deux fournisseurs avec l'IA, dropshipping depuis le téléphone (dropshipping IA) ; mode d'envoi avec suivi, tableau des commandes, facture dans le colis (dropshipping AliExpress) ; nettoyer les photos importées, import dans une boutique Vigenia (importer un produit) ; avis du bon modèle, date des avis (avis AliExpress) ; un seul message à tester, produit saisonnier, nom de la boutique (one product) ; fiche sans lien + durée de génération (/generateur-fiche-produit) ; ordre des photos, longueur d'une fiche (fiche produit Shopify) ; maillage depuis 4 pages ; reformulation d'une phrase proche d'une autre page (site e-commerce IA)",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-12 00:40",
+      "type": "seo-top10",
+      "priority": [
+        "fiche produit qui convertit → /blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit → /blog/fiche-produit-qui-convertit",
+        "description produit ia → /questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit → /outils-gratuits/generateur-description-produit",
+        "photos produit ia → /creer-photos-produit-ia",
+        "créer des photos produit avec l'ia → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "3e tour (recherches 49 à 58) : fiche produit pour un cadeau, preuves réelles sans rien inventer (fiche produit qui convertit) ; relecture à voix haute, pas de copie d'un concurrent (description produit IA) ; trois retouches après génération + FAQ Google (outil gratuit de description) ; vérification photo par photo (/creer-photos-produit-ia) ; cohérence des photos, accessoire non fourni (photos produit IA) ; plan de test sur trois semaines, image de célébrité (visuels pub IA) ; lien depuis l'article photos au téléphone",
+      "ok": true,
+      "error": ""
     }
   ]
 }
