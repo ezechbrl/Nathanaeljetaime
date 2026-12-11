@@ -32,6 +32,7 @@ const FAQ = [
   { q: "Combien de produits mettre au départ ?", a: "Un produit phare, éventuellement accompagné de deux ou trois compléments du même univers. Une boutique dropshipping trop large ressemble à un magasin d'objets au hasard et inspire moins confiance." },
   { q: "Puis-je créer une boutique dropshipping quand je suis mineur ?", a: "Tu peux préparer la boutique, mais la vente engage : tes parents doivent être impliqués, pour le compte, les paiements et la déclaration de l'activité. Les règles officielles sont sur service-public.fr." },
   { q: "Peut-on créer une boutique dropshipping sans AliExpress ?", a: "Oui. Tu peux coller le lien d'un fournisseur européen, d'un grossiste ou d'un autre site marchand : l'IA construit la boutique autour de ce produit. Avec un fournisseur plus proche, tu pourras afficher des délais plus courts, à vérifier avec ta première commande." },
+  { q: "Peut-on vendre les produits de plusieurs fournisseurs dans la même boutique dropshipping ?", a: "Oui. Les colis partiront alors de plusieurs entrepôts, avec des délais différents. Indique le délai sur chaque fiche produit et préviens le client qu'une commande peut arriver en plusieurs fois." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
 ];
 
@@ -117,6 +118,14 @@ export default function DropshippingStorePage() {
           <p>Pour le fonctionnement complet d&apos;une vente, de la commande au suivi du colis, lis <Link href="/questions/comment-faire-du-dropshipping-depuis-la-france" className="text-accent hover:underline">comment faire du dropshipping depuis la France</Link>.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte la création d&apos;une boutique dropshipping ?</h2>
           <p>Côté Vigenia, l&apos;aperçu ne coûte rien. Tu débloques ta boutique pour 39 € une fois (« Ma boutique »), ou tu prends l&apos;abonnement Starter à 29 € par mois, ou Pro à 59 € par mois, si tu comptes tester plusieurs produits. Côté Shopify, l&apos;abonnement et les frais de paiement sont indiqués sur son site officiel. Ajoute l&apos;échantillon de ton produit, et la publicité si tu choisis d&apos;en faire.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping Shopify : les pages à adapter</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>La page livraison, avec le délai que ton fournisseur tient vraiment, pas le plus court qu&apos;il annonce</li>
+            <li>Une page de suivi de commande, pour que le client trouve seul où en est son colis</li>
+            <li>La politique de retour, qui précise à quelle adresse renvoyer un article</li>
+            <li>Une mention sur la fiche produit si une commande de plusieurs articles peut arriver en plusieurs colis</li>
+          </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Après la création : lancer ta boutique</h2>
           <p>Une fois la boutique en place, le vrai travail commence : trouver tes premiers visiteurs et apprendre de leurs réactions. Notre <Link href="/blog/lancer-boutique-dropshipping-debutant" className="text-accent hover:underline">plan pour lancer une boutique dropshipping semaine par semaine</Link> t&apos;accompagne jusqu&apos;aux premières ventes. Si tu découvres le sujet, commence par <Link href="/blog/dropshipping-c-est-quoi" className="text-accent hover:underline">le dropshipping, c&apos;est quoi ?</Link>, et pour gagner du temps sur les textes et les vidéos, lis <Link href="/questions/peut-on-faire-du-dropshipping-avec-l-ia" className="text-accent hover:underline">ce que l&apos;IA fait vraiment en dropshipping</Link>.</p>

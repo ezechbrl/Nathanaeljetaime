@@ -1522,6 +1522,27 @@
       "fixes": "3e tour (recherches 19 à 28) : accès collaborateur avant achat, ce qui passe à ton nom, paiement sécurisé (acheter une boutique) ; /boutique-shopify-cle-en-main : vérification technique + liens depuis 2 articles ; où se fait chaque étape dans l'administration, étapes à laisser pour plus tard (étapes) ; limites des applications gratuites, le bon moment pour payer, nom de domaine (Shopify gratuit) ; ce qu'on délègue ou pas, blocages fréquents, mot de passe de la boutique (débutant) ; blocs d'applications, métachamps (sans coder) ; nom et vérification INPI, moyens de paiement (créer une boutique en ligne) ; frais sur chaque vente, passer d'une boutique gratuite à une vraie, domaine (boutique en ligne gratuite) ; maillage depuis 5 pages",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-11 18:41",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique en ligne débutant → /blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping → /creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify → /creer-boutique-dropshipping",
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "3e tour (recherches 29 à 38) : questions des premiers clients (créer une boutique en ligne) ; informations obligatoires + nombre de produits au lancement (site e-commerce) ; pages à adapter + FAQ plusieurs fournisseurs (/creer-boutique-dropshipping) ; semaine 0, signaux d'un lancement qui avance (lancer / débutant dropshipping) ; petit budget dans l'ordre, colis en retard, faut-il un site (comment faire du dropshipping) ; vu par le client, qui fait quoi (dropshipping c'est quoi) ; frais fixes, devise du fournisseur, fournisseur européen (rentabilité) ; maillage depuis 3 pages",
+      "ok": true,
+      "error": ""
     }
   ]
 }
