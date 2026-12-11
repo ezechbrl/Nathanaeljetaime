@@ -25,6 +25,7 @@ const FAQ = [
   { q: "Quels produits se vendent le mieux en ligne ?", a: "Il n'existe pas de liste valable pour tout le monde. Pour une petite boutique, ce sont souvent des produits qui règlent un problème visible, se comprennent en vidéo et ne se trouvent pas au même prix en magasin. Le bon produit dépend aussi du public que tu sais toucher." },
   { q: "Où trouver d'autres idées de produits à vendre ?", a: "Regarde autour de toi : les objets qui te simplifient la vie, les questions de tes proches, les vidéos très commentées de ton univers et les meilleures ventes des places de marché. Note chaque idée, puis passe-la au crible des six critères de cette page." },
   { q: "Quelle idée de produit à vendre avec très peu d'argent ?", a: "Un produit numérique, de l'impression à la demande ou un produit léger vendu sans stock : tu ne paies que l'échantillon et ton temps. Garde une petite réserve pour la commande test et quelques vidéos." },
+  { q: "Comment savoir si une idée de produit est déjà trop vendue ?", a: "Cherche le produit sur les réseaux et chez les grands vendeurs : si tu trouves partout la même photo, la même vidéo et des prix qui baissent, l'idée est très disputée. Elle peut encore marcher avec un public plus précis ou un lot différent, mais pas en copiant l'offre existante." },
   { q: "Combien de ces idées mettre dans ma boutique ?", a: "Une seule pour commencer, avec deux ou trois produits complémentaires du même univers au maximum. Mélanger plusieurs univers brouille le message et rend la boutique moins crédible." },
 ];
 
@@ -146,6 +147,15 @@ export default function IdeasIndex() {
             {AVOID.map((t) => <li key={t}>{t}</li>)}
           </ul>
           <p>Le détail des règles sur les marques est dans notre réponse : <Link href="/questions/peut-on-vendre-des-produits-de-marque-en-dropshipping" className="text-accent hover:underline">peut-on vendre des produits de marque en dropshipping ?</Link></p>
+          <h3 className="pt-2 text-lg font-semibold text-fg">Trouver ta propre idée de produit à vendre en 20 minutes</h3>
+          <ol className="list-decimal space-y-1 pl-5">
+            <li>Note dix petits agacements de ta journée : un câble qui traîne, un sac mal rangé, un animal qui renverse sa gamelle.</li>
+            <li>Relis tes derniers achats en ligne et ceux que tu as failli faire : qu&apos;est-ce qui t&apos;a décidé ?</li>
+            <li>Demande à trois proches quel objet leur simplifie la vie depuis peu.</li>
+            <li>Pour chaque piste, cherche si un objet léger et sans marque règle le problème.</li>
+            <li>Garde les trois meilleures et passe-les au crible des 6 critères ci-dessus.</li>
+          </ol>
+          <p>Ces idées te ressemblent et ne viennent pas d&apos;une liste que tout le monde a déjà vue. Pour vérifier qu&apos;elles sont recherchées en ce moment, lis comment <Link href="/questions/comment-savoir-si-un-produit-est-tendance" className="text-accent hover:underline">savoir si un produit est tendance</Link>.</p>
           <h3 className="pt-2 text-lg font-semibold text-fg">Tester un produit avant d&apos;y passer des semaines</h3>
           <p>Commande un échantillon, crée une fiche produit simple, publie trois ou quatre vidéos courtes du produit en action et regarde les réactions pendant une à deux semaines. Si personne ne réagit, change d&apos;abord d&apos;accroche ou de public avant de changer de produit. Pour les fêtes, vois aussi la <Link href="/classements/meilleurs-produits-a-vendre-noel" className="text-accent hover:underline">tier list des produits à vendre pour Noël</Link> et notre méthode pour <Link href="/blog/trouver-produit-gagnant-dropshipping" className="text-accent hover:underline">trouver un produit gagnant</Link>.</p>
           <p>Pour aller plus loin : les <Link href="/classements" className="text-accent hover:underline">classements de produits par univers</Link>, le guide <Link href="/blog/choisir-niche-ecommerce" className="text-accent hover:underline">choisir sa niche en e-commerce</Link>, ou directement le <Link href="/quiz" className="text-accent hover:underline">quiz qui te propose des produits selon ton profil</Link>.</p>

@@ -1530,7 +1530,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-09",
+    updated: "2026-12-11",
     links: [
       { href: "/idees-produits", label: "72 idées de produits par univers" },
       { href: "/blog/choisir-niche-ecommerce", label: "Choisir sa niche en e-commerce" },
@@ -1542,6 +1542,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-savoir-si-un-produit-est-tendance", label: "Savoir si un produit est tendance" },
       { href: "/questions/comment-trouver-un-produit-gagnant", label: "Comment trouver un produit gagnant ?" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
+      { href: "/lexique/niche", label: "Niche : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -1589,6 +1590,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Quoi vendre en ligne sans stock ?", paragraphs: ["Plusieurs façons de vendre sans acheter de marchandise à l'avance :"], list: ["Le dropshipping : le fournisseur expédie directement chez ton client, tu n'achètes le produit qu'après la vente", "L'impression à la demande : t-shirts, mugs ou affiches imprimés seulement quand une commande arrive", "Les produits numériques : modèles, guides ou fichiers téléchargés juste après le paiement", "La précommande : tu vends d'abord, tu fabriques ou commandes ensuite, en annonçant clairement la date d'envoi"] },
       { heading: "Quoi vendre en ligne quand on crée soi-même ?", paragraphs: ["Si tu fabriques déjà quelque chose (bijoux, bougies, illustrations, couture), c'est souvent le meilleur point de départ : personne d'autre ne vend exactement ta création. Compte le temps passé sur chaque pièce dans ton prix, et commence par une petite collection que tu peux produire sans retard même si les commandes arrivent toutes en même temps."] },
       { heading: "Les 4 façons de vendre en ligne, comparées", paragraphs: ["Chaque modèle a ses points forts et ses contraintes :"], list: ["Dropshipping : peu d'argent au départ, marge plus serrée, délais et qualité à surveiller de près", "Stock à soi : davantage d'argent au départ, mais une livraison rapide et un emballage soigné", "Impression à la demande : aucun stock, mais un coût par pièce plus élevé qu'en grande quantité", "Produits numériques : aucun envoi, tout repose sur l'utilité réelle du contenu"] },
+      { heading: "Quoi vendre en ligne selon le temps dont tu disposes", paragraphs: ["Le bon produit dépend aussi des heures que tu peux y consacrer chaque semaine :"], list: ["Quelques heures : un produit simple, sans variantes, vendu sans stock, avec une fiche soignée et deux vidéos par semaine", "Une demi-journée ou plus : un petit univers de trois produits complémentaires, avec des lots et une newsletter", "Beaucoup de temps et un savoir-faire : tes propres créations ou un produit personnalisé, qui demandent plus de travail mais se copient moins", "Dans tous les cas, garde du temps pour répondre aux clients : c'est souvent ce qui manque en premier"] },
+      { heading: "Partir de ce que tu connais déjà", paragraphs: ["Ton sport, ton animal, ton métier ou ta passion sont de bons points de départ : tu connais les problèmes des gens qui les partagent, leur vocabulaire et les objets qui leur manquent. Tu écriras aussi des fiches et des vidéos plus crédibles.", "Fais la liste de trois univers que tu connais bien, puis de cinq problèmes concrets dans chacun. Cherche ensuite si un objet simple règle l'un de ces problèmes : tu obtiens quinze pistes qui te ressemblent, au lieu de copier les listes que tout le monde suit."] },
       { heading: "Questions fréquentes sur le choix du produit", paragraphs: [
         "Quels produits éviter au début ? Les contrefaçons, les produits sous licence, les produits fragiles ou très réglementés comme les compléments alimentaires.",
         "Faut-il vendre un produit à la mode ? Un produit tendance attire vite, mais la concurrence suit aussi vite : un angle précis ou un public bien choisi tient plus longtemps.",
@@ -2059,7 +2062,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-24",
     readingMinutes: 9,
-    updated: "2026-12-09",
+    updated: "2026-12-11",
     links: [
       { href: "/questions/comment-trouver-un-bon-fournisseur-sur-aliexpress", label: "Trouver un bon fournisseur sur AliExpress" },
       { href: "/questions/aliexpress-ou-fournisseur-europeen-que-choisir", label: "AliExpress ou fournisseur européen ?" },
@@ -2069,6 +2072,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais", label: "Trouver un fournisseur dropshipping en France" },
       { href: "/questions/comment-trouver-un-produit-gagnant", label: "Comment trouver un produit gagnant ?" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
+      { href: "/lexique/fournisseur", label: "Fournisseur : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -2128,6 +2132,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Trouver ton fournisseur dropshipping en 5 étapes", paragraphs: ["Pour ne pas te perdre entre des dizaines de vendeurs, suis cet ordre :"], list: ["Cherche ton produit chez cinq vendeurs différents et note leurs prix, délais et avis", "Élimine ceux qui ont peu d'avis, des photos douteuses ou un délai flou", "Envoie le même message aux trois vendeurs restants", "Compare leurs réponses : rapidité, précision, conditions de retour", "Commande l'échantillon chez le meilleur et garde le deuxième comme secours"] },
       { heading: "Trouver un fournisseur dropshipping en France", paragraphs: ["Si tes clients sont en France et que le délai compte, un fournisseur français ou un entrepôt européen est un vrai avantage. Ces fournisseurs sont moins faciles à trouver : il faut souvent écrire directement aux fabricants ou aux grossistes et présenter ton projet. Notre réponse dédiée aux fournisseurs français détaille où les chercher et quoi leur demander."] },
       { heading: "Les erreurs de débutant avec un fournisseur", paragraphs: ["Elles coûtent souvent des clients dès les premières commandes :"], list: ["Choisir uniquement le prix d'achat le plus bas", "Mettre le produit en vente avant d'avoir reçu l'échantillon", "Reprendre les photos du fournisseur sans vérifier qu'elles correspondent au produit reçu", "Annoncer le délai le plus court affiché plutôt que le délai constaté", "Ne garder aucune trace écrite de ce que le fournisseur a promis"] },
+      { heading: "Les applications qui relient un fournisseur à ta boutique", paragraphs: ["Plusieurs applications de dropshipping importent dans Shopify les fiches de produits de leurs fournisseurs, puis transmettent les commandes automatiquement. C'est pratique, mais l'application ne fait pas le tri à ta place.", "Pour chaque produit importé, vérifie le pays d'expédition, le délai annoncé jusqu'en France, la note du fournisseur et le prix de la livraison. Réécris ensuite le titre, la description et les photos : la fiche importée est souvent identique chez des dizaines de boutiques."] },
+      { heading: "Trouver un fournisseur pour un produit personnalisé", paragraphs: ["Pour un mug, un t-shirt ou une affiche à ton design, tu passes plutôt par un service d'impression à la demande : il fabrique l'article après la commande et l'expédie à ton client. Compare la qualité d'impression sur un échantillon, les délais de fabrication et les pays où se trouvent ses ateliers.", "Pour une gravure ou une broderie, certains fournisseurs acceptent un texte choisi par le client. Vérifie comment ce texte leur est transmis et ce qui se passe en cas de faute de frappe."] },
       { heading: "Questions fréquentes sur les fournisseurs", paragraphs: [
         "AliExpress ou fournisseur européen ? AliExpress offre un grand choix à petit prix ; un fournisseur européen livre plus vite mais coûte souvent plus cher. Compare la marge finale et la satisfaction client.",
         "Combien de fournisseurs garder ? Un fournisseur principal et un fournisseur de secours pour ton produit phare, c'est une bonne base.",
@@ -2317,7 +2323,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-09",
+    updated: "2026-12-11",
     links: [
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
       { href: "/blog/ameliorer-taux-de-conversion-shopify", label: "Améliorer son taux de conversion" },
@@ -2327,6 +2333,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-avoir-ses-premieres-ventes-sur-shopify", label: "Comment avoir ses premières ventes sur Shopify ?" },
       { href: "/questions/combien-de-temps-pour-avoir-sa-premiere-vente-en-dropshipping", label: "Combien de temps pour la première vente ?" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
+      { href: "/lexique/taux-de-conversion", label: "Taux de conversion : définition" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour faire ta première vente sur Shopify, amène des visiteurs chaque jour (vidéos courtes, communautés, entourage), puis rends ta boutique rassurante sur téléphone : prix, délais, retours et contact visibles près du bouton d'achat. Si des visiteurs viennent sans acheter, corrige la page avant de changer de produit.", "Une boutique en ligne sans visiteurs, c'est un magasin dans une rue où personne ne passe. Voici 10 actions concrètes, la plupart gratuites, pour faire venir du monde et décrocher ta première vente. Aucune n'est magique : c'est leur régularité qui fait la différence."] },
@@ -2357,6 +2364,8 @@ export const POSTS: BlogPost[] = [
       { heading: "La checklist avant d'attendre ta première vente sur Shopify", paragraphs: ["Un oubli technique suffit à bloquer une vente. Vérifie que :"], list: ["La boutique n'est plus protégée par un mot de passe", "Les moyens de paiement sont activés et une commande test est passée", "Les tarifs de livraison sont réglés pour la France", "Les pages légales et la politique de retour sont en ligne", "Ton nom de domaine fonctionne, avec et sans « www »", "Le produit est bien disponible sur le canal de vente Boutique en ligne"] },
       { heading: "Aucune vente après un mois : que faire ?", paragraphs: ["Reprends tes chiffres dans l'ordre : nombre de visites, ajouts au panier, paiements commencés. Si les visites sont rares, change d'accroche ou de canal avant de changer de produit. Si les visiteurs viennent sans acheter, montre la boutique à trois personnes de ton public et demande-leur ce qui les fait hésiter.", "Après plusieurs ajustements sans résultat, teste un autre produit, en gardant tout ce que tu as appris sur les vidéos et la page produit."] },
       { heading: "Exemple : une première vente débloquée par une seule vidéo", paragraphs: ["Imaginons une boutique de bougies parfumées. Les cinq premières vidéos montrent la bougie posée sur une table, sans réaction. La sixième filme l'allumage dans une pièce sombre, avec le crépitement de la mèche : elle fait réagir, et plusieurs personnes demandent combien de temps dure la bougie. La vendeuse ajoute cette information en haut de la fiche produit. C'est ce type d'ajustement, guidé par les questions des visiteurs, qui rapproche de la première commande."] },
+      { heading: "Le message à envoyer à ton entourage", paragraphs: ["Tes proches ne sont pas forcément tes clients, mais ils peuvent partager ta boutique. Écris un message court et personnel plutôt qu'un lien seul : ce que tu vends, à qui ça s'adresse, et une demande précise.", "Exemple : « Je viens d'ouvrir ma boutique de gourdes isothermes pour les sportifs. Si tu connais quelqu'un qui court ou fait de la randonnée, tu peux lui envoyer le lien ? Et si tu as un avis sur la page, je prends ! » Une seule demande, pas de pression d'achat."] },
+      { heading: "Parler de ton produit dans des communautés sans être exclu", paragraphs: ["Les groupes et forums de ton univers rassemblent exactement tes futurs clients, mais la plupart interdisent la publicité. Lis les règles avant de publier."], list: ["Participe d'abord en répondant aux questions, sans lien", "Partage ton produit seulement là où c'est autorisé, par exemple dans un fil dédié", "Montre une utilisation réelle plutôt qu'une annonce", "Réponds aux remarques, même critiques, sans te justifier longuement"] },
       { heading: "Questions fréquentes sur la première vente", paragraphs: [
         "J'ai des visites mais pas de ventes : que faire ? Vérifie la fiche produit sur téléphone, les frais de livraison affichés et les éléments de confiance (avis réels, politique de retour, contact).",
         "Faut-il faire une promotion de lancement ? Une vraie offre limitée peut aider, à condition qu'elle soit honnête et que ta marge le permette.",
