@@ -1543,6 +1543,27 @@
       "fixes": "3e tour (recherches 29 à 38) : questions des premiers clients (créer une boutique en ligne) ; informations obligatoires + nombre de produits au lancement (site e-commerce) ; pages à adapter + FAQ plusieurs fournisseurs (/creer-boutique-dropshipping) ; semaine 0, signaux d'un lancement qui avance (lancer / débutant dropshipping) ; petit budget dans l'ordre, colis en retard, faut-il un site (comment faire du dropshipping) ; vu par le client, qui fait quoi (dropshipping c'est quoi) ; frais fixes, devise du fournisseur, fournisseur européen (rentabilité) ; maillage depuis 3 pages",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-11 21:40",
+      "type": "seo-top10",
+      "priority": [
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit → /generateur-fiche-produit",
+        "générateur fiche produit ia → /generateur-fiche-produit",
+        "fiche produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "3e tour (recherches 39 à 48) : comparer deux fournisseurs avec l'IA, dropshipping depuis le téléphone (dropshipping IA) ; mode d'envoi avec suivi, tableau des commandes, facture dans le colis (dropshipping AliExpress) ; nettoyer les photos importées, import dans une boutique Vigenia (importer un produit) ; avis du bon modèle, date des avis (avis AliExpress) ; un seul message à tester, produit saisonnier, nom de la boutique (one product) ; fiche sans lien + durée de génération (/generateur-fiche-produit) ; ordre des photos, longueur d'une fiche (fiche produit Shopify) ; maillage depuis 4 pages ; reformulation d'une phrase proche d'une autre page (site e-commerce IA)",
+      "ok": true,
+      "error": ""
     }
   ]
 }

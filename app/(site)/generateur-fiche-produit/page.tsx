@@ -32,6 +32,7 @@ const FAQ = [
   { q: "Quels liens produit fonctionnent ?", a: "Le lien de la page d'un produit sur AliExpress, Amazon ou un autre site marchand. L'IA lit la page pour comprendre le produit ; si le lien ne passe pas, tu peux décrire le produit en quelques lignes." },
   { q: "La fiche générée est-elle pensée pour Google ?", a: "Le générateur écrit un titre et une description pour les résultats de recherche, et des textes propres à ton produit plutôt que la description du fournisseur. Le classement dépend ensuite de nombreux autres facteurs, que personne ne contrôle." },
   { q: "Puis-je modifier la fiche après l'installation ?", a: "Oui, entièrement : elle devient un produit normal de ton administration Shopify. Tu peux aussi demander des retouches en une phrase avant l'installation." },
+  { q: "Combien de temps faut-il pour générer une fiche produit ?", a: "La fiche est prête en 1 à 3 minutes, en même temps que le reste de la boutique. Prévois ensuite le temps de la relire : vérifier les chiffres, les délais et chaque caractéristique avant de l'installer sur Shopify." },
   { q: "Le générateur ajoute-t-il des avis ?", a: "Seulement des avis réels : ceux des acheteurs du produit chez le fournisseur, quand le lien en contient, traduits et présentés comme tels. Aucun avis n'est inventé." },
 ];
 
@@ -115,6 +116,15 @@ export default function ProductPageGeneratorPage() {
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de fiche produit IA ou IA généraliste ?</h2>
           <p>Une IA généraliste écrit le texte que tu lui demandes : à toi ensuite de le découper, de le mettre en page dans Shopify, de créer les blocs, les lots et la FAQ, puis de trouver les visuels. Un générateur de fiche produit dédié part du lien de ton produit et livre la page entière, déjà assemblée, prête à relire puis à installer.</p>
           <p>Dans les deux cas, la qualité dépend des informations de départ : un lien produit complet et tes propres remarques sur l&apos;échantillon donnent une fiche plus juste qu&apos;une simple phrase.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générer une fiche produit sans lien : quoi écrire</h2>
+          <p>Pour une création faite main ou un produit qui n&apos;a pas de page en ligne, tu décris le produit en deux lignes. Plus ta description est précise, moins tu auras de corrections à faire ensuite. Pense à indiquer :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>La matière et les dimensions réelles</li>
+            <li>À qui il s&apos;adresse et dans quelle situation on l&apos;utilise</li>
+            <li>Ce qui le distingue d&apos;un produit semblable</li>
+            <li>L&apos;entretien et ce qui est livré avec</li>
+          </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur de fiche produit ?</h2>
           <p>L&apos;aperçu est gratuit et sans carte bancaire : tu vois la fiche et la boutique générées avant de payer. Pour les installer sur Shopify, tu choisis « Ma boutique » à 39 € une seule fois, ou un abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;abonnement Shopify se paie à part : vérifie son prix sur le site officiel. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
