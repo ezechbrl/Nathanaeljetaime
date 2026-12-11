@@ -34,6 +34,7 @@ const FAQ = [
   { q: "Le générateur garantit-il des ventes ?", a: "Non. Il te fait gagner le temps de construction. Les ventes dépendent du produit, de son prix et de la façon dont tu fais connaître ta boutique." },
   { q: "Quelle différence entre un générateur de boutique et une boutique clé en main ?", a: "Avec un générateur, tu pilotes : tu donnes ton produit, tu demandes les retouches et tu installes toi-même. Une boutique clé en main est livrée déjà terminée. Vigenia combine les deux : le générateur crée la boutique, que tu reçois prête à installer et à vendre." },
   { q: "Peut-on utiliser le générateur sur téléphone ?", a: "Oui pour créer la boutique et parcourir l'aperçu. L'installation dans Shopify se fait plus facilement depuis un ordinateur, en suivant le guide pas à pas." },
+  { q: "Le générateur convient-il pour vendre des créations faites main ?", a: "Oui. Au lieu d'un lien, décris ta création en deux lignes : matière, taille, pour qui. Une fois la boutique installée, remplace les images par des photos de tes vraies pièces depuis ton administration Shopify, pour que chaque client voie exactement ce qu'il recevra." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -112,6 +113,14 @@ export default function ShopifyStoreGeneratorPage() {
             <li>Faire venir des visiteurs : vidéos, réseaux sociaux, publicité si tu le décides</li>
           </ul>
           <p>Aucun faux avis, aucun faux compteur de stock et aucune promesse de gains ne sont ajoutés à ta boutique : ce qui est affiché doit être vrai.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Pour qui ce générateur de boutique est-il fait ?</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Tu as un produit en tête mais pas encore de site pour le vendre</li>
+            <li>Tu vends déjà sur Etsy ou Instagram et tu veux ta propre boutique</li>
+            <li>Tu veux tester un nouveau produit sur une boutique dédiée, sans y passer des semaines</li>
+          </ul>
+          <p>Il convient moins si tu dois mettre en ligne un catalogue de centaines de références dès le départ, ou si tu veux un design entièrement sur mesure réalisé par un développeur.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
           <p>L&apos;aperçu de ta boutique est gratuit, sans carte bancaire. Pour la débloquer, tu choisis entre « Ma boutique » à 39 € une seule fois, l&apos;abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>

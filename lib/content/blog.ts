@@ -1267,7 +1267,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     links: [
       { href: "/blog/calculer-prix-de-vente-dropshipping", label: "Calculer son prix de vente en dropshipping" },
       { href: "/questions/le-dropshipping-est-il-encore-rentable", label: "Le dropshipping est-il encore rentable ?" },
@@ -1278,6 +1278,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/quelles-alternatives-a-shopify", label: "Les alternatives à Shopify comparées" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/questions/comment-augmenter-ses-ventes-sur-shopify", label: "Augmenter ses ventes sur Shopify" },
+      { href: "/lexique/taux-de-retour", label: "Taux de retour : définition" },
+      { href: "/questions/faut-il-un-statut-pour-faire-du-dropshipping", label: "Faut-il un statut pour vendre ?" },
     ],
     sections: [
       { paragraphs: [
@@ -1326,6 +1328,9 @@ export const POSTS: BlogPost[] = [
       { heading: "Quelle boutique en ligne est la plus rentable ?", paragraphs: ["Aucun type de boutique n'est rentable par nature : ni le dropshipping, ni le fait main, ni les produits numériques. La rentabilité sort toujours de la même équation : la marge laissée par chaque commande, multipliée par le nombre de commandes, moins les frais fixes et le coût pour attirer chaque client. Une boutique change de résultat dès qu'un de ces trois éléments bouge."] },
       { heading: "Exemple : deux boutiques, deux résultats", paragraphs: ["Imaginons deux boutiques avec les mêmes frais fixes, 60 € par mois dans cet exemple fictif. La première vend un produit à 15 € qui lui laisse 4 € de marge après tous les frais variables : il lui faut 15 ventes pour couvrir ses frais. La seconde vend un produit à 39 € qui lui laisse 14 € : 5 ventes suffisent. À effort égal pour trouver un client, la marge par vente change tout."] },
       { heading: "La rentabilité selon le modèle de vente", paragraphs: ["Chaque façon de vendre pèse différemment sur ta rentabilité :"], list: ["Sans stock (dropshipping) : peu d'argent bloqué au départ, mais chaque vente rapporte moins et la publicité peut vite manger la marge", "Avec ton propre stock : une meilleure marge par commande, mais de l'argent immobilisé tant que les produits ne sont pas vendus", "Création faite main : aucun concurrent identique, mais ton temps de fabrication doit apparaître dans le prix", "Fichiers numériques : presque aucun coût par vente, mais tout le travail se fait avant la première vente"] },
+      { heading: "Les retours et remboursements dans le calcul", paragraphs: ["Un retour coûte plus que le prix remboursé : il y a parfois les frais de renvoi, le temps passé à échanger avec le client et un produit qui ne pourra pas toujours être revendu. Une boutique qui paraît rentable sur ses ventes peut ne plus l'être une fois les retours comptés.", "Au départ, prévois dans ton calcul une petite part de commandes qui finiront en remboursement, puis remplace cette estimation par ton vrai chiffre après le premier mois. Si un produit revient souvent pour la même raison, corrige la fiche produit ou change de fournisseur."] },
+      { heading: "Quand arrêter un produit qui ne rapporte pas", paragraphs: ["S'acharner sur un produit qui perd de l'argent coûte cher. Quelques signaux doivent te faire réfléchir :"], list: ["Après plusieurs semaines de visites régulières, presque personne n'ajoute le produit au panier", "Chaque vente te coûte plus en publicité que ta marge sur ce produit", "Les retours et les réclamations reviennent pour le même défaut", "Le fournisseur change souvent de prix ou de délai", "Avant d'arrêter, teste une dernière fois une seule chose : la photo principale, le prix ou l'angle des vidéos"] },
+      { heading: "Cotisations : calculées sur le chiffre d'affaires en micro-entreprise", paragraphs: ["Pour un micro-entrepreneur, la base des cotisations sociales est le chiffre d'affaires encaissé, et non ce qui te reste après tes dépenses. Avec une petite marge, elles peuvent donc absorber une grande partie de ton bénéfice.", "Intègre-les dans ton calcul de rentabilité dès le départ et mets cette somme de côté à chaque vente. Les taux et les démarches sont expliqués sur service-public.fr ; en cas de doute sur ta situation, demande conseil avant de te lancer."] },
       { heading: "Questions fréquentes sur la rentabilité", paragraphs: [
         "Faut-il compter son temps dans la rentabilité ? Oui, au moins pour toi : une boutique qui rapporte un peu mais occupe toutes tes soirées n'est pas forcément une bonne affaire. Note les heures que tu y passes.",
         "Les remboursements entrent-ils dans le calcul ? Oui : retours, colis perdus et remboursements font partie de tes coûts. Mets de côté une petite part de ton chiffre d'affaires pour les couvrir.",
@@ -2277,7 +2282,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     links: [
       { href: "/", label: "Vigenia : créer ta boutique Shopify avec l'IA" },
       { href: "/blog/creer-boutique-shopify-avec-ia", label: "Créer une boutique Shopify avec l'IA" },
@@ -2289,6 +2294,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-relier-sa-boutique-vigenia-a-shopify", label: "Relier sa boutique Vigenia à Shopify" },
       { href: "/questions/peut-on-creer-sa-boutique-shopify-automatiquement", label: "Créer sa boutique Shopify automatiquement" },
       { href: "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia", label: "Créer une boutique en ligne avec l'IA" },
+      { href: "/generateur-fiche-produit", label: "Générateur de fiche produit" },
+      { href: "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier", label: "Vérifier une boutique créée par l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : un bon générateur de boutique Shopify par IA te montre un aperçu avant de payer, écrit des textes propres à ton produit, crée des photos nettes sans logo, adapte le design à ta niche, se modifie sans code et installe la boutique dans ton compte Shopify avec des étapes guidées, pour un prix clair.", "Les générateurs de boutique Shopify par IA se multiplient. Certains créent une vraie boutique prête à vendre, d'autres changent juste les couleurs d'un modèle. Voici les questions à se poser pour choisir sans se tromper."] },
@@ -2308,6 +2315,8 @@ export const POSTS: BlogPost[] = [
       { heading: "Tes accès et tes données", paragraphs: ["Un bon outil se connecte à Shopify par une autorisation officielle, que tu valides depuis ton compte, sans jamais te demander ton mot de passe. Méfie-toi de tout service qui veut tes identifiants, et retire l'accès des applications que tu n'utilises plus depuis ton administration Shopify."] },
       { heading: "Une grille pour comparer deux générateurs", paragraphs: ["Teste deux outils avec le même produit, puis note chacun de 0 à 2 sur ces points :"], list: ["L'aperçu : visible sans payer, et complet (accueil, fiche produit, pages)", "Les textes : précis sur ton produit, sans promesse impossible", "Les photos : nettes, fidèles au produit, sans logo d'un autre vendeur", "Les retouches : faciles à demander, et rapides", "L'installation : sur ton propre compte Shopify, sans donner ton mot de passe", "Le prix : affiché clairement, sans engagement caché"] },
       { heading: "Les questions à poser avant de payer un générateur", paragraphs: ["Si une réponse reste floue, c'est un signal à prendre au sérieux :"], list: ["Que se passe-t-il pour ma boutique si j'arrête de payer ?", "Puis-je modifier les textes et le design dans Shopify après l'installation ?", "D'où viennent les photos et les avis affichés ?", "Combien de corrections puis-je demander ?", "Comment annuler un abonnement, et en combien de clics ?"] },
+      { heading: "Ce qu'il faut avoir sous la main avant de lancer un générateur", paragraphs: ["Un générateur travaille mieux avec des informations précises. Prépare-les avant de commencer, cela t'évite de tout reprendre ensuite :"], list: ["Le lien de la page produit ou deux phrases qui décrivent ton produit", "Le prix de vente que tu vises et ton prix d'achat", "Le délai de livraison réel donné par ton fournisseur", "Le client idéal : pour qui, pour quel usage", "Deux ou trois mots sur le style voulu, par exemple « doux », « sportif » ou « haut de gamme »"] },
+      { heading: "Une boutique générée pensée pour des clients français", paragraphs: ["Certains outils produisent des textes qui sentent la traduction. Pour vendre en France, contrôle que le résultat est naturel et adapté :"], list: ["Prix affichés en euros, au bon format", "Unités en centimètres et en kilos, tailles européennes", "Délais exprimés en jours ouvrés", "Tournures françaises, sans expressions traduites mot à mot", "Moyens de paiement que tes clients connaissent"] },
       { heading: "Questions fréquentes sur les générateurs de boutique IA", paragraphs: [
         "Une boutique générée par IA est-elle bien référencée sur Google ? Elle part avec des textes et une structure propres ; pour bien se classer, il faut ensuite du contenu utile et du temps.",
         "Peut-on modifier la boutique après la génération ? Avec Vigenia, oui : tu modifies les textes, les photos et les couleurs avant et après l'installation sur Shopify.",
@@ -2397,7 +2406,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-07",
     readingMinutes: 10,
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     links: [
       { href: "/", label: "Vigenia : créer ta boutique Shopify avec l'IA" },
       { href: "/blog/generateur-boutique-shopify-ia", label: "Bien choisir un générateur de boutique IA" },
@@ -2411,6 +2420,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/peut-on-faire-du-dropshipping-avec-l-ia", label: "Faire du dropshipping avec l'IA" },
       { href: "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia", label: "Créer une boutique en ligne avec l'IA" },
       { href: "/generateur-boutique-shopify", label: "Le générateur de boutique Shopify" },
+      { href: "/generateur-fiche-produit", label: "Générateur de fiche produit" },
+      { href: "/creer-photos-produit-ia", label: "Créer des photos produit avec l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify avec l'IA, tu décris ton produit ou tu colles son lien, l'outil génère le nom, le design, les textes, les photos et les pages, tu relis et modifies, puis tu installes la boutique sur ton compte Shopify. L'IA fait gagner des heures ; le produit, les prix et la vente restent à toi.", "Les outils d'IA promettent une boutique Shopify « en un clic ». La réalité est plus nuancée : l'IA fait très bien une grande partie du travail le plus long, mais certaines décisions restent les tiennes. Voici, sans exagérer, ce qu'elle fait et ce qu'elle ne fait pas."] },
@@ -2440,6 +2451,8 @@ export const POSTS: BlogPost[] = [
       { heading: "ChatGPT, Shopify Magic ou générateur : quelle IA pour créer ta boutique ?", paragraphs: ["Trois façons d'utiliser l'IA, qui ne font pas le même travail :"], list: ["Un assistant comme ChatGPT : il écrit des textes et donne des idées, mais tu dois tout copier, mettre en page et régler toi-même dans Shopify", "Les fonctions d'IA intégrées à Shopify : elles t'aident à rédiger et à ajuster ta boutique depuis l'administration, page par page", "Un générateur de boutique comme Vigenia : il part du lien de ton produit et prépare d'un coup le nom, le design, les textes, les photos et les pages", "Le bon choix dépend du temps que tu veux passer à assembler les morceaux"] },
       { heading: "Combien coûte une boutique Shopify créée avec l'IA ?", paragraphs: ["Il faut compter deux choses. D'un côté l'outil d'IA : avec Vigenia, l'aperçu est gratuit, puis tu débloques la boutique pour 39 € en un seul paiement (« Ma boutique »), ou avec un abonnement Starter (29 € par mois) ou Pro (59 € par mois). De l'autre, l'abonnement Shopify, payé directement à Shopify, dont les tarifs du moment sont sur son site. S'ajoutent ensuite tes échantillons et, si tu le décides, ta publicité."] },
       { heading: "Ta première heure avec une boutique créée par l'IA", paragraphs: ["Une fois l'aperçu prêt, voici comment utiliser ta première heure :"], list: ["Dix minutes pour lire la boutique sur téléphone, comme un client", "Quinze minutes pour corriger les informations du produit avec ton échantillon ou la fiche du fournisseur", "Dix minutes pour demander à l'IA les changements de style ou de ton", "Quinze minutes pour installer la boutique sur Shopify et régler la livraison", "Dix minutes pour passer une commande test et relire l'e-mail de confirmation"] },
+      { heading: "Ce que l'IA ne sait pas sur ton produit", paragraphs: ["L'IA écrit à partir de ce que tu lui donnes : la page du fournisseur ou ta description. Elle ignore tout ce qui n'y figure pas, et elle peut combler les trous avec des suppositions. Avant de publier, vérifie toi-même, avec un échantillon si possible :"], list: ["Les dimensions et le poids réels", "Ce qui est vraiment inclus dans le colis", "Le délai de livraison confirmé par ton fournisseur", "La compatibilité annoncée (taille, modèle de téléphone, prise électrique)", "Les matières et l'entretien"] },
+      { heading: "Garder le même ton sur toutes les pages", paragraphs: ["Une boutique sonne professionnelle quand toutes ses pages parlent de la même façon. Vérifie que l'accueil, la fiche produit, les pages d'aide et les e-mails utilisent tous le tutoiement ou tous le vouvoiement, appellent le produit par le même nom et annoncent le même délai.", "Si tu modifies un élément plus tard, comme le délai ou la garantie, fais une recherche dans toute la boutique pour le corriger partout à la fois."] },
       { heading: "Questions fréquentes sur la boutique Shopify créée par IA", paragraphs: [
         "Les textes générés sont-ils uniques ? Ils sont écrits pour ton produit, mais relis-les et ajoute ce que tu sais vraiment de ton produit pour qu'ils te ressemblent.",
         "Les photos sont-elles libres d'utilisation ? Les photos créées pour ta boutique peuvent être utilisées sur ta boutique ; évite d'y mettre des logos ou des marques.",
