@@ -36,6 +36,7 @@ const FAQ = [
   { q: "C'est quoi exactement une boutique clé en main ?", a: "C'est une boutique en ligne livrée prête à vendre : pages, fiches produits, textes, visuels et réglages de base sont déjà faits. Il te reste à la relire, à brancher le paiement et la livraison, puis à la faire connaître." },
   { q: "Boutique clé en main ou créer sa boutique soi-même ?", a: "Seul, tu ne paies que ton temps, mais il faut écrire les textes, faire les photos et tout régler. Clé en main, tu gagnes ce temps de construction. Si tu débutes, l'aperçu gratuit de Vigenia te permet de comparer avant de décider." },
   { q: "Peut-on modifier une boutique clé en main après ?", a: "Oui. Sur ton compte Shopify, tout reste modifiable : textes, couleurs, photos, prix. Avec Vigenia, tu peux aussi demander les changements à l'IA en une phrase." },
+  { q: "Ma boutique disparaît-elle si j'arrête Vigenia ?", a: "Non. Comme elle est installée sur ton compte Shopify, elle continue d'exister sans Vigenia : produits, pages, commandes et clients sont conservés. Pour qu'elle reste en ligne, seul ton abonnement Shopify doit rester actif." },
   { q: "Faut-il donner son mot de passe Shopify ?", a: "Non, jamais. Avec Vigenia, c'est toi qui importes les fichiers de ta boutique dans ton administration Shopify. Méfie-toi de tout prestataire qui te demande ton mot de passe : sur Shopify, un collaborateur s'ajoute avec son propre accès, sans partager le tien." },
   { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
 ];
@@ -183,6 +184,15 @@ export default function TurnkeyPage() {
             <li>Le temps pour faire connaître ta boutique : vidéos, réseaux sociaux, réponses aux clients.</li>
           </ul>
           <p>Pour les démarches, commence par notre réponse : <Link href="/questions/faut-il-un-statut-pour-faire-du-dropshipping" className="text-accent hover:underline">faut-il un statut pour vendre en ligne ?</Link> Et pour le budget complet, lis <Link href="/blog/combien-coute-boutique-shopify" className="text-accent hover:underline">combien coûte vraiment une boutique Shopify</Link>.</p>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify clé en main : 4 questions à te poser avant</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>As-tu choisi ton produit, et as-tu pu le voir ou le commander en échantillon ?</li>
+            <li>Connais-tu le délai de livraison réel de ton fournisseur ?</li>
+            <li>Combien de temps par semaine peux-tu consacrer aux vidéos, aux messages et aux commandes ?</li>
+            <li>Quel budget acceptes-tu de dépenser pour faire venir tes premiers visiteurs, sans mettre en danger ton argent ?</li>
+          </ul>
+          <p>Si tu hésites encore sur le produit, commence par là : une boutique clé en main met en valeur un produit, elle ne le choisit pas à ta place.</p>
+
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Voir des exemples avant de te décider</h2>
           <p>Le plus simple pour juger une boutique clé en main, c&apos;est d&apos;en voir. Parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques créées avec Vigenia</Link>, puis <Link href="/quiz" className="text-accent hover:underline">génère gratuitement l&apos;aperçu de la tienne</Link> pour comparer avec ton idée avant de payer quoi que ce soit.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Clé en main ou créer sa boutique soi-même ?</h2>

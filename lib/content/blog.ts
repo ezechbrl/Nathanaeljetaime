@@ -2422,6 +2422,7 @@ export const POSTS: BlogPost[] = [
       { href: "/generateur-boutique-shopify", label: "Le générateur de boutique Shopify" },
       { href: "/generateur-fiche-produit", label: "Générateur de fiche produit" },
       { href: "/creer-photos-produit-ia", label: "Créer des photos produit avec l'IA" },
+      { href: "/questions/comment-creer-un-site-e-commerce-avec-l-ia", label: "Créer un site e-commerce avec l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify avec l'IA, tu décris ton produit ou tu colles son lien, l'outil génère le nom, le design, les textes, les photos et les pages, tu relis et modifies, puis tu installes la boutique sur ton compte Shopify. L'IA fait gagner des heures ; le produit, les prix et la vente restent à toi.", "Les outils d'IA promettent une boutique Shopify « en un clic ». La réalité est plus nuancée : l'IA fait très bien une grande partie du travail le plus long, mais certaines décisions restent les tiennes. Voici, sans exagérer, ce qu'elle fait et ce qu'elle ne fait pas."] },
