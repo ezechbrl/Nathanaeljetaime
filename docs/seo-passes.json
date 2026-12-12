@@ -1585,6 +1585,27 @@
       "fixes": "3e tour (recherches 49 à 58) : fiche produit pour un cadeau, preuves réelles sans rien inventer (fiche produit qui convertit) ; relecture à voix haute, pas de copie d'un concurrent (description produit IA) ; trois retouches après génération + FAQ Google (outil gratuit de description) ; vérification photo par photo (/creer-photos-produit-ia) ; cohérence des photos, accessoire non fourni (photos produit IA) ; plan de test sur trois semaines, image de célébrité (visuels pub IA) ; lien depuis l'article photos au téléphone",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-12 03:50",
+      "type": "seo-top10",
+      "priority": [
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique → /blog/creer-logo-boutique-en-ligne",
+        "thème shopify → /lexique/theme-shopify",
+        "meilleur thème shopify → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit → /questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify → /questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
