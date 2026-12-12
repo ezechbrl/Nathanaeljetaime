@@ -1606,6 +1606,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-12 06:55",
+      "type": "seo-top10",
+      "priority": [
+        "page d'accueil shopify → /questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "ajouter des avis sur shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
