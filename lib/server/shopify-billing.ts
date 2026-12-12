@@ -134,7 +134,8 @@ export async function syncFromShopify(userId: string) {
 
   const info = PLANS.find((x) => x.id === plan);
   if ((user?.plan ?? "free") === "free" && info) {
-    await notifyOwner("💰 Nouvelle vente Vigenia", saleMessage(user?.email ?? "Un client", info.name, `${formatMoney(amount, p?.price?.currencyCode ?? "EUR")}/${interval === "year" ? "an" : "mois"}${pct ? " avec l'offre −50 %" : off ? " avec le prix liste d'attente" : ""}`));
+    // Boutique de développement : paiement de test, rien n'est débité. On le dit clairement dans la notification.
+    await notifyOwner(sub.test ? "🧪 Paiement de TEST (rien n'est débité)" : "💰 Nouvelle vente Vigenia", saleMessage(user?.email ?? "Un client", info.name, `${formatMoney(amount, p?.price?.currencyCode ?? "EUR")}/${interval === "year" ? "an" : "mois"}${pct ? " avec l'offre −50 %" : off ? " avec le prix liste d'attente" : ""}`));
   }
   // Historique pour le tableau de bord du fondateur (les charges de test ne comptent pas).
   if (!sub.test) {
@@ -143,7 +144,7 @@ export async function syncFromShopify(userId: string) {
     if (sub.currentPeriodEnd) await logRevenue({ user_id: userId, kind: "payment", plan, amount_cents: amount, currency, external_id: `pay:${sub.id}:${sub.currentPeriodEnd}` });
   }
   // Nouvelle période payée : commission d'affiliation (12 premiers mois).
-  if (sub.currentPeriodEnd && sub.currentPeriodEnd !== before?.current_period_end) await creditAffiliate(userId, user?.referred_by ?? null, amount, `${sub.id}:${sub.currentPeriodEnd}`);
+  if (!sub.test && sub.currentPeriodEnd && sub.currentPeriodEnd !== before?.current_period_end) await creditAffiliate(userId, user?.referred_by ?? null, amount, `${sub.id}:${sub.currentPeriodEnd}`);
 }
 
 async function logRevenue(row: { user_id: string; kind: "new" | "payment" | "cancel"; plan: PlanId; amount_cents?: number; currency?: string; external_id: string }) {
