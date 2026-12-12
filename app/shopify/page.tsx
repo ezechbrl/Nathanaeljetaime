@@ -72,6 +72,23 @@ export default function ShopifyApp() {
     try { then(await call<{ url?: string }>("POST", body)); } catch (e) { setError((e as Error).message); } finally { setBusy(null); }
   };
   const go = (id: string, body: object) => act(id, body, (r) => r.url && top(r.url));
+  // Publication : on attend la fin réelle (suivi de la tâche) avant d'annoncer « publiée ».
+  const publish = (s: Store) => act(`pub-${s.id}`, { action: "publish", storeId: s.id }, async (r) => {
+    const name = s.name || "Ta boutique";
+    setNotice(`${s.published ? "Republication" : "Publication"} en cours… (environ 1 minute, garde cette page ouverte)`);
+    void load();
+    const jobId = (r as { jobId?: string }).jobId;
+    if (!jobId) return;
+    for (let i = 0; i < 120; i++) {
+      await new Promise((ok) => setTimeout(ok, 3000));
+      const j = await call<{ status: string; error: string | null }>("POST", { action: "job", jobId }).catch(() => null);
+      if (!j || j.status === "queued" || j.status === "running") continue;
+      if (j.status === "succeeded") setNotice(`C'est fait : « ${name} » a bien été ${s.published ? "republiée" : "publiée"} sur ta boutique Shopify (produit et pages).`);
+      else { setNotice(null); setError(j.error || "La publication a échoué. Réessaie."); }
+      void load();
+      return;
+    }
+  });
   const openEditor = (next = "/app") => act("login", { action: "login", next }, (r) => r.url && tab(r.url));
 
   if (!state) {
@@ -156,7 +173,7 @@ export default function ShopifyApp() {
                   )}
                   {s.status !== "locked" && s.status !== "publishing" && s.status !== "generating" && (
                     <Button size="sm" variant={s.published ? "secondary" : "primary"} disabled={!!busy}
-                      onClick={() => act(`pub-${s.id}`, { action: "publish", storeId: s.id }, () => { setNotice("Publication lancée : ton produit et tes pages arrivent dans ta boutique."); void load(); })}>
+                      onClick={() => publish(s)}>
                       {busy === `pub-${s.id}` ? <Spinner /> : null}{s.published ? "Republier" : "Publier dans ma boutique"}
                     </Button>
                   )}

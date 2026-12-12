@@ -31,6 +31,7 @@ const Action = z.discriminatedUnion("action", [
   z.object({ action: z.literal("buy"), kind: z.enum(["single", "lifetime", "extend"]), storeId: z.string().uuid().optional(), adPack: z.boolean().optional() }),
   z.object({ action: z.literal("confirm"), chargeId: z.string().regex(/^\d+$/), kind: z.enum(["single", "lifetime", "extend"]), storeId: z.string().uuid().optional(), adPack: z.boolean().optional() }),
   z.object({ action: z.literal("publish"), storeId: z.string().uuid() }),
+  z.object({ action: z.literal("job"), jobId: z.string().uuid() }),
 ]);
 
 export const POST = route(async (req) => {
@@ -71,7 +72,14 @@ export const POST = route(async (req) => {
       await db().from("stores").update({ status: "publishing", shop_connection_id: connectionId }).eq("id", store.id);
       const job = await createJob(store.id, user.id, "publish", PUBLISH_STEPS, { publishTheme: false });
       after(() => runPublish(job, { ...store, shop_connection_id: connectionId }));
-      return json({ ok: true }, 202);
+      return json({ ok: true, jobId: job.id }, 202);
+    }
+    case "job": {
+      // Suivi d'une publication lancée depuis l'app : l'app attend la fin pour dire « publiée » seulement si c'est vrai.
+      const job = must(await db().from("jobs").select("status, error, created_at").eq("id", input.jobId).eq("user_id", user.id).maybeSingle()) as { status: string; error: string | null; created_at: string } | null;
+      if (!job) throw new HttpError(404, "not_found", "Publication introuvable.");
+      const stuck = (job.status === "queued" || job.status === "running") && Date.now() - new Date(job.created_at).getTime() > 10 * 60_000;
+      return json({ status: stuck ? "failed" : job.status, error: stuck ? "La publication a été interrompue. Réessaie." : job.error });
     }
   }
 });
