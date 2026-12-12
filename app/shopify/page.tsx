@@ -170,6 +170,7 @@ export default function ShopifyApp() {
 
       <Card title="Ajouter les sections Vigenia à ton thème" icon={Palette}>
         <p className="text-sm text-fg-muted">Après la publication, ajoute nos sections dans l&apos;éditeur de thème Shopify. Elles reprennent les textes, photos et avis de ta boutique Vigenia.</p>
+        <p className="mt-2 text-xs text-fg-faint">Clique une seule fois sur chaque carte : chaque clic ajoute une nouvelle copie de la section. Pense à « Enregistrer » dans l&apos;éditeur de thème.</p>
         <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {sections.map((x) => (
             <button key={x.title} type="button" onClick={() => top(x.href)}
