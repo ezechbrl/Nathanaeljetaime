@@ -16,7 +16,18 @@ import type { UserRow } from "./auth";
 
 type PaidPlan = "pro" | "agency";
 const NAMES: Record<PaidPlan, string> = { pro: "Vigenia Starter", agency: "Vigenia Pro" };
-const planOfName = (name: string): PaidPlan | null => (name === NAMES.agency ? "agency" : name === NAMES.pro ? "pro" : null);
+// Nom affiché par Shopify sur la page « Approuver l'abonnement » et sur la facture : le seul texte que l'app contrôle.
+// Il reprend les vraies limites de l'offre (lib/content/pricing.ts).
+const perks = (id: PaidPlan) => {
+  const l = PLANS.find((p) => p.id === id)!.limits;
+  const n = (v: string) => parseInt(v, 10);
+  return id === "agency"
+    ? `3 boutiques Shopify, ${n(l.images)} photos et ${n(l.conversations)} messages IA par mois, support prioritaire`
+    : `boutiques illimitées, ${n(l.images)} photos et ${n(l.conversations)} messages IA par mois`;
+};
+const fullName = (id: PaidPlan) => `${NAMES[id]} · ${perks(id)}`;
+// Les anciens abonnements portent le nom court : on reconnaît l'offre au début du nom.
+const planOfName = (name: string): PaidPlan | null => (name.startsWith(NAMES.agency) ? "agency" : name.startsWith(NAMES.pro) ? "pro" : null);
 export const USD_PER_EUR = 1.1; // boutiques facturées en dollars : prix converti et arrondi
 
 type SubRow = { shopify_subscription_id: string | null; stripe_subscription_id: string | null; current_period_end: string | null; plan: PlanId; test: boolean } | null;
@@ -58,7 +69,7 @@ export async function checkoutUrl(user: UserRow, plan: PaidPlan, interval: "mont
       }
     }`,
     {
-      name: NAMES[plan],
+      name: fullName(plan),
       returnUrl: adminAppUrl(conn.shop, "?billing=1"),
       test,
       lineItems: [{ plan: { appRecurringPricingDetails: {
