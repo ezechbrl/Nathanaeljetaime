@@ -206,7 +206,7 @@ export async function applyOneTimePurchase(p: { userId: string; kind: OneTime; s
     await db().from("users").update({ single_until: new Date(from + EXTEND.days * 86_400_000).toISOString() }).eq("id", userId);
     label = `+${EXTEND.days} jours de retouches`;
   }
-  await notifyOwner(`💰 Nouvelle vente Vigenia${p.live ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", label, formatMoney(p.amountCents, p.currency)));
+  await notifyOwner(`💰 Nouvelle vente Vigenia${p.live ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", label, formatMoney(p.amountCents, p.currency)), { source: /shopify/i.test(p.externalId) ? "shopify" : "stripe" });
   if (p.live) {
     await logRevenue({ user_id: userId, kind: "payment", plan: kind as PlanId, amount_cents: p.amountCents, currency: p.currency, external_id: p.externalId });
     await referralPaid(userId, p.amountCents);
@@ -265,12 +265,12 @@ export async function syncSubscription(sub: Stripe.Subscription) {
   // Arrêt programmé sans réponse à l'enquête : on prévient quand même le fondateur (une seule fois).
   if (sub.cancel_at_period_end && !before?.cancel_at_period_end && !why?.feedback && !why?.comment && sub.livemode) {
     const { error: seen } = await db().from("webhook_events").insert({ id: `notify:ending:${sub.id}` });
-    if (!seen) await notifyOwner("👋 Un client arrête son abonnement", `${user?.email ?? "Un client"} a programmé l'arrêt de son abonnement : il reste payé jusqu'à la fin de la période.`).catch(() => {});
+    if (!seen) await notifyOwner("👋 Un client arrête son abonnement", `${user?.email ?? "Un client"} a programmé l'arrêt de son abonnement : il reste payé jusqu'à la fin de la période.`, { source: "stripe" }).catch(() => {});
   }
   if (sub.cancel_at_period_end && !before?.cancel_at_period_end && (why?.feedback || why?.comment)) {
     try {
       await db().from("cancel_feedback").insert({ user_id: userId, email: user?.email ?? null, plan: before?.plan ?? plan, reason: why.feedback ? `stripe:${why.feedback}` : null, wish: null, details: why.comment || null });
-      await notifyOwner("👋 Un client arrête son abonnement", `${user?.email ?? "Un client"} (via Stripe) : ${cancelLabel(CANCEL_REASONS, why.feedback ? `stripe:${why.feedback}` : null) || "—"}${why.comment ? ` · « ${why.comment.slice(0, 200)} »` : ""}`);
+      await notifyOwner("👋 Un client arrête son abonnement", `${user?.email ?? "Un client"} (via Stripe) : ${cancelLabel(CANCEL_REASONS, why.feedback ? `stripe:${why.feedback}` : null) || "—"}${why.comment ? ` · « ${why.comment.slice(0, 200)} »` : ""}`, { source: "stripe" });
     } catch (e) {
       console.warn("cancel_feedback stripe", e);
     }
@@ -282,14 +282,14 @@ export async function syncSubscription(sub: Stripe.Subscription) {
     const offer = sub.metadata?.offer;
     // Stripe envoie souvent 2 événements presque en même temps (abonnement créé puis mis à jour) : une seule notification.
     const { error: seen } = await db().from("webhook_events").insert({ id: `notify:new:${sub.id}` });
-    if (!seen) await notifyOwner(`💰 Nouvelle vente Vigenia${sub.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", info.name, `${formatMoney(amount ?? 0, "EUR")}/${interval === "year" ? "an" : interval === "quarter" ? "3 mois" : "mois"}${offer === "waitlist" ? " avec le prix spécial" : offer === "upgrade" ? " (1er mois offert, après Ma boutique)" : ""}`));
+    if (!seen) await notifyOwner(`💰 Nouvelle vente Vigenia${sub.livemode ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", info.name, `${formatMoney(amount ?? 0, "EUR")}/${interval === "year" ? "an" : interval === "quarter" ? "3 mois" : "mois"}${offer === "waitlist" ? " avec le prix spécial" : offer === "upgrade" ? " (1er mois offert, après Ma boutique)" : ""}`), { source: "stripe" });
     if (sub.livemode && before?.stripe_subscription_id !== sub.id) {
       await logRevenue({ user_id: userId, kind: "new", plan, amount_cents: amount ?? 0, currency: "EUR", external_id: `new:${sub.id}` });
       // La facture payée arrive souvent juste avant : son paiement a été noté avec l'ancien plan (« free »).
       await db().from("revenue_events").update({ plan }).eq("user_id", userId).eq("kind", "payment").eq("plan", "free");
     }
   } else if (was !== "free" && plan === "free") {
-    await notifyOwner("Abonné parti", `${user?.email ?? "Un client"} a arrêté son abonnement Vigenia.`);
+    await notifyOwner("Abonné parti", `${user?.email ?? "Un client"} a arrêté son abonnement Vigenia.`, { source: "stripe" });
     if (sub.livemode && !before?.test && before?.plan && before.plan !== "free") await logRevenue({ user_id: userId, kind: "cancel", plan: before.plan, external_id: `cancel:${sub.id}` });
   }
 }

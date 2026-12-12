@@ -1,6 +1,10 @@
 import { z } from "zod";
 import { noContent, route } from "@/lib/server/http";
+import { isOwnerEmail } from "@/lib/server/owner";
 import { authClient, db } from "@/lib/server/supabase";
+
+// Comptes du fondateur et de test (et évaluateurs Shopify) : leurs visites ne comptent pas, ni dans « En direct ».
+const TEST_ACCOUNT = /^(ezechiel\.barrellon|zouzou\.barrellon)|@shopify\.com$/i;
 
 // Mesure d'audience anonyme : chaque onglet ouvert envoie son identifiant de session (aléatoire,
 // gardé le temps de la visite seulement) toutes les 30 s. Sert aux chiffres « en ce moment », « visites » et audience.
@@ -36,8 +40,12 @@ async function linkUser(req: Request, sid: string, vid?: string) {
     const { data } = await (await authClient()).auth.getUser();
     const id = data.user?.id;
     if (!id) return;
-    await db().from("site_sessions").update({ user_id: id }).eq("id", sid);
-    if (vid) await db().from("site_sessions").update({ user_id: id }).eq("visitor", vid).is("user_id", null);
+    const email = data.user?.email ?? "";
+    const mine = TEST_ACCOUNT.test(email) || isOwnerEmail(email);
+    await db().from("site_sessions").update({ user_id: id, ...(mine && { excluded: true }) }).eq("id", sid);
+    if (vid) await db().from("site_sessions").update({ user_id: id, ...(mine && { excluded: true }) }).eq("visitor", vid).is("user_id", null);
+    // Même navigateur, visites d'avant la connexion : retirées aussi.
+    if (vid && mine) await db().from("site_sessions").update({ excluded: true }).eq("visitor", vid);
   } catch {
     // mesure d'audience : jamais bloquante
   }

@@ -22,7 +22,8 @@ self.addEventListener("push", (event) => {
     for (const c of await self.clients.matchAll({ type: "window", includeUncontrolled: true })) c.postMessage("refresh");
     await self.registration.showNotification(data.title || "Vigenia", {
       body: data.body || "",
-      icon: "/brand/icon-192.png",
+      // Logo Shopify ou Stripe pour une vente (Android, ordinateur). Sur iPhone, Apple affiche toujours l'icône de l'app.
+      icon: data.icon || "/brand/icon-192.png",
       badge: "/brand/icon-192.png",
       data: { url: "/ventes" },
     });
