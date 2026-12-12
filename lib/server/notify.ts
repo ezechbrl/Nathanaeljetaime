@@ -9,8 +9,8 @@ export type SaleSource = "shopify" | "stripe";
 const LOGO: Record<SaleSource, string> = { shopify: "/brand/notif-shopify.png", stripe: "/brand/notif-stripe.png" };
 const SOURCE_NAME: Record<SaleSource, string> = { shopify: "Shopify", stripe: "Stripe" };
 // Un titre de notification ne peut contenir que du texte : un emoji proche de chaque logo remplace le 💰
-// (sac de courses pour Shopify, carte bancaire pour Stripe).
-const SOURCE_EMOJI: Record<SaleSource, string> = { shopify: "🛍️", stripe: "💳" };
+// (sac d'argent pour Shopify, billets pour Stripe).
+const SOURCE_EMOJI: Record<SaleSource, string> = { shopify: "💰", stripe: "💵" };
 
 // Notifications sur le téléphone du fondateur (nouvel abonné, désabonnement).
 // - Pushover (PUSHOVER_APP_TOKEN + PUSHOVER_USER_KEY) : son « caisse enregistreuse » ;
