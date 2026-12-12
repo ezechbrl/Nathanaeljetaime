@@ -35,6 +35,7 @@ const FAQ = [
   { q: "Quelle différence entre un générateur de boutique et une boutique clé en main ?", a: "Avec un générateur, tu pilotes : tu donnes ton produit, tu demandes les retouches et tu installes toi-même. Une boutique clé en main est livrée déjà terminée. Vigenia combine les deux : le générateur crée la boutique, que tu reçois prête à installer et à vendre." },
   { q: "Peut-on utiliser le générateur sur téléphone ?", a: "Oui pour créer la boutique et parcourir l'aperçu. L'installation dans Shopify se fait plus facilement depuis un ordinateur, en suivant le guide pas à pas." },
   { q: "Le générateur convient-il pour vendre des créations faites main ?", a: "Oui. Au lieu d'un lien, décris ta création en deux lignes : matière, taille, pour qui. Une fois la boutique installée, remplace les images par des photos de tes vraies pièces depuis ton administration Shopify, pour que chaque client voie exactement ce qu'il recevra." },
+  { q: "Ce générateur de boutique e-commerce marche-t-il avec Wix ou WooCommerce ?", a: "Non. Vigenia crée et installe des boutiques Shopify uniquement. Si tu hésites encore entre les plateformes, compare-les d'abord, puis reviens au générateur une fois ton choix fait." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -121,6 +122,16 @@ export default function ShopifyStoreGeneratorPage() {
             <li>Tu veux tester un nouveau produit sur une boutique dédiée, sans y passer des semaines</li>
           </ul>
           <p>Il convient moins si tu dois mettre en ligne un catalogue de centaines de références dès le départ, ou si tu veux un design entièrement sur mesure réalisé par un développeur.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Du générateur à ta boutique Shopify en ligne : les étapes</h2>
+          <ol className="list-decimal space-y-1 pl-5">
+            <li>Tu donnes ton idée ou le lien de ton produit, et le générateur crée l&apos;aperçu.</li>
+            <li>Tu relis tout et demandes les changements voulus, en une phrase à chaque fois.</li>
+            <li>Tu crées ton compte Shopify, ou tu ouvres celui que tu as déjà.</li>
+            <li>Tu installes la boutique sur ce compte en deux étapes guidées.</li>
+            <li>Tu règles le paiement, la livraison et tes pages légales, puis tu ouvres la boutique.</li>
+          </ol>
+          <p>La boutique reste sur ton compte Shopify : c&apos;est toi qui en gardes le contrôle et qui encaisses les ventes.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
           <p>L&apos;aperçu de ta boutique est gratuit, sans carte bancaire. Pour la débloquer, tu choisis entre « Ma boutique » à 39 € une seule fois, l&apos;abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
