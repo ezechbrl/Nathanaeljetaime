@@ -1430,7 +1430,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Comment créer une boutique en ligne quand on débute : les 8 étapes dans l'ordre, du produit à la première commande, le budget à prévoir et les erreurs.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     readingMinutes: 11,
     links: [
       { href: "/blog/quoi-vendre-en-ligne", label: "Quoi vendre en ligne quand on débute ?" },
@@ -1538,6 +1538,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Quels moyens de paiement proposer au départ", paragraphs: ["Tes clients doivent pouvoir payer comme ils en ont l'habitude. Pour démarrer, l'essentiel tient en peu de choses :"], list: ["La carte bancaire, indispensable", "Un paiement rapide sur téléphone, comme Apple Pay ou Google Pay", "PayPal, que certains acheteurs préfèrent pour ne pas saisir leur carte", "Une commande test réelle pour vérifier que l'argent arrive bien sur ton compte"] },
       { heading: "Les questions que tes premiers clients vont te poser", paragraphs: ["Avant même d'acheter, les visiteurs d'une nouvelle boutique se posent presque toujours les mêmes questions. Si les réponses sont déjà sur la fiche produit, tu évites qu'ils partent chercher ailleurs :"], list: ["Quand vais-je recevoir ma commande ?", "Et si le produit ne me plaît pas, puis-je le renvoyer ?", "Qui se cache derrière cette boutique, et comment la contacter ?", "Le paiement est-il sécurisé ?", "Quelle taille, quelle compatibilité ou quel modèle choisir ?"] },
       { heading: "Créer une boutique en ligne pour vendre ce que tu fabriques", paragraphs: ["Si tu vends tes propres créations, ta boutique doit tenir compte de ton rythme de fabrication. Indique clairement le délai de préparation avant l'expédition, limite les quantités affichées à ce que tu peux vraiment produire, et précise que deux pièces faites main peuvent légèrement différer.", "Tes photos sont aussi ton meilleur argument : montre la matière de près, une pièce en cours de fabrication et l'objet utilisé au quotidien. Pour les règles qui s'appliquent à ton activité, renseigne-toi sur service-public.fr."] },
+      { heading: "Créer une boutique en ligne avec un seul produit : la bonne idée pour débuter ?", paragraphs: ["Pour une première boutique, un seul produit simplifie presque tout : une fiche produit très soignée, des photos cohérentes, un seul fournisseur à suivre et un message facile à comprendre. Tu apprends le métier sans te disperser."], list: ["La page d'accueil présente directement le produit et le problème qu'il règle", "La fiche produit répond à toutes les questions, avec des photos sous plusieurs angles", "Les pages Livraison, Retours et Contact restent indispensables, même avec un seul article", "Un deuxième produit vient quand le premier se vend, de préférence complémentaire du premier"] },
       { heading: "Questions fréquentes pour créer sa boutique en ligne", paragraphs: [
           "Peut-on créer une boutique en ligne sans savoir coder ? Oui. Les plateformes comme Shopify se règlent avec des menus et des boutons, et un outil comme Vigenia prépare même les textes, le design et les photos.",
           "Quelle plateforme choisir pour une première boutique ? Une plateforme simple qui gère le paiement et les commandes pour toi ; Shopify est la plus utilisée, et la plus simple pour démarrer sans technique.",
@@ -1646,7 +1647,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Le dropshipping, c'est quoi ? Vendre sans stock, ton fournisseur expédie au client : fonctionnement, exemple, coûts, avantages, limites et règles en France.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-11",
+    updated: "2026-12-13",
     readingMinutes: 10,
     links: [
       { href: "/questions/est-ce-que-le-dropshipping-est-legal-en-france", label: "Le dropshipping est-il légal en France ?" },
@@ -1744,6 +1745,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Le dropshipping est-il fait pour toi ?", paragraphs: ["Avant de te lancer, réponds honnêtement à quelques questions. As-tu quelques heures par semaine à y consacrer régulièrement ? Acceptes-tu de répondre à des clients mécontents quand un colis prend du retard ? Es-tu prêt à filmer et publier des vidéos sans résultat immédiat ? Sais-tu suivre tes dépenses précisément ? Si la plupart des réponses sont oui, le dropshipping peut être une bonne école ; sinon, mieux vaut le savoir avant de dépenser."] },
       { heading: "Le dropshipping vu par le client", paragraphs: ["Pour l'acheteur, une boutique en dropshipping ressemble à n'importe quelle boutique en ligne : il commande et paie sur ton site, reçoit un e-mail de confirmation puis un numéro de suivi. Le colis arrive de l'entrepôt du fournisseur, souvent sans facture papier ni publicité dedans.", "Ce que le client attend, c'est que la promesse soit tenue : le délai annoncé, un produit conforme aux photos et une réponse rapide s'il a une question. Qu'il y ait un stock chez toi ou non, c'est toi qu'il tient pour responsable."] },
       { heading: "Dropshipping : qui fait quoi ?", paragraphs: ["Le partage des rôles en une liste :"], list: ["Toi : la boutique, les prix, les vidéos, les réponses aux clients, les remboursements", "Le fournisseur : le stock, l'emballage et l'envoi du colis", "Le transporteur : l'acheminement et le numéro de suivi", "La plateforme de boutique : le site, le paiement en ligne et le suivi des commandes", "Le client : la commande, et parfois une question ou un retour"] },
+      { heading: "Le dropshipping en 3 situations concrètes", paragraphs: ["Pour bien comprendre ce modèle, regarde ce qui se passe quand une commande ne se déroule pas comme prévu. Dans les trois cas, c'est toi que le client contacte, car c'est ta boutique qui lui a vendu le produit."], list: ["Produit arrivé cassé : tu demandes une photo au client, tu le rembourses ou tu renvoies un article, puis tu réclames le remboursement au fournisseur", "Colis bloqué en chemin : tu suis le numéro de suivi, tu contactes le fournisseur et tu tiens le client informé à chaque étape", "Client qui veut changer son adresse : tu dois prévenir le fournisseur avant l'expédition, ce qui demande de surveiller tes messages chaque jour"] },
       { heading: "Questions fréquentes sur le dropshipping", paragraphs: [
           "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
           "Faut-il beaucoup d'argent pour commencer le dropshipping ? Moins qu'avec du stock : un abonnement de boutique, un domaine et un échantillon suffisent pour démarrer. La publicité est facultative au début.",
@@ -2254,7 +2256,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-11",
+    updated: "2026-12-13",
     links: [
       { href: "/questions/faut-il-un-statut-pour-faire-du-dropshipping", label: "Faut-il un statut pour faire du dropshipping ?" },
       { href: "/questions/peut-on-vendre-en-ligne-quand-on-est-mineur", label: "Peut-on vendre en ligne quand on est mineur ?" },
@@ -2267,6 +2269,7 @@ export const POSTS: BlogPost[] = [
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee", label: "Boutique mono produit : bonne idée ?" },
       { href: "/questions/comment-gerer-les-retours-en-dropshipping", label: "Gérer les retours en dropshipping" },
+      { href: "/questions/comment-faire-du-dropshipping-depuis-la-france", label: "Comment faire du dropshipping depuis la France" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour lancer une boutique dropshipping, choisis un produit et un fournisseur fiable, crée une boutique claire centrée sur ce produit, prépare paiements, livraison et pages légales, puis fais venir tes premiers visiteurs avec des vidéos gratuites. Compte quelques semaines, et souvent plusieurs tests avant un produit qui marche.", "Le dropshipping, c'est vendre un produit sans le stocker : quand un client commande sur ta boutique, ton fournisseur l'expédie directement chez lui. C'est une façon accessible de démarrer, mais ce n'est pas de l'argent facile. Voici un plan réaliste sur 4 semaines pour un débutant."] },
@@ -2291,6 +2294,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Dropshipping débutant : quand passer à la publicité ?", paragraphs: ["La publicité payante accélère ce qui marche déjà ; elle ne répare pas une boutique qui ne convertit pas. Attends d'avoir réuni trois conditions : ta marge réelle est calculée avec tous les frais, tes vidéos gratuites ont déjà amené quelques commandes, et tu as fixé à l'avance un budget de test que tu acceptes de perdre. Sans ces trois points, chaque euro dépensé t'apprend peu de choses."] },
       { heading: "Dropshipping débutant : préparer ton premier mois en semaine 0", paragraphs: ["Avant même la semaine 1, quelques heures de préparation évitent de perdre du temps ensuite :"], list: ["Crée une adresse e-mail dédiée à ta boutique", "Ouvre un tableau simple pour noter chaque dépense et chaque vente", "Fixe le budget maximum que tu acceptes de perdre si rien ne marche", "Parle de ton projet à tes parents si tu es mineur, avant toute démarche", "Note trois produits possibles, pour ne pas tout miser sur une seule idée"] },
       { heading: "Les signaux qui montrent que ton lancement avance bien", paragraphs: ["Au début, les ventes ne sont pas le seul indicateur. Certains signes montrent que tu vas dans la bonne direction, même avant la première commande : des visiteurs qui restent sur la fiche produit, des ajouts au panier, des questions précises en commentaire ou en message, des personnes qui enregistrent ou partagent tes vidéos.", "Note-les chaque semaine. S'ils progressent, continue et améliore ce qui bloque encore ; s'ils restent à zéro après plusieurs semaines de vidéos régulières, c'est souvent le produit ou l'angle qu'il faut revoir."] },
+      { heading: "Dropshipping débutant : t'organiser quand tu as cours ou un travail", paragraphs: ["Lancer une boutique à côté de l'école ou d'un emploi est possible si tu découpes le travail en petits créneaux fixes plutôt qu'en longues journées rares."], list: ["Un quart d'heure le matin ou le soir pour les commandes et les messages des clients", "Une ou deux séances plus longues par semaine pour les photos, les vidéos et les améliorations de la boutique", "Des réponses toutes prêtes aux questions fréquentes, pour répondre vite depuis ton téléphone", "Des délais de réponse annoncés honnêtement sur la page Contact", "Si tu es mineur, l'accord et l'aide de tes parents, et les démarches expliquées sur service-public.fr"] },
       { heading: "Questions fréquentes pour débuter en dropshipping", paragraphs: [
         "Quel budget pour débuter ? Prévois au minimum l'abonnement de ta plateforme et un échantillon du produit ; la publicité peut attendre que le produit ait fait ses preuves.",
         "Faut-il un statut pour commencer ? Oui dès que tu vends régulièrement ; service-public.fr détaille les démarches.",

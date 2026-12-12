@@ -33,6 +33,7 @@ const FAQ = [
   { q: "Puis-je créer une boutique dropshipping quand je suis mineur ?", a: "Tu peux préparer la boutique, mais la vente engage : tes parents doivent être impliqués, pour le compte, les paiements et la déclaration de l'activité. Les règles officielles sont sur service-public.fr." },
   { q: "Peut-on créer une boutique dropshipping sans AliExpress ?", a: "Oui. Tu peux coller le lien d'un fournisseur européen, d'un grossiste ou d'un autre site marchand : l'IA construit la boutique autour de ce produit. Avec un fournisseur plus proche, tu pourras afficher des délais plus courts, à vérifier avec ta première commande." },
   { q: "Peut-on vendre les produits de plusieurs fournisseurs dans la même boutique dropshipping ?", a: "Oui. Les colis partiront alors de plusieurs entrepôts, avec des délais différents. Indique le délai sur chaque fiche produit et préviens le client qu'une commande peut arriver en plusieurs fois." },
+  { q: "Peut-on changer de fournisseur après avoir créé sa boutique dropshipping ?", a: "Oui. La boutique t'appartient : tu modifies la fiche produit, le délai de livraison et, si besoin, les photos pour qu'ils correspondent au nouveau fournisseur. Commande d'abord un échantillon chez lui pour vérifier que le produit est le même." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
 ];
 
@@ -125,6 +126,16 @@ export default function DropshippingStorePage() {
             <li>Une page de suivi de commande, pour que le client trouve seul où en est son colis</li>
             <li>La politique de retour, qui précise à quelle adresse renvoyer un article</li>
             <li>Une mention sur la fiche produit si une commande de plusieurs articles peut arriver en plusieurs colis</li>
+          </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping Shopify : tester le fournisseur avant de publier</h2>
+          <p>Ta boutique ne vaut que ce que vaut ton fournisseur. Avant de la rendre publique, vérifie-le comme le ferait un client exigeant :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Commande un échantillon et compare-le aux photos et à la description de ta fiche produit</li>
+            <li>Note le délai réel entre ta commande et la réception, puis affiche ce délai sur ta boutique</li>
+            <li>Envoie-lui une question et regarde combien de temps il met à répondre</li>
+            <li>Vérifie que le numéro de suivi fonctionne jusqu&apos;à la livraison</li>
+            <li>Repère un deuxième fournisseur pour le même produit, au cas où le premier tomberait en rupture</li>
           </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Après la création : lancer ta boutique</h2>
