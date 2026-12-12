@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Ventes",
   manifest: "/ventes.webmanifest",
   appleWebApp: { capable: true, title: "Ventes", statusBarStyle: "black" },
-  icons: { apple: "/brand/ventes-180.png" },
+  icons: { apple: "/brand/ventes-v2-180.png" },
   robots: { index: false, follow: false },
 };
 

@@ -7,7 +7,7 @@
   "background_color": "#05261d",
   "theme_color": "#05261d",
   "icons": [
-    { "src": "/brand/ventes-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/brand/ventes-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "/brand/ventes-v2-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/ventes-v2-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
