@@ -1627,6 +1627,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-12 09:55",
+      "type": "seo-top10",
+      "priority": [
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy → /questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "alternative shopify → /questions/quelles-alternatives-a-shopify",
+        "produit gagnant → /questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant → /questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre → /idees-produits",
+        "quoi vendre en ligne → /blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre → /questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping → /blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france → /questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
