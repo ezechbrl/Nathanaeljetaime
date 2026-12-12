@@ -16,7 +16,8 @@ const SOURCE_NAME: Record<SaleSource, string> = { shopify: "Shopify", stripe: "S
 // Sans configuration, rien n'est envoyé. Une notification ratée ne bloque jamais le reste.
 export async function notifyOwner(rawTitle: string, message: string, opts: { source?: SaleSource } = {}) {
   const sends: Promise<unknown>[] = [];
-  const title = opts.source ? `${rawTitle} · ${SOURCE_NAME[opts.source]}` : rawTitle;
+  // Le canal en premier : sur iPhone, la fin d'un titre long est coupée.
+  const title = opts.source ? `${SOURCE_NAME[opts.source]} · ${rawTitle}` : rawTitle;
   const icon = opts.source ? `${env.appUrl()}${LOGO[opts.source]}` : null;
   const token = process.env.PUSHOVER_APP_TOKEN;
   const user = process.env.PUSHOVER_USER_KEY;
@@ -48,6 +49,8 @@ export async function notifyOwner(rawTitle: string, message: string, opts: { sou
 
 // Ex. « marie@gmail.com vient de s'abonner à Starter (29 €/mois). »
 export const saleMessage = (who: string, planName: string, price: string) => `${who} vient de s'abonner à ${planName} (${price}).`;
+// Paiement unique (« Ma boutique », « À vie », +7 jours) : ce n'est pas un abonnement.
+export const purchaseMessage = (who: string, label: string, price: string) => `${who} vient d'acheter ${label} (${price}).`;
 
 // Push web vers chaque téléphone abonné ; les abonnements expirés (404/410) sont supprimés.
 async function webPush(title: string, body: string, icon: string | null = null) {

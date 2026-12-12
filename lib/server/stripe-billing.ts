@@ -6,7 +6,7 @@ import { formatMoney } from "@/lib/format";
 import { ADPACK, EXTEND, LAUNCH_OFFER, LIFETIME, PLANS, QUARTER, SINGLE, UPGRADE, WAITLIST_PRICES, withOffer } from "@/lib/content/pricing";
 import { env } from "./env";
 import { HttpError } from "./http";
-import { notifyOwner, saleMessage } from "./notify";
+import { notifyOwner, purchaseMessage, saleMessage } from "./notify";
 import { db, must } from "./supabase";
 import { isWaitlistMember } from "./waitlist";
 import { referralPaid } from "./referral";
@@ -206,7 +206,7 @@ export async function applyOneTimePurchase(p: { userId: string; kind: OneTime; s
     await db().from("users").update({ single_until: new Date(from + EXTEND.days * 86_400_000).toISOString() }).eq("id", userId);
     label = `+${EXTEND.days} jours de retouches`;
   }
-  await notifyOwner(`💰 Nouvelle vente Vigenia${p.live ? "" : " (test)"}`, saleMessage(user?.email ?? "Un client", label, formatMoney(p.amountCents, p.currency)), { source: /shopify/i.test(p.externalId) ? "shopify" : "stripe" });
+  await notifyOwner(`💰 Nouvelle vente Vigenia${p.live ? "" : " (test)"}`, purchaseMessage(user?.email ?? "Un client", label, formatMoney(p.amountCents, p.currency)), { source: /shopify/i.test(p.externalId) ? "shopify" : "stripe" });
   if (p.live) {
     await logRevenue({ user_id: userId, kind: "payment", plan: kind as PlanId, amount_cents: p.amountCents, currency: p.currency, external_id: p.externalId });
     await referralPaid(userId, p.amountCents);

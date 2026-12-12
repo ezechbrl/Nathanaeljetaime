@@ -1,5 +1,5 @@
 import { json, route } from "@/lib/server/http";
-import { notifyOwner, saleMessage } from "@/lib/server/notify";
+import { notifyOwner, purchaseMessage, saleMessage } from "@/lib/server/notify";
 import { requireOwner } from "@/lib/server/owner";
 
 export const maxDuration = 60;
@@ -12,7 +12,7 @@ async function send(req: Request) {
   if (delay) await new Promise((r) => setTimeout(r, delay * 1000));
   // Une fausse vente de chaque canal, pour voir le logo Shopify et le logo Stripe.
   await notifyOwner("💰 Nouvelle vente Vigenia (test)", saleMessage("client-test@gmail.com", "Starter", "29 €/mois"), { source: "shopify" });
-  await notifyOwner("💰 Nouvelle vente Vigenia (test)", saleMessage("client-test@gmail.com", "Ma boutique", "39 €"), { source: "stripe" });
+  await notifyOwner("💰 Nouvelle vente Vigenia (test)", purchaseMessage("client-test@gmail.com", "Ma boutique", "39 €"), { source: "stripe" });
   return json({ ok: true, sent: Boolean(process.env.NTFY_TOPIC || process.env.PUSHOVER_USER_KEY || process.env.VAPID_PRIVATE_KEY) });
 }
 
