@@ -8,6 +8,9 @@ import { db } from "./supabase";
 export type SaleSource = "shopify" | "stripe";
 const LOGO: Record<SaleSource, string> = { shopify: "/brand/notif-shopify.png", stripe: "/brand/notif-stripe.png" };
 const SOURCE_NAME: Record<SaleSource, string> = { shopify: "Shopify", stripe: "Stripe" };
+// Un titre de notification ne peut contenir que du texte : un emoji proche de chaque logo remplace le 💰
+// (sac de courses pour Shopify, carte bancaire pour Stripe).
+const SOURCE_EMOJI: Record<SaleSource, string> = { shopify: "🛍️", stripe: "💳" };
 
 // Notifications sur le téléphone du fondateur (nouvel abonné, désabonnement).
 // - Pushover (PUSHOVER_APP_TOKEN + PUSHOVER_USER_KEY) : son « caisse enregistreuse » ;
@@ -17,7 +20,7 @@ const SOURCE_NAME: Record<SaleSource, string> = { shopify: "Shopify", stripe: "S
 export async function notifyOwner(rawTitle: string, message: string, opts: { source?: SaleSource } = {}) {
   const sends: Promise<unknown>[] = [];
   // Le canal en premier : sur iPhone, la fin d'un titre long est coupée.
-  const title = opts.source ? `${SOURCE_NAME[opts.source]} · ${rawTitle}` : rawTitle;
+  const title = opts.source ? `${SOURCE_EMOJI[opts.source]} ${SOURCE_NAME[opts.source]} · ${rawTitle.replace(/^💰\s*/u, "")}` : rawTitle;
   const icon = opts.source ? `${env.appUrl()}${LOGO[opts.source]}` : null;
   const token = process.env.PUSHOVER_APP_TOKEN;
   const user = process.env.PUSHOVER_USER_KEY;
