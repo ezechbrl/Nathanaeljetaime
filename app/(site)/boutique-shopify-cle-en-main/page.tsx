@@ -37,6 +37,7 @@ const FAQ = [
   { q: "Boutique clé en main ou créer sa boutique soi-même ?", a: "Seul, tu ne paies que ton temps, mais il faut écrire les textes, faire les photos et tout régler. Clé en main, tu gagnes ce temps de construction. Si tu débutes, l'aperçu gratuit de Vigenia te permet de comparer avant de décider." },
   { q: "Peut-on modifier une boutique clé en main après ?", a: "Oui. Sur ton compte Shopify, tout reste modifiable : textes, couleurs, photos, prix. Avec Vigenia, tu peux aussi demander les changements à l'IA en une phrase." },
   { q: "Ma boutique disparaît-elle si j'arrête Vigenia ?", a: "Non. Comme elle est installée sur ton compte Shopify, elle continue d'exister sans Vigenia : produits, pages, commandes et clients sont conservés. Pour qu'elle reste en ligne, seul ton abonnement Shopify doit rester actif." },
+  { q: "Une boutique Shopify clé en main est-elle adaptée à la vente en France ?", a: "Les textes de Vigenia sont écrits en français pour ta clientèle. Il te reste à régler dans Shopify la devise, les zones et les frais de livraison, et à compléter les informations obligatoires de ta boutique avec tes propres coordonnées, en t'appuyant sur service-public.fr." },
   { q: "Faut-il donner son mot de passe Shopify ?", a: "Non, jamais. Avec Vigenia, c'est toi qui importes les fichiers de ta boutique dans ton administration Shopify. Méfie-toi de tout prestataire qui te demande ton mot de passe : sur Shopify, un collaborateur s'ajoute avec son propre accès, sans partager le tien." },
   { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
 ];
@@ -192,6 +193,16 @@ export default function TurnkeyPage() {
             <li>Quel budget acceptes-tu de dépenser pour faire venir tes premiers visiteurs, sans mettre en danger ton argent ?</li>
           </ul>
           <p>Si tu hésites encore sur le produit, commence par là : une boutique clé en main met en valeur un produit, elle ne le choisit pas à ta place.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify clé en main : relire les textes avant de publier</h2>
+          <p>Une boutique livrée prête à vendre reste une boutique à ton nom : chaque phrase t&apos;engage auprès de tes clients. Avant de la publier, relis-la en cherchant ces points précis :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Le délai de livraison annoncé correspond à celui que ton fournisseur t&apos;a confirmé.</li>
+            <li>La matière, les dimensions et le contenu du colis sont exacts.</li>
+            <li>Aucune promesse que tu ne peux pas tenir : résultat garanti, livraison express, retour sans condition.</li>
+            <li>Les pages Livraison, Retours et Contact reprennent tes vraies règles et ton adresse de contact.</li>
+          </ul>
+          <p>Pour les informations obligatoires d&apos;une boutique en ligne, appuie-toi sur <a href="https://www.service-public.fr/professionnels-entreprises" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">service-public.fr</a>, et pour comparer avec d&apos;autres façons de faire, lis <Link href="/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir" className="text-accent hover:underline">boutique clé en main ou créer soi-même</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Voir des exemples avant de te décider</h2>
           <p>Le plus simple pour juger une boutique clé en main, c&apos;est d&apos;en voir. Parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques créées avec Vigenia</Link>, puis <Link href="/quiz" className="text-accent hover:underline">génère gratuitement l&apos;aperçu de la tienne</Link> pour comparer avec ton idée avant de payer quoi que ce soit.</p>

@@ -1690,6 +1690,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-12 18:50",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique en ligne avec l'ia → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "boutique en ligne ia gratuite → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "site e-commerce ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer un site e-commerce avec l'ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic → /questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main → /boutique-shopify-cle-en-main",
+        "boutique clé en main → /questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
