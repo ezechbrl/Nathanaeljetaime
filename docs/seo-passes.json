@@ -1648,6 +1648,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-12 12:55",
+      "type": "seo-top10",
+      "priority": [
+        "première vente shopify → /blog/premiere-vente-shopify",
+        "trouver ses premiers clients → /blog/trouver-premiers-clients-boutique-en-ligne",
+        "vendre sur tiktok → /blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping → /questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram → /blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify → /blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify → /questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify → /questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify → /questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune → /questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

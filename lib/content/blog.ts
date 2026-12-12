@@ -259,7 +259,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-28",
     readingMinutes: 7,
-    updated: "2026-12-11",
+    updated: "2026-12-12",
     links: [
       { href: "/questions/comment-vendre-sur-instagram-avec-sa-boutique-en-ligne", label: "Vendre sur Instagram : la réponse courte" },
       { href: "/questions/shopify-ou-boutique-sur-instagram-que-choisir", label: "Shopify ou boutique sur Instagram ?" },
@@ -306,6 +306,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Un plan sur 30 jours pour vendre sur Instagram", paragraphs: ["Un premier mois simple et tenable :"], list: ["Semaine 1 : compte professionnel, bio, stories à la une, et trois Reels qui montrent le produit en action", "Semaine 2 : trois Reels de plus, des stories avec sondages pour connaître les attentes de ton public", "Semaine 3 : une publication en collaboration avec un petit créateur et des réponses en story aux questions reçues", "Semaine 4 : bilan des Reels qui ont amené des visites sur la boutique, puis le même rythme le mois suivant"] },
       { heading: "Écrire des légendes Instagram qui donnent envie d'acheter", paragraphs: ["La légende complète l'image : elle dit ce que la photo ne montre pas. La première ligne est la seule visible sans toucher « plus » ; mets-y le bénéfice ou une question qui parle à ton client.", "Ensuite, une ou deux phrases concrètes sur l'usage, un détail qui rassure (livraison, matière, garantie) et une seule invitation claire, comme « lien dans la bio » ou « écris-moi pour ta taille ». Quelques hashtags précis de ton univers suffisent."] },
       { heading: "Mesurer ce qu'Instagram t'apporte vraiment", paragraphs: ["Les mentions « j'aime » ne paient pas. Regarde dans les statistiques du compte combien de personnes touchent le lien de ta bio, puis dans Shopify les visites et les commandes venues d'Instagram. Si une publication attire beaucoup de réactions mais aucune visite, l'accroche plaît mais l'invitation à acheter n'est pas claire."] },
+      { heading: "Les stories à la une : ta FAQ sur Instagram", paragraphs: ["Les mêmes questions reviennent en message : le délai de livraison, la taille, les retours, la façon de commander. Crée une story qui répond à chacune, puis range-les dans des stories à la une sous ta bio, avec des titres courts comme « Livraison », « Tailles » ou « Avis ».", "Le visiteur trouve ses réponses sans t'écrire, et tu peux renvoyer vers ces stories quand une question revient."] },
       { heading: "Questions fréquentes sur la vente sur Instagram", paragraphs: [
         "Faut-il beaucoup d'abonnés pour vendre sur Instagram ? Non. Un petit compte avec des abonnés intéressés par ton univers vend mieux qu'un gros compte qui te suit par hasard.",
         "Faut-il payer de la publicité sur Instagram ? Pas au début. Commence par des Reels gratuits ; la publicité devient utile quand tu sais quelles vidéos marchent et que ta marge le permet.",
@@ -885,7 +886,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-27",
     readingMinutes: 10,
-    updated: "2026-12-11",
+    updated: "2026-12-12",
     links: [
       { href: "/blog/vendre-sur-tiktok-boutique-en-ligne", label: "Vendre sur TikTok avec sa boutique" },
       { href: "/questions/comment-avoir-ses-premieres-ventes-sur-shopify", label: "Avoir ses premières ventes sur Shopify" },
@@ -896,6 +897,7 @@ export const POSTS: BlogPost[] = [
       { href: "/blog/premiere-vente-shopify", label: "Faire sa première vente sur Shopify" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/questions/comment-augmenter-ses-ventes-sur-shopify", label: "Augmenter ses ventes sur Shopify" },
+      { href: "/questions/comment-ameliorer-sa-boutique-shopify", label: "Améliorer sa boutique Shopify" },
     ],
     sections: [
       { paragraphs: [
@@ -943,6 +945,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Le message à envoyer à ton entourage", paragraphs: ["Un message court et honnête marche mieux qu'une publicité : « Je viens de lancer ma boutique, [nom], qui vend [produit] pour [public]. Tu pourrais y jeter un œil et me dire ce qui te ferait hésiter à acheter ? Et si tu connais quelqu'un que ça pourrait intéresser, n'hésite pas à lui transférer. » Tu récoltes des remarques utiles, et parfois tes premières commandes."] },
       { heading: "Trouver ses premiers clients près de chez toi", paragraphs: ["Une boutique en ligne peut aussi démarrer en local. Un commerce de ton quartier qui vend des produits proches du tien acceptera parfois quelques pièces en dépôt, ou un présentoir avec un lien vers ta boutique. Un club de sport, une association ou un salon de coiffure peuvent devenir des relais si ton produit sert leurs membres ou leurs clients.", "Prépare un petit carton avec l'adresse de ta boutique et un code de réduction réservé à ce lieu : tu sauras exactement combien de commandes il t'apporte."] },
       { heading: "Répondre vite aux premiers messages", paragraphs: ["Les premiers visiteurs posent souvent la même question avant d'acheter : le délai, la taille, la matière, la compatibilité. Une réponse rapide et précise transforme une hésitation en commande."], list: ["Active les notifications des messages sur ton téléphone", "Prépare des réponses types pour les cinq questions les plus courantes, puis personnalise-les", "Ajoute chaque question reçue dans la FAQ de ta fiche produit", "Termine ta réponse par le lien direct vers le produit"] },
+      { heading: "Demander l'avis de ceux qui n'ont pas acheté", paragraphs: ["Tes premiers visiteurs qui repartent sans acheter savent ce qui les a retenus. Quand quelqu'un te pose une question en message ou commente une vidéo sans commander, demande-lui simplement ce qui l'a fait hésiter : le prix, le délai, un doute sur la taille, la confiance dans la boutique.", "Trois ou quatre réponses suffisent souvent à repérer le frein principal. Corrige-le sur ta fiche produit avant de chercher plus de visiteurs."] },
       { heading: "Questions fréquentes sur les premiers clients", paragraphs: [
         "Faut-il payer de la publicité pour avoir ses premiers clients ? Pas forcément : les vidéos courtes, les communautés et le bouche-à-oreille fonctionnent sans budget, mais demandent du temps.",
         "Mes amis peuvent-ils être mes premiers clients ? Oui, et leurs avis honnêtes et leurs photos rassurent les suivants. Ne leur demande jamais de faux avis.",
@@ -2011,7 +2014,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-24",
     readingMinutes: 10,
-    updated: "2026-12-11",
+    updated: "2026-12-12",
     links: [
       { href: "/outils-gratuits/idees-videos-tiktok", label: "Idées de vidéos TikTok pour ton produit" },
       { href: "/questions/comment-faire-une-video-tiktok-qui-donne-envie-d-acheter", label: "Une vidéo TikTok qui donne envie d'acheter" },
@@ -2070,6 +2073,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Les chiffres à regarder dans les statistiques TikTok", paragraphs: ["Avec un compte professionnel, chaque vidéo a ses statistiques. Pour vendre, quatre indicateurs suffisent :"], list: ["Le temps de visionnage moyen : il dit si ton accroche retient les gens", "Le nombre de vues venues de la page Pour toi : il montre si TikTok diffuse ta vidéo au-delà de tes abonnés", "Les visites de ton profil après la vidéo : le signe d'un vrai intérêt", "Les visites sur ta boutique venues de TikTok, lues dans les statistiques de Shopify"] },
       { heading: "Décliner une vidéo TikTok qui a marché", paragraphs: ["Quand une vidéo fait nettement mieux que les autres, ne passe pas tout de suite à autre chose : c'est un signal à exploiter. Garde ce qui a marché et change un seul élément à la fois."], list: ["La même accroche avec d'autres images du produit", "Les mêmes images avec une autre première phrase", "Une réponse en vidéo au commentaire le plus fréquent", "Une version plus longue qui montre le produit en détail", "Note chaque déclinaison et ses résultats pour savoir quel élément faisait la différence"] },
       { heading: "Faire présenter ton produit par d'autres créateurs", paragraphs: ["Un créateur de ton univers parle à un public qui lui fait déjà confiance. Commence par de petits comptes actifs, dont les commentaires sont de vrais échanges : envoie-leur un message personnel et propose le produit en échange d'une vidéo honnête, sans leur imposer de texte.", "Si la vidéo est faite en échange d'un produit ou d'une rémunération, elle doit être présentée comme une collaboration commerciale. Les règles sur l'influence commerciale sont expliquées sur economie.gouv.fr."] },
+      { heading: "Le lien de ton profil TikTok : où doit-il mener ?", paragraphs: ["Si tu vends un seul produit, fais pointer le lien directement vers sa fiche : chaque clic en plus fait perdre des visiteurs. Si tu en vends plusieurs, envoie vers une collection qui reprend les produits montrés dans tes vidéos, dans le même ordre.", "Ouvre toi-même le lien depuis l'application TikTok : la page doit s'afficher vite, montrer tout de suite le produit de la vidéo et reprendre les mêmes mots que ton accroche."] },
       { heading: "Questions fréquentes sur la vente avec TikTok", paragraphs: [
         "Combien de vidéos avant d'avoir des ventes ? Il n'y a pas de nombre magique ; la régularité sur plusieurs semaines et l'analyse de ce qui marche comptent plus que le nombre.",
         "Faut-il un compte professionnel ? Un compte professionnel donne accès à des statistiques utiles et permet d'ajouter un lien selon les conditions de TikTok.",
@@ -2363,7 +2367,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-11",
+    updated: "2026-12-12",
     links: [
       { href: "/blog/trouver-premiers-clients-boutique-en-ligne", label: "Trouver ses premiers clients" },
       { href: "/blog/ameliorer-taux-de-conversion-shopify", label: "Améliorer son taux de conversion" },
@@ -2374,6 +2378,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/combien-de-temps-pour-avoir-sa-premiere-vente-en-dropshipping", label: "Combien de temps pour la première vente ?" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/lexique/taux-de-conversion", label: "Taux de conversion : définition" },
+      { href: "/questions/comment-trouver-un-produit-gagnant", label: "Trouver un produit gagnant" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour faire ta première vente sur Shopify, amène des visiteurs chaque jour (vidéos courtes, communautés, entourage), puis rends ta boutique rassurante sur téléphone : prix, délais, retours et contact visibles près du bouton d'achat. Si des visiteurs viennent sans acheter, corrige la page avant de changer de produit.", "Une boutique en ligne sans visiteurs, c'est un magasin dans une rue où personne ne passe. Voici 10 actions concrètes, la plupart gratuites, pour faire venir du monde et décrocher ta première vente. Aucune n'est magique : c'est leur régularité qui fait la différence."] },
@@ -2406,6 +2411,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Exemple : une première vente débloquée par une seule vidéo", paragraphs: ["Imaginons une boutique de bougies parfumées. Les cinq premières vidéos montrent la bougie posée sur une table, sans réaction. La sixième filme l'allumage dans une pièce sombre, avec le crépitement de la mèche : elle fait réagir, et plusieurs personnes demandent combien de temps dure la bougie. La vendeuse ajoute cette information en haut de la fiche produit. C'est ce type d'ajustement, guidé par les questions des visiteurs, qui rapproche de la première commande."] },
       { heading: "Le message à envoyer à ton entourage", paragraphs: ["Tes proches ne sont pas forcément tes clients, mais ils peuvent partager ta boutique. Écris un message court et personnel plutôt qu'un lien seul : ce que tu vends, à qui ça s'adresse, et une demande précise.", "Exemple : « Je viens d'ouvrir ma boutique de gourdes isothermes pour les sportifs. Si tu connais quelqu'un qui court ou fait de la randonnée, tu peux lui envoyer le lien ? Et si tu as un avis sur la page, je prends ! » Une seule demande, pas de pression d'achat."] },
       { heading: "Parler de ton produit dans des communautés sans être exclu", paragraphs: ["Les groupes et forums de ton univers rassemblent exactement tes futurs clients, mais la plupart interdisent la publicité. Lis les règles avant de publier."], list: ["Participe d'abord en répondant aux questions, sans lien", "Partage ton produit seulement là où c'est autorisé, par exemple dans un fil dédié", "Montre une utilisation réelle plutôt qu'une annonce", "Réponds aux remarques, même critiques, sans te justifier longuement"] },
+      { heading: "Où voir ta première vente et quand l'argent arrive", paragraphs: ["Une commande apparaît dans la page Commandes de ton administration, et l'application Shopify sur téléphone peut te prévenir à chaque vente. Le paiement du client n'arrive pas tout de suite sur ton compte bancaire : il est d'abord encaissé par ton moyen de paiement, qui retient ses frais, puis te verse l'argent selon son propre calendrier.", "Note cette première vente dans ton suivi des recettes dès le premier jour : si tu as une micro-entreprise, c'est ce chiffre que tu déclareras. Les règles générales sont sur service-public.fr."] },
       { heading: "Questions fréquentes sur la première vente", paragraphs: [
         "J'ai des visites mais pas de ventes : que faire ? Vérifie la fiche produit sur téléphone, les frais de livraison affichés et les éléments de confiance (avis réels, politique de retour, contact).",
         "Faut-il faire une promotion de lancement ? Une vraie offre limitée peut aider, à condition qu'elle soit honnête et que ta marge le permette.",
@@ -2847,7 +2853,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-08-11",
     readingMinutes: 9,
-    updated: "2026-12-11",
+    updated: "2026-12-12",
     links: [
       { href: "/blog/fiche-produit-qui-convertit", label: "Une fiche produit qui convertit" },
       { href: "/blog/relancer-paniers-abandonnes", label: "Relancer les paniers abandonnés" },
@@ -2892,6 +2898,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Exemple : trouver la fuite dans le parcours", paragraphs: ["Imaginons un mois avec 1 000 sessions, 60 ajouts au panier, 25 arrivées au paiement et 8 commandes. L'étape la plus faible est le passage du panier au paiement : on vérifie en priorité les frais de livraison affichés dans le panier et l'affichage du panier sur téléphone, avant de retoucher la fiche produit."] },
       { heading: "Taux de conversion Shopify sur téléphone et sur ordinateur", paragraphs: ["Compare, dans les rapports Shopify, les sessions et les commandes selon l'appareil utilisé. Un écart net entre téléphone et ordinateur indique souvent un problème d'affichage : bouton trop bas, image qui pousse le prix hors de l'écran, champ de formulaire difficile à remplir.", "Comme beaucoup de visiteurs arrivent depuis un téléphone, surtout ceux qui viennent des réseaux sociaux, c'est souvent là qu'une correction rapporte le plus."] },
       { heading: "Ce que ton taux de conversion ne dit pas", paragraphs: ["Un taux de conversion se lit avec prudence :"], list: ["Sur quelques dizaines de visites, une seule commande en plus ou en moins change tout le pourcentage", "Il ne dit rien du montant des commandes : regarde aussi le panier moyen", "Il ne compte pas les retours et les remboursements", "Il dépend beaucoup de la source des visiteurs : compare toujours des périodes avec des visiteurs venus des mêmes endroits"] },
+      { heading: "Taux de conversion pendant les fêtes : ce qui change", paragraphs: ["Avant Noël, beaucoup de visiteurs achètent pour quelqu'un d'autre et comparent plusieurs boutiques. Ce qui les décide n'est pas toujours ce qui décide le reste de l'année : la date limite pour être livré à temps, les conditions d'échange après les fêtes et une présentation qui aide à imaginer le cadeau.", "Pour juger tes chiffres, compare-les à la même période plutôt qu'au mois précédent, et vérifie que tes informations de livraison sont à jour chaque semaine."] },
       { heading: "Questions fréquentes sur le taux de conversion", paragraphs: [
         "Quel est un bon taux de conversion ? Il varie beaucoup selon le produit, le prix et la source des visiteurs : compare-toi surtout à toi-même, semaine après semaine.",
         "Pourquoi des visites sans ventes ? Souvent un manque de confiance, des frais de livraison découverts trop tard, ou des visiteurs qui ne correspondent pas au produit.",
