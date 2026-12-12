@@ -191,6 +191,7 @@ export type GenerateStoreInput = {
 export type OwnerCounts = { visits: number; signups: number; revenue: number; sales: number; newSubs: number; cancels: number; waitlist: number; accounts: number; stores: number; checkouts: number; checkoutPaid?: number; payers?: number };
 export type OwnerPeriod = OwnerCounts & {
   prev: OwnerCounts;
+  channels?: { shopify: ChannelPeriod; stripe: ChannelPeriod };
   audience: { avgSeconds: number; pagesPerVisit: number; bounce: number; mobile: number };
   chart: { label: string; visits: number; signups: number; revenue: number; prevVisits: number; prevSignups: number; prevRevenue: number }[];
   pages: { name: string; count: number }[];
@@ -198,8 +199,13 @@ export type OwnerPeriod = OwnerCounts & {
   countries: { name: string; count: number }[];
   devices: { name: string; count: number }[];
 };
+export type ChannelTotal = { subs: number; mrr: number; accounts: number; collected: number };
+export type ChannelPeriod = { accounts: number; checkouts: number; newSubs: number; sales: number; revenue: number };
+
 export type OwnerStats = {
   mrr: number; // sans les abonnements dont l'arrêt est programmé
+  // Shopify (app App Store, facture Shopify) ou Stripe (vigenia.com) : abonnés, revenu mensuel, comptes, encaissé depuis le début.
+  channelTotals?: { shopify: ChannelTotal; stripe: ChannelTotal; shopsConnected: number };
   endingSubs?: { amount: number; until: string | null }[]; // arrêts programmés (centimes par mois, date de fin)
   monthCollected?: number; // encaissé ce mois-ci (centimes), abonnements + « Ma boutique »
   monthSales?: number;
@@ -207,7 +213,7 @@ export type OwnerStats = {
   money?: { todayCollected: number; todaySales: number; totalCollected: number; totalSales: number; singles: number; monthSingles: number }; // centimes
   arr: number;
   subscribers: { total: number; starter: number; pro: number };
-  customers?: { email: string; plan: string; stores: { id: string; name: string; status: string; shopify?: boolean }[] }[];
+  customers?: { source?: "shopify" | "stripe"; email: string; plan: string; stores: { id: string; name: string; status: string; shopify?: boolean }[] }[];
   departures?: { email: string; reason: string | null; wish: string | null; details: string | null; at: string }[];
   hesitations?: { email: string; reason: string; details: string | null; at: string }[];
   arpu: number; // revenu mensuel moyen par abonné (centimes)
@@ -222,7 +228,7 @@ export type OwnerStats = {
   funnel: { step: string; count: number }[];
   signups: { email: string; kind: "waitlist" | "account"; ref: string | null; at: string; tester?: boolean; stores?: { id: string; name: string; status: string }[]; shop?: { domain: string; plan: string | null } | null; offer?: { endsAt: string; reminderAt: string | null; lastCallAt: string | null; subscribedAt: string | null; amount: number | null }; mails?: { kind: string; status: string; at: string }[] }[];
   errors: { day: number; month: number; recent: { path: string; status: number; message: string | null; at: string }[] };
-  recent: { kind: "new" | "payment" | "cancel"; plan: string | null; amount: number; email: string | null; at: string }[];
+  recent: { source?: "shopify" | "stripe"; kind: "new" | "payment" | "cancel"; plan: string | null; amount: number; email: string | null; at: string }[];
 };
 
 // Aperçu créé sans compte depuis la page d'accueil.

@@ -149,11 +149,14 @@ function StoreBox({ r, big }: { r: Journey; big?: boolean }) {
 }
 
 function Source({ r }: { r: Journey }) {
+  // Compte créé en installant l'app depuis l'admin Shopify : il n'est pas passé par le site.
+  if (r.viaApp && !r.source) return <span className="inline-block rounded-full bg-[#e3f1df] px-2.5 py-0.5 text-[13px] font-semibold text-[#3d6b26]">App Shopify (App Store)</span>;
   if (!r.source) return <span className="text-[13px] text-[#8a8a8a]">Inconnu (inscrit avant le suivi)</span>;
   const src = sourceOf(r.source.name);
   return (
     <>
       <span className={cn("inline-block rounded-full px-2.5 py-0.5 text-[13px] font-semibold", src.tone)}>{src.label}</span>
+      {r.viaApp && <span className="ml-1.5 inline-block rounded-full bg-[#e3f1df] px-2 py-0.5 text-[11px] font-semibold text-[#3d6b26]">via l&apos;app Shopify</span>}
       <span className="ml-2 text-xs text-[#616161]">{r.source.device}{r.source.country ? ` · ${COUNTRIES[r.source.country] ?? r.source.country}` : ""}</span>
       <span className="block text-xs text-[#8a8a8a]">arrivé sur : {pageName(r.source.entry)}</span>
     </>

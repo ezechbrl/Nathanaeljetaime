@@ -148,7 +148,7 @@ export async function syncFromShopify(userId: string) {
 }
 
 async function logRevenue(row: { user_id: string; kind: "new" | "payment" | "cancel"; plan: PlanId; amount_cents?: number; currency?: string; external_id: string }) {
-  await db().from("revenue_events").upsert(row, { onConflict: "external_id", ignoreDuplicates: true });
+  await db().from("revenue_events").upsert({ ...row, source: "shopify" }, { onConflict: "external_id", ignoreDuplicates: true });
 }
 
 async function creditAffiliate(userId: string, code: string | null, amountCents: number, externalId: string) {

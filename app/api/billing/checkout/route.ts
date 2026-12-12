@@ -9,9 +9,9 @@ import { body, json, noContent, route } from "@/lib/server/http";
 import { db } from "@/lib/server/supabase";
 
 // Entonnoir du tableau de bord : la personne a ouvert la page de paiement (enregistré après la réponse).
-const logOpened = (userId: string, plan: string, interval?: string) =>
+const logOpened = (userId: string, plan: string, interval?: string, source: "shopify" | "stripe" = "stripe") =>
   after(async () => {
-    await db().from("revenue_events").insert({ user_id: userId, kind: "checkout", plan, billing_interval: interval ?? null }).then(() => {}, () => {});
+    await db().from("revenue_events").insert({ user_id: userId, kind: "checkout", plan, billing_interval: interval ?? null, source }).then(() => {}, () => {});
   });
 
 // Renvoie la page de paiement Stripe pour l'offre choisie (Starter ou Pro, au mois ou à l'année).
@@ -21,7 +21,7 @@ export const POST = route(async (req) => {
   const user = await requireUser();
   const input = await body(req, z.object({ plan: z.enum(["pro", "agency", "single", "lifetime", "extend", "upgrade"]), interval: z.enum(["month", "quarter", "year"]).default("month"), storeId: z.string().uuid().optional(), adPack: z.boolean().optional(), prefetch: z.boolean().optional(), opened: z.boolean().optional() }));
   if (input.opened) {
-    logOpened(user.id, input.plan, input.interval);
+    logOpened(user.id, input.plan, input.interval, user.channel === "shopify_app" ? "shopify" : "stripe");
     return noContent();
   }
   // Compte arrivé par l'app Shopify : tout se paie par Shopify (règle 1.2 de l'App Store).
@@ -44,7 +44,7 @@ export const POST = route(async (req) => {
       if (!user.single_store_id) throw new HttpError(409, "conflict", "Cette option est réservée aux acheteurs de « Ma boutique ».");
       url = await shopify.oneTimeCheckoutUrl(user, "extend", user.single_store_id);
     } else throw new HttpError(409, "conflict", "Cette offre n'est pas disponible avec l'app Shopify.");
-    if (!input.prefetch) logOpened(user.id, input.plan, input.plan === "pro" || input.plan === "agency" ? input.interval : undefined);
+    if (!input.prefetch) logOpened(user.id, input.plan, input.plan === "pro" || input.plan === "agency" ? input.interval : undefined, "shopify");
     return json({ url });
   }
   // Paiement unique « Ma boutique » : pour une boutique d'aperçu (pas encore débloquée).

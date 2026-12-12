@@ -45,9 +45,9 @@ export const GET = route(async () => {
   const since60 = new Date(Date.now() - 61 * DAY).toISOString(); // 30 jours + les 30 d'avant, pour comparer
   const [subs, eventsAll, waitlistAll, users, stores, affiliates, affEvents, errors, visits, reminders, conns, emailEvents, impact, previews] = await Promise.all([
     db().from("subscriptions").select("user_id, plan, status, interval, amount_cents, currency, test, shopify_subscription_id, stripe_subscription_id, cancel_at_period_end, current_period_end"),
-    db().from("revenue_events").select("kind, plan, amount_cents, currency, user_id, created_at, users(email)").order("created_at", { ascending: false }).limit(2000),
+    db().from("revenue_events").select("kind, plan, amount_cents, currency, user_id, created_at, source, external_id, users(email)").order("created_at", { ascending: false }).limit(2000),
     db().from("waitlist").select("email, ref, brief, created_at").order("created_at", { ascending: false }),
-    db().from("users").select("id, email, created_at, shop_domain").order("created_at", { ascending: false }),
+    db().from("users").select("id, email, created_at, shop_domain, channel").order("created_at", { ascending: false }),
     db().from("stores").select("id, name, user_id, status, created_at").gte("created_at", since60),
     db().from("affiliates").select("code, commission_rate, users(email, first_name)"),
     db().from("affiliate_events").select("code, kind, amount_cents, referred_user_id, created_at"),
@@ -76,6 +76,21 @@ export const GET = route(async () => {
   const mrr = Math.round(active.filter((s) => !s.cancel_at_period_end).reduce((t, s) => t + monthly(s), 0));
   const endingSubs = ending.map((s) => ({ amount: Math.round(monthly(s)), until: s.current_period_end as string | null }));
   const sum = (rows: Record<string, any>[]) => rows.reduce((t, e) => t + toEur(Number(e.amount_cents), e.currency), 0);
+  // Shopify (app de l'App Store, payé sur la facture Shopify) ou Stripe (vigenia.com). Anciennes lignes : d'après leur identifiant.
+  type Chan = "shopify" | "stripe";
+  const srcOf = (e: Record<string, any>): Chan => (e.source === "shopify" || e.source === "stripe" ? e.source : /shopify/i.test(e.external_id ?? "") ? "shopify" : "stripe");
+  const viaApp = (u: Record<string, any>) => u.channel === "shopify_app";
+  const byChannel = (f: (d: string) => boolean) => Object.fromEntries((["shopify", "stripe"] as const).map((c) => {
+    const ev = events.filter((e) => srcOf(e) === c && f(e.created_at as string));
+    const pays = ev.filter((e) => e.kind === "payment");
+    return [c, {
+      accounts: realUsers.filter((u) => viaApp(u) === (c === "shopify") && f(u.created_at as string)).length,
+      checkouts: new Set(ev.filter((e) => e.kind === "checkout").map((e) => e.user_id)).size,
+      newSubs: ev.filter((e) => e.kind === "new").length,
+      sales: pays.length,
+      revenue: sum(pays),
+    }];
+  })) as Record<Chan, { accounts: number; checkouts: number; newSubs: number; sales: number; revenue: number }>;
 
   // ---- Périodes (heure de Paris) : aujourd'hui, hier, 7 jours, 30 jours, chacune comparée à celle d'avant ----
   const D = Array.from({ length: 61 }, (_, i) => parisDay(new Date(Date.now() - i * DAY))); // D[0] = aujourd'hui
@@ -143,6 +158,7 @@ export const GET = route(async () => {
     const n = v.length || 1;
     return [k, {
       ...counts(w.cur),
+      channels: byChannel(w.cur),
       prev: counts(w.prev),
       audience: {
         avgSeconds: Math.round(secs.reduce((a, b) => a + b, 0) / n),
@@ -261,7 +277,8 @@ export const GET = route(async () => {
     db().from("cancel_feedback").select("email, reason, wish, details, created_at").order("created_at", { ascending: false }).limit(10).then((r) => r.data ?? []),
     db().from("hesitations").select("email, reason, details, created_at").order("created_at", { ascending: false }).limit(30).then((r) => r.data ?? []),
   ]);
-  const customers = [...active.map((a) => ({ id: a.user_id as string, plan: a.plan as string })), ...singleBuyers.map((id) => ({ id, plan: "single" }))].map((c) => ({
+  const customers = [...active.map((a) => ({ id: a.user_id as string, plan: a.plan as string, source: (a.shopify_subscription_id ? "shopify" : "stripe") as Chan })), ...singleBuyers.map((id) => ({ id, plan: "single", source: srcOf(events.find((e) => e.kind === "payment" && e.plan === "single" && e.user_id === id) ?? {}) }))].map((c) => ({
+    source: c.source,
     email: (users.find((u) => u.id === c.id)?.email as string | undefined) ?? (events.find((e) => e.user_id === c.id) as any)?.users?.email ?? "",
     plan: c.plan,
     stores: customerStores.filter((x) => x.user_id === c.id).map((x) => ({ id: x.id as string, name: x.name as string, status: x.status as string, shopify: !!x.shop_connection_id })),
@@ -272,7 +289,17 @@ export const GET = route(async () => {
     .slice(0, 15)
     .map((h) => ({ email: h.email as string, reason: h.reason as string, details: h.details as string | null, at: h.created_at as string }));
 
+  // Abonnés actifs et revenu mensuel par moyen de paiement, et comptes arrivés par l'app Shopify.
+  const live = active.filter((x) => !x.cancel_at_period_end);
+  const realIds = new Set(realUsers.map((u) => u.id));
+  const channelTotals = {
+    shopify: { subs: live.filter((x) => x.shopify_subscription_id).length, mrr: Math.round(live.filter((x) => x.shopify_subscription_id).reduce((t, x) => t + monthly(x), 0)), accounts: realUsers.filter(viaApp).length, collected: sum(events.filter((e) => e.kind === "payment" && srcOf(e) === "shopify")) },
+    stripe: { subs: live.filter((x) => !x.shopify_subscription_id).length, mrr: Math.round(live.filter((x) => !x.shopify_subscription_id).reduce((t, x) => t + monthly(x), 0)), accounts: realUsers.filter((u) => !viaApp(u)).length, collected: sum(events.filter((e) => e.kind === "payment" && srcOf(e) === "stripe")) },
+    shopsConnected: new Set(conns.filter((c) => realIds.has(c.user_id)).map((c) => c.shop_domain)).size,
+  };
+
   return json({
+    channelTotals,
     shopifyAffiliation,
     customers,
     departures,
@@ -304,7 +331,7 @@ export const GET = route(async () => {
         ? ((events.find((n) => n.kind === "new" && n.user_id === e.user_id)?.plan as string | undefined) ?? (subs.find((x) => x.user_id === e.user_id)?.plan as string | undefined) ?? e.plan)
         : e.plan;
       const first = e.kind === "payment" && plan !== "single" && !events.some((o) => o.kind === "payment" && o.user_id === e.user_id && String(o.created_at) < String(e.created_at));
-      return { kind: e.kind === "payment" && plan !== "single" && first ? "new" : e.kind, plan, amount: toEur(Number(e.amount_cents), e.currency), email: e.users?.email ?? null, at: e.created_at };
+      return { source: srcOf(e), kind: e.kind === "payment" && plan !== "single" && first ? "new" : e.kind, plan, amount: toEur(Number(e.amount_cents), e.currency), email: e.users?.email ?? null, at: e.created_at };
     }),
   });
 });

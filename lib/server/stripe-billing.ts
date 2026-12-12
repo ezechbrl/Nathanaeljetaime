@@ -313,7 +313,7 @@ export async function invoicePaid(invoice: Stripe.Invoice) {
 }
 
 async function logRevenue(row: { user_id: string; kind: "new" | "payment" | "cancel"; plan: PlanId; amount_cents?: number; currency?: string; external_id: string }) {
-  await db().from("revenue_events").upsert(row, { onConflict: "external_id", ignoreDuplicates: true });
+  await db().from("revenue_events").upsert({ ...row, source: "stripe" }, { onConflict: "external_id", ignoreDuplicates: true });
 }
 
 // Relit chez Stripe le dernier abonnement du client (retour du paiement, bouton « Actualiser », cron).

@@ -210,7 +210,7 @@ export const unlockStore = (id: string) =>
 
 // Ventes : parcours des derniers inscrits (origine, boutique, étape atteinte) et résumé du jour.
 export type Journey = {
-  email: string; at: string;
+  email: string; at: string; viaApp?: boolean;
   source: { name: string; device: string; country: string | null; entry: string } | null;
   lastSeen: { at: string; page: string } | null; visits: number;
   store: { id: string; name: string; status: string; image: string | null; count: number } | null;

@@ -395,6 +395,50 @@ function Sources({ p }: { p: OwnerStats["periods"]["today"] }) {
   );
 }
 
+// Shopify (app de l'App Store, payé sur la facture Shopify) ou Stripe (vigenia.com) : qui vient d'où, qui paie par où.
+const SRC = { shopify: { label: "Shopify", dot: "bg-[#5e8e3e]", tone: "bg-[#e3f1df] text-[#3d6b26]" }, stripe: { label: "Stripe", dot: "bg-[#635bff]", tone: "bg-[#ecebff] text-[#4b44d6]" } } as const;
+function SourceBadge({ source }: { source?: "shopify" | "stripe" }) {
+  if (!source) return null;
+  return <span className={cn("shrink-0 rounded-full px-1.5 py-0.5 text-[10.5px] font-medium", SRC[source].tone)}>{SRC[source].label}</span>;
+}
+function Channels({ s, p, label }: { s: OwnerStats; p: OwnerStats["periods"]["today"]; label: string }) {
+  const c = p.channels, t = s.channelTotals;
+  if (!c || !t) return null;
+  const rows: [string, (x: "shopify" | "stripe") => string][] = [
+    [`Inscrits · ${label}`, (x) => String(c[x].accounts)],
+    [`Paiement ouvert · ${label}`, (x) => String(c[x].checkouts)],
+    [`Nouveaux abonnés · ${label}`, (x) => String(c[x].newSubs)],
+    [`Ventes · ${label}`, (x) => String(c[x].sales)],
+    [`Encaissé · ${label}`, (x) => eur(c[x].revenue)],
+    ["Abonnés actifs", (x) => String(t[x].subs)],
+    ["Revenu mensuel (MRR)", (x) => eur(t[x].mrr)],
+    ["Comptes depuis le début", (x) => String(t[x].accounts)],
+    ["Encaissé depuis le début", (x) => eur(t[x].collected)],
+  ];
+  const total = t.shopify.mrr + t.stripe.mrr;
+  return (
+    <Card>
+      <h2 className="flex items-center gap-2 text-[15px] font-semibold"><span className={cn("grid h-7 w-7 place-items-center rounded-[9px]", TONES.green)}><Wallet className="h-3.5 w-3.5" /></span>Shopify ou Stripe</h2>
+      <p className="mt-1 text-xs text-[#8a8a8a]">Shopify = arrivés par l&apos;app de l&apos;App Store, payent sur leur facture Shopify. Stripe = inscrits sur vigenia.com.</p>
+      {total > 0 && (
+        <div className="mt-3 flex h-2.5 overflow-hidden rounded-full bg-[#f1f1f1]">
+          <div className={SRC.shopify.dot} style={{ width: `${(t.shopify.mrr / total) * 100}%` }} />
+          <div className={SRC.stripe.dot} style={{ width: `${(t.stripe.mrr / total) * 100}%` }} />
+        </div>
+      )}
+      <table className="mt-3 w-full text-sm">
+        <thead><tr className="text-left text-[12px] text-[#616161]"><th className="pb-1.5 font-normal" />
+          {(["shopify", "stripe"] as const).map((x) => <th key={x} className="pb-1.5 text-right font-medium"><span className="inline-flex items-center gap-1.5"><span className={cn("h-2 w-2 rounded-full", SRC[x].dot)} />{SRC[x].label}</span></th>)}
+        </tr></thead>
+        <tbody className="divide-y divide-[#eee]">
+          {rows.map(([l, f]) => <tr key={l}><td className="py-2 pr-2 text-[13px]">{l}</td><td className="py-2 text-right font-medium tabular-nums">{f("shopify")}</td><td className="py-2 text-right font-medium tabular-nums">{f("stripe")}</td></tr>)}
+        </tbody>
+      </table>
+      <p className="mt-2 text-xs text-[#8a8a8a]">Boutiques Shopify reliées à Vigenia : {t.shopsConnected} · hors comptes de test et paiements de test</p>
+    </Card>
+  );
+}
+
 function Dashboard({ s }: { s: OwnerStats }) {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
@@ -468,6 +512,9 @@ function Dashboard({ s }: { s: OwnerStats }) {
         <Metric icon={Wallet} color="amber" label="Gagné pour 1 000 visites" value={p.visits ? eur(Math.round((p.revenue / p.visits) * 1000)) : "—"} hint="Si 1 000 personnes viennent sur le site, tu gagnes environ ça" cur={p.visits ? Math.round(p.revenue / p.visits * 1000) : 0} prev={cmp && q.visits ? Math.round(q.revenue / q.visits * 1000) : undefined} />
       </div>
 
+      {/* Shopify ou Stripe : inscrits, paiements et abonnés par canal. */}
+      <Channels s={s} p={p} label={PERIODS.find((x) => x.id === period)!.label.toLowerCase()} />
+
       {/* Nouveau : d'où viennent les visiteurs de la période (Google, TikTok, direct…). */}
       <Sources p={p} />
 
@@ -478,7 +525,7 @@ function Dashboard({ s }: { s: OwnerStats }) {
           <ul className="mt-1 divide-y divide-[#eee] text-sm">
             {s.customers.map((c) => (
               <li key={c.email} className="py-2.5">
-                <span className="flex items-center gap-2"><span className="min-w-0 flex-1 truncate font-medium">{c.email}</span><span className={cn("rounded-full px-2 py-0.5 text-[11px] font-medium", TONES.green)}>{c.plan === "agency" ? "Pro" : c.plan === "single" ? "Ma boutique" : "Starter"}</span></span>
+                <span className="flex items-center gap-2"><span className="min-w-0 flex-1 truncate font-medium">{c.email}</span><SourceBadge source={c.source} /><span className={cn("rounded-full px-2 py-0.5 text-[11px] font-medium", TONES.green)}>{c.plan === "agency" ? "Pro" : c.plan === "single" ? "Ma boutique" : "Starter"}</span></span>
                 <span className="mt-1.5 flex flex-wrap gap-1.5">
                   {c.stores.length ? c.stores.map((st) => (
                     <Link key={st.id} href={`/ventes/boutique/${st.id}`} className="inline-flex items-center gap-1 rounded-full bg-[#e8f7f0] px-2 py-0.5 text-[11px] font-medium text-[#0a6e4a] hover:bg-[#d3f0e3]">
@@ -652,7 +699,7 @@ function Dashboard({ s }: { s: OwnerStats }) {
                   {r.kind === "new" ? "Nouvel abonné" : r.kind === "payment" ? (["single", "lifetime", "extend"].includes(r.plan ?? "") ? "Achat unique" : "Renouvellement") : "Arrêt"}
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate">{PLAN_NAME[r.plan ?? ""] ?? r.plan}{r.email && <span className="text-[#8a8a8a]"> · {r.email}</span>}</span>
+                  <span className="flex items-center gap-1.5"><SourceBadge source={r.source} /><span className="min-w-0 truncate">{PLAN_NAME[r.plan ?? ""] ?? r.plan}{r.email && <span className="text-[#8a8a8a]"> · {r.email}</span>}</span></span>
                   <span className="block text-xs text-[#8a8a8a]">{formatShortDate(r.at)}</span>
                 </span>
                 {r.kind !== "cancel" && <span className="font-medium tabular-nums">{eur(r.amount)}</span>}

@@ -55,6 +55,7 @@ async function journeys(users: Record<string, any>[]) {
     return {
       email: u.email as string,
       at: u.created_at as string,
+      viaApp: u.channel === "shopify_app", // compte créé en installant l'app Vigenia depuis l'admin Shopify
       source: origin ? { name: origin.source as string, device: origin.device as string, country: (origin.country as string | null) ?? null, entry: origin.entry as string } : null,
       lastSeen: last ? { at: last.last_seen as string, page: last.path as string } : null,
       visits: mine.length,
@@ -71,8 +72,8 @@ export const GET = route(async () => {
   await requireOwner();
   const midnight = parisMidnight().toISOString();
   const [recentAll, todayAll, visits] = await Promise.all([
-    db().from("users").select("id, email, created_at").order("created_at", { ascending: false }).limit(80),
-    db().from("users").select("id, email, created_at").gte("created_at", midnight).order("created_at", { ascending: false }),
+    db().from("users").select("id, email, created_at, channel").order("created_at", { ascending: false }).limit(80),
+    db().from("users").select("id, email, created_at, channel").gte("created_at", midnight).order("created_at", { ascending: false }),
     db().from("site_sessions").select("path, entry, pages, source").eq("excluded", false).gte("last_seen", midnight).limit(5000),
   ]).then((rs) => rs.map((r) => must(r) as Record<string, any>[]));
   const recent = recentAll.filter((u) => real(u.email)).slice(0, 30);

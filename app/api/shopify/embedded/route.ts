@@ -39,7 +39,7 @@ export const POST = route(async (req) => {
   if (!user) throw new HttpError(409, "conflict", "Relie d'abord ta boutique à ton compte Vigenia.");
   const input = await body(req, Action);
   const opened = (plan: string, interval?: string) =>
-    after(async () => { await db().from("revenue_events").insert({ user_id: user.id, kind: "checkout", plan, billing_interval: interval ?? null }).then(() => {}, () => {}); });
+    after(async () => { await db().from("revenue_events").insert({ user_id: user.id, kind: "checkout", plan, billing_interval: interval ?? null, source: "shopify" }).then(() => {}, () => {}); });
 
   switch (input.action) {
     case "login":
