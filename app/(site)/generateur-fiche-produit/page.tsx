@@ -33,6 +33,7 @@ const FAQ = [
   { q: "La fiche générée est-elle pensée pour Google ?", a: "Le générateur écrit un titre et une description pour les résultats de recherche, et des textes propres à ton produit plutôt que la description du fournisseur. Le classement dépend ensuite de nombreux autres facteurs, que personne ne contrôle." },
   { q: "Puis-je modifier la fiche après l'installation ?", a: "Oui, entièrement : elle devient un produit normal de ton administration Shopify. Tu peux aussi demander des retouches en une phrase avant l'installation." },
   { q: "Combien de temps faut-il pour générer une fiche produit ?", a: "La fiche est prête en 1 à 3 minutes, en même temps que le reste de la boutique. Prévois ensuite le temps de la relire : vérifier les chiffres, les délais et chaque caractéristique avant de l'installer sur Shopify." },
+  { q: "Le générateur de fiche produit écrit-il en français ?", a: "Oui, la fiche est rédigée en français, avec un ton adapté au produit. Une fois installée, tu peux reformuler une phrase avec l'éditeur IA de Vigenia ou la modifier toi-même dans Shopify." },
   { q: "Le générateur ajoute-t-il des avis ?", a: "Seulement des avis réels : ceux des acheteurs du produit chez le fournisseur, quand le lien en contient, traduits et présentés comme tels. Aucun avis n'est inventé." },
 ];
 
@@ -124,6 +125,16 @@ export default function ProductPageGeneratorPage() {
             <li>À qui il s&apos;adresse et dans quelle situation on l&apos;utilise</li>
             <li>Ce qui le distingue d&apos;un produit semblable</li>
             <li>L&apos;entretien et ce qui est livré avec</li>
+          </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de fiche produit IA : ce que tu vérifies toi-même</h2>
+          <p>Le générateur part des informations du lien. Avant de publier, contrôle les points qu&apos;aucune IA ne peut garantir à ta place :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Les dimensions et le poids, mesurés sur ton échantillon</li>
+            <li>La matière et la composition, telles qu&apos;indiquées par le fournisseur</li>
+            <li>Le contenu exact du colis : câble, notice, accessoires</li>
+            <li>Le délai de livraison, à aligner sur celui que tu as constaté</li>
+            <li>La garantie et les conditions de retour, à adapter à ta propre politique</li>
           </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur de fiche produit ?</h2>
