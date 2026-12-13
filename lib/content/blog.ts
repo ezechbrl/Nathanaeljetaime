@@ -1562,7 +1562,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/idees-produits", label: "72 idées de produits par univers" },
       { href: "/blog/choisir-niche-ecommerce", label: "Choisir sa niche en e-commerce" },
@@ -1626,6 +1626,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Partir de ce que tu connais déjà", paragraphs: ["Ton sport, ton animal, ton métier ou ta passion sont de bons points de départ : tu connais les problèmes des gens qui les partagent, leur vocabulaire et les objets qui leur manquent. Tu écriras aussi des fiches et des vidéos plus crédibles.", "Fais la liste de trois univers que tu connais bien, puis de cinq problèmes concrets dans chacun. Cherche ensuite si un objet simple règle l'un de ces problèmes : tu obtiens quinze pistes qui te ressemblent, au lieu de copier les listes que tout le monde suit."] },
       { heading: "Quoi vendre en ligne : 5 questions pour éliminer une idée", paragraphs: ["Avant de garder une idée, pose-toi ces cinq questions. Un seul « non » franc suffit souvent à passer à la suivante :"], list: ["Puis-je expliquer à quoi sert le produit en une phrase ?", "Le client le paierait-il plus cher que mon coût total, livraison comprise ?", "Puis-je le montrer en action dans une courte vidéo ?", "Le produit est-il autorisé et sans marque déposée ?", "Saurais-je où trouver les personnes à qui il plaît ?"] },
       { heading: "Vendre un produit à petit prix ou un produit plus cher ?", paragraphs: ["Un produit à petit prix se décide vite, mais chaque vente laisse peu de marge : la publicité et les frais de livraison peuvent tout absorber. Un produit plus cher laisse plus de place pour ces frais, mais le client réfléchit davantage et attend une fiche produit, des photos et un service irréprochables.", "Pour une première boutique, un prix intermédiaire, assez élevé pour couvrir tes frais et assez bas pour un achat sans longue hésitation, est souvent le plus simple à tester."] },
+      { heading: "Quoi vendre en ligne selon la saison", paragraphs: ["Certains produits se vendent toute l'année, d'autres seulement quelques semaines. Avant de choisir, regarde à quel moment les gens en ont besoin, et prévois le temps de préparer ta boutique avant ce moment."], list: ["Toute l'année : rangement, accessoires pour animaux, petits objets du quotidien", "Avant l'été : voyage, plage, jardin, rafraîchissement", "À la rentrée : bureau, organisation, sport", "Avant les fêtes : cadeaux, décoration, coffrets", "Un produit saisonnier demande d'arriver tôt : une boutique prête la veille d'une fête arrive trop tard"] },
       { heading: "Questions fréquentes sur le choix du produit", paragraphs: [
         "Quels produits éviter au début ? Les contrefaçons, les produits sous licence, les produits fragiles ou très réglementés comme les compléments alimentaires.",
         "Faut-il vendre un produit à la mode ? Un produit tendance attire vite, mais la concurrence suit aussi vite : un angle précis ou un public bien choisi tient plus longtemps.",
@@ -2106,7 +2107,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-24",
     readingMinutes: 9,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/questions/comment-trouver-un-bon-fournisseur-sur-aliexpress", label: "Trouver un bon fournisseur sur AliExpress" },
       { href: "/questions/aliexpress-ou-fournisseur-europeen-que-choisir", label: "AliExpress ou fournisseur européen ?" },
@@ -2117,6 +2118,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-trouver-un-produit-gagnant", label: "Comment trouver un produit gagnant ?" },
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/lexique/fournisseur", label: "Fournisseur : définition" },
+      { href: "/questions/comment-savoir-si-un-produit-est-tendance", label: "Savoir si un produit est tendance" },
     ],
     sections: [
       { paragraphs: [
@@ -2180,6 +2182,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Trouver un fournisseur pour un produit personnalisé", paragraphs: ["Pour un mug, un t-shirt ou une affiche à ton design, tu passes plutôt par un service d'impression à la demande : il fabrique l'article après la commande et l'expédie à ton client. Compare la qualité d'impression sur un échantillon, les délais de fabrication et les pays où se trouvent ses ateliers.", "Pour une gravure ou une broderie, certains fournisseurs acceptent un texte choisi par le client. Vérifie comment ce texte leur est transmis et ce qui se passe en cas de faute de frappe."] },
       { heading: "Tester la réactivité d'un fournisseur avant ta première vente", paragraphs: ["Un fournisseur qui répond lentement avant que tu sois client répondra encore plus lentement en cas de problème. Envoie-lui deux ou trois questions précises, sur le délai de préparation, l'emballage et les retours, et note le temps de réponse et la clarté des réponses.", "Compare ensuite deux fournisseurs sur ce même test : celui qui répond vite et précisément vaut souvent mieux qu'un prix un peu plus bas."] },
       { heading: "Fournisseur dropshipping et retours clients : qui fait quoi ?", paragraphs: ["Face au client, c'est toi le vendeur : c'est donc à toi d'appliquer le droit de rétractation et la garantie, même si le produit vient d'un fournisseur. Avant de commencer, mets par écrit avec lui où les retours doivent être envoyés, qui paie le renvoi et sous quel délai tu es remboursé.", "Les règles générales sur les retours sont expliquées sur service-public.fr et economie.gouv.fr."] },
+      { heading: "Les documents à demander à ton fournisseur", paragraphs: ["Pour certains produits, c'est toi qui réponds de leur conformité auprès de tes clients en France. Avant de vendre, demande au fournisseur les documents qui prouvent que le produit peut l'être :"], list: ["La déclaration de conformité et le marquage CE pour les jouets, l'électronique et les appareils électriques", "Une notice et des consignes de sécurité en français", "La composition exacte pour les textiles et les produits en contact avec la peau ou les aliments", "Une facture pour chaque commande, à garder pour ta comptabilité", "Les règles détaillées par type de produit sont expliquées sur service-public.fr"] },
       { heading: "Questions fréquentes sur les fournisseurs", paragraphs: [
         "AliExpress ou fournisseur européen ? AliExpress offre un grand choix à petit prix ; un fournisseur européen livre plus vite mais coûte souvent plus cher. Compare la marge finale et la satisfaction client.",
         "Combien de fournisseurs garder ? Un fournisseur principal et un fournisseur de secours pour ton produit phare, c'est une bonne base.",
