@@ -1280,7 +1280,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/blog/calculer-prix-de-vente-dropshipping", label: "Calculer son prix de vente en dropshipping" },
       { href: "/questions/le-dropshipping-est-il-encore-rentable", label: "Le dropshipping est-il encore rentable ?" },
@@ -1345,6 +1345,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Quand arrêter un produit qui ne rapporte pas", paragraphs: ["S'acharner sur un produit qui perd de l'argent coûte cher. Quelques signaux doivent te faire réfléchir :"], list: ["Après plusieurs semaines de visites régulières, presque personne n'ajoute le produit au panier", "Chaque vente te coûte plus en publicité que ta marge sur ce produit", "Les retours et les réclamations reviennent pour le même défaut", "Le fournisseur change souvent de prix ou de délai", "Avant d'arrêter, teste une dernière fois une seule chose : la photo principale, le prix ou l'angle des vidéos"] },
       { heading: "Cotisations : calculées sur le chiffre d'affaires en micro-entreprise", paragraphs: ["Pour un micro-entrepreneur, la base des cotisations sociales est le chiffre d'affaires encaissé, et non ce qui te reste après tes dépenses. Avec une petite marge, elles peuvent donc absorber une grande partie de ton bénéfice.", "Intègre-les dans ton calcul de rentabilité dès le départ et mets cette somme de côté à chaque vente. Les taux et les démarches sont expliqués sur service-public.fr ; en cas de doute sur ta situation, demande conseil avant de te lancer."] },
       { heading: "Rentabilité et temps passé : compter aussi tes heures", paragraphs: ["Une boutique peut afficher un bénéfice tout en te rapportant très peu par heure de travail. Note pendant un mois le temps passé à préparer les commandes, répondre aux clients, tourner des vidéos et gérer la boutique, puis divise ton bénéfice par ce nombre d'heures.", "Ce chiffre t'aide à décider ce qu'il faut simplifier ou automatiser en priorité, et à comparer ton projet avec un autre usage de ton temps."] },
+      { heading: "Vérifier ta rentabilité sur tes 20 premières commandes", paragraphs: ["Ton calcul de départ repose sur des estimations. Les premières commandes te donnent enfin des chiffres réels : garde-les dans un tableau et compare-les à ce que tu avais prévu."], list: ["Le coût de livraison réellement payé, commande par commande", "Le coût publicitaire divisé par le nombre de commandes obtenues", "Les frais de paiement prélevés sur chaque vente", "Les remboursements, retours et colis perdus", "Le temps passé à répondre aux clients pour chaque commande"] },
       { heading: "Questions fréquentes sur la rentabilité", paragraphs: [
         "Faut-il compter son temps dans la rentabilité ? Oui, au moins pour toi : une boutique qui rapporte un peu mais occupe toutes tes soirées n'est pas forcément une bonne affaire. Note les heures que tu y passes.",
         "Les remboursements entrent-ils dans le calcul ? Oui : retours, colis perdus et remboursements font partie de tes coûts. Mets de côté une petite part de ton chiffre d'affaires pour les couvrir.",
@@ -2326,7 +2327,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/", label: "Vigenia : créer ta boutique Shopify avec l'IA" },
       { href: "/blog/creer-boutique-shopify-avec-ia", label: "Créer une boutique Shopify avec l'IA" },
@@ -2340,6 +2341,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia", label: "Créer une boutique en ligne avec l'IA" },
       { href: "/generateur-fiche-produit", label: "Générateur de fiche produit" },
       { href: "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier", label: "Vérifier une boutique créée par l'IA" },
+      { href: "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee", label: "Une boutique avec un seul produit, bonne idée ?" },
     ],
     sections: [
       { paragraphs: ["En résumé : un bon générateur de boutique Shopify par IA te montre un aperçu avant de payer, écrit des textes propres à ton produit, crée des photos nettes sans logo, adapte le design à ta niche, se modifie sans code et installe la boutique dans ton compte Shopify avec des étapes guidées, pour un prix clair.", "Les générateurs de boutique Shopify par IA se multiplient. Certains créent une vraie boutique prête à vendre, d'autres changent juste les couleurs d'un modèle. Voici les questions à se poser pour choisir sans se tromper."] },
@@ -2362,6 +2364,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Ce qu'il faut avoir sous la main avant de lancer un générateur", paragraphs: ["Un générateur travaille mieux avec des informations précises. Prépare-les avant de commencer, cela t'évite de tout reprendre ensuite :"], list: ["Le lien de la page produit ou deux phrases qui décrivent ton produit", "Le prix de vente que tu vises et ton prix d'achat", "Le délai de livraison réel donné par ton fournisseur", "Le client idéal : pour qui, pour quel usage", "Deux ou trois mots sur le style voulu, par exemple « doux », « sportif » ou « haut de gamme »"] },
       { heading: "Une boutique générée pensée pour des clients français", paragraphs: ["Certains outils produisent des textes qui sentent la traduction. Pour vendre en France, contrôle que le résultat est naturel et adapté :"], list: ["Prix affichés en euros, au bon format", "Unités en centimètres et en kilos, tailles européennes", "Délais exprimés en jours ouvrés", "Tournures françaises, sans expressions traduites mot à mot", "Moyens de paiement que tes clients connaissent"] },
       { heading: "Ce que tu dois recevoir à la fin d'une génération", paragraphs: ["Avant de comparer les prix, compare ce qui est vraiment livré. Avec un générateur complet, tu dois pouvoir vérifier dans l'aperçu :"], list: ["Un nom de boutique et un design adaptés à ton produit (couleurs, polices, mise en page)", "Les textes des pages principales : accueil, fiche produit, questions fréquentes, à propos", "Des photos du produit utilisables sur ta boutique", "Une fiche produit complète, avec les vrais avis du fournisseur quand il y en a", "Une façon claire d'installer le tout sur ton propre compte Shopify"] },
+      { heading: "Un générateur de boutique Shopify IA pour un produit ou pour un catalogue ?", paragraphs: ["La plupart des générateurs construisent une boutique autour d'un produit phare : le nom, le design et les textes sont pensés pour lui. C'est idéal pour tester une idée ou lancer un produit précis.", "Si tu veux vendre plusieurs articles, commence quand même par celui qui compte le plus, puis ajoute les suivants dans ton administration Shopify en reprenant le même style de photos et le même ton. Ta boutique gardera une identité cohérente au lieu de ressembler à un catalogue sans fil conducteur."] },
       { heading: "Questions fréquentes sur les générateurs de boutique IA", paragraphs: [
         "Une boutique générée par IA est-elle bien référencée sur Google ? Elle part avec des textes et une structure propres ; pour bien se classer, il faut ensuite du contenu utile et du temps.",
         "Peut-on modifier la boutique après la génération ? Avec Vigenia, oui : tu modifies les textes, les photos et les couleurs avant et après l'installation sur Shopify.",
@@ -2455,7 +2458,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-07",
     readingMinutes: 10,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/", label: "Vigenia : créer ta boutique Shopify avec l'IA" },
       { href: "/blog/generateur-boutique-shopify-ia", label: "Bien choisir un générateur de boutique IA" },
@@ -2473,6 +2476,7 @@ export const POSTS: BlogPost[] = [
       { href: "/creer-photos-produit-ia", label: "Créer des photos produit avec l'IA" },
       { href: "/questions/comment-creer-un-site-e-commerce-avec-l-ia", label: "Créer un site e-commerce avec l'IA" },
       { href: "/idees-produits", label: "Idées de produits à vendre" },
+      { href: "/questions/comment-verifier-une-boutique-creee-par-l-ia-avant-de-la-publier", label: "Vérifier une boutique créée par l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify avec l'IA, tu décris ton produit ou tu colles son lien, l'outil génère le nom, le design, les textes, les photos et les pages, tu relis et modifies, puis tu installes la boutique sur ton compte Shopify. L'IA fait gagner des heures ; le produit, les prix et la vente restent à toi.", "Les outils d'IA promettent une boutique Shopify « en un clic ». La réalité est plus nuancée : l'IA fait très bien une grande partie du travail le plus long, mais certaines décisions restent les tiennes. Voici, sans exagérer, ce qu'elle fait et ce qu'elle ne fait pas."] },
@@ -2505,6 +2509,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Ce que l'IA ne sait pas sur ton produit", paragraphs: ["L'IA écrit à partir de ce que tu lui donnes : la page du fournisseur ou ta description. Elle ignore tout ce qui n'y figure pas, et elle peut combler les trous avec des suppositions. Avant de publier, vérifie toi-même, avec un échantillon si possible :"], list: ["Les dimensions et le poids réels", "Ce qui est vraiment inclus dans le colis", "Le délai de livraison confirmé par ton fournisseur", "La compatibilité annoncée (taille, modèle de téléphone, prise électrique)", "Les matières et l'entretien"] },
       { heading: "Garder le même ton sur toutes les pages", paragraphs: ["Une boutique sonne professionnelle quand toutes ses pages parlent de la même façon. Vérifie que l'accueil, la fiche produit, les pages d'aide et les e-mails utilisent tous le tutoiement ou tous le vouvoiement, appellent le produit par le même nom et annoncent le même délai.", "Si tu modifies un élément plus tard, comme le délai ou la garantie, fais une recherche dans toute la boutique pour le corriger partout à la fois."] },
       { heading: "Créer une boutique Shopify avec l'IA sans avoir encore de produit", paragraphs: ["Tu n'as pas besoin d'un lien fournisseur pour commencer. Pars d'une idée simple, comme un univers, un public ou un problème à régler, et laisse l'IA te proposer des pistes de produits et une première boutique.", "Sers-toi de cet aperçu comme d'un brouillon : il t'aide à voir si l'idée tient debout avant de chercher un fournisseur et de commander un échantillon. Le quiz de Vigenia fonctionne justement à partir d'une idée ou d'un lien."] },
+      { heading: "Demander des retouches à l'IA : des phrases qui marchent", paragraphs: ["Après la création, tu corriges ta boutique en écrivant ce que tu veux changer. Plus ta demande est précise, plus le résultat est proche de ce que tu imagines."], list: ["Plutôt que « c'est moche », écris « fond blanc, texte noir, boutons verts »", "Plutôt que « change le texte », écris « fiche produit plus courte, avec les dimensions en premier »", "Plutôt que « plus pro », écris « vouvoiement et ton plus sobre sur toutes les pages »", "Une seule demande à la fois, pour voir clairement ce qui a changé", "Relis la page entière après chaque retouche, pas seulement la partie modifiée"] },
       { heading: "Questions fréquentes sur la boutique Shopify créée par IA", paragraphs: [
         "Les textes générés sont-ils uniques ? Ils sont écrits pour ton produit, mais relis-les et ajoute ce que tu sais vraiment de ton produit pour qu'ils te ressemblent.",
         "Les photos sont-elles libres d'utilisation ? Les photos créées pour ta boutique peuvent être utilisées sur ta boutique ; évite d'y mettre des logos ou des marques.",
@@ -2541,6 +2546,7 @@ export const POSTS: BlogPost[] = [
       { href: "/boutique-shopify-cle-en-main", label: "Boutique Shopify clé en main" },
       { href: "/questions/comment-creer-une-boutique-shopify-quand-on-debute", label: "Créer une boutique Shopify quand on débute" },
       { href: "/questions/peut-on-creer-une-boutique-shopify-gratuitement", label: "Créer une boutique Shopify gratuitement" },
+      { href: "/", label: "Créer sa boutique Shopify en 3 minutes avec l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : oui, tu peux créer une boutique Shopify sans écrire une ligne de code. Tout se règle avec des menus : tu crées ton compte, ajoutes ton produit, choisis un thème gratuit, crées tes pages, actives les paiements et la livraison, puis passes une commande test avant d'ouvrir.", "Bonne nouvelle : Shopify a été conçu pour les gens qui ne savent pas coder. Tout se fait avec des menus, des boutons et des champs à remplir. Ce qui bloque les débutants, ce n'est pas la technique, c'est de savoir par où commencer. Voici l'ordre à suivre."] },

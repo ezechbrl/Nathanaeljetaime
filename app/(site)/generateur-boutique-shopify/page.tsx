@@ -36,6 +36,7 @@ const FAQ = [
   { q: "Peut-on utiliser le générateur sur téléphone ?", a: "Oui pour créer la boutique et parcourir l'aperçu. L'installation dans Shopify se fait plus facilement depuis un ordinateur, en suivant le guide pas à pas." },
   { q: "Le générateur convient-il pour vendre des créations faites main ?", a: "Oui. Au lieu d'un lien, décris ta création en deux lignes : matière, taille, pour qui. Une fois la boutique installée, remplace les images par des photos de tes vraies pièces depuis ton administration Shopify, pour que chaque client voie exactement ce qu'il recevra." },
   { q: "Ce générateur de boutique e-commerce marche-t-il avec Wix ou WooCommerce ?", a: "Non. Vigenia crée et installe des boutiques Shopify uniquement. Si tu hésites encore entre les plateformes, compare-les d'abord, puis reviens au générateur une fois ton choix fait." },
+  { q: "Que faire si le générateur ne donne pas le résultat attendu ?", a: "Écris à l'éditeur IA ce qui ne va pas, une demande à la fois : le style, le ton, l'ordre des informations. Si le produit lui-même a été mal compris, ajoute des détails précis (matière, usage, public visé) et relance la création avec cette description plus complète." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -97,6 +98,17 @@ export default function ShopifyStoreGeneratorPage() {
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Exemple : ce que génère l&apos;outil pour une lampe d&apos;ambiance</h2>
           <p>Tu colles le lien d&apos;une lampe coucher de soleil. Le générateur propose un nom de marque court, un style sombre et chaleureux adapté à la déco, une page d&apos;accueil qui montre l&apos;ambiance obtenue dans une chambre, une fiche produit qui explique l&apos;installation et les réglages, des offres pour 1, 2 ou 3 lampes et une FAQ sur l&apos;alimentation et la livraison. Tu changes ce qui ne te plaît pas en une phrase, puis tu installes la boutique : c&apos;est ce que permet une <Link href="/" className="text-accent hover:underline">création de boutique Shopify en 3 minutes</Link>, relecture en plus.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Pendant la génération : ce que fait le générateur de boutique Shopify</h2>
+          <p>Entre le moment où tu valides ton idée ou ton lien et celui où l&apos;aperçu s&apos;affiche, plusieurs tâches s&apos;enchaînent sans que tu aies à intervenir :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Lecture de la page du produit, ou de ta description si tu pars d&apos;une idée</li>
+            <li>Choix d&apos;un nom de marque, d&apos;une palette de couleurs et d&apos;un style de mise en page</li>
+            <li>Rédaction de l&apos;accueil, de la fiche produit et des réponses aux questions courantes</li>
+            <li>Préparation des visuels à partir de la vraie photo du produit</li>
+            <li>Composition des offres par lot et reprise des avis laissés chez le fournisseur</li>
+          </ul>
+          <p>Tu n&apos;as rien à installer pendant ce temps. Quand l&apos;aperçu apparaît, ton rôle commence : tout relire, corriger ce qui ne colle pas à ton produit, puis décider si tu l&apos;installes.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs à éviter avec un générateur de boutique</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">
