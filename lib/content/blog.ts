@@ -535,7 +535,7 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-27",
     readingMinutes: 9,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique", label: "Créer une identité visuelle pour sa boutique" },
       { href: "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne", label: "Choisir les couleurs de sa boutique" },
@@ -546,6 +546,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-personnaliser-son-theme-shopify", label: "Personnaliser son thème Shopify" },
       { href: "/lexique/logo", label: "Logo : définition" },
       { href: "/questions/quelle-police-choisir-pour-sa-boutique-en-ligne", label: "Quelle police choisir pour sa boutique ?" },
+      { href: "/lexique/theme-shopify", label: "Thème Shopify : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -589,6 +590,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Les droits sur les éléments de ton logo", paragraphs: ["Un logo est souvent fait de pièces venues d'ailleurs. Avant de le publier, vérifie chacune :"], list: ["La police : sa licence doit autoriser un usage commercial dans un logo, ce qui n'est pas le cas de toutes les polices gratuites", "Les icônes et formes : certaines banques gratuites exigent de citer l'auteur ou interdisent l'usage dans une marque", "Les images créées par IA : lis les conditions de l'outil, et vérifie que le résultat ne ressemble pas au logo d'une marque existante", "Garde une trace de chaque source (lien, capture de la licence) dans le dossier de ton logo"] },
       { heading: "Faire son logo soi-même ou le confier à un graphiste", paragraphs: ["Pour une boutique qui démarre, un logo texte fait toi-même suffit souvent : il est lisible, gratuit et tu peux le changer quand ta marque sera installée. Un graphiste devient intéressant quand tu veux un symbole vraiment unique ou une identité complète, avec règles d'utilisation et déclinaisons.", "Ses tarifs varient beaucoup selon l'expérience et ce qui est livré : demande plusieurs devis et vérifie que les droits d'utilisation du logo te sont bien cédés."] },
       { heading: "Le brief à donner si tu fais créer ton logo", paragraphs: ["Un graphiste ou une IA fait un meilleur travail avec des consignes claires. Prépare quelques lignes :"], list: ["Le nom exact de la boutique et ce que tu vends", "Les clients que tu vises et l'ambiance voulue, en trois mots", "Deux ou trois logos que tu trouves réussis, et pourquoi", "Ce que tu ne veux surtout pas : couleur, style, symbole", "Les formats dont tu as besoin : en-tête de boutique, favicon, réseaux"] },
+      { heading: "La version carrée de ton logo, pour l'icône et les réseaux", paragraphs: ["Un logo en longueur devient illisible dans un petit carré ou un cercle : photo de profil, icône d'onglet du navigateur, application. Prévois une seconde version réduite à l'essentiel, par exemple l'initiale de ta boutique ou ton symbole seul, sur un fond uni.", "Pour la tester, affiche-la en tout petit sur ton téléphone : si on ne la reconnaît plus, simplifie encore. Dans Shopify, cette version carrée sert notamment d'icône de site, que tu règles dans les paramètres du thème."] },
       { heading: "Questions fréquentes sur le logo d'une boutique", paragraphs: [
         "Faut-il déposer son logo ? Ce n'est pas obligatoire pour démarrer, mais vérifie que personne n'utilise déjà un nom ou un logo proche. Les démarches de dépôt sont expliquées sur le site de l'INPI.",
         "Peut-on créer son logo avec l'IA ? Oui, des outils génèrent des propositions ; vérifie les conditions d'utilisation et retouche le résultat pour qu'il reste simple et lisible.",
@@ -1858,7 +1860,7 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-24",
     readingMinutes: 8,
-    updated: "2026-12-12",
+    updated: "2026-12-13",
     links: [
       { href: "/outils-gratuits/generateur-nom-de-boutique", label: "Générateur de noms de boutique gratuit" },
       { href: "/blog/nom-de-domaine-boutique-en-ligne", label: "Choisir le nom de domaine de ta boutique" },
@@ -1918,6 +1920,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Garder le même nom sur la boutique et les réseaux", paragraphs: ["Le nom de ta boutique devient aussi ton identifiant sur TikTok et Instagram. Vérifie les deux en même temps que le domaine : un client qui voit ta vidéo doit retrouver la boutique sans hésiter.", "Si l'identifiant exact est pris, ajoute un mot court et neutre plutôt qu'une suite de chiffres :"], list: ["Le nom suivi de « shop » ou « store »", "Le nom suivi de « officiel » ou de « .fr », si c'est ton domaine", "Le même ajout partout, pour ne pas multiplier les variantes", "Évite les points et les tirets bas difficiles à dicter à l'oral"] },
       { heading: "Nom de boutique pour un seul produit ou pour plusieurs catégories", paragraphs: ["Si tu vends un seul produit, un nom proche de ce qu'il fait aide le visiteur à comprendre tout de suite où il est. Mais si tu prévois d'ajouter d'autres articles, un nom trop précis devient vite gênant : une boutique appelée d'après une lampe aura du mal à vendre des plaids.", "Dans le doute, choisis un nom lié à l'univers ou à l'ambiance plutôt qu'à un objet : il te laisse de la place pour grandir."] },
       { heading: "Idées de noms à partir d'un mot de ton produit", paragraphs: ["Quand tu n'as aucune piste, pars d'un seul mot qui décrit ton produit et transforme-le :"], list: ["Le raccourcir : garder la première syllabe et lui ajouter une fin douce", "Le traduire dans une autre langue, puis le simplifier pour qu'il se dise facilement", "L'associer à un mot d'ambiance : matin, nid, atelier, rivage", "Changer une lettre pour obtenir un mot nouveau, facile à retenir et libre", "Vérifier ensuite chaque piste comme les autres : marque, domaine et réseaux"] },
+      { heading: "Trouver un nom de boutique en ligne à plusieurs", paragraphs: ["Choisir un nom en famille ou avec un associé peut vite tourner au débat sans fin. Une méthode simple évite de tourner en rond :"], list: ["Chacun écrit seul cinq idées, sans les montrer aux autres", "Mettez toutes les idées en commun, puis retirez celles déjà prises ou difficiles à écrire", "Chacun garde ses trois préférées, et vous comptez les voix", "Testez les deux noms gagnants auprès de personnes qui ne connaissent pas le projet", "La personne qui portera la boutique au quotidien tranche en dernier"] },
       { heading: "Questions fréquentes sur le nom de boutique", paragraphs: [
         "Un nom en anglais, c'est une bonne idée ? Oui s'il reste facile à prononcer et à écrire pour tes clients.",
         "Faut-il mettre le produit dans le nom ? Pas obligatoirement : un nom de marque laisse plus de liberté si tu ajoutes d'autres produits plus tard.",
