@@ -33,6 +33,7 @@ const FAQ = [
   { q: "Puis-je ajouter mes propres photos ?", a: "Oui. Dans le studio photo, tu importes tes photos (JPG, PNG ou WebP) à côté de celles de l'IA. Une vraie photo de ton échantillon rassure toujours les clients." },
   { q: "Les photos sont-elles prêtes pour Shopify ?", a: "Elles sont créées aux formats utilisés par la boutique (carré pour la galerie, vertical pour les scènes de vie, large pour les bannières) et partent sur Shopify avec ton thème quand tu publies." },
   { q: "Faut-il quand même commander un échantillon ?", a: "Oui. Il sert à vérifier la qualité, à prendre au moins une vraie photo et à comparer les images de l'IA au produit que ton client recevra." },
+  { q: "Puis-je utiliser les photos du shooting IA sur mes réseaux sociaux ?", a: "Oui, pour présenter le produit que tu vends. Garde-les fidèles au produit réel et respecte les règles de chaque réseau sur les images créées avec l'IA." },
   { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
 ];
 
@@ -122,6 +123,16 @@ export default function ProductPhotosAiPage() {
             <li>Aucune main, aucun objet n&apos;est déformé dans les mises en situation</li>
           </ul>
           <p>Une image qui ne passe pas l&apos;un de ces points se refait ou se retire : mieux vaut cinq photos justes que dix photos dont une trompe le client.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Shooting produit IA : quand refaire tes photos</h2>
+          <p>Un shooting n&apos;est pas figé. Prévois de refaire une partie des images dans ces situations :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Le fournisseur change la couleur, l&apos;emballage ou un détail du produit</li>
+            <li>Tu ajoutes une nouvelle variante qui n&apos;a pas encore de photo</li>
+            <li>Une saison ou une fête approche et un décor adapté peut aider</li>
+            <li>Des clients posent souvent la même question qu&apos;une photo pourrait régler, comme la taille ou l&apos;intérieur</li>
+            <li>Tu reçois enfin ton échantillon et peux comparer les images avec l&apos;objet réel</li>
+          </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
