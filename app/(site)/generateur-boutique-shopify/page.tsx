@@ -37,6 +37,7 @@ const FAQ = [
   { q: "Le générateur convient-il pour vendre des créations faites main ?", a: "Oui. Au lieu d'un lien, décris ta création en deux lignes : matière, taille, pour qui. Une fois la boutique installée, remplace les images par des photos de tes vraies pièces depuis ton administration Shopify, pour que chaque client voie exactement ce qu'il recevra." },
   { q: "Ce générateur de boutique e-commerce marche-t-il avec Wix ou WooCommerce ?", a: "Non. Vigenia crée et installe des boutiques Shopify uniquement. Si tu hésites encore entre les plateformes, compare-les d'abord, puis reviens au générateur une fois ton choix fait." },
   { q: "Que faire si le générateur ne donne pas le résultat attendu ?", a: "Écris à l'éditeur IA ce qui ne va pas, une demande à la fois : le style, le ton, l'ordre des informations. Si le produit lui-même a été mal compris, ajoute des détails précis (matière, usage, public visé) et relance la création avec cette description plus complète." },
+  { q: "Le générateur de boutique e-commerce écrit-il mes conditions de vente ?", a: "Ne compte pas sur lui pour ça. Utilise les modèles de politiques proposés dans les paramètres de Shopify, complète-les avec tes propres règles de livraison et de retour, et vérifie les obligations sur service-public.fr." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -126,6 +127,10 @@ export default function ShopifyStoreGeneratorPage() {
             <li>Faire venir des visiteurs : vidéos, réseaux sociaux, publicité si tu le décides</li>
           </ul>
           <p>Aucun faux avis, aucun faux compteur de stock et aucune promesse de gains ne sont ajoutés à ta boutique : ce qui est affiché doit être vrai.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de boutique e-commerce et pages légales</h2>
+          <p>Un générateur prépare la vitrine, mais les règles de vente restent les tiennes. En France, un site marchand doit informer clairement l&apos;acheteur : qui vend, à quel prix, avec quels délais, et comment se rétracter ou être remboursé. Shopify propose des modèles de politiques (remboursement, confidentialité, conditions de service) dans ses paramètres : remplis-les avec tes vraies informations plutôt que de les laisser tels quels.</p>
+          <p>Les obligations à jour sont expliquées sur <a href="https://www.service-public.fr/professionnels-entreprises" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">service-public.fr</a>. Pour savoir quelles pages créer et où les placer, lis <Link href="/questions/quelles-pages-faut-il-sur-une-boutique-en-ligne" className="text-accent hover:underline">quelles pages faut-il sur une boutique en ligne ?</Link></p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Pour qui ce générateur de boutique est-il fait ?</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">

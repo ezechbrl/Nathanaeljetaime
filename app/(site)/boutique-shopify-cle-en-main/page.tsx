@@ -39,6 +39,7 @@ const FAQ = [
   { q: "Ma boutique disparaît-elle si j'arrête Vigenia ?", a: "Non. Comme elle est installée sur ton compte Shopify, elle continue d'exister sans Vigenia : produits, pages, commandes et clients sont conservés. Pour qu'elle reste en ligne, seul ton abonnement Shopify doit rester actif." },
   { q: "Une boutique Shopify clé en main est-elle adaptée à la vente en France ?", a: "Les textes de Vigenia sont écrits en français pour ta clientèle. Il te reste à régler dans Shopify la devise, les zones et les frais de livraison, et à compléter les informations obligatoires de ta boutique avec tes propres coordonnées, en t'appuyant sur service-public.fr." },
   { q: "Une boutique Shopify prête à vendre peut-elle recevoir des commandes dès le premier jour ?", a: "Oui, dès que la boutique est publiée sur ton compte Shopify, qu'un moyen de paiement est activé et que la livraison est réglée. Passe d'abord une commande de test pour vérifier tout le parcours, puis retire le mot de passe de la boutique." },
+  { q: "Peut-on avoir plusieurs boutiques Shopify clé en main ?", a: "Oui. Avec l'offre Pro de Vigenia, tu peux créer jusqu'à 3 boutiques. Chacune s'installe sur son propre compte Shopify, avec son propre abonnement Shopify, dont le prix est indiqué sur le site officiel." },
   { q: "Faut-il donner son mot de passe Shopify ?", a: "Non, jamais. Avec Vigenia, c'est toi qui importes les fichiers de ta boutique dans ton administration Shopify. Méfie-toi de tout prestataire qui te demande ton mot de passe : sur Shopify, un collaborateur s'ajoute avec son propre accès, sans partager le tien." },
   { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
 ];
@@ -168,6 +169,16 @@ export default function TurnkeyPage() {
             <li>Vérifie la boutique sur téléphone : c&apos;est là que la plupart de tes clients achèteront.</li>
             <li>Publie tes premières vidéos du produit avec le lien de ta boutique (<Link href="/blog/trouver-premiers-clients-boutique-en-ligne" className="text-accent hover:underline">trouver ses premiers clients</Link>).</li>
           </ol>
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify clé en main : les comptes à préparer avant de l&apos;installer</h2>
+          <p>Ta boutique arrive prête, mais certains comptes sont à ton nom et toi seul peux les ouvrir. Les préparer à l&apos;avance t&apos;évite de bloquer le jour où tu veux publier :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Ton compte Shopify, créé avec une adresse e-mail que tu consultes vraiment</li>
+            <li>Le moyen de paiement de la boutique, dont la vérification peut demander quelques documents et un peu de délai</li>
+            <li>Une adresse e-mail de contact pour tes clients, distincte de ta boîte personnelle</li>
+            <li>Ton compte chez le fournisseur, avec un échantillon déjà commandé</li>
+            <li>Un nom de domaine si tu en veux un, à relier ensuite à ta boutique</li>
+          </ul>
+          <p>Si tu es mineur, ces comptes s&apos;ouvrent avec un parent : regardez ensemble les conditions de chaque service avant de commencer.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique mono-produit ou multi-produits : laquelle demander ?</h2>
           <p>Une boutique mono-produit est construite autour d&apos;un seul produit phare : la page d&apos;accueil, les arguments et les visuels parlent tous de lui. C&apos;est le format le plus simple pour tester une idée, car ton message est clair et tes vidéos renvoient toutes vers la même page. Une boutique multi-produits présente une petite gamme dans un même univers, par exemple tout pour les chats : elle rassure les visiteurs qui reviennent, mais demande plus de photos, plus de fiches et un choix de produits cohérent.</p>
           <p>Pour un premier lancement, pars plutôt d&apos;un produit phare et de deux ou trois compléments du même univers. Tu élargiras quand tu sauras ce que tes clients achètent vraiment. Avec Vigenia, colle le lien de ton produit phare : la boutique est construite autour de lui. Pas encore d&apos;idée ? Parcours nos <Link href="/idees-produits" className="text-accent hover:underline">72 idées de produits à vendre</Link>.</p>
