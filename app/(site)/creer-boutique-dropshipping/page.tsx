@@ -34,6 +34,7 @@ const FAQ = [
   { q: "Peut-on créer une boutique dropshipping sans AliExpress ?", a: "Oui. Tu peux coller le lien d'un fournisseur européen, d'un grossiste ou d'un autre site marchand : l'IA construit la boutique autour de ce produit. Avec un fournisseur plus proche, tu pourras afficher des délais plus courts, à vérifier avec ta première commande." },
   { q: "Peut-on vendre les produits de plusieurs fournisseurs dans la même boutique dropshipping ?", a: "Oui. Les colis partiront alors de plusieurs entrepôts, avec des délais différents. Indique le délai sur chaque fiche produit et préviens le client qu'une commande peut arriver en plusieurs fois." },
   { q: "Peut-on changer de fournisseur après avoir créé sa boutique dropshipping ?", a: "Oui. La boutique t'appartient : tu modifies la fiche produit, le délai de livraison et, si besoin, les photos pour qu'ils correspondent au nouveau fournisseur. Commande d'abord un échantillon chez lui pour vérifier que le produit est le même." },
+  { q: "Faut-il indiquer d'où partent les colis d'une boutique dropshipping ?", a: "Indique au moins un délai de livraison réaliste et les éventuels frais supplémentaires. Si les colis partent de hors de l'Union européenne, dis-le clairement : ton client comprend mieux le délai et n'est pas surpris par des frais à la livraison." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
 ];
 
@@ -127,6 +128,16 @@ export default function DropshippingStorePage() {
             <li>La politique de retour, qui précise à quelle adresse renvoyer un article</li>
             <li>Une mention sur la fiche produit si une commande de plusieurs articles peut arriver en plusieurs colis</li>
           </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping Shopify : régler la livraison</h2>
+          <p>Dans les paramètres d&apos;expédition de Shopify, tu choisis les pays où tu livres et le tarif affiché pour chacun. En dropshipping, ces réglages doivent suivre ce que ton fournisseur facture et sait livrer :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Ne coche que les pays où ton fournisseur livre réellement, avec un suivi qui fonctionne</li>
+            <li>Si tu offres la livraison, intègre son coût dans ton prix de vente avant de l&apos;annoncer</li>
+            <li>Fixe un éventuel seuil de livraison offerte à partir de ta marge, pas au hasard</li>
+            <li>Si les colis viennent de hors de l&apos;Union européenne, préviens que des frais de douane ou de TVA peuvent s&apos;appliquer selon les cas</li>
+          </ul>
+          <p>Les règles sur l&apos;information des acheteurs sont détaillées sur <a href="https://www.service-public.fr/professionnels-entreprises" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">service-public.fr</a>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping Shopify : tester le fournisseur avant de publier</h2>
           <p>Ta boutique ne vaut que ce que vaut ton fournisseur. Avant de la rendre publique, vérifie-le comme le ferait un client exigeant :</p>
