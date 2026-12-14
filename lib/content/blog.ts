@@ -2781,7 +2781,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-09-08",
     readingMinutes: 10,
-    updated: "2026-12-13",
+    updated: "2026-12-14",
     links: [
       { href: "/blog/photos-produit-telephone-boutique", label: "Faire de belles photos produit au téléphone" },
       { href: "/outils-gratuits/generateur-description-produit", label: "Générateur de description produit gratuit" },
@@ -2793,6 +2793,7 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/meta-description", label: "Méta-description : définition" },
       { href: "/lexique/texte-alternatif", label: "Texte alternatif : définition" },
       { href: "/lexique/preuve-sociale", label: "Preuve sociale : définition" },
+      { href: "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee", label: "Boutique one product" },
     ],
     sections: [
       { paragraphs: ["En résumé : une fiche produit qui convertit montre dès le premier écran une photo en situation, un titre clair, le prix, le bénéfice principal et le bouton d'achat. Juste dessous, elle rassure (livraison, retours, paiement), puis elle explique, prouve et répond aux hésitations avant qu'elles fassent partir le client.", "Sur mobile, ton client décide en quelques secondes s'il continue à défiler. Tout ce qui compte doit donc tenir dans le premier écran."] },
@@ -2822,6 +2823,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Rédiger une fiche produit pour un cadeau", paragraphs: ["À l'approche des fêtes, beaucoup de visiteurs n'achètent pas pour eux. Ils se demandent si le produit plaira, s'il arrivera à temps et s'il pourra être échangé. Ta fiche doit répondre à ces trois questions sans qu'ils aient à chercher :"], list: ["Pour qui c'est une bonne idée de cadeau, en une phrase", "La date limite de commande pour une livraison avant la fête", "Comment se passe un échange ou un retour après les fêtes", "Ce que contient le colis et à quoi ressemble l'emballage"] },
       { heading: "Les preuves à ajouter sans rien inventer", paragraphs: ["Une fiche convainc mieux avec des preuves réelles qu'avec des superlatifs. Ajoute ce que tu as vraiment : une vidéo du produit en utilisation, les photos que t'envoient des clients avec leur accord, les avis reçus et une garantie que tu sais tenir.", "N'ajoute jamais de faux avis, de faux compteur de stock ou de fausse notification d'achat : c'est interdit et, le jour où un client s'en rend compte, la confiance disparaît pour de bon."] },
       { heading: "Rédiger une fiche produit qui s'améliore avec les messages des clients", paragraphs: ["Les questions que tes clients t'envoient sont la meilleure source pour enrichir ta fiche. Chaque fois que quelqu'un demande une précision avant d'acheter, c'est une information qui manquait sur la page."], list: ["Garde une liste des questions reçues par message, par e-mail ou en commentaire", "Dès qu'une question revient, ajoute la réponse dans la description ou dans le bloc de questions", "Reprends les mots exacts des clients : ce sont souvent ceux qu'ils tapent aussi dans Google", "Après un retour ou une réclamation, vérifie si la fiche aurait pu éviter le malentendu", "Note la date de chaque mise à jour pour suivre ce qui a changé"] },
+      { heading: "Rédiger une fiche produit quand d'autres boutiques vendent le même article", paragraphs: ["Si ton produit se trouve aussi ailleurs, le texte seul ne suffira pas à faire la différence. Cherche ce que tu peux apporter en plus et dis-le clairement dans la fiche :"], list: ["Un angle d'usage précis, pensé pour un type de client plutôt que pour tout le monde", "Des photos de ton propre échantillon, qui montrent des détails que les autres n'ont pas", "Un lot ou un accessoire utile proposé avec le produit", "Des réponses précises aux questions que posent les acheteurs chez le fournisseur", "Une politique de retour et un contact faciles à trouver"] },
       { heading: "Questions fréquentes sur la fiche produit", paragraphs: [
         "Quelle longueur pour une description produit ? Assez pour répondre aux vraies questions du client, avec des phrases courtes et des listes : sur téléphone, les gros blocs de texte sont peu lus.",
         "Combien de photos mettre ? Plusieurs : le produit seul, en situation, un détail et une échelle de taille. Une courte vidéo d'utilisation aide aussi beaucoup.",

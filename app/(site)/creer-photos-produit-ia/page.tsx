@@ -34,6 +34,7 @@ const FAQ = [
   { q: "Les photos sont-elles prêtes pour Shopify ?", a: "Elles sont créées aux formats utilisés par la boutique (carré pour la galerie, vertical pour les scènes de vie, large pour les bannières) et partent sur Shopify avec ton thème quand tu publies." },
   { q: "Faut-il quand même commander un échantillon ?", a: "Oui. Il sert à vérifier la qualité, à prendre au moins une vraie photo et à comparer les images de l'IA au produit que ton client recevra." },
   { q: "Puis-je utiliser les photos du shooting IA sur mes réseaux sociaux ?", a: "Oui, pour présenter le produit que tu vends. Garde-les fidèles au produit réel et respecte les règles de chaque réseau sur les images créées avec l'IA." },
+  { q: "Le shooting produit IA marche-t-il pour un bijou ou un objet en verre ?", a: "Oui, mais ce sont des produits délicats : les reflets et les petits détails peuvent être mal reproduits. Compare chaque image à ton produit et ne garde que celles qui le montrent exactement." },
   { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
 ];
 
@@ -133,6 +134,16 @@ export default function ProductPhotosAiPage() {
             <li>Des clients posent souvent la même question qu&apos;une photo pourrait régler, comme la taille ou l&apos;intérieur</li>
             <li>Tu reçois enfin ton échantillon et peux comparer les images avec l&apos;objet réel</li>
           </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Shooting produit IA : les produits qui demandent plus d&apos;attention</h2>
+          <p>Certains objets sont plus difficiles à reproduire fidèlement. Pour eux, regarde chaque image de près avant de la garder :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Le verre et les matières transparentes, dont les reflets peuvent changer la forme apparente</li>
+            <li>Les surfaces brillantes ou métalliques, qui renvoient parfois un décor incohérent</li>
+            <li>Les petits objets pleins de détails, comme les bijoux, où une maille ou une pierre peut disparaître</li>
+            <li>Les produits avec un texte ou des chiffres imprimés, que l&apos;image doit montrer sans les déformer</li>
+          </ul>
+          <p>Si une image trahit le produit, écarte-la et garde une vraie photo de ton échantillon à la place.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>

@@ -34,6 +34,7 @@ const FAQ = [
   { q: "Puis-je modifier la fiche après l'installation ?", a: "Oui, entièrement : elle devient un produit normal de ton administration Shopify. Tu peux aussi demander des retouches en une phrase avant l'installation." },
   { q: "Combien de temps faut-il pour générer une fiche produit ?", a: "La fiche est prête en 1 à 3 minutes, en même temps que le reste de la boutique. Prévois ensuite le temps de la relire : vérifier les chiffres, les délais et chaque caractéristique avant de l'installer sur Shopify." },
   { q: "Le générateur de fiche produit écrit-il en français ?", a: "Oui, la fiche est rédigée en français, avec un ton adapté au produit. Une fois installée, tu peux reformuler une phrase avec l'éditeur IA de Vigenia ou la modifier toi-même dans Shopify." },
+  { q: "Que faire si le générateur de fiche produit IA se trompe sur une caractéristique ?", a: "Corrige-la avant de publier, en demandant la modification à l'éditeur IA ou directement dans ton administration Shopify. Compare toujours les mesures, la matière et le contenu du colis avec ton échantillon : c'est lui qui fait foi, pas le texte généré." },
   { q: "Le générateur ajoute-t-il des avis ?", a: "Seulement des avis réels : ceux des acheteurs du produit chez le fournisseur, quand le lien en contient, traduits et présentés comme tels. Aucun avis n'est inventé." },
 ];
 
