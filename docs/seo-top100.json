@@ -1,6 +1,6 @@
 {
   "note": "Les ~100 recherches les plus proches de Vigenia (demandé par Ezechiel le 8 déc.) : objectif top 10 Google. Les recherches suivies de la tâche SEO se renforcent dans cet ordre. 'page' = page qui vise la recherche (remplie par la tâche SEO au 1er passage ; null si aucune n'existe encore : il faut la créer). 'passes' = nombre de renforcements.",
-  "next": 56,
+  "next": 66,
   "queries": [
     {
       "q": "créer une boutique shopify avec l'ia",
@@ -341,61 +341,61 @@
     {
       "q": "visuels publicitaires ia",
       "page": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "créer une publicité avec l'ia",
       "page": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "générateur nom de boutique",
       "page": "/outils-gratuits/generateur-nom-de-boutique",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "trouver un nom de boutique en ligne",
       "page": "/blog/trouver-nom-boutique-en-ligne",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "idée nom boutique en ligne",
       "page": "/blog/trouver-nom-boutique-en-ligne",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "créer un logo de boutique",
       "page": "/blog/creer-logo-boutique-en-ligne",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "thème shopify",
       "page": "/lexique/theme-shopify",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "meilleur thème shopify",
       "page": "/questions/quel-theme-shopify-choisir-pour-debuter",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "thème shopify gratuit",
       "page": "/questions/quel-theme-shopify-choisir-pour-debuter",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
       "q": "thème shopify pour un seul produit",
       "page": "/questions/quel-theme-shopify-pour-un-seul-produit",
-      "passes": 4,
+      "passes": 5,
       "pos": null
     },
     {
