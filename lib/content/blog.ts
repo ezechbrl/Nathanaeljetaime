@@ -1569,7 +1569,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-13",
+    updated: "2026-12-14",
     links: [
       { href: "/idees-produits", label: "72 idées de produits par univers" },
       { href: "/blog/choisir-niche-ecommerce", label: "Choisir sa niche en e-commerce" },
@@ -1634,6 +1634,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Quoi vendre en ligne : 5 questions pour éliminer une idée", paragraphs: ["Avant de garder une idée, pose-toi ces cinq questions. Un seul « non » franc suffit souvent à passer à la suivante :"], list: ["Puis-je expliquer à quoi sert le produit en une phrase ?", "Le client le paierait-il plus cher que mon coût total, livraison comprise ?", "Puis-je le montrer en action dans une courte vidéo ?", "Le produit est-il autorisé et sans marque déposée ?", "Saurais-je où trouver les personnes à qui il plaît ?"] },
       { heading: "Vendre un produit à petit prix ou un produit plus cher ?", paragraphs: ["Un produit à petit prix se décide vite, mais chaque vente laisse peu de marge : la publicité et les frais de livraison peuvent tout absorber. Un produit plus cher laisse plus de place pour ces frais, mais le client réfléchit davantage et attend une fiche produit, des photos et un service irréprochables.", "Pour une première boutique, un prix intermédiaire, assez élevé pour couvrir tes frais et assez bas pour un achat sans longue hésitation, est souvent le plus simple à tester."] },
       { heading: "Quoi vendre en ligne selon la saison", paragraphs: ["Certains produits se vendent toute l'année, d'autres seulement quelques semaines. Avant de choisir, regarde à quel moment les gens en ont besoin, et prévois le temps de préparer ta boutique avant ce moment."], list: ["Toute l'année : rangement, accessoires pour animaux, petits objets du quotidien", "Avant l'été : voyage, plage, jardin, rafraîchissement", "À la rentrée : bureau, organisation, sport", "Avant les fêtes : cadeaux, décoration, coffrets", "Un produit saisonnier demande d'arriver tôt : une boutique prête la veille d'une fête arrive trop tard"] },
+      { heading: "Quoi vendre en ligne : les produits soumis à des règles particulières", paragraphs: ["Certains produits ne s'interdisent pas, mais demandent des démarches avant la première vente. Si ton idée entre dans l'une de ces familles, renseigne-toi sur service-public.fr avant de commander quoi que ce soit :"], list: ["Les cosmétiques et soins de la peau, qui exigent un responsable désigné et une notification avant la mise en vente.", "Les compléments alimentaires et les produits à manger ou à boire.", "Les jouets et articles pour enfants, qui doivent porter le marquage CE.", "Les appareils électriques et les objets avec batterie.", "Tout produit présenté comme bon pour la santé : ces affirmations sont très encadrées."] },
       { heading: "Questions fréquentes sur le choix du produit", paragraphs: [
         "Quels produits éviter au début ? Les contrefaçons, les produits sous licence, les produits fragiles ou très réglementés comme les compléments alimentaires.",
         "Faut-il vendre un produit à la mode ? Un produit tendance attire vite, mais la concurrence suit aussi vite : un angle précis ou un public bien choisi tient plus longtemps.",
