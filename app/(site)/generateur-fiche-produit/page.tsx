@@ -137,6 +137,15 @@ export default function ProductPageGeneratorPage() {
             <li>La garantie et les conditions de retour, à adapter à ta propre politique</li>
           </ul>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Fiche produit générée : vérifier les couleurs et les tailles</h2>
+          <p>Si ton produit existe en plusieurs versions, la fiche générée présente l&apos;article dans son ensemble. Une fois la boutique installée, contrôle les variantes dans ton administration Shopify :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Chaque couleur affiche sa propre photo quand le client la sélectionne</li>
+            <li>Le prix de chaque variante correspond à ce que te coûte cette version chez le fournisseur</li>
+            <li>Les tailles proposées sont bien disponibles, et les autres sont retirées</li>
+            <li>Un tableau des mesures accompagne les produits à porter, avec les valeurs de ton échantillon</li>
+          </ul>
+
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur de fiche produit ?</h2>
           <p>L&apos;aperçu est gratuit et sans carte bancaire : tu vois la fiche et la boutique générées avant de payer. Pour les installer sur Shopify, tu choisis « Ma boutique » à 39 € une seule fois, ou un abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;abonnement Shopify se paie à part : vérifie son prix sur le site officiel. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
 
