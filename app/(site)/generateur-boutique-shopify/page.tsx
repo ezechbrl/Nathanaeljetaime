@@ -39,6 +39,7 @@ const FAQ = [
   { q: "Que faire si le générateur ne donne pas le résultat attendu ?", a: "Écris à l'éditeur IA ce qui ne va pas, une demande à la fois : le style, le ton, l'ordre des informations. Si le produit lui-même a été mal compris, ajoute des détails précis (matière, usage, public visé) et relance la création avec cette description plus complète." },
   { q: "Le générateur de boutique e-commerce écrit-il mes conditions de vente ?", a: "Ne compte pas sur lui pour ça. Utilise les modèles de politiques proposés dans les paramètres de Shopify, complète-les avec tes propres règles de livraison et de retour, et vérifie les obligations sur service-public.fr." },
   { q: "Le générateur de boutique Shopify marche-t-il sans idée de produit ?", a: "Oui. Le quiz te pose quelques questions sur tes goûts et ta situation, puis te propose des produits à partir desquels le générateur crée l'aperçu de ta boutique." },
+  { q: "Le générateur de boutique e-commerce crée-t-il plusieurs pages ?", a: "Oui. En plus de la page produit, il prépare les autres pages de ta boutique, comme l'accueil, avec des textes adaptés à ce que tu vends. Les pages légales restent à compléter toi-même à partir de modèles fiables." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 

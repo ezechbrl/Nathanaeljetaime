@@ -2110,6 +2110,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-15 06:50",
+      "type": "seo-top10",
+      "priority": [
+        "ia dropshipping → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "générateur de boutique e-commerce → /generateur-boutique-shopify",
+        "créer une boutique en ligne avec l'ia → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "boutique en ligne ia gratuite → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "site e-commerce ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer un site e-commerce avec l'ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic → /questions/quelle-ia-utiliser-avec-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
