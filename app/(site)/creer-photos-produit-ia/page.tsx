@@ -145,6 +145,9 @@ export default function ProductPhotosAiPage() {
           </ul>
           <p>Si une image trahit le produit, écarte-la et garde une vraie photo de ton échantillon à la place.</p>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Photos produit IA : les nommer et les décrire</h2>
+          <p>Avant d&apos;importer tes photos dans Shopify, renomme chaque fichier avec des mots simples, par exemple « gourde-isotherme-bleue-face » plutôt qu&apos;une suite de chiffres. Une fois l&apos;image ajoutée au produit, remplis son texte alternatif : une courte phrase qui décrit ce qu&apos;on voit. Il aide les personnes malvoyantes et permet à Google de comprendre tes images.</p>
+
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
 

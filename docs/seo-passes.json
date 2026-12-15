@@ -2194,6 +2194,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-15 18:50",
+      "type": "seo-top10",
+      "priority": [
+        "générateur de fiche produit → /generateur-fiche-produit",
+        "générateur fiche produit ia → /generateur-fiche-produit",
+        "fiche produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit → /blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit → /blog/fiche-produit-qui-convertit",
+        "description produit ia → /questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit → /outils-gratuits/generateur-description-produit",
+        "photos produit ia → /creer-photos-produit-ia",
+        "créer des photos produit avec l'ia → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

@@ -35,6 +35,7 @@ const FAQ = [
   { q: "Combien de temps faut-il pour générer une fiche produit ?", a: "La fiche est prête en 1 à 3 minutes, en même temps que le reste de la boutique. Prévois ensuite le temps de la relire : vérifier les chiffres, les délais et chaque caractéristique avant de l'installer sur Shopify." },
   { q: "Le générateur de fiche produit écrit-il en français ?", a: "Oui, la fiche est rédigée en français, avec un ton adapté au produit. Une fois installée, tu peux reformuler une phrase avec l'éditeur IA de Vigenia ou la modifier toi-même dans Shopify." },
   { q: "Que faire si le générateur de fiche produit IA se trompe sur une caractéristique ?", a: "Corrige-la avant de publier, en demandant la modification à l'éditeur IA ou directement dans ton administration Shopify. Compare toujours les mesures, la matière et le contenu du colis avec ton échantillon : c'est lui qui fait foi, pas le texte généré." },
+  { q: "Le générateur de fiche produit IA remplace-t-il l'échantillon ?", a: "Non. Il écrit à partir des informations du fournisseur et de ce que tu lui donnes. Seul l'échantillon te permet de confirmer la taille, la matière et la qualité réelles avant de vendre." },
   { q: "Le générateur ajoute-t-il des avis ?", a: "Seulement des avis réels : ceux des acheteurs du produit chez le fournisseur, quand le lien en contient, traduits et présentés comme tels. Aucun avis n'est inventé." },
 ];
 
@@ -146,6 +147,9 @@ export default function ProductPageGeneratorPage() {
             <li>Les tailles proposées sont bien disponibles, et les autres sont retirées</li>
             <li>Un tableau des mesures accompagne les produits à porter, avec les valeurs de ton échantillon</li>
           </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de fiche produit : réutiliser la fiche dans tes vidéos</h2>
+          <p>Une fois ta fiche relue, elle te sert aussi en dehors de la boutique. Les bénéfices listés deviennent des idées d&apos;accroche pour tes vidéos courtes, les réponses de la FAQ des légendes de publication, et la description de l&apos;usage du produit un petit scénario à filmer. Adapte toujours le ton au réseau, et ne reprends que ce que tu as vérifié sur l&apos;échantillon.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur de fiche produit ?</h2>
           <p>L&apos;aperçu est gratuit et sans carte bancaire : tu vois la fiche et la boutique générées avant de payer. Pour les installer sur Shopify, tu choisis « Ma boutique » à 39 € une seule fois, ou un abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;abonnement Shopify se paie à part : vérifie son prix sur le site officiel. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
