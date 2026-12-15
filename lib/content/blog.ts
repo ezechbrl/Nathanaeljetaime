@@ -2622,7 +2622,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Prix Shopify et tarifs : abonnement, frais sur chaque vente, thème, applications, domaine, pub. Combien coûte Shopify en vrai, et comment payer moins.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-14",
+    updated: "2026-12-16",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2637,6 +2637,7 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/frais-de-transaction", label: "Frais de transaction : définition" },
       { href: "/questions/faut-il-acheter-une-boutique-shopify-toute-faite", label: "Acheter une boutique Shopify toute faite ?" },
       { href: "/lexique/abonnement", label: "Abonnement : définition" },
+      { href: "/questions/quel-budget-pour-creer-une-boutique-en-ligne-avec-l-ia", label: "Quel budget pour créer une boutique avec l'IA" },
     ],
     sections: [
       { paragraphs: [
@@ -2728,6 +2729,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Shopify et Vigenia : deux factures séparées", paragraphs: ["Si tu crées ta boutique avec Vigenia, tu paies deux services différents qui ne se remplacent pas. L'abonnement Shopify se règle à Shopify, sur ton propre compte : c'est lui qui héberge la boutique et encaisse les ventes. Vigenia se règle à part et sert à créer la boutique (nom, design, textes, photos, fiche produit).", "L'aperçu Vigenia est gratuit. Ensuite, tu choisis : Ma boutique à 39 € une fois, Starter à 29 € par mois, Pro à 59 € par mois ou l'accès à vie à 150 €."] },
       { heading: "Combien coûte Shopify si tu vends aussi en direct, sur un marché ou un salon ?", paragraphs: ["Shopify propose une application de caisse, Shopify PDV, pour encaisser en face à face avec le même catalogue et le même stock que ta boutique en ligne. Selon l'usage, elle peut demander un abonnement en plus et un lecteur de carte à acheter.", "Avant de t'équiper, regarde sur le site officiel de Shopify ce qui est inclus dans ta formule et le prix du matériel. Pour quelques ventes par an, un simple lien de paiement envoyé au client peut suffire."] },
       { heading: "Prix Shopify : les questions à te poser avant de changer de formule", paragraphs: ["Passer à une formule supérieure n'est utile que si elle règle un vrai besoin. Avant de changer, réponds honnêtement à ces questions, puis compare avec le détail des formules sur le site officiel de Shopify :"], list: ["Quelle fonction précise te manque aujourd'hui, et à quoi te servira-t-elle ?", "Combien de commandes passes-tu chaque mois, et la différence de frais par vente compense-t-elle l'écart d'abonnement ?", "Une application moins chère ferait-elle la même chose ?", "As-tu besoin de comptes supplémentaires pour des personnes qui t'aident ?", "Peux-tu revenir à la formule précédente si le changement ne sert à rien ?"] },
+      { heading: "Combien coûte Shopify après la période de départ", paragraphs: ["Shopify propose en général une période d'essai ou un tarif de départ réduit ; leur durée et leur montant changent selon les moments et sont affichés sur le site officiel. Ce qui compte, c'est de ne pas te laisser surprendre quand ils se terminent :"], list: ["Note dans ton agenda la date exacte de fin, visible dans ton administration Shopify.", "Quelques jours avant, décide si tu continues, si tu changes de formule ou si tu mets la boutique en pause.", "Vérifie que le moyen de paiement enregistré est le bon, pour éviter une boutique bloquée.", "Regarde la liste de tes applications : celles qui étaient gratuites à l'essai peuvent devenir payantes au même moment."] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
           "Shopify est-il gratuit ? Non : Shopify propose en général une période d'essai, puis un abonnement payant pour vendre. Il n'existe pas de formule gratuite pour tenir une boutique dans la durée ; vérifie les offres du moment sur le site officiel.",
           "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis, plus le domaine divisé sur l'année. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
