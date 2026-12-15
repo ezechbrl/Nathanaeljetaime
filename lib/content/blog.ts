@@ -2552,7 +2552,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-11-06",
     readingMinutes: 9,
-    updated: "2026-12-14",
+    updated: "2026-12-15",
     links: [
       { href: "/blog/creer-boutique-shopify-etapes", label: "Les 7 étapes qui comptent vraiment" },
       { href: "/questions/quel-theme-shopify-choisir-pour-debuter", label: "Quel thème Shopify choisir pour débuter ?" },
@@ -2567,6 +2567,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/peut-on-creer-une-boutique-shopify-gratuitement", label: "Créer une boutique Shopify gratuitement" },
       { href: "/", label: "Créer sa boutique Shopify en 3 minutes avec l'IA" },
       { href: "/lexique/theme-shopify", label: "Thème Shopify : définition" },
+      { href: "/questions/comment-personnaliser-son-theme-shopify", label: "Personnaliser son thème Shopify" },
     ],
     sections: [
       { paragraphs: ["En résumé : oui, tu peux créer une boutique Shopify sans écrire une ligne de code. Tout se règle avec des menus : tu crées ton compte, ajoutes ton produit, choisis un thème gratuit, crées tes pages, actives les paiements et la livraison, puis passes une commande test avant d'ouvrir.", "Bonne nouvelle : Shopify a été conçu pour les gens qui ne savent pas coder. Tout se fait avec des menus, des boutons et des champs à remplir. Ce qui bloque les débutants, ce n'est pas la technique, c'est de savoir par où commencer. Voici l'ordre à suivre."] },
@@ -2590,6 +2591,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Les métachamps : une information différente pour chaque produit, sans code", paragraphs: ["Les métachamps servent à ajouter des informations propres à chaque produit, comme la matière, l'entretien ou le temps de charge. Tu crées le champ une fois dans les paramètres, tu le remplis sur chaque fiche, puis tu l'affiches dans le thème en reliant un bloc de texte à ce champ.", "C'est utile dès que tu vends plusieurs produits : chaque fiche affiche ses propres détails au même endroit, sans créer une mise en page différente pour chacun."] },
       { heading: "Gérer ta boutique sans coder depuis ton téléphone", paragraphs: ["L'application mobile de Shopify permet de suivre les commandes, de modifier un produit, de changer un prix ou de répondre à un client sans ordinateur. C'est pratique au quotidien, une fois la boutique lancée.", "Pour les gros changements de mise en page, l'éditeur de thème reste plus confortable sur un grand écran : tu vois la page entière et tu évites de déplacer une section par erreur."] },
       { heading: "Sans coder : changer les couleurs et les polices de toute la boutique", paragraphs: ["Pas besoin de modifier chaque page une par une. Dans l'éditeur de thème, les paramètres du thème regroupent les couleurs, la typographie et souvent le style des boutons : une modification à cet endroit s'applique partout.", "Choisis deux couleurs principales et une seule police pour les titres, puis regarde le résultat sur téléphone. Si un texte devient difficile à lire sur son fond, change la couleur plutôt que d'ajouter une ombre ou un effet."] },
+      { heading: "Sans coder : ajouter un bandeau d'annonce en haut de la boutique", paragraphs: ["La plupart des thèmes Shopify proposent une barre d'annonce tout en haut des pages. Dans l'éditeur de thème, ouvre la partie en-tête, ajoute ou modifie ce bloc, écris un message court et, si tu veux, relie-le à une page.", "Utilise-le pour une information utile et vraie : le délai de livraison actuel, la date limite pour recevoir avant une fête, ou l'adresse de ta page de retours. Évite d'y afficher un faux compte à rebours ou une promotion qui ne finit jamais."] },
       { heading: "Questions fréquentes : Shopify sans coder", paragraphs: [
         "Peut-on tout personnaliser sans code ? La plupart des réglages (couleurs, polices, sections, menus) se font dans l'éditeur visuel. Le code n'est utile que pour des besoins très particuliers.",
         "Les applications Shopify demandent-elles du code ? Non, elles s'installent en quelques clics depuis l'App Store Shopify.",
@@ -2742,7 +2744,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-09-22",
     readingMinutes: 10,
-    updated: "2026-12-14",
+    updated: "2026-12-15",
     links: [
       { href: "/blog/creer-boutique-shopify-sans-coder", label: "Les réglages Shopify, sans coder" },
       { href: "/blog/fiche-produit-qui-convertit", label: "Une fiche produit qui convertit" },
@@ -2777,6 +2779,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Les étapes que tu peux laisser pour plus tard", paragraphs: ["Vouloir tout faire avant d'ouvrir retarde le lancement sans rien apporter aux premiers clients. Ces éléments peuvent attendre que ta boutique ait reçu ses premières commandes :"], list: ["Un blog sur la boutique", "Une version en plusieurs langues", "Un programme de fidélité", "Un logo dessiné par un professionnel", "Des dizaines d'applications installées par précaution"] },
       { heading: "Bloqué à une étape ? Comment repartir", paragraphs: ["Chaque étape a son blocage typique, et chacun se débloque autrement :"], list: ["Pas de produit : pars d'un problème que tu connais bien, ou d'une idée de la liste des idées de produits, puis commande un échantillon", "Pas de mots pour les textes : écris d'abord comme tu parlerais à un ami, puis demande à l'IA de mettre au propre", "Design qui ne te plaît pas : garde un thème simple, change seulement les couleurs, la police et les photos", "Réglage de paiement ou de livraison qui résiste : consulte l'aide officielle de Shopify, qui détaille chaque écran", "Peur de publier : passe une commande de test, puis montre la boutique à une seule personne de confiance"] },
       { heading: "Créer une boutique Shopify : par quelle étape commencer selon ta situation", paragraphs: ["Tout le monde ne part pas du même endroit. Repère ta situation pour savoir quelle étape traiter en premier :"], list: ["Tu as déjà un produit : commence par l'étape du client précis, puis la fiche produit", "Tu n'as qu'une envie de vendre : commence par chercher un produit, avant même d'ouvrir un compte", "Tu vends déjà sur Etsy ou Instagram : reprends tes meilleures photos et les questions de tes clients", "Tu as une boutique qui ne vend pas : reprends l'étape de la promesse avant de toucher au design", "Tu manques de temps : génère un premier jet avec l'IA, puis consacre tes heures à la relecture"] },
+      { heading: "Créer une boutique Shopify : les étapes à refaire pour chaque nouveau produit", paragraphs: ["Une fois ta boutique ouverte, chaque produit que tu ajoutes mérite la même attention que le premier. Garde cette petite liste sous la main :"], list: ["Des photos nettes, au même format que les autres produits.", "Toutes les variantes (tailles, couleurs) avec une photo pour chacune quand c'est possible.", "Un prix vérifié avec tous les frais, et jamais de faux prix barré.", "Le délai de livraison réel, indiqué sur la fiche.", "Un titre et une description pour Google, dans la partie référencement du produit.", "Le produit ajouté à la bonne collection, puis une commande test si son fournisseur est nouveau."] },
       { heading: "Questions fréquentes sur les étapes de création", paragraphs: [
         "Par quelle étape commencer ? Par le client et la promesse : le design vient après, quand tu sais à qui tu parles.",
         "Combien de pages faut-il au minimum ? Une page d'accueil, une fiche produit, et les pages livraison, retours, contact, conditions de vente et confidentialité.",
