@@ -35,6 +35,7 @@ const FAQ = [
   { q: "Peut-on vendre les produits de plusieurs fournisseurs dans la même boutique dropshipping ?", a: "Oui. Les colis partiront alors de plusieurs entrepôts, avec des délais différents. Indique le délai sur chaque fiche produit et préviens le client qu'une commande peut arriver en plusieurs fois." },
   { q: "Peut-on changer de fournisseur après avoir créé sa boutique dropshipping ?", a: "Oui. La boutique t'appartient : tu modifies la fiche produit, le délai de livraison et, si besoin, les photos pour qu'ils correspondent au nouveau fournisseur. Commande d'abord un échantillon chez lui pour vérifier que le produit est le même." },
   { q: "Faut-il indiquer d'où partent les colis d'une boutique dropshipping ?", a: "Indique au moins un délai de livraison réaliste et les éventuels frais supplémentaires. Si les colis partent de hors de l'Union européenne, dis-le clairement : ton client comprend mieux le délai et n'est pas surpris par des frais à la livraison." },
+  { q: "Faut-il un numéro de suivi pour chaque commande en dropshipping ?", a: "C'est fortement conseillé. Choisis une option de livraison avec suivi chez ton fournisseur : sans numéro, tu ne peux ni rassurer un client qui attend, ni prouver l'envoi en cas de litige." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
 ];
 
@@ -149,6 +150,8 @@ export default function DropshippingStorePage() {
             <li>Repère un deuxième fournisseur pour le même produit, au cas où le premier tomberait en rupture</li>
           </ul>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping : le suivi de commande pour tes clients</h2>
+          <p>En dropshipping, la question qu&apos;on te posera le plus est « où est mon colis ? ». Quand ton fournisseur t&apos;envoie le numéro de suivi, ajoute-le à la commande dans Shopify : ton client reçoit alors un e-mail avec le lien de suivi et peut le retrouver sur la page de sa commande. Fais-le le jour même, et préviens le client toi-même si le suivi ne bouge plus pendant plusieurs jours.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Après la création : lancer ta boutique</h2>
           <p>Une fois la boutique en place, le vrai travail commence : trouver tes premiers visiteurs et apprendre de leurs réactions. Notre <Link href="/blog/lancer-boutique-dropshipping-debutant" className="text-accent hover:underline">plan pour lancer une boutique dropshipping semaine par semaine</Link> t&apos;accompagne jusqu&apos;aux premières ventes. Si tu découvres le sujet, commence par <Link href="/blog/dropshipping-c-est-quoi" className="text-accent hover:underline">le dropshipping, c&apos;est quoi ?</Link>, et pour gagner du temps sur les textes et les vidéos, lis <Link href="/questions/peut-on-faire-du-dropshipping-avec-l-ia" className="text-accent hover:underline">ce que l&apos;IA fait vraiment en dropshipping</Link>.</p>
         </Container>

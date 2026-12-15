@@ -2152,6 +2152,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-15 12:50",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique shopify débutant → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit → /questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant → /blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping → /creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify → /creer-boutique-dropshipping",
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
