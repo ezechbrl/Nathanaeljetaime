@@ -2215,6 +2215,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-15 21:50",
+      "type": "seo-top10",
+      "priority": [
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique → /blog/creer-logo-boutique-en-ligne",
+        "thème shopify → /lexique/theme-shopify",
+        "meilleur thème shopify → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit → /questions/quel-theme-shopify-choisir-pour-debuter"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

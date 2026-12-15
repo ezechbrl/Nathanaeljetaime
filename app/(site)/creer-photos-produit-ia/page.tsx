@@ -35,6 +35,7 @@ const FAQ = [
   { q: "Faut-il quand même commander un échantillon ?", a: "Oui. Il sert à vérifier la qualité, à prendre au moins une vraie photo et à comparer les images de l'IA au produit que ton client recevra." },
   { q: "Puis-je utiliser les photos du shooting IA sur mes réseaux sociaux ?", a: "Oui, pour présenter le produit que tu vends. Garde-les fidèles au produit réel et respecte les règles de chaque réseau sur les images créées avec l'IA." },
   { q: "Le shooting produit IA marche-t-il pour un bijou ou un objet en verre ?", a: "Oui, mais ce sont des produits délicats : les reflets et les petits détails peuvent être mal reproduits. Compare chaque image à ton produit et ne garde que celles qui le montrent exactement." },
+  { q: "Quelle photo du shooting produit IA mettre en premier ?", a: "En général, celle du produit seul sur un fond neutre, bien centré. C'est elle qui apparaît dans tes collections et qui permet de reconnaître le produit d'un coup d'œil ; les mises en situation viennent juste après." },
   { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
 ];
 
@@ -147,6 +148,17 @@ export default function ProductPhotosAiPage() {
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Photos produit IA : les nommer et les décrire</h2>
           <p>Avant d&apos;importer tes photos dans Shopify, renomme chaque fichier avec des mots simples, par exemple « gourde-isotherme-bleue-face » plutôt qu&apos;une suite de chiffres. Une fois l&apos;image ajoutée au produit, remplis son texte alternatif : une courte phrase qui décrit ce qu&apos;on voit. Il aide les personnes malvoyantes et permet à Google de comprendre tes images.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Shooting produit IA : dans quel ordre ranger les photos</h2>
+          <p>L&apos;ordre de ta galerie compte autant que les photos elles-mêmes. Un ordre simple fonctionne pour la plupart des produits :</p>
+          <ol className="list-decimal space-y-2 pl-5">
+            <li>Le produit seul sur fond neutre : c&apos;est l&apos;image reprise dans tes collections et souvent dans les résultats de recherche.</li>
+            <li>Une mise en situation qui montre à quoi il sert.</li>
+            <li>Un gros plan sur la matière ou un détail de finition.</li>
+            <li>Une photo qui donne une idée de la taille, à côté d&apos;un objet connu ou dans la main.</li>
+            <li>Le contenu exact du colis, si plusieurs éléments sont livrés.</li>
+          </ol>
+          <p>Garde le même cadrage pour la première photo de tous tes produits : ta page de collection paraîtra plus soignée.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
