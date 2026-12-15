@@ -1664,7 +1664,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Le dropshipping, c'est quoi ? Vendre sans stock, ton fournisseur expédie au client : fonctionnement, exemple, coûts, avantages, limites et règles en France.",
     category: "Guide",
     date: "2026-11-26",
-    updated: "2026-12-14",
+    updated: "2026-12-15",
     readingMinutes: 10,
     links: [
       { href: "/questions/est-ce-que-le-dropshipping-est-legal-en-france", label: "Le dropshipping est-il légal en France ?" },
@@ -1678,6 +1678,9 @@ export const POSTS: BlogPost[] = [
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/questions/peut-on-faire-du-dropshipping-avec-l-ia", label: "Faire du dropshipping avec l'IA" },
       { href: "/lexique/numero-de-suivi", label: "Numéro de suivi : définition" },
+      { href: "/lexique/marge", label: "Marge : définition" },
+      { href: "/lexique/niche", label: "Niche : définition" },
+      { href: "/lexique/fournisseur", label: "Fournisseur : définition" },
     ],
     sections: [
       { paragraphs: [
@@ -1764,6 +1767,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Dropshipping : qui fait quoi ?", paragraphs: ["Le partage des rôles en une liste :"], list: ["Toi : la boutique, les prix, les vidéos, les réponses aux clients, les remboursements", "Le fournisseur : le stock, l'emballage et l'envoi du colis", "Le transporteur : l'acheminement et le numéro de suivi", "La plateforme de boutique : le site, le paiement en ligne et le suivi des commandes", "Le client : la commande, et parfois une question ou un retour"] },
       { heading: "Le dropshipping en 3 situations concrètes", paragraphs: ["Pour bien comprendre ce modèle, regarde ce qui se passe quand une commande ne se déroule pas comme prévu. Dans les trois cas, c'est toi que le client contacte, car c'est ta boutique qui lui a vendu le produit."], list: ["Produit arrivé cassé : tu demandes une photo au client, tu le rembourses ou tu renvoies un article, puis tu réclames le remboursement au fournisseur", "Colis bloqué en chemin : tu suis le numéro de suivi, tu contactes le fournisseur et tu tiens le client informé à chaque étape", "Client qui veut changer son adresse : tu dois prévenir le fournisseur avant l'expédition, ce qui demande de surveiller tes messages chaque jour"] },
       { heading: "Dropshipping c'est quoi, pour la garantie et les retours ?", paragraphs: ["Même si tu ne touches jamais le colis, c'est toi le vendeur aux yeux du client. En France, les garanties dues à l'acheteur, comme la garantie légale de conformité, et le droit de rétractation pour un achat en ligne s'adressent donc à ta boutique, pas à ton fournisseur.", "Avant de lancer un produit, demande à ton fournisseur comment il gère un article défectueux ou renvoyé, et écris ta politique de retour en conséquence. Les règles officielles sont détaillées sur service-public.fr."] },
+      { heading: "Dropshipping c'est quoi : les mots que tu vas entendre", paragraphs: ["En te renseignant, tu croiseras vite le même vocabulaire. Voici ce que chaque mot veut dire :"], list: ["Fournisseur : l'entreprise qui stocke le produit et l'expédie à ton client.", "Marge : ce qu'il te reste sur une vente une fois le produit et les frais payés.", "Niche : un public précis que tu vises, par exemple les cyclistes qui vont au travail à vélo.", "Produit gagnant : un produit qui intéresse beaucoup de monde et laisse une bonne marge.", "Délai de livraison : le temps entre la commande et la réception du colis, à annoncer honnêtement."] },
       { heading: "Questions fréquentes sur le dropshipping", paragraphs: [
           "Le dropshipping est-il légal ? Oui, mais tu restes le vendeur responsable : activité déclarée, pages légales, délais honnêtes et aucune contrefaçon.",
           "Faut-il beaucoup d'argent pour commencer le dropshipping ? Moins qu'avec du stock : un abonnement de boutique, un domaine et un échantillon suffisent pour démarrer. La publicité est facultative au début.",
@@ -2296,6 +2300,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-gerer-les-retours-en-dropshipping", label: "Gérer les retours en dropshipping" },
       { href: "/questions/comment-faire-du-dropshipping-depuis-la-france", label: "Comment faire du dropshipping depuis la France" },
       { href: "/idees-produits", label: "Idées de produits à vendre" },
+      { href: "/blog/dropshipping-c-est-quoi", label: "Le dropshipping, c'est quoi ?" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour lancer une boutique dropshipping, choisis un produit et un fournisseur fiable, crée une boutique claire centrée sur ce produit, prépare paiements, livraison et pages légales, puis fais venir tes premiers visiteurs avec des vidéos gratuites. Compte quelques semaines, et souvent plusieurs tests avant un produit qui marche.", "Le dropshipping, c'est vendre un produit sans le stocker : quand un client commande sur ta boutique, ton fournisseur l'expédie directement chez lui. C'est une façon accessible de démarrer, mais ce n'est pas de l'argent facile. Voici un plan réaliste sur 4 semaines pour un débutant."] },
@@ -2323,6 +2328,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Dropshipping débutant : t'organiser quand tu as cours ou un travail", paragraphs: ["Lancer une boutique à côté de l'école ou d'un emploi est possible si tu découpes le travail en petits créneaux fixes plutôt qu'en longues journées rares."], list: ["Un quart d'heure le matin ou le soir pour les commandes et les messages des clients", "Une ou deux séances plus longues par semaine pour les photos, les vidéos et les améliorations de la boutique", "Des réponses toutes prêtes aux questions fréquentes, pour répondre vite depuis ton téléphone", "Des délais de réponse annoncés honnêtement sur la page Contact", "Si tu es mineur, l'accord et l'aide de tes parents, et les démarches expliquées sur service-public.fr"] },
       { heading: "Dropshipping débutant : les produits à éviter pour un premier lancement", paragraphs: ["Certains produits compliquent tout dès la première commande. Pour ton premier test, mieux vaut les laisser de côté :"], list: ["Les vêtements et chaussures, où les erreurs de taille entraînent beaucoup de retours", "Les objets fragiles en verre ou en céramique, souvent abîmés pendant un long transport", "Les appareils avec batterie ou branchés sur le secteur, soumis à des règles de sécurité et de transport strictes", "Les cosmétiques et produits à appliquer sur la peau, très encadrés en Europe", "Tout article qui reprend le nom, le logo ou le personnage d'une marque connue"] },
       { heading: "Lancer une boutique dropshipping en décembre ou attendre janvier ?", paragraphs: ["Ouvrir juste avant les fêtes peut sembler tentant, mais c'est aussi la période où les livraisons prennent le plus de retard et où les clients attendent leur colis pour une date précise. Avec un fournisseur lointain, un premier lancement en décembre expose à des remboursements et à des avis déçus.", "Si ta boutique est prête en décembre, tu peux l'ouvrir avec un message clair sur les délais, ou t'en servir pour tester tes vidéos et ton fournisseur. Janvier, plus calme, laisse ensuite le temps d'ajuster sans la pression des dates de fête."] },
+      { heading: "Dropshipping débutant : ton budget de départ, ligne par ligne", paragraphs: ["Avant de te lancer, liste chaque dépense possible et note à côté si elle est obligatoire, conseillée ou facultative :"], list: ["L'échantillon du produit, commandé pour toi : conseillé.", "L'abonnement Shopify, après l'essai : obligatoire pour vendre, prix à vérifier sur le site officiel de Shopify.", "La création de la boutique : gratuite si tu fais tout toi-même, ou 39 € une fois avec Ma boutique de Vigenia.", "Le nom de domaine : conseillé, mais il peut attendre les premières ventes.", "Les applications payantes : facultatives au départ.", "La publicité : facultative, à n'envisager qu'une fois la boutique testée."] },
       { heading: "Questions fréquentes pour débuter en dropshipping", paragraphs: [
         "Quel budget pour débuter ? Prévois au minimum l'abonnement de ta plateforme et un échantillon du produit ; la publicité peut attendre que le produit ait fait ses preuves.",
         "Faut-il un statut pour commencer ? Oui dès que tu vends régulièrement ; service-public.fr détaille les démarches.",
