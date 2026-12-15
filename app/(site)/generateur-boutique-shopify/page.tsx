@@ -38,6 +38,7 @@ const FAQ = [
   { q: "Ce générateur de boutique e-commerce marche-t-il avec Wix ou WooCommerce ?", a: "Non. Vigenia crée et installe des boutiques Shopify uniquement. Si tu hésites encore entre les plateformes, compare-les d'abord, puis reviens au générateur une fois ton choix fait." },
   { q: "Que faire si le générateur ne donne pas le résultat attendu ?", a: "Écris à l'éditeur IA ce qui ne va pas, une demande à la fois : le style, le ton, l'ordre des informations. Si le produit lui-même a été mal compris, ajoute des détails précis (matière, usage, public visé) et relance la création avec cette description plus complète." },
   { q: "Le générateur de boutique e-commerce écrit-il mes conditions de vente ?", a: "Ne compte pas sur lui pour ça. Utilise les modèles de politiques proposés dans les paramètres de Shopify, complète-les avec tes propres règles de livraison et de retour, et vérifie les obligations sur service-public.fr." },
+  { q: "Le générateur de boutique Shopify marche-t-il sans idée de produit ?", a: "Oui. Le quiz te pose quelques questions sur tes goûts et ta situation, puis te propose des produits à partir desquels le générateur crée l'aperçu de ta boutique." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -149,6 +150,13 @@ export default function ShopifyStoreGeneratorPage() {
             <li>Tu règles le paiement, la livraison et tes pages légales, puis tu ouvres la boutique.</li>
           </ol>
           <p>La boutique reste sur ton compte Shopify : c&apos;est toi qui en gardes le contrôle et qui encaisses les ventes.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de boutique Shopify : trois façons de démarrer</h2>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Tu as repéré un produit :</strong> colle le lien de sa page chez le fournisseur, le générateur part de ses photos et de ses caractéristiques.</li>
+            <li><strong className="text-fg">Tu as seulement une idée :</strong> décris-la en une phrase, par exemple « des gourdes pour enfants qui partent en randonnée ».</li>
+            <li><strong className="text-fg">Tu ne sais pas encore quoi vendre :</strong> réponds au <Link href="/quiz" className="text-accent hover:underline">quiz</Link>, qui te propose des produits adaptés à ton profil avant de lancer la génération.</li>
+          </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
           <p>L&apos;aperçu de ta boutique est gratuit, sans carte bancaire. Pour la débloquer, tu choisis entre « Ma boutique » à 39 € une seule fois, l&apos;abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
