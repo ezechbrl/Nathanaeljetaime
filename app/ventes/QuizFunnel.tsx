@@ -6,9 +6,11 @@ import * as api from "@/lib/api/client";
 
 // Les questions du quiz, dans l'ordre (sans idée de produit), avec la création du compte à la fin.
 // 8 déc. : le revenu visé n'est plus un curseur en 1re question, mais un choix simple après le produit.
+// 16 déc. : 1er écran « Qu'est-ce que tu veux vendre ? » (univers en grand, ou « j'ai déjà mon produit ») : la grande catégorie
+// n'est plus une question à part. « big » reste affiché pour les quiz commencés avant.
 const STEPS: [string, string][] = [
-  ["idea", "1. A-t-il une idée ?"], ["big", "2. Grande catégorie"], ["sub", "3. Petite catégorie"], ["product", "4. Choix du produit"],
-  ["income", "5. Objectif par mois (choix)"], ["audience", "6. À qui vendre"], ["market", "7. Pays de vente"], ["price", "8. Prix de vente"], ["channel", "9. Où trouver ses clients"],
+  ["idea", "1. Quoi vendre (univers ou son produit)"], ["big", "Grande catégorie (ancien quiz)"], ["sub", "2. Petite catégorie"], ["product", "3. Choix du produit"],
+  ["income", "4. Objectif par mois (choix)"], ["audience", "5. À qui vendre"], ["market", "6. Pays de vente"], ["price", "7. Prix de vente"], ["channel", "8. Où trouver ses clients"],
   ["account", "Création du compte (e-mail)"],
 ];
 
@@ -48,7 +50,7 @@ export function QuizFunnel() {
               );
             })}
           </div>
-          <p className="mt-2 text-xs text-[#8a8a8a]">Avec une idée de produit, le quiz saute les questions 2 à 4.</p>
+          <p className="mt-2 text-xs text-[#8a8a8a]">Avec son propre produit, le quiz saute les questions 2 et 3. Avec un produit donné sur l'accueil, il commence par « à qui vendre ».</p>
         </>
       ) : <p className="mt-2 text-sm text-[#8a8a8a]">Personne n&apos;a encore commencé le quiz sur cette période.</p>)}
     </section>

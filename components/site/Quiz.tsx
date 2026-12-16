@@ -126,7 +126,7 @@ const STATE_KEY = "vg-quiz-state3";
 export type DemoProduct = { id: string; name: string; hint: string; photo?: string };
 export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, onDemoPick }: { onFinish: (brief: string, draft?: QuizDraft) => Promise<void>; skipHref?: string; preset?: { text: string; isLink: boolean }; demo?: boolean; demoProducts?: DemoProduct[]; onDemoPick?: (id: string) => void }) {
   // 1re question : l'idée de produit (ou le revenu visé si le produit est déjà donné, ou dans la démo).
-  const firstStep0: Step = preset || demo ? "income" : "idea";
+  const firstStep0: Step = demo ? "income" : preset ? "audience" : "idea";
   const [history, setHistory] = useState<Step[]>([firstStep0]);
   const step = history[history.length - 1];
   const [level, setLevel] = useState<string | null>(null);
@@ -168,15 +168,18 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   // (avec « je ne sais pas encore ») et passe après le choix du produit : on commence par l'idée de produit.
   const head: Step[] = demo ? ["income", "goal"] : [];
   const ideaStep: Step[] = preset || demo ? [] : ["idea"];
-  const productSteps: Step[] = demoProducts?.length ? ["product"] : preset || hasIdea ? [] : ["big", "sub", "product"];
-  const incomeStep: Step[] = demo ? [] : ["income"];
+  // 16 déc. : 9 abandons sur 16 se faisaient sur le 1er écran (« Tu as déjà une idée ? » oui / non). Il devient
+  // « Qu'est-ce que tu veux vendre ? » avec les univers en grand (ou « j'ai déjà mon produit ») : une question en moins.
+  const productSteps: Step[] = demoProducts?.length ? ["product"] : preset || hasIdea ? [] : ["sub", "product"];
+  const incomeStep: Step[] = demo || preset ? [] : ["income"];
   // Profil retiré le 28 nov. : ces 3 questions juste après le compte faisaient partir des gens (8 arrêts sur « level » en 7 jours).
   const profile: Step[] = [];
   // Démo : seulement les 2 questions qui parlent le plus à l'écran (à qui vendre, à quel prix).
   // 29 nov. : retour à 10 questions (5 avant le compte, 5 après) : à qui, livraison et fournisseur, où, prix, où trouver ses clients.
   // 29 nov. (soir) : la question livraison et fournisseur est retirée (le fournisseur se règle plus tard, dans la boutique)
   // et le compte passe à la toute fin : on a répondu à tout, on crée son compte pour voir sa boutique.
-  const tail: Step[] = demo ? ["audience", "price"] : ["audience", "market", "price", "channel"];
+  // Produit déjà donné sur l'accueil : on commençait par le revenu visé (4 abandons sur ce 1er écran) ; on commence par « à qui ».
+  const tail: Step[] = demo ? ["audience", "price"] : preset ? ["audience", "income", "market", "price", "channel"] : ["audience", "market", "price", "channel"];
   const plan: Step[] = [...head, ...ideaStep, ...productSteps, ...incomeStep, ...profile, ...tail, ...(logged ? [] : ["account" as Step])];
   const questions: Step[] = plan.filter((x) => x !== "account");
   const index = plan.indexOf(step);
@@ -225,7 +228,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   };
   // Réponse gardée d'une ancienne version du quiz (question qui n'existe plus) : on repart du début.
   // Questions retirées : on avance à la suivante au lieu de tout recommencer (quiz commencé avant la mise à jour).
-  const MOVED: Partial<Record<Step, Step>> = { supply: "market", level: "audience", budget: "audience", shopify: "audience", goal: "audience", time: "audience" };
+  const MOVED: Partial<Record<Step, Step>> = { big: "idea", supply: "market", level: "audience", budget: "audience", shopify: "audience", goal: "audience", time: "audience" };
   useEffect(() => {
     if (step === "account" || plan.includes(step)) return;
     const to = MOVED[step];
@@ -274,7 +277,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
   // Question suivante pour chaque étape, une fois la réponse choisie.
   const ready: Record<Exclude<Step, "style" | "account">, boolean> = {
     level: !!level, goal: !!goal, income: demo || !!income, time: !!time, budget: !!budget, shopify: !!shopify,
-    idea: hasIdea === false || (hasIdea === true && idea.trim().length >= 3),
+    idea: (hasIdea === false && !!big) || (hasIdea === true && idea.trim().length >= 3),
     big: !!big, sub: !!niche, product: !!product,
     audience: !!audience, market: !!market, supply: !!supply, channel: !!channel, price: !!price,
   };
@@ -290,7 +293,7 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
     market: <>Dans quels <span className="serif-accent">pays</span> veux-tu vendre ?</>,
     supply: <>Comment tes clients vont <span className="mark-green">recevoir</span> le produit ?</>,
     channel: <>Comment vas-tu trouver tes <span className="serif-accent">clients</span> ?</>,
-    idea: <>Tu as déjà une <span className="serif-accent">idée</span> de produit ?</>,
+    idea: <>Qu'est-ce que tu veux <span className="serif-accent">vendre</span> ?</>,
     big: <>Qu'est-ce qui t'<span className="mark-green">attire</span> ?</>,
     sub: <>Plutôt <span className="serif-accent">lequel</span> ?</>,
     product: <>Lequel te <span className="serif-accent">plaît</span> le plus ?</>,
@@ -344,9 +347,12 @@ export function Quiz({ onFinish, skipHref, preset, demo = false, demoProducts, o
         {step === "channel" && <Grid options={CHANNELS} value={channel} onPick={setChannel} />}
         {step === "idea" && (
           <div className="space-y-3">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {BIG_NICHES.map((x, i) => <BigCard key={x.id} tint={i} icon={x.icon} emoji={EMOJI[x.id]} photo={photos[x.subs[0]]} label={x.label} hint={x.hint} on={hasIdea === false && big === x.id} onClick={() => { if (x.id !== big) { setNiche(null); setProduct(null); } setBig(x.id); setHasIdea(false); }} />)}
+            </div>
             <div className="grid grid-cols-2 gap-3">
-              <Card tint={0} icon={Lightbulb} emoji="💡" label="Oui, j'ai mon idée" hint="Je l'écris juste en dessous" on={hasIdea === true} onClick={() => setHasIdea(true)} />
-              <Card tint={3} icon={Sparkles} emoji="✨" label="Pas encore" hint="Propose-moi des produits" on={hasIdea === false} onClick={() => setHasIdea(false)} />
+              <Card tint={0} icon={PenLine} emoji="✍️" label="J'ai déjà mon produit" hint="Je l'écris" on={hasIdea === true} onClick={() => setHasIdea(true)} />
+              <Card tint={3} icon={Shuffle} emoji="🎲" label="Surprends-moi" hint="On choisit pour toi" on={false} onClick={() => { const r = NICHES[Math.floor(Math.random() * NICHES.length)]; setHasIdea(false); setBig(BIG_NICHES.find((x) => (x.subs as readonly string[]).includes(r.id))?.id ?? null); setNiche(r.id); setProduct(null); setHistory((h) => [...h, "product"]); }} />
             </div>
             {hasIdea && (
               <div className="rounded-[18px] border border-white/15 bg-white/[0.05] p-4 [animation:fade-in_.3s_ease-out_both]">

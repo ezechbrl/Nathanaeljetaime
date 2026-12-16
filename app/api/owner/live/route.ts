@@ -5,7 +5,7 @@ import { db, must } from "@/lib/server/supabase";
 // Les questions du quiz, en clair (même ordre que le quiz).
 const QUIZ_STEP: Record<string, string> = {
   level: "son niveau en e-commerce", goal: "son objectif", time: "son temps disponible", budget: "son budget", shopify: "s'il a Shopify",
-  idea: "s'il a une idée de produit", account: "la création de son compte", big: "la grande catégorie", sub: "la petite catégorie", product: "le choix du produit",
+  idea: "ce qu'il veut vendre", account: "la création de son compte", big: "la grande catégorie", sub: "la petite catégorie", product: "le choix du produit",
   audience: "à qui vendre", market: "les pays de vente", supply: "la livraison", channel: "où trouver ses clients", price: "le prix de vente", style: "sa boutique préférée (cœur / croix)",
 };
 
