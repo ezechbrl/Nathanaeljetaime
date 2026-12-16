@@ -220,6 +220,14 @@ export default function TurnkeyPage() {
           </ul>
           <p>Pour les informations obligatoires d&apos;une boutique en ligne, appuie-toi sur <a href="https://www.service-public.fr/professionnels-entreprises" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">service-public.fr</a>, et pour comparer avec d&apos;autres façons de faire, lis <Link href="/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir" className="text-accent hover:underline">boutique clé en main ou créer soi-même</Link>.</p>
 
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify prête à vendre : qui contacter en cas de souci ?</h2>
+          <p>Une fois la boutique installée, deux interlocuteurs se partagent les questions :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Vigenia</strong> : le contenu de la boutique créée pour toi (textes, photos, design, fiche produit) et son installation. Écris-nous depuis la page <Link href="/contact" className="text-accent hover:underline">Contact</Link>.</li>
+            <li><strong className="text-fg">Shopify</strong> : ton compte et ton abonnement, l&apos;activation des paiements, ton nom de domaine. Passe par l&apos;aide de Shopify, depuis ton administration.</li>
+          </ul>
+          <p>Décris toujours le problème avec une capture d&apos;écran et l&apos;adresse de la page concernée : la réponse arrive plus vite.</p>
+
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Voir des exemples avant de te décider</h2>
           <p>Le plus simple pour juger une boutique clé en main, c&apos;est d&apos;en voir. Parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques créées avec Vigenia</Link>, puis <Link href="/quiz" className="text-accent hover:underline">génère gratuitement l&apos;aperçu de la tienne</Link> pour comparer avec ton idée avant de payer quoi que ce soit.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Clé en main ou créer sa boutique soi-même ?</h2>
