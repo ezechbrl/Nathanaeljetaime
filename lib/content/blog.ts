@@ -2840,7 +2840,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-09-08",
     readingMinutes: 10,
-    updated: "2026-12-15",
+    updated: "2026-12-16",
     links: [
       { href: "/blog/photos-produit-telephone-boutique", label: "Faire de belles photos produit au téléphone" },
       { href: "/outils-gratuits/generateur-description-produit", label: "Générateur de description produit gratuit" },
@@ -2853,6 +2853,7 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/texte-alternatif", label: "Texte alternatif : définition" },
       { href: "/lexique/preuve-sociale", label: "Preuve sociale : définition" },
       { href: "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee", label: "Boutique one product" },
+      { href: "/questions/comment-ecrire-le-titre-d-un-produit", label: "Écrire le titre d'un produit" },
     ],
     sections: [
       { paragraphs: ["En résumé : une fiche produit qui convertit montre dès le premier écran une photo en situation, un titre clair, le prix, le bénéfice principal et le bouton d'achat. Juste dessous, elle rassure (livraison, retours, paiement), puis elle explique, prouve et répond aux hésitations avant qu'elles fassent partir le client.", "Sur mobile, ton client décide en quelques secondes s'il continue à défiler. Tout ce qui compte doit donc tenir dans le premier écran."] },
@@ -2884,6 +2885,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Rédiger une fiche produit qui s'améliore avec les messages des clients", paragraphs: ["Les questions que tes clients t'envoient sont la meilleure source pour enrichir ta fiche. Chaque fois que quelqu'un demande une précision avant d'acheter, c'est une information qui manquait sur la page."], list: ["Garde une liste des questions reçues par message, par e-mail ou en commentaire", "Dès qu'une question revient, ajoute la réponse dans la description ou dans le bloc de questions", "Reprends les mots exacts des clients : ce sont souvent ceux qu'ils tapent aussi dans Google", "Après un retour ou une réclamation, vérifie si la fiche aurait pu éviter le malentendu", "Note la date de chaque mise à jour pour suivre ce qui a changé"] },
       { heading: "Rédiger une fiche produit quand d'autres boutiques vendent le même article", paragraphs: ["Si ton produit se trouve aussi ailleurs, le texte seul ne suffira pas à faire la différence. Cherche ce que tu peux apporter en plus et dis-le clairement dans la fiche :"], list: ["Un angle d'usage précis, pensé pour un type de client plutôt que pour tout le monde", "Des photos de ton propre échantillon, qui montrent des détails que les autres n'ont pas", "Un lot ou un accessoire utile proposé avec le produit", "Des réponses précises aux questions que posent les acheteurs chez le fournisseur", "Une politique de retour et un contact faciles à trouver"] },
       { heading: "Rédiger une fiche produit : les mots à éviter", paragraphs: ["Certains mots donnent l'impression d'en faire trop et font douter le lecteur, quand ils ne posent pas un problème légal. Remplace-les par un fait précis :"], list: ["« Révolutionnaire » ou « unique au monde » : dis plutôt ce que le produit fait concrètement.", "« Qualité premium » : indique la matière, l'épaisseur ou la finition.", "« Garanti 100 % » : précise ce que couvre vraiment ta garantie et pendant combien de temps.", "Toute promesse de santé, de guérison ou de perte de poids : ces affirmations sont très encadrées.", "« Stock presque épuisé » si ce n'est pas vrai : c'est une pratique trompeuse."] },
+      { heading: "Rédiger une fiche produit : tutoyer ou vouvoyer, puis s'y tenir", paragraphs: ["Le choix entre « tu » et « vous » dépend de ton client : un public jeune et une marque décontractée se tutoient souvent, un produit cher ou un public plus âgé se vouvoie plus volontiers. Les deux fonctionnent ; ce qui gêne, c'est le mélange.", "Une fois le choix fait, applique-le partout : fiche produit, boutons, FAQ, e-mails de commande et réponses aux messages. Relis tes fiches en cherchant l'autre forme : une phrase restée au vouvoiement dans une boutique qui tutoie donne l'impression d'un texte copié ailleurs, et la confiance baisse."] },
       { heading: "Questions fréquentes sur la fiche produit", paragraphs: [
         "Quelle longueur pour une description produit ? Assez pour répondre aux vraies questions du client, avec des phrases courtes et des listes : sur téléphone, les gros blocs de texte sont peu lus.",
         "Combien de photos mettre ? Plusieurs : le produit seul, en situation, un détail et une échelle de taille. Une courte vidéo d'utilisation aide aussi beaucoup.",
@@ -2894,6 +2896,7 @@ export const POSTS: BlogPost[] = [
         "Comment écrire une fiche produit pour Google ? Mets dans le titre le nom que les gens tapent pour chercher ce produit, décris-le avec tes propres mots et ajoute un texte alternatif à chaque photo.",
         "Comment rédiger une fiche produit quand on n'a pas encore le produit ? Commande d'abord un échantillon : sans lui, tu ne peux ni vérifier les mesures ni décrire ce que le client ressentira. En attendant, prépare la structure de la page et les questions de la FAQ.",
         "Quelle différence entre fiche produit et description produit ? La description est le texte qui présente le produit ; la fiche produit est la page entière, avec les photos, le prix, les variantes, la réassurance, les avis et la FAQ.",
+        "Combien de temps faut-il pour rédiger une fiche produit ? La première fiche complète demande souvent plusieurs heures entre la recherche, l'écriture et les photos ; les suivantes vont plus vite avec un modèle que tu réutilises. Un générateur peut te donner un premier jet, que tu relis ensuite l'échantillon en main.",
       ] },
     ],
   },

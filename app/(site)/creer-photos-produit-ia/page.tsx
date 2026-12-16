@@ -37,6 +37,7 @@ const FAQ = [
   { q: "Le shooting produit IA marche-t-il pour un bijou ou un objet en verre ?", a: "Oui, mais ce sont des produits délicats : les reflets et les petits détails peuvent être mal reproduits. Compare chaque image à ton produit et ne garde que celles qui le montrent exactement." },
   { q: "Quelle photo du shooting produit IA mettre en premier ?", a: "En général, celle du produit seul sur un fond neutre, bien centré. C'est elle qui apparaît dans tes collections et qui permet de reconnaître le produit d'un coup d'œil ; les mises en situation viennent juste après." },
   { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
+  { q: "Peut-on changer le fond d'une photo produit avec l'IA ?", a: "Oui, c'est l'un des usages les plus simples : l'IA garde le produit et remplace le décor. Vérifie ensuite les bords du produit et l'ombre au sol, qui trahissent souvent un fond mal ajusté." },
 ];
 
 export default function ProductPhotosAiPage() {
@@ -159,6 +160,17 @@ export default function ProductPhotosAiPage() {
             <li>Le contenu exact du colis, si plusieurs éléments sont livrés.</li>
           </ol>
           <p>Garde le même cadrage pour la première photo de tous tes produits : ta page de collection paraîtra plus soignée.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Photos produit IA : choisir l&apos;ambiance selon ton produit</h2>
+          <p>Une lampe de chevet ne se présente pas comme une gourde de sport. Avant de valider ton shooting, demande-toi dans quel décor ton client imagine le produit, puis garde cette ambiance sur toutes les mises en situation :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Maison et déco : lumière chaude, matières naturelles, un intérieur rangé</li>
+            <li>Cuisine : plan de travail clair, ingrédients frais, lumière du jour</li>
+            <li>Sport et plein air : extérieur, couleurs franches, le produit prêt à servir</li>
+            <li>Tech et gaming : fond sombre, reflets maîtrisés, un bureau réaliste</li>
+            <li>Beauté : fond doux et uni, gros plans sur la texture, sans retouche trompeuse</li>
+          </ul>
+          <p>Le fond neutre reste utile pour la photo principale et les places de marché ; l&apos;ambiance sert aux photos suivantes et à la bannière de ta boutique.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
