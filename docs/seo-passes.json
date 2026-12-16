@@ -2257,6 +2257,27 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-16 03:50",
+      "type": "seo-top10",
+      "priority": [
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy → /questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "alternative shopify → /questions/quelles-alternatives-a-shopify",
+        "produit gagnant → /questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant → /questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre → /idees-produits",
+        "quoi vendre en ligne → /blog/quoi-vendre-en-ligne"
+      ],
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

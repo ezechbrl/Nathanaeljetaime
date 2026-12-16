@@ -1109,7 +1109,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-14",
+    updated: "2026-12-16",
     links: [
       { href: "/blog/combien-coute-boutique-shopify", label: "Prix Shopify : combien coûte une boutique ?" },
       { href: "/questions/est-ce-que-shopify-est-payant", label: "Est-ce que Shopify est payant ?" },
@@ -1125,6 +1125,7 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/shopify-payments", label: "Shopify Payments : définition" },
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois ?" },
       { href: "/blog/gerer-boutique-shopify-telephone", label: "Gérer sa boutique Shopify sur téléphone" },
+      { href: "/questions/comment-creer-une-boutique-shopify-quand-on-debute", label: "Créer une boutique Shopify quand on débute" },
     ],
     sections: [
       { paragraphs: [
@@ -1187,6 +1188,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Combien de temps faut-il pour ouvrir une boutique Shopify ?", paragraphs: ["Créer le compte prend quelques minutes. Ce qui demande du temps, c'est le reste : choisir le produit, écrire les fiches, préparer les photos, régler la livraison, les paiements et les pages obligatoires. Selon ton produit et le temps que tu y consacres, cela va de quelques jours à plusieurs semaines.", "Avec Vigenia, le nom, le design, les textes et la fiche produit sont générés automatiquement dans un aperçu gratuit ; il te reste à vérifier, ajuster et installer la boutique sur ton compte Shopify."] },
       { heading: "Shopify en France : langue, paiement et aide", paragraphs: ["Shopify est une entreprise canadienne, mais son administration, ses e-mails aux clients et une grande partie de son aide sont disponibles en français. Tu peux vendre en euros et proposer le paiement par carte grâce à Shopify Payments, disponible en France.", "Les obligations liées à la vente en France restent les tiennes : conditions de vente, mentions légales, droit de rétractation et déclaration de tes revenus. Les démarches sont expliquées sur service-public.fr."] },
       { heading: "Shopify c'est quoi, sur téléphone ?", paragraphs: ["Shopify a une application mobile pour iPhone et Android. Elle te permet de voir et traiter tes commandes, de recevoir une notification à chaque vente, de modifier un produit ou un prix et de répondre aux questions de base sans ordinateur.", "Les réglages plus lourds, comme la personnalisation complète du thème ou l'installation d'une boutique, restent plus confortables sur un grand écran. Beaucoup de vendeurs construisent leur boutique sur ordinateur, puis la gèrent au quotidien depuis leur téléphone."] },
+      { heading: "Shopify c'est quoi : une boutique, plusieurs façons de vendre", paragraphs: ["Shopify ne sert pas seulement à avoir un site. Depuis la même administration, avec les mêmes produits et le même stock, tu peux ajouter des canaux de vente :"], list: ["La boutique en ligne, à ton adresse, le canal de base.", "Facebook et Instagram, pour que tes produits soient identifiés dans tes publications.", "Google et YouTube, pour apparaître dans l'onglet Shopping.", "TikTok, pour relier ton catalogue à ton compte.", "Le point de vente, pour encaisser en personne sur un marché ou dans un magasin.", "Le bouton d'achat, pour vendre un produit depuis un autre site ou un blog."] },
       { heading: "Questions fréquentes sur Shopify", paragraphs: [
         "Faut-il savoir coder pour utiliser Shopify ? Non : tout se fait depuis l'administration, avec des thèmes et un éditeur visuel.",
         "Peut-on faire du dropshipping avec Shopify ? Oui, c'est l'une des plateformes les plus utilisées pour ça, grâce aux applications qui relient la boutique aux fournisseurs.",
@@ -1576,7 +1578,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-14",
+    updated: "2026-12-16",
     links: [
       { href: "/idees-produits", label: "72 idées de produits par univers" },
       { href: "/blog/choisir-niche-ecommerce", label: "Choisir sa niche en e-commerce" },
@@ -1642,6 +1644,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Vendre un produit à petit prix ou un produit plus cher ?", paragraphs: ["Un produit à petit prix se décide vite, mais chaque vente laisse peu de marge : la publicité et les frais de livraison peuvent tout absorber. Un produit plus cher laisse plus de place pour ces frais, mais le client réfléchit davantage et attend une fiche produit, des photos et un service irréprochables.", "Pour une première boutique, un prix intermédiaire, assez élevé pour couvrir tes frais et assez bas pour un achat sans longue hésitation, est souvent le plus simple à tester."] },
       { heading: "Quoi vendre en ligne selon la saison", paragraphs: ["Certains produits se vendent toute l'année, d'autres seulement quelques semaines. Avant de choisir, regarde à quel moment les gens en ont besoin, et prévois le temps de préparer ta boutique avant ce moment."], list: ["Toute l'année : rangement, accessoires pour animaux, petits objets du quotidien", "Avant l'été : voyage, plage, jardin, rafraîchissement", "À la rentrée : bureau, organisation, sport", "Avant les fêtes : cadeaux, décoration, coffrets", "Un produit saisonnier demande d'arriver tôt : une boutique prête la veille d'une fête arrive trop tard"] },
       { heading: "Quoi vendre en ligne : les produits soumis à des règles particulières", paragraphs: ["Certains produits ne s'interdisent pas, mais demandent des démarches avant la première vente. Si ton idée entre dans l'une de ces familles, renseigne-toi sur service-public.fr avant de commander quoi que ce soit :"], list: ["Les cosmétiques et soins de la peau, qui exigent un responsable désigné et une notification avant la mise en vente.", "Les compléments alimentaires et les produits à manger ou à boire.", "Les jouets et articles pour enfants, qui doivent porter le marquage CE.", "Les appareils électriques et les objets avec batterie.", "Tout produit présenté comme bon pour la santé : ces affirmations sont très encadrées."] },
+      { heading: "Quoi vendre en ligne : penser à l'après-vente", paragraphs: ["Certains produits demandent plus de travail une fois vendus. Au début, mieux vaut un produit qui génère peu de retours et de réclamations :"], list: ["Vêtements et chaussures : les tailles entraînent des échanges ; prévois un guide des tailles précis.", "Appareils électroniques : une panne veut dire un échange ou un remboursement, et des questions techniques.", "Objets fragiles : la casse pendant le transport retombe sur toi.", "Produits à monter ou à régler : il faut une notice claire en français.", "Objets simples, solides et sans taille : ce sont eux qui laissent le plus de temps pour vendre."] },
       { heading: "Questions fréquentes sur le choix du produit", paragraphs: [
         "Quels produits éviter au début ? Les contrefaçons, les produits sous licence, les produits fragiles ou très réglementés comme les compléments alimentaires.",
         "Faut-il vendre un produit à la mode ? Un produit tendance attire vite, mais la concurrence suit aussi vite : un angle précis ou un public bien choisi tient plus longtemps.",
