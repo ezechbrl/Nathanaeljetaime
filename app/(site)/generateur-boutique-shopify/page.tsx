@@ -41,6 +41,7 @@ const FAQ = [
   { q: "Le générateur de boutique Shopify marche-t-il sans idée de produit ?", a: "Oui. Le quiz te pose quelques questions sur tes goûts et ta situation, puis te propose des produits à partir desquels le générateur crée l'aperçu de ta boutique." },
   { q: "Le générateur de boutique e-commerce crée-t-il plusieurs pages ?", a: "Oui. En plus de la page produit, il prépare les autres pages de ta boutique, comme l'accueil, avec des textes adaptés à ce que tu vends. Les pages légales restent à compléter toi-même à partir de modèles fiables." },
   { q: "Comment décrire son idée au générateur de boutique Shopify ?", a: "En une phrase qui dit quoi, pour qui et dans quel style, par exemple « une lampe de chevet douce pour chambre d'enfant, style naturel ». Tu pourras ensuite retoucher chaque texte et chaque couleur." },
+  { q: "Le générateur de boutique e-commerce convient-il à un produit de saison ?", a: "Oui, il fonctionne pour tout type de produit. Pour un article de Noël ou d'été, lance la génération plusieurs semaines avant la période, le temps de relire la boutique, de recevoir ton échantillon et de publier tes premières vidéos." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
