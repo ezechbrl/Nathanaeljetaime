@@ -2383,6 +2383,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-16 22:50",
+      "type": "seo-top10",
+      "priority": [
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-changer-le-nom-de-sa-boutique-shopify",
+        "/questions/comment-imprimer-une-etiquette-d-expedition-pour-sa-boutique-en-ligne",
+        "/questions/comment-reduire-les-retours-sur-sa-boutique-en-ligne",
+        "/questions/comment-fixer-un-montant-minimum-de-commande-sur-shopify",
+        "/questions/comment-faire-revenir-un-client-pour-une-deuxieme-commande"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
