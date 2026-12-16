@@ -38,6 +38,7 @@ const FAQ = [
   { q: "Quelle photo du shooting produit IA mettre en premier ?", a: "En général, celle du produit seul sur un fond neutre, bien centré. C'est elle qui apparaît dans tes collections et qui permet de reconnaître le produit d'un coup d'œil ; les mises en situation viennent juste après." },
   { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
   { q: "Peut-on changer le fond d'une photo produit avec l'IA ?", a: "Oui, c'est l'un des usages les plus simples : l'IA garde le produit et remplace le décor. Vérifie ensuite les bords du produit et l'ombre au sol, qui trahissent souvent un fond mal ajusté." },
+  { q: "Le shooting produit IA convient-il aux vêtements ?", a: "Oui pour les photos à plat, sur cintre ou en situation, avec une vigilance particulière sur la coupe, la longueur et la matière, qui doivent rester celles du vrai vêtement. Garde au moins une photo réelle du vêtement porté pour montrer son tombé." },
 ];
 
 export default function ProductPhotosAiPage() {
@@ -171,6 +172,16 @@ export default function ProductPhotosAiPage() {
             <li>Beauté : fond doux et uni, gros plans sur la texture, sans retouche trompeuse</li>
           </ul>
           <p>Le fond neutre reste utile pour la photo principale et les places de marché ; l&apos;ambiance sert aux photos suivantes et à la bannière de ta boutique.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Shooting produit IA : une série par couleur de produit</h2>
+          <p>Quand ton produit existe en plusieurs couleurs, pars d&apos;une vraie photo de chaque couleur plutôt que de demander à l&apos;IA de recolorer une seule image : la teinte obtenue ressemble souvent à la bonne sans être exacte, et c&apos;est la première chose que le client remarque en ouvrant son colis.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Une photo de départ par couleur, prise avec la même lumière</li>
+            <li>La même mise en scène pour toutes les couleurs, pour comparer d&apos;un coup d&apos;œil</li>
+            <li>Chaque photo reliée à sa variante dans Shopify, pour que l&apos;image change quand le client choisit une couleur</li>
+            <li>Une vérification côte à côte avec l&apos;échantillon de chaque couleur</li>
+          </ul>
+          <p>Si le fournisseur ne montre qu&apos;une couleur en photo, demande-lui les autres, ou photographie tes échantillons avant de lancer le shooting.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>

@@ -2437,6 +2437,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 00:46",
+      "type": "seo-top10",
+      "priority": [
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique → /blog/creer-logo-boutique-en-ligne",
+        "thème shopify → /lexique/theme-shopify",
+        "meilleur thème shopify → /questions/quel-theme-shopify-choisir-pour-debuter"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-ajouter-des-filtres-sur-sa-boutique-shopify",
+        "/questions/comment-installer-le-pixel-meta-sur-shopify",
+        "/questions/comment-ajouter-ses-reseaux-sociaux-sur-sa-boutique-shopify",
+        "/questions/comment-ajouter-un-chat-en-direct-sur-sa-boutique-shopify",
+        "/questions/comment-creer-un-qr-code-pour-sa-boutique-en-ligne"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
