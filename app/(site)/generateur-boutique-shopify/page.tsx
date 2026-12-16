@@ -40,6 +40,7 @@ const FAQ = [
   { q: "Le générateur de boutique e-commerce écrit-il mes conditions de vente ?", a: "Ne compte pas sur lui pour ça. Utilise les modèles de politiques proposés dans les paramètres de Shopify, complète-les avec tes propres règles de livraison et de retour, et vérifie les obligations sur service-public.fr." },
   { q: "Le générateur de boutique Shopify marche-t-il sans idée de produit ?", a: "Oui. Le quiz te pose quelques questions sur tes goûts et ta situation, puis te propose des produits à partir desquels le générateur crée l'aperçu de ta boutique." },
   { q: "Le générateur de boutique e-commerce crée-t-il plusieurs pages ?", a: "Oui. En plus de la page produit, il prépare les autres pages de ta boutique, comme l'accueil, avec des textes adaptés à ce que tu vends. Les pages légales restent à compléter toi-même à partir de modèles fiables." },
+  { q: "Comment décrire son idée au générateur de boutique Shopify ?", a: "En une phrase qui dit quoi, pour qui et dans quel style, par exemple « une lampe de chevet douce pour chambre d'enfant, style naturel ». Tu pourras ensuite retoucher chaque texte et chaque couleur." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
 ];
 
@@ -157,6 +158,15 @@ export default function ShopifyStoreGeneratorPage() {
             <li><strong className="text-fg">Tu as repéré un produit :</strong> colle le lien de sa page chez le fournisseur, le générateur part de ses photos et de ses caractéristiques.</li>
             <li><strong className="text-fg">Tu as seulement une idée :</strong> décris-la en une phrase, par exemple « des gourdes pour enfants qui partent en randonnée ».</li>
             <li><strong className="text-fg">Tu ne sais pas encore quoi vendre :</strong> réponds au <Link href="/quiz" className="text-accent hover:underline">quiz</Link>, qui te propose des produits adaptés à ton profil avant de lancer la génération.</li>
+          </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de boutique Shopify : bien décrire ton idée</h2>
+          <p>Plus ta phrase de départ est précise, plus la boutique générée te ressemble. Indique le produit, la personne à qui il s&apos;adresse et le style que tu imagines :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Trop vague :</strong> « des bougies ».</li>
+            <li><strong className="text-fg">Plus précis :</strong> « des bougies parfumées à offrir, pour des personnes qui aiment les intérieurs épurés ».</li>
+            <li><strong className="text-fg">Trop vague :</strong> « un accessoire pour chien ».</li>
+            <li><strong className="text-fg">Plus précis :</strong> « une gamelle de voyage pliable pour les propriétaires de chiens qui partent souvent en randonnée ».</li>
           </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
