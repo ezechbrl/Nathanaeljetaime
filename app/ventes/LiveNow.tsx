@@ -12,10 +12,11 @@ const ago = (iso: string) => { const s = Math.max(0, Math.round((Date.now() - ne
 // Ventes · En direct : qui est sur le site en ce moment et ce qu'il fait (mis à jour toutes les 10 secondes).
 export function LiveNow() {
   const [people, setPeople] = useState<api.LivePerson[] | null>(null);
+  const [gone, setGone] = useState<api.LivePerson[]>([]);
   const [, tick] = useState(0);
   useEffect(() => {
     let alive = true;
-    const load = () => api.getOwnerLive().then((r) => alive && setPeople(r.people), () => {});
+    const load = () => api.getOwnerLive().then((r) => { if (alive) { setPeople(r.people); setGone(r.gone ?? []); } }, () => {});
     load();
     const t = window.setInterval(load, 10_000);
     const s = window.setInterval(() => tick((x) => x + 1), 5_000);
@@ -40,11 +41,54 @@ export function LiveNow() {
                 {p.email ? <b className="text-[#111]">{p.email}</b> : "Visiteur sans compte"} · {sourceName(p.source)} · {p.device === "mobile" ? "téléphone" : p.device ?? "?"}{p.country ? ` · ${p.country}` : ""}
               </p>
               <p className="text-xs text-[#8a8a8a]">Arrivé à {PARIS.format(new Date(p.since))} · {p.pages ?? 1} page{(p.pages ?? 1) > 1 ? "s" : ""} vue{(p.pages ?? 1) > 1 ? "s" : ""} · dernière action {ago(p.lastSeen)}{p.checkout ? " · a ouvert le paiement" : ""}</p>
+              <Actions list={p.actions} />
               {p.store && <Link href={`/ventes/boutique/${p.store.id}`} className="mt-1.5 inline-flex rounded-full bg-[#e8f7f0] px-2 py-0.5 text-[11.5px] font-medium text-[#0a6e4a] hover:bg-[#d3f0e3]">Voir son aperçu « {p.store.name} » →</Link>}
             </li>
           ))}
         </ul>
       )}
+      {!!gone.length && (
+        <>
+          <h3 className="mt-4 border-t border-[#eee] pt-3 text-[14px] font-semibold">Partis il y a moins de 30 min <span className="font-normal text-[#8a8a8a]">· {gone.length}</span></h3>
+          <ul className="mt-1 divide-y divide-[#eee]">
+            {gone.map((p) => {
+              const last = p.actions.find((a) => a.key) ?? p.actions[0];
+              return (
+                <li key={p.id} className="py-2.5">
+                  <p className="text-[13px] text-[#555]">
+                    {p.email ? <b className="text-[#111]">{p.email}</b> : "Visiteur sans compte"} · {sourceName(p.source)} · {p.device === "mobile" ? "téléphone" : p.device ?? "?"} · parti {ago(p.lastSeen)}
+                  </p>
+                  {last && <p className="text-[13.5px] font-medium leading-snug">Dernière action : {last.text} <span className="font-normal text-[#8a8a8a]">({PARIS.format(new Date(last.at))})</span></p>}
+                  <Actions list={p.actions} closed />
+                  {p.store && <Link href={`/ventes/boutique/${p.store.id}`} className="mt-1 inline-flex rounded-full bg-[#e8f7f0] px-2 py-0.5 text-[11.5px] font-medium text-[#0a6e4a] hover:bg-[#d3f0e3]">Voir son aperçu « {p.store.name} » →</Link>}
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      )}
     </section>
+  );
+}
+
+// Ses dernières actions pendant la visite, de la plus récente à la plus ancienne (moments importants en vert).
+function Actions({ list, closed }: { list: api.LivePerson["actions"]; closed?: boolean }) {
+  const [open, setOpen] = useState(!closed);
+  if (!list.length) return null;
+  return (
+    <div className="mt-1.5">
+      <button type="button" onClick={() => setOpen((x) => !x)} className="text-[12px] font-medium text-[#0a6e4a] hover:underline">
+        {open ? "Masquer ses dernières actions" : `Voir ses dernières actions (${list.length})`}
+      </button>
+      {open && (
+        <ol className="mt-1 space-y-0.5 border-l-2 border-[#e8f7f0] pl-2.5">
+          {list.map((a, i) => (
+            <li key={`${a.at}-${i}`} className={a.key ? "text-[12.5px] font-semibold text-[#0a6e4a]" : "text-[12.5px] text-[#555]"}>
+              <span className="tabular-nums text-[#8a8a8a]">{PARIS.format(new Date(a.at))}</span> · {a.text}
+            </li>
+          ))}
+        </ol>
+      )}
+    </div>
   );
 }

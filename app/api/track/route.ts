@@ -57,16 +57,18 @@ export const POST = route(async (req) => {
   const { sid, vid, path, src } = Ping.parse(await req.json().catch(() => ({})));
   const page = path.split("?")[0];
   const now = new Date().toISOString();
-  const { data: row } = await db().from("site_sessions").select("path, pages, user_id").eq("id", sid).maybeSingle();
+  const { data: row } = await db().from("site_sessions").select("path, pages, user_id, trail").eq("id", sid).maybeSingle();
   if (row) {
-    await db().from("site_sessions").update({ last_seen: now, ...(row.path !== page && { path: page, pages: (row.pages ?? 1) + 1 }) }).eq("id", sid);
+    // Nouvelle page : ajoutée au parcours de la visite (Ventes · En direct), 20 dernières au plus.
+    const trail = Array.isArray(row.trail) ? row.trail : [];
+    await db().from("site_sessions").update({ last_seen: now, ...(row.path !== page && { path: page, pages: (row.pages ?? 1) + 1, trail: [...trail, { p: page, t: now }].slice(-20) }) }).eq("id", sid);
     if (!row.user_id) await linkUser(req, sid, vid);
     return noContent();
   }
   const fromLink = sourceOf(src ?? "");
   const source = fromLink === "direct" ? inAppSource(ua) ?? "direct" : fromLink;
   await db().from("site_sessions").upsert({
-    id: sid, path: page, entry: page, last_seen: now, source,
+    id: sid, path: page, entry: page, last_seen: now, source, trail: [{ p: page, t: now }],
     device: /iPad|Tablet/i.test(ua) ? "tablette" : /Mobi|Android|iPhone/i.test(ua) ? "mobile" : "ordinateur",
     country: req.headers.get("x-vercel-ip-country") ?? null,
     // Pas des vrais visiteurs : passages depuis l'admin Shopify (évaluateurs, aperçus) et navigateurs automatisés.

@@ -219,8 +219,8 @@ export type Journey = {
 };
 export type JourneysData = { steps: string[]; rows: Journey[]; today: { signups: number; stops: number[]; visits: number; exits: { page: string; count: number }[] } };
 export const getOwnerJourneys = () => request<JourneysData>("/api/owner/journeys", { headers: ownerHeaders() });
-export type LivePerson = { id: string; doing: string; email: string | null; source: string | null; device: string | null; country: string | null; pages: number | null; since: string; lastSeen: string; store: { id: string; name: string; status: string } | null; quiz: { step: string; index: number; total: number | null; finished: boolean } | null; checkout: boolean };
-export const getOwnerLive = () => request<{ people: LivePerson[] }>("/api/owner/live", { headers: ownerHeaders() });
+export type LivePerson = { id: string; doing: string; email: string | null; source: string | null; device: string | null; country: string | null; pages: number | null; since: string; lastSeen: string; store: { id: string; name: string; status: string } | null; quiz: { step: string; index: number; total: number | null; finished: boolean } | null; checkout: boolean; here: boolean; actions: { at: string; text: string; key?: boolean }[] };
+export const getOwnerLive = () => request<{ people: LivePerson[]; gone: LivePerson[] }>("/api/owner/live", { headers: ownerHeaders() });
 export type KillList = { total: number; sales: number; best24: number; bestMonth: number; steps: { total: number[]; day: number[]; month: number[] }; done: Record<string, string>; dreams: Record<string, string>; shots?: Record<string, string> };
 export const getOwnerKillList = () => request<KillList>("/api/owner/killlist", { headers: ownerHeaders() });
 // Capture d'écran d'un palier ou d'un rêve (stockage privé).
