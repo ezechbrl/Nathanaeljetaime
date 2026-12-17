@@ -35,6 +35,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Peut-on utiliser le générateur pour renommer une boutique existante ?", a: "Oui. Décris ce que tu vends et ce qui ne te convient plus dans ton nom actuel : trop long, trop proche d'une autre marque, difficile à écrire. Les propositions tiendront compte de ces points." },
       { q: "Le générateur de nom de boutique fonctionne-t-il sur téléphone ?", a: "Oui, il s'utilise directement dans le navigateur de ton téléphone, sans application à installer. Note les noms qui te plaisent au fur et à mesure, pour les comparer ensuite au calme." },
       { q: "Peut-on utiliser le générateur pour trouver le nom d'un produit ?", a: "Tu peux essayer en décrivant le produit dans « Ce que tu vends » : les propositions serviront de pistes pour nommer un produit ou une gamme. Vérifie-les ensuite comme un nom de boutique : prononciation, sens et marques existantes." },
+      { q: "Les noms proposés par le générateur sont-ils forcément libres ?", a: "Non : le générateur ne vérifie ni les marques déposées ni les entreprises existantes. Avant de choisir, contrôle chaque nom dans la base de l'INPI, l'annuaire des entreprises et chez un vendeur de noms de domaine." },
     ],
     guide: [
       { h: "Ce que fait le générateur de nom de boutique", p: "Tu décris ce que tu vends et l'ambiance voulue ; l'IA propose 8 noms courts, faciles à dire et à écrire. Tu peux relancer pour d'autres idées, dans la limite de 5 essais par jour sur l'ensemble des outils gratuits." },
@@ -59,6 +60,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { href: "/lexique/nom-de-domaine", label: "Nom de domaine : définition" },
       { href: "/questions/comment-creer-un-logo-gratuitement", label: "Créer un logo gratuitement" },
       { href: "/questions/comment-ecrire-la-bio-instagram-de-sa-boutique", label: "Écrire la bio Instagram de sa boutique" },
+      { href: "/questions/comment-verifier-si-un-nom-de-boutique-est-deja-pris", label: "Vérifier si un nom de boutique est déjà pris" },
     ],
   },
   {

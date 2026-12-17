@@ -41,6 +41,7 @@ const FAQ = [
   { q: "Le shooting produit IA convient-il aux vêtements ?", a: "Oui pour les photos à plat, sur cintre ou en situation, avec une vigilance particulière sur la coupe, la longueur et la matière, qui doivent rester celles du vrai vêtement. Garde au moins une photo réelle du vêtement porté pour montrer son tombé." },
   { q: "Les personnes des scènes de vie sont-elles de vrais clients ?", a: "Non : ce sont des personnes créées par l'IA pour montrer le produit en situation. Ne les présente jamais comme des clients, ne leur prête aucun témoignage et ne les place pas à côté de tes avis : ce serait tromper tes visiteurs." },
   { q: "Peut-on demander une scène de fêtes pour son shooting produit IA ?", a: "Oui : dans le studio de ta boutique, décris par exemple « le produit sur une table avec quelques décorations de Noël discrètes ». Garde le produit au centre de l'image, et retire ces photos de ta galerie une fois les fêtes passées." },
+  { q: "Les photos produit créées par l'IA servent-elles aussi pour les publicités ?", a: "Elles peuvent servir de base, à condition de les recadrer dans les formats des réseaux (carré, vertical, plein écran) et de garder le produit fidèle à la réalité. Pour les Stories et les Reels, laisse de la marge en haut et en bas de l'image." },
 ];
 
 export default function ProductPhotosAiPage() {

@@ -562,6 +562,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/quel-theme-shopify-choisir-pour-debuter", label: "Choisir un thème Shopify pour débuter" },
       { href: "/questions/comment-creer-un-qr-code-pour-sa-boutique-en-ligne", label: "Créer un QR code pour sa boutique" },
       { href: "/questions/comment-choisir-l-image-de-partage-de-sa-boutique-shopify", label: "Choisir l'image de partage de sa boutique" },
+      { href: "/questions/comment-detourer-une-photo-de-produit", label: "Détourer une photo de produit" },
+      { href: "/questions/comment-verifier-si-un-nom-de-boutique-est-deja-pris", label: "Vérifier si un nom de boutique est déjà pris" },
     ],
     sections: [
       { paragraphs: [
@@ -623,6 +625,7 @@ export const POSTS: BlogPost[] = [
         "Le logo doit-il être carré ou rectangulaire ? Il te faut les deux : une version horizontale pour l'en-tête de la boutique et une version carrée pour le favicon et les photos de profil.",
         "Peut-on mettre un emoji dans le logo de sa boutique ? Mieux vaut l'éviter : un emoji ne s'affiche pas de la même façon d'un téléphone à l'autre, et son dessin appartient à l'entreprise qui l'a créé, avec ses propres conditions d'utilisation. Garde les emojis pour tes publications.",
         "Peut-on utiliser une police Google Fonts dans son logo ? En général oui : les polices de Google Fonts sont publiées sous des licences libres qui autorisent l'usage commercial, y compris dans un logo. Vérifie tout de même la licence affichée sur la page de la police choisie, et garde-en une copie.",
+        "Faut-il une version détourée de son logo ? Oui : un fichier PNG sans fond permet de poser le logo sur une photo, un emballage ou une bannière de couleur sans rectangle blanc autour. Garde aussi une version claire pour les fonds sombres.",
       ] },
       { heading: "Avec Vigenia", paragraphs: [
         "Quand Vigenia crée ta boutique, l'IA propose un nom de marque, des couleurs et une typographie cohérents avec ton produit. C'est une bonne base pour ton logo texte. Aperçu gratuit sur vigenia.com.",
@@ -1962,6 +1965,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-trouver-un-nom-pour-sa-boutique-en-ligne", label: "Comment trouver un nom pour sa boutique ?" },
       { href: "/lexique/marque", label: "Marque : définition" },
       { href: "/questions/comment-ecrire-la-bio-instagram-de-sa-boutique", label: "Écrire la bio Instagram de sa boutique" },
+      { href: "/questions/comment-verifier-si-un-nom-de-boutique-est-deja-pris", label: "Vérifier si un nom de boutique est déjà pris" },
     ],
     sections: [
       { paragraphs: [
@@ -2033,6 +2037,7 @@ export const POSTS: BlogPost[] = [
         "Peut-on reprendre le nom d'une boutique qui existe à l'étranger ? Mieux vaut l'éviter : la marque peut être protégée en France ou dans toute l'Union européenne, et tes clients risquent de confondre les deux. Vérifie les bases de l'INPI et de l'EUIPO avant de te décider.",
         "Peut-on mettre un chiffre dans le nom de sa boutique ? Oui, mais il pose une question chaque fois qu'on le dit à voix haute : faut-il l'écrire en chiffres ou en lettres ? Si le chiffre fait vraiment partie de ton identité, réserve si possible les deux écritures, pour le nom de domaine comme pour tes comptes sur les réseaux.",
         "Peut-on prendre le même nom qu'une boutique qui vend tout autre chose ? Parfois : une marque déposée est protégée pour certaines catégories de produits, mais les marques très connues bénéficient d'une protection plus large, et toute confusion est à éviter. Vérifie dans la base des marques de l'INPI avant de te décider.",
+        "Où vérifier qu'un nom n'est pas déjà une marque ? Dans la base gratuite de l'INPI, sur data.inpi.fr, en cherchant aussi les orthographes proches. Complète avec l'annuaire des entreprises et une recherche sur Google avant de valider ton choix.",
       ] },
       { heading: "Avec Vigenia", paragraphs: ["Quand tu crées ta boutique avec Vigenia, l'IA te propose un nom de marque adapté à ton produit, avec ton accroche et tes couleurs. Tu peux le garder, le modifier ou en demander d'autres. L'aperçu de ta boutique est gratuit sur vigenia.com : c'est un bon moyen de voir ton nom « en vrai » avant de te décider."] },
     ],
