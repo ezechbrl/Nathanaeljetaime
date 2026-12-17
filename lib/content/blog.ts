@@ -2652,7 +2652,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Prix Shopify et tarifs : abonnement, frais sur chaque vente, thème, applications, domaine, pub. Combien coûte Shopify en vrai, et comment payer moins.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-16",
+    updated: "2026-12-17",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2668,6 +2668,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/faut-il-acheter-une-boutique-shopify-toute-faite", label: "Acheter une boutique Shopify toute faite ?" },
       { href: "/lexique/abonnement", label: "Abonnement : définition" },
       { href: "/questions/quel-budget-pour-creer-une-boutique-en-ligne-avec-l-ia", label: "Quel budget pour créer une boutique avec l'IA" },
+      { href: "/questions/comment-ajouter-un-chat-en-direct-sur-sa-boutique-shopify", label: "Ajouter un chat en direct" },
+      { href: "/questions/comment-ajouter-des-filtres-sur-sa-boutique-shopify", label: "Ajouter des filtres sur sa boutique" },
     ],
     sections: [
       { paragraphs: [
@@ -2760,6 +2762,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Combien coûte Shopify si tu vends aussi en direct, sur un marché ou un salon ?", paragraphs: ["Shopify propose une application de caisse, Shopify PDV, pour encaisser en face à face avec le même catalogue et le même stock que ta boutique en ligne. Selon l'usage, elle peut demander un abonnement en plus et un lecteur de carte à acheter.", "Avant de t'équiper, regarde sur le site officiel de Shopify ce qui est inclus dans ta formule et le prix du matériel. Pour quelques ventes par an, un simple lien de paiement envoyé au client peut suffire."] },
       { heading: "Prix Shopify : les questions à te poser avant de changer de formule", paragraphs: ["Passer à une formule supérieure n'est utile que si elle règle un vrai besoin. Avant de changer, réponds honnêtement à ces questions, puis compare avec le détail des formules sur le site officiel de Shopify :"], list: ["Quelle fonction précise te manque aujourd'hui, et à quoi te servira-t-elle ?", "Combien de commandes passes-tu chaque mois, et la différence de frais par vente compense-t-elle l'écart d'abonnement ?", "Une application moins chère ferait-elle la même chose ?", "As-tu besoin de comptes supplémentaires pour des personnes qui t'aident ?", "Peux-tu revenir à la formule précédente si le changement ne sert à rien ?"] },
       { heading: "Combien coûte Shopify après la période de départ", paragraphs: ["Shopify propose en général une période d'essai ou un tarif de départ réduit ; leur durée et leur montant changent selon les moments et sont affichés sur le site officiel. Ce qui compte, c'est de ne pas te laisser surprendre quand ils se terminent :"], list: ["Note dans ton agenda la date exacte de fin, visible dans ton administration Shopify.", "Quelques jours avant, décide si tu continues, si tu changes de formule ou si tu mets la boutique en pause.", "Vérifie que le moyen de paiement enregistré est le bon, pour éviter une boutique bloquée.", "Regarde la liste de tes applications : celles qui étaient gratuites à l'essai peuvent devenir payantes au même moment."] },
+      { heading: "Prix Shopify : les applications gratuites de Shopify à essayer d'abord", paragraphs: ["Avant de payer une application chaque mois, regarde si Shopify ne propose pas déjà la fonction gratuitement. Ses propres applications couvrent beaucoup de besoins d'une boutique qui démarre :"], list: ["Shopify Inbox, pour discuter en direct avec tes visiteurs", "Search & Discovery, pour les filtres, les synonymes de recherche et les produits recommandés", "Shopify Forms, pour recueillir des adresses e-mail avec un formulaire d'inscription", "Translate & Adapt, pour traduire ta boutique dans une autre langue", "Shopify Bundles, pour vendre des lots de produits", "Digital Downloads, pour vendre des fichiers à télécharger", "Shopify Email, pour tes newsletters, avec un quota d'envois gratuits chaque mois avant de payer selon le volume", "Vérifie sur la fiche de chaque application, dans l'App Store de Shopify, qu'elle est disponible avec ta formule et dans ton pays"] },
       { heading: "Questions fréquentes sur le prix de Shopify", paragraphs: [
           "Shopify est-il gratuit ? Non : Shopify propose en général une période d'essai, puis un abonnement payant pour vendre. Il n'existe pas de formule gratuite pour tenir une boutique dans la durée ; vérifie les offres du moment sur le site officiel.",
           "Combien coûte Shopify par mois au total ? L'abonnement, plus les frais sur chaque paiement, plus les applications payantes que tu choisis, plus le domaine divisé sur l'année. Avec un thème gratuit et peu d'applications, le total reste proche de l'abonnement.",
@@ -2771,6 +2774,7 @@ export const POSTS: BlogPost[] = [
         "Faut-il payer Shopify avant de pouvoir vendre ? Tu peux préparer ta boutique pendant la période d'essai quand Shopify en propose une, mais il faut choisir un abonnement pour l'ouvrir au public.",
         "Combien coûte Shopify Plus ? Shopify Plus vise les grandes entreprises, avec un prix bien plus élevé que les formules classiques. Pour une première boutique, il n'est pas utile ; le prix officiel est indiqué par Shopify.",
         "Shopify a-t-il des frais cachés ? Rien n'est caché, mais certains frais sont faciles à oublier : frais de paiement retirés de chaque vente, applications facturées à l'usage, conversion de devises et contestations de paiement. Ils sont tous décrits sur le site officiel.",
+        "Le prix de Shopify comprend-il les e-mails envoyés aux clients ? Les e-mails liés aux commandes, comme la confirmation ou l'avis d'expédition, sont inclus. Les e-mails marketing, comme une newsletter, passent par une application : Shopify Email offre un quota gratuit chaque mois, puis se paie selon le volume.",
       ] },
       { heading: "Garder un budget de départ raisonnable", paragraphs: [
           "Commence avec la formule de base payée au mois, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos gratuites avant de payer de la publicité. Et calcule ta marge avec tous les frais avant de fixer ton prix.",
