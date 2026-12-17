@@ -2735,6 +2735,34 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 14:12",
+      "type": "seo-top10",
+      "priority": [
+        "meilleur thème shopify → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit → /questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit → /questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify → /questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify → /questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "ajouter des avis sur shopify → /questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte shopify → /blog/combien-coute-boutique-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-passer-une-commande-test-sur-shopify",
+        "/questions/panier-lateral-ou-page-panier-que-choisir-sur-shopify",
+        "/questions/comment-ecrire-une-legende-instagram-qui-donne-envie-d-acheter",
+        "/questions/comment-trouver-des-idees-de-videos-pour-sa-boutique",
+        "/questions/comment-repondre-aux-messages-des-clients-sur-instagram",
+        "/questions/comment-preparer-sa-boutique-pour-la-saint-valentin"
+      ],
+      "fixes": "Pages pause et fermeture temporaire Shopify corrigées : la formule de pause n'est plus proposée aux nouvelles boutiques (aide Shopify), désactivation réversible deux ans.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
