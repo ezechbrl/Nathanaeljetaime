@@ -2821,7 +2821,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-09-22",
     readingMinutes: 10,
-    updated: "2026-12-16",
+    updated: "2026-12-17",
     links: [
       { href: "/blog/creer-boutique-shopify-sans-coder", label: "Les réglages Shopify, sans coder" },
       { href: "/blog/fiche-produit-qui-convertit", label: "Une fiche produit qui convertit" },
@@ -2834,6 +2834,7 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/theme-shopify", label: "Thème Shopify : définition" },
       { href: "/idees-produits", label: "Idées de produits à vendre" },
       { href: "/questions/combien-de-temps-faut-il-pour-creer-une-boutique-shopify", label: "Combien de temps pour créer une boutique Shopify" },
+      { href: "/questions/comment-configurer-les-zones-de-livraison-sur-shopify", label: "Configurer les zones de livraison" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify qui vend, commence par le client et ce que tu lui promets, liste ses hésitations, construis ton offre, écris la fiche produit, et seulement ensuite choisis le design. Une fois la boutique ouverte, mesure chaque semaine et corrige un seul élément à la fois.", "La plupart des boutiques Shopify sont construites à l'envers : on choisit un thème, on remplit les blocs, puis on se demande à qui on vend. Résultat : des pages jolies qui ne convertissent pas. L'ordre ci-dessous part du client et finit par le design."] },
@@ -2859,6 +2860,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Créer une boutique Shopify : par quelle étape commencer selon ta situation", paragraphs: ["Tout le monde ne part pas du même endroit. Repère ta situation pour savoir quelle étape traiter en premier :"], list: ["Tu as déjà un produit : commence par l'étape du client précis, puis la fiche produit", "Tu n'as qu'une envie de vendre : commence par chercher un produit, avant même d'ouvrir un compte", "Tu vends déjà sur Etsy ou Instagram : reprends tes meilleures photos et les questions de tes clients", "Tu as une boutique qui ne vend pas : reprends l'étape de la promesse avant de toucher au design", "Tu manques de temps : génère un premier jet avec l'IA, puis consacre tes heures à la relecture"] },
       { heading: "Créer une boutique Shopify : les étapes à refaire pour chaque nouveau produit", paragraphs: ["Une fois ta boutique ouverte, chaque produit que tu ajoutes mérite la même attention que le premier. Garde cette petite liste sous la main :"], list: ["Des photos nettes, au même format que les autres produits.", "Toutes les variantes (tailles, couleurs) avec une photo pour chacune quand c'est possible.", "Un prix vérifié avec tous les frais, et jamais de faux prix barré.", "Le délai de livraison réel, indiqué sur la fiche.", "Un titre et une description pour Google, dans la partie référencement du produit.", "Le produit ajouté à la bonne collection, puis une commande test si son fournisseur est nouveau."] },
       { heading: "Créer une boutique Shopify : les étapes qu'on ne peut pas sauter", paragraphs: ["Beaucoup d'étapes peuvent attendre, mais certaines doivent être faites avant d'accepter le moindre client :"], list: ["Activer un moyen de paiement et vérifier qu'il fonctionne.", "Régler la livraison pour chaque pays où tu vends, avec des délais honnêtes.", "Publier les pages obligatoires : conditions de vente, mentions légales, confidentialité, retours.", "Afficher un moyen de te contacter qui fonctionne vraiment.", "Passer une commande test du début à la fin, puis la rembourser."] },
+      { heading: "Créer une boutique Shopify : poids, devise et fuseau horaire dès le départ", paragraphs: ["Trois réglages discrets évitent des erreurs plus tard. Le poids de chaque produit, emballage compris, sert au calcul des frais d'expédition quand tes tarifs dépendent du poids : un poids laissé à zéro peut faire partir un colis lourd au tarif le plus bas.", "La devise et le fuseau horaire se règlent dans les paramètres généraux : ils déterminent les prix affichés et les dates de tes rapports de ventes. Vérifie-les avant ta première commande, tant que les changer ne bouscule encore rien."] },
       { heading: "Questions fréquentes sur les étapes de création", paragraphs: [
         "Par quelle étape commencer ? Par le client et la promesse : le design vient après, quand tu sais à qui tu parles.",
         "Combien de pages faut-il au minimum ? Une page d'accueil, une fiche produit, et les pages livraison, retours, contact, conditions de vente et confidentialité.",
@@ -2867,6 +2869,7 @@ export const POSTS: BlogPost[] = [
         "Faut-il un logo avant de créer sa boutique ? Non : le nom écrit dans une belle police suffit pour commencer. Tu pourras créer un vrai logo quand la boutique aura trouvé son public.",
         "Faut-il un thème payant pour créer sa boutique Shopify ? Non, les thèmes gratuits de Shopify suffisent largement pour démarrer ; tu pourras changer plus tard si un besoin précis apparaît.",
         "Peut-on créer sa boutique Shopify sur téléphone ? En partie, avec l'application Shopify, mais l'éditeur de thème est bien plus confortable sur ordinateur.",
+        "Faut-il créer sa boutique Shopify avant d'avoir trouvé son fournisseur ? Tu peux préparer ta boutique et tes textes en parallèle, mais n'ouvre pas avant d'avoir commandé un échantillon et confirmé le délai réel avec ton fournisseur : ce sont eux qui décident de ce que tu peux promettre sur ta fiche.",
       ] },
     ],
   },

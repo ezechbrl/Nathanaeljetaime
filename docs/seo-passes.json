@@ -2599,6 +2599,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 06:47",
+      "type": "seo-top10",
+      "priority": [
+        "shopify ia → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic → /questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main → /boutique-shopify-cle-en-main",
+        "boutique clé en main → /questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main → /questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify → /questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre → /boutique-shopify-cle-en-main",
+        "créer une boutique shopify → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement → /questions/peut-on-creer-une-boutique-shopify-gratuitement",
+        "comment créer une boutique shopify → /questions/comment-creer-une-boutique-shopify-quand-on-debute"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-repondre-a-un-client-mecontent",
+        "/questions/comment-ajouter-une-faq-sur-sa-boutique-shopify",
+        "/questions/faut-il-activer-les-comptes-clients-sur-shopify",
+        "/questions/comment-faire-une-etude-de-marche-pour-sa-boutique-en-ligne",
+        "/questions/comment-ecrire-la-description-d-une-collection-shopify"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

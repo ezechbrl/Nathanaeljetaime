@@ -44,6 +44,7 @@ const FAQ = [
   { q: "Faut-il donner son mot de passe Shopify ?", a: "Non, jamais. Avec Vigenia, c'est toi qui importes les fichiers de ta boutique dans ton administration Shopify. Méfie-toi de tout prestataire qui te demande ton mot de passe : sur Shopify, un collaborateur s'ajoute avec son propre accès, sans partager le tien." },
   { q: "Une boutique Shopify prête à vendre peut-elle vendre à l'étranger ?", a: "Oui, en réglant les pays et les tarifs de livraison dans Shopify. Les textes livrés par Vigenia sont en français : pour des clients d'autres langues, il faudra les traduire." },
   { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
+  { q: "Une boutique Shopify clé en main inclut-elle un nom de domaine ?", a: "En général non : le nom de domaine est un achat séparé, fait directement dans Shopify ou auprès d'un registraire, que tu connectes ensuite à ta boutique dans les réglages des domaines. Avec Vigenia, tu le choisis et l'achètes toi-même, ce qui garantit qu'il est bien à ton nom." },
 ];
 
 // Checklist pour choisir une boutique Shopify clé en main (vraies vérifications, sans promesse).
@@ -227,6 +228,22 @@ export default function TurnkeyPage() {
             <li><strong className="text-fg">Shopify</strong> : ton compte et ton abonnement, l&apos;activation des paiements, ton nom de domaine. Passe par l&apos;aide de Shopify, depuis ton administration.</li>
           </ul>
           <p>Décris toujours le problème avec une capture d&apos;écran et l&apos;adresse de la page concernée : la réponse arrive plus vite.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify clé en main : la faire vivre après le lancement</h2>
+          <p>Une boutique livrée prête à vendre ne reste pas figée : ce sont de petites mises à jour régulières qui la gardent crédible.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Chaque semaine :</strong> réponds aux messages, vérifie les commandes en cours et note les questions des clients pour enrichir ta fiche produit.</li>
+            <li><strong className="text-fg">Chaque mois :</strong> contrôle le prix et le délai chez ton fournisseur, adapte la bannière à la saison et ajoute les photos envoyées par des clients, avec leur accord.</li>
+            <li><strong className="text-fg">À chaque modification de prix, d&apos;application ou de thème :</strong> refais un achat d&apos;essai de bout en bout.</li>
+          </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify prête à vendre : la tester sur téléphone jusqu&apos;au paiement</h2>
+          <p>Beaucoup de visiteurs découvriront ta boutique sur leur téléphone : c&apos;est là qu&apos;il faut la tester en premier, du début à la fin.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Le parcours :</strong> ouvre la boutique depuis un lien, comme un client, ajoute le produit au panier et va jusqu&apos;à la page de paiement.</li>
+            <li><strong className="text-fg">Les paiements rapides :</strong> si tu utilises Shopify Payments, active les paiements express comme Apple Pay ou Google Pay, et vérifie qu&apos;ils s&apos;affichent.</li>
+            <li><strong className="text-fg">La commande test :</strong> le mode test de Shopify Payments permet de simuler un achat sans être débité ; vérifie ensuite l&apos;e-mail de confirmation reçu.</li>
+          </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Voir des exemples avant de te décider</h2>
           <p>Le plus simple pour juger une boutique clé en main, c&apos;est d&apos;en voir. Parcours nos <Link href="/exemples" className="text-accent hover:underline">exemples de boutiques créées avec Vigenia</Link>, puis <Link href="/quiz" className="text-accent hover:underline">génère gratuitement l&apos;aperçu de la tienne</Link> pour comparer avec ton idée avant de payer quoi que ce soit.</p>
