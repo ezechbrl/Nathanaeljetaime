@@ -2817,6 +2817,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 14:49",
+      "type": "seo-top10",
+      "priority": [
+        "taux de conversion shopify → /blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify → /questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify → /questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify → /questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune → /questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "gagner de l'argent en ligne ado → /questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "boutique en ligne rentable → /blog/boutique-en-ligne-rentable",
+        "augmenter les ventes shopify → /questions/comment-augmenter-ses-ventes-sur-shopify",
+        "créer une boutique shopify avec l'ia → /blog/creer-boutique-shopify-avec-ia",
+        "générateur de boutique shopify ia → /blog/generateur-boutique-shopify-ia"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-se-fixer-un-objectif-de-ventes-realiste",
+        "/questions/comment-demander-un-avis-a-ses-clients",
+        "/questions/comment-creer-un-lien-utm-pour-savoir-d-ou-viennent-ses-ventes",
+        "/questions/comment-preparer-sa-boutique-avant-de-lancer-une-publicite",
+        "/questions/comment-calculer-la-valeur-vie-d-un-client"
+      ],
+      "fixes": "Fin du 8e tour : retour au début de la liste (9e tour).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

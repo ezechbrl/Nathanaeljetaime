@@ -1335,6 +1335,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/faut-il-un-statut-pour-faire-du-dropshipping", label: "Faut-il un statut pour vendre ?" },
       { href: "/questions/comment-calculer-son-panier-moyen", label: "Calculer son panier moyen" },
       { href: "/questions/faut-il-declarer-les-ventes-de-sa-boutique-en-ligne", label: "Faut-il déclarer ses ventes ?" },
+      { href: "/questions/comment-se-fixer-un-objectif-de-ventes-realiste", label: "Se fixer un objectif de ventes réaliste" },
+      { href: "/questions/comment-calculer-la-valeur-vie-d-un-client", label: "Calculer la valeur vie d'un client" },
     ],
     sections: [
       { paragraphs: [
@@ -1401,6 +1403,8 @@ export const POSTS: BlogPost[] = [
         "Combien peut rapporter une boutique en ligne ? Il n'existe pas de montant type : certaines boutiques perdent de l'argent, d'autres font vivre leur créateur. Tout dépend de ta marge, de ton nombre de ventes et de tes frais. Fais le calcul avec tes propres chiffres plutôt que de croire les captures d'écran de revenus.",
         "Une boutique Shopify est-elle plus rentable qu'une autre plateforme ? La plateforme joue surtout sur tes frais fixes et tes frais par vente ; la rentabilité dépend bien davantage du produit, de la marge et de ta façon de trouver des clients. Compare les frais réels sur les sites officiels.",
         "Faut-il se verser de l'argent dès que la boutique est rentable ? Pas tout de suite : garde d'abord de quoi payer tes cotisations, tes impôts, les remboursements possibles et ton prochain réassort. En micro-entreprise, il n'y a pas de salaire à se verser : l'argent qui reste après tes dépenses t'appartient, mais les cotisations sont calculées sur ton chiffre d'affaires, pas sur ce qui reste.",
+        "Combien de ventes faut-il pour atteindre un objectif de bénéfice ? Divise ton objectif par le bénéfice réel d'une commande, tous frais payés : tu obtiens le nombre de commandes à viser, puis les visites nécessaires avec ton taux de conversion.",
+        "Un client qui revient rend-il la boutique plus rentable ? Oui : sa deuxième commande ne te coûte presque rien pour le faire venir. C'est ce que mesure la valeur vie client, à comparer à ton coût d'acquisition.",
       ] },
       { heading: "Réduire le coût de départ avec Vigenia", paragraphs: [
         "Moins tu dépenses pour créer ta boutique, plus vite tu peux devenir rentable. Vigenia crée ta boutique Shopify avec l'IA au lieu de payer une agence ou un freelance, et tu peux voir l'aperçu gratuitement sur vigenia.com avant de décider.",
@@ -2450,6 +2454,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee", label: "Une boutique avec un seul produit, bonne idée ?" },
       { href: "/questions/quelle-ia-utiliser-avec-shopify", label: "Quelle IA utiliser avec Shopify" },
       { href: "/questions/quelles-informations-de-securite-afficher-sur-une-fiche-produit", label: "Informations de sécurité sur une fiche produit" },
+      { href: "/questions/comment-sauvegarder-sa-boutique-shopify", label: "Sauvegarder sa boutique Shopify" },
+      { href: "/questions/shopify-ou-site-sur-mesure-que-choisir", label: "Shopify ou site sur mesure" },
     ],
     sections: [
       { paragraphs: ["En résumé : un bon générateur de boutique Shopify par IA te montre un aperçu avant de payer, écrit des textes propres à ton produit, crée des photos nettes sans logo, adapte le design à ta niche, se modifie sans code et installe la boutique dans ton compte Shopify avec des étapes guidées, pour un prix clair.", "Les générateurs de boutique Shopify par IA se multiplient. Certains créent une vraie boutique prête à vendre, d'autres changent juste les couleurs d'un modèle. Voici les questions à se poser pour choisir sans se tromper."] },
@@ -2487,6 +2493,7 @@ export const POSTS: BlogPost[] = [
         "Existe-t-il un générateur de boutique Shopify IA gratuit ? Certains outils montrent gratuitement le résultat, comme l'aperçu de Vigenia, mais l'installation et la mise en ligne sont payantes chez la plupart d'entre eux, en plus de l'abonnement Shopify. Méfie-toi d'un outil « entièrement gratuit » qui ne dit pas comment il se rémunère.",
         "Un générateur IA convient-il à une boutique de plusieurs produits ? Selon les outils, la boutique est construite autour d'un produit principal ou d'un petit catalogue. Les produits suivants peuvent toujours être ajoutés ensuite dans Shopify, avec le même style.",
         "Le générateur fixe-t-il le prix de vente ? Il peut proposer un prix de départ : chez Vigenia, l'aperçu en affiche un, que tu peux ensuite changer dans Shopify. C'est toi qui décides du prix final, après avoir calculé ta marge avec le coût du produit, la livraison, les frais de paiement et tes abonnements.",
+        "Peut-on sauvegarder une boutique créée par un générateur IA ? Oui : une fois dans Shopify, c'est une boutique comme une autre. Exporte les produits en fichier CSV et télécharge une copie du thème depuis la bibliothèque de thèmes.",
       ] },
       { heading: "Et Vigenia dans tout ça ?", paragraphs: ["Nous avons créé Vigenia en suivant justement ces règles : un aperçu de ta boutique avant de payer, des textes écrits pour ton produit, des photos créées par l'IA sans logo de marque, 4 styles de boutique choisis selon ta niche, un éditeur où tu écris tes modifications, une installation dans Shopify en 2 étapes guidées, et un abonnement sans engagement. À toi de comparer."] },
     ],
@@ -2601,6 +2608,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/combien-de-temps-faut-il-pour-creer-une-boutique-shopify", label: "Combien de temps pour créer une boutique Shopify ?" },
       { href: "/questions/comment-refaire-sa-boutique-shopify", label: "Refaire sa boutique Shopify" },
       { href: "/questions/comment-securiser-son-compte-shopify", label: "Sécuriser son compte Shopify" },
+      { href: "/questions/comment-preparer-sa-boutique-avant-de-lancer-une-publicite", label: "Préparer sa boutique avant une publicité" },
+      { href: "/questions/comment-sauvegarder-sa-boutique-shopify", label: "Sauvegarder sa boutique Shopify" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify avec l'IA, tu décris ton produit ou tu colles son lien, l'outil génère le nom, le design, les textes, les photos et les pages, tu relis et modifies, puis tu installes la boutique sur ton compte Shopify. L'IA fait gagner des heures ; le produit, les prix et la vente restent à toi.", "Les outils d'IA promettent une boutique Shopify « en un clic ». La réalité est plus nuancée : l'IA fait très bien une grande partie du travail le plus long, mais certaines décisions restent les tiennes. Voici, sans exagérer, ce qu'elle fait et ce qu'elle ne fait pas."] },
@@ -2648,6 +2657,7 @@ export const POSTS: BlogPost[] = [
         "Faut-il payer pour créer une boutique Shopify avec l'IA ? Pas pour la voir : l'aperçu Vigenia est gratuit, sans carte bancaire. Le paiement intervient quand tu installes la boutique et que tu ouvres ton abonnement Shopify.",
         "Peut-on créer sa boutique Shopify avec l'IA depuis un téléphone ? Tu peux générer la boutique et regarder l'aperçu sur téléphone. L'installation dans Shopify se fait plus confortablement depuis un ordinateur.",
         "L'IA peut-elle traduire ma boutique Shopify ? Oui, pour un premier jet. Shopify propose l'application Translate & Adapt, gratuite, qui traduit automatiquement tes pages, et un assistant d'IA peut t'aider à ajuster le ton. Fais toujours relire le résultat par une personne qui parle la langue, en particulier les tailles, les délais et les conditions de retour.",
+        "Peut-on lancer une publicité dès que la boutique créée par l'IA est prête ? Oui, une fois la boutique relue : vérifie la fiche produit sur téléphone, passe une commande test et installe le pixel de la plateforme avant de dépenser le moindre euro.",
       ] },
       { heading: "Comment ça se passe avec Vigenia", paragraphs: ["Avec Vigenia, tu colles le lien d'un produit (AliExpress, Amazon ou autre). L'IA lit la page, puis crée la boutique complète : design, textes, photos, fiche produit et pages importantes. Tu vois un aperçu, tu modifies ce que tu veux en écrivant simplement ta demande (« mets un fond noir », « ton plus premium »), puis tu l'installes sur ta boutique Shopify.", "Vigenia s'occupe de la partie longue. Toi, tu gardes les décisions importantes : le produit, les prix et la façon de vendre."] },
     ],
@@ -3074,6 +3084,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/pourquoi-j-ai-des-visites-mais-pas-de-ventes", label: "Des visites mais pas de ventes" },
       { href: "/questions/comment-proposer-la-livraison-gratuite-sans-perdre-d-argent", label: "Proposer la livraison gratuite sans perdre d'argent" },
       { href: "/questions/comment-ajouter-des-filtres-sur-sa-boutique-shopify", label: "Ajouter des filtres sur sa boutique Shopify" },
+      { href: "/questions/comment-creer-un-lien-utm-pour-savoir-d-ou-viennent-ses-ventes", label: "Créer un lien UTM" },
+      { href: "/questions/comment-demander-un-avis-a-ses-clients", label: "Demander un avis à ses clients" },
+      { href: "/questions/comment-preparer-sa-boutique-avant-de-lancer-une-publicite", label: "Préparer sa boutique avant une publicité" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour améliorer ton taux de conversion Shopify (les commandes divisées par les visites), corrige d'abord ce que voit un visiteur sur téléphone : bouton d'achat visible, prix et livraison clairs, photos réelles, réassurance sous le bouton. Fais une seule correction à la fois et compare avant et après.", "Avant de refaire ta boutique, commence par ces corrections. Fais-en une par semaine et mesure l'effet sur ton taux de conversion."] },
@@ -3123,6 +3136,7 @@ export const POSTS: BlogPost[] = [
         "Comment augmenter le taux de conversion d'une boutique Shopify ? Commence par la fiche produit sur téléphone (photos, prix, délais visibles), puis le panier et les frais de livraison, et enfin les signes de confiance (avis réels, contact, retours). Corrige un point à la fois et mesure.",
         "Le taux de conversion est-il différent sur téléphone et sur ordinateur ? Souvent, oui. Compare tes sessions et tes commandes par type d'appareil dans les statistiques, et soigne d'abord celui qui t'amène le plus de visiteurs.",
         "Les badges de confiance améliorent-ils la conversion ? Seulement s'ils disent quelque chose de vrai et de vérifiable : les moyens de paiement acceptés, le délai de retour, un label réellement obtenu. Un faux badge « garanti » ou « certifié » sans rien derrière inquiète les visiteurs attentifs et peut être trompeur ; une phrase claire près du bouton d'achat fait souvent mieux.",
+        "Comment connaître le taux de conversion de chaque réseau social ? Partage un lien différent sur chaque réseau, avec des paramètres UTM, puis compare dans tes statistiques les visites et les commandes de chaque source.",
       ] },
     ],
   },
