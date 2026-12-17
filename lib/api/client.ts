@@ -186,6 +186,10 @@ export const joinAffiliate = (payoutEmail: string) =>
 // Public
 export const sendContact = (input: { name: string; email: string; topic: string; message: string; website: string }) =>
   live ? request<void>("/api/contact", { method: "POST", json: input }) : mock.ok(600);
+// « Parler au créateur » : demande de message, d'appel ou d'e-mail avec le fondateur.
+export type FounderRequestInput = { name: string; whatsapp: string; email: string; channel: "message" | "appel" | "email"; day: string; time: string; message: string; source: string; website: string };
+export const sendFounderRequest = (input: FounderRequestInput) =>
+  live ? request<void>("/api/founder-call", { method: "POST", json: input }) : mock.ok(600);
 // ms : temps passé sur le formulaire ; hp : champ caché que seuls les robots remplissent.
 export const joinWaitlist = (email: string, brief?: string, guard?: { ms: number; hp: string }) =>
   live ? request<void>("/api/waitlist", { method: "POST", json: { email, brief, ...guard } }) : mock.ok(500);
@@ -230,6 +234,9 @@ export async function uploadKillShot(id: string, file: File): Promise<{ shots: R
   if (!res.ok) throw new Error(((await res.json().catch(() => null)) as { error?: { message?: string } } | null)?.error?.message ?? "La capture n'a pas pu être envoyée.");
   return res.json();
 }
+export type FounderRequest = { id: string; name: string; whatsapp: string | null; email: string | null; channel: "message" | "appel" | "email"; preferred_at: string | null; message: string | null; source: string | null; status: "new" | "done"; created_at: string };
+export const getOwnerFounderRequests = () => request<{ requests: FounderRequest[] }>("/api/owner/founder-requests", { headers: ownerHeaders() });
+export const setFounderRequestStatus = (id: string, status: "new" | "done") => request<void>("/api/owner/founder-requests", { method: "PATCH", json: { id, status }, headers: ownerHeaders() });
 export const getOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number>; since?: string }>("/api/owner/quiz", { headers: ownerHeaders() });
 export const resetOwnerQuiz = () => request<{ started: number; finished: number; stops: Record<string, number>; since?: string }>("/api/owner/quiz", { method: "POST", headers: ownerHeaders() });
 export type CheckoutPerson = { userId: string; email: string; discount: number | null; opens: number; plans: Record<string, number>; first: string; last: string; paid: boolean; stores: { id: string; name: string; status: string }[]; hesitation: { reason: string; details: string | null } | null };

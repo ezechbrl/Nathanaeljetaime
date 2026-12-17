@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, MessageCircle, Newspaper, Users } from "lucide-react";
+import { Mail, MessageCircle, Newspaper, Phone, Users } from "lucide-react";
 import { Container } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { ContactForm } from "@/components/site/ContactForm";
@@ -11,6 +11,7 @@ export const metadata: Metadata = { title: { absolute: "Contacter Vigenia : une 
 export default function ContactPage() {
   const channels = [
     { icon: Mail, title: "E-mail", text: site.email, href: `mailto:${site.email}` },
+    { icon: Phone, title: "Parler au créateur", text: "Tu hésites ? Message WhatsApp ou appel de 10-15 minutes", href: "/parler-au-createur?from=contact" },
     ...(site.whatsapp ? [{ icon: MessageCircle, title: "WhatsApp", text: "Réponse rapide en journée", href: `https://wa.me/${site.whatsapp}` }] : []),
     { icon: Users, title: "Agences", text: "Offres sur mesure pour gérer plusieurs boutiques", href: undefined },
     { icon: Newspaper, title: "Presse", text: "Interviews, visuels et informations", href: undefined },

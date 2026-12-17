@@ -7,6 +7,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PricingCards } from "@/components/site/Pricing";
 import { PhoneDemo } from "@/components/site/PhoneDemo";
+import { FounderTalkCta } from "@/components/site/FounderTalk";
 
 export const metadata: Metadata = { title: { absolute: "Vigenia : tarifs et aperçu gratuit de ta boutique Shopify IA" }, alternates: { canonical: "/tarifs" }, description: "Tarifs Vigenia : l'aperçu de ta boutique Shopify est gratuit. Ensuite, une boutique unique ou un abonnement sans engagement, au choix." };
 
@@ -39,6 +40,8 @@ export default function PricingPage() {
       {/* 14 sur 14 des visiteurs arrivés directement ici repartaient : on montre d'abord ce qu'on obtient. */}
       <div className="mb-10 px-4 sm:hidden"><PhoneDemo /></div>
       <Container><PricingCards /></Container>
+      {/* Pour ceux qui hésitent ou trouvent ça cher : un échange avec le créateur (demandé par Ezechiel). */}
+      <Container className="mt-14"><FounderTalkCta from="tarifs" /></Container>
       <FaqSection title="Questions sur les tarifs" items={PRICING_FAQ} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: PRICING_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <FinalCta />

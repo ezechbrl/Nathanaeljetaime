@@ -11,6 +11,7 @@ import * as api from "@/lib/api/client";
 import { Journeys } from "./Journeys";
 import { QuizFunnel } from "./QuizFunnel";
 import { Checkouts } from "./Checkouts";
+import { FounderRequests } from "./FounderRequests";
 import { Costs } from "./Costs";
 import { LiveNow } from "./LiveNow";
 import { ApiClientError } from "@/lib/api/errors";
@@ -538,6 +539,9 @@ function Dashboard({ s }: { s: OwnerStats }) {
           </ul>
         </Card>
       )}
+
+      {/* Demandes « Parler au créateur » : en premier, ce sont des gens qui attendent une réponse. */}
+      <FounderRequests />
 
       {/* Qui a ouvert la page de paiement, pour quelle offre, combien de fois. */}
       <Checkouts />

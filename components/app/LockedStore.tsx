@@ -198,13 +198,20 @@ function HesitationAsk({ storeId }: { storeId: string }) {
     api.sendHesitation(storeId, reason, details.trim() || undefined).catch(() => {});
     setSent(true);
     try { localStorage.setItem(key, "1"); } catch { /* stockage indisponible */ }
-    window.setTimeout(() => setOpen(false), 2500);
+    // Plus longtemps quand on propose de parler au créateur, le temps de lire le lien.
+    window.setTimeout(() => setOpen(false), reason === "later" ? 2500 : 15_000);
   };
   if (!open) return null;
   return (
     <div role="dialog" aria-label="Qu'est-ce qui te fait hésiter ?" className="fixed inset-x-3 bottom-[84px] z-50 mx-auto max-w-[420px] rounded-[18px] border border-white/15 bg-[#0d0d0d]/95 p-4 shadow-2xl backdrop-blur [animation:rise_.4s_cubic-bezier(.2,.8,.2,1)_both] lg:bottom-6 lg:left-auto lg:right-6 lg:mx-0">
       <button type="button" onClick={close} aria-label="Fermer" className="absolute right-3 top-3 text-fg-faint hover:text-white"><X className="h-4 w-4" /></button>
-      {sent ? <p className="py-2 pr-6 text-sm">Merci, ça nous aide vraiment à améliorer Vigenia 🙏</p> : (
+      {sent ? (
+        <div className="py-1 pr-6 text-sm">
+          <p>Merci, ça nous aide vraiment à améliorer Vigenia 🙏</p>
+          {/* Prix, doute ou flou : on propose d'en parler avec le créateur. */}
+          {reason && reason !== "later" && <Link href={`/parler-au-createur?from=hesitation-${reason}`} className="mt-2 inline-flex items-center gap-1 font-semibold text-[#3dff9a] hover:underline">Tu veux en parler avec le créateur ? →</Link>}
+        </div>
+      ) : (
         <>
           <p className="pr-6 text-[15px] font-semibold">Qu'est-ce qui te fait hésiter ?</p>
           <p className="mt-0.5 text-xs text-fg-muted">Un clic suffit : ta réponse nous aide à améliorer Vigenia.</p>
@@ -300,10 +307,10 @@ export function LockedStore({ store, onUnlocked }: { store: Store; onUnlocked: (
           <div className="mt-6 flex flex-col items-start gap-3 rounded-[20px] border border-white/10 bg-white/[0.03] p-5 sm:flex-row sm:items-center">
             <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/[0.06] text-white/80"><Mail className="h-5 w-5" /></span>
             <div className="min-w-0 flex-1">
-              <p className="text-[16px] font-semibold">Une question avant de te lancer ?</p>
-              <p className="text-sm text-fg-muted">Vigenia est un petit projet indépendant : c&apos;est son créateur qui lit chaque message et qui te répond.</p>
+              <p className="text-[16px] font-semibold">Tu hésites ? Parle directement au créateur</p>
+              <p className="text-sm text-fg-muted">Vigenia est un petit projet indépendant : c&apos;est son créateur qui te répond, par message WhatsApp ou lors d&apos;un appel de 10-15 minutes.</p>
             </div>
-            <Link href="/contact" className="inline-flex h-11 shrink-0 items-center justify-center rounded-full border border-white/20 px-5 text-sm font-semibold hover:border-white/40">Écrire un message</Link>
+            <Link href="/parler-au-createur?from=apercu" className="inline-flex h-11 shrink-0 items-center justify-center rounded-full border border-white/20 px-5 text-sm font-semibold hover:border-white/40">Parler au créateur</Link>
           </div>
         )}
         {!paid && <HesitationAsk storeId={store.id} />}
