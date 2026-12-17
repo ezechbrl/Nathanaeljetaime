@@ -45,6 +45,7 @@ const FAQ = [
   { q: "Une boutique Shopify prête à vendre peut-elle vendre à l'étranger ?", a: "Oui, en réglant les pays et les tarifs de livraison dans Shopify. Les textes livrés par Vigenia sont en français : pour des clients d'autres langues, il faudra les traduire." },
   { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
   { q: "Une boutique Shopify clé en main inclut-elle un nom de domaine ?", a: "En général non : le nom de domaine est un achat séparé, fait directement dans Shopify ou auprès d'un registraire, que tu connectes ensuite à ta boutique dans les réglages des domaines. Avec Vigenia, tu le choisis et l'achètes toi-même, ce qui garantit qu'il est bien à ton nom." },
+  { q: "Peut-on faire retoucher sa boutique clé en main par un freelance ensuite ?", a: "Oui : c'est ta boutique Shopify, à ton nom. Un freelance peut y travailler avec un accès collaborateur, sans que tu lui donnes ton mot de passe, et tu retires cet accès quand il a terminé." },
 ];
 
 // Checklist pour choisir une boutique Shopify clé en main (vraies vérifications, sans promesse).

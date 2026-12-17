@@ -2871,6 +2871,33 @@
       "fixes": "Contrôle technique de l'accueil et du générateur : titres, descriptions, FAQ et données structurées corrects.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 15:09",
+      "type": "seo-top10",
+      "priority": [
+        "ia shopify → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic → /questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main → /boutique-shopify-cle-en-main",
+        "boutique clé en main → /questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main → /questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify → /questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre → /boutique-shopify-cle-en-main",
+        "créer une boutique shopify → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement → /questions/peut-on-creer-une-boutique-shopify-gratuitement"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-vendre-sa-boutique-shopify",
+        "/questions/comment-creer-une-boutique-shopify-pour-quelqu-un-d-autre",
+        "/questions/comment-choisir-un-freelance-pour-creer-sa-boutique-shopify",
+        "/questions/que-faire-apres-avoir-achete-une-boutique-shopify",
+        "/questions/comment-creer-une-boutique-en-ligne-a-plusieurs"
+      ],
+      "fixes": "Page « deuxième boutique » abandonnée : l'intention est déjà couverte par « plusieurs boutiques avec un seul compte ». Vocabulaire Shopify harmonisé (utilisateur ou collaborateur partenaire).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

@@ -2895,6 +2895,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/quelles-conditions-generales-de-vente-mettre-sur-sa-boutique", label: "Les conditions générales de vente" },
       { href: "/questions/comment-rediger-une-politique-de-confidentialite", label: "Rédiger sa politique de confidentialité" },
       { href: "/questions/comment-importer-des-produits-en-csv-sur-shopify", label: "Importer des produits en CSV" },
+      { href: "/questions/comment-creer-une-boutique-en-ligne-a-plusieurs", label: "Créer une boutique en ligne à plusieurs" },
+      { href: "/questions/comment-choisir-un-freelance-pour-creer-sa-boutique-shopify", label: "Choisir un freelance Shopify" },
+      { href: "/questions/comment-passer-une-commande-test-sur-shopify", label: "Passer une commande test sur Shopify" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify qui vend, commence par le client et ce que tu lui promets, liste ses hésitations, construis ton offre, écris la fiche produit, et seulement ensuite choisis le design. Une fois la boutique ouverte, mesure chaque semaine et corrige un seul élément à la fois.", "La plupart des boutiques Shopify sont construites à l'envers : on choisit un thème, on remplit les blocs, puis on se demande à qui on vend. Résultat : des pages jolies qui ne convertissent pas. L'ordre ci-dessous part du client et finit par le design."] },
@@ -2932,6 +2935,7 @@ export const POSTS: BlogPost[] = [
         "Peut-on créer sa boutique Shopify sur téléphone ? En partie, avec l'application Shopify, mais l'éditeur de thème est bien plus confortable sur ordinateur.",
         "Faut-il créer sa boutique Shopify avant d'avoir trouvé son fournisseur ? Tu peux préparer ta boutique et tes textes en parallèle, mais n'ouvre pas avant d'avoir commandé un échantillon et confirmé le délai réel avec ton fournisseur : ce sont eux qui décident de ce que tu peux promettre sur ta fiche.",
         "Peut-on ajouter plusieurs produits d'un coup en créant sa boutique Shopify ? Oui : la page des produits permet d'importer un fichier CSV qui les contient tous, en partant du modèle fourni par Shopify. Pour un ou deux produits, la saisie à la main reste plus simple et évite les erreurs de format.",
+        "Peut-on créer sa boutique Shopify à plusieurs ? Oui : un seul propriétaire ouvre la boutique, puis ajoute les autres comme utilisateurs, chacun avec ses propres identifiants, dans la limite prévue par sa formule. Fixez aussi, noir sur blanc, le rôle de chacun et le partage des bénéfices.",
       ] },
     ],
   },
