@@ -2898,6 +2898,33 @@
       "fixes": "Page « deuxième boutique » abandonnée : l'intention est déjà couverte par « plusieurs boutiques avec un seul compte ». Vocabulaire Shopify harmonisé (utilisateur ou collaborateur partenaire).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 18:38",
+      "type": "seo-top10",
+      "priority": [
+        "comment créer une boutique shopify → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique shopify étape par étape → /blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify sans coder → /blog/creer-boutique-shopify-sans-coder",
+        "créer une boutique shopify débutant → /questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit → /questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant → /blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne → /blog/creer-boutique-en-ligne-debutant",
+        "créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping → /creer-boutique-dropshipping"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/site-vitrine-ou-boutique-en-ligne-que-choisir",
+        "/questions/comment-vendre-en-ligne-quand-on-a-deja-un-magasin",
+        "/questions/comment-creer-une-adresse-e-mail-professionnelle-pour-sa-boutique",
+        "/questions/comment-creer-une-liste-d-attente-avant-d-ouvrir-sa-boutique",
+        "/questions/comment-vendre-sur-un-marche-ou-un-salon-avec-sa-boutique-en-ligne"
+      ],
+      "fixes": "Passage de 15 h 37 interrompu avant toute écriture (description trop longue, aucun fichier modifié) ; repris et terminé à ce passage. Pages « que vendre en hiver » et « comptes clients » écartées : déjà couvertes. Faits vérifiés sur l'aide Shopify (redirection d'e-mails, page de mot de passe, Shopify POS) et sur entreprendre.service-public.gouv.fr (commerce ambulant).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

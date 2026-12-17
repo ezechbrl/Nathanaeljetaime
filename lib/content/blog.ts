@@ -1010,6 +1010,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-trouver-un-nom-pour-sa-boutique-en-ligne", label: "Comment trouver un nom pour sa boutique ?" },
       { href: "/outils-gratuits/generateur-nom-de-boutique", label: "Générateur gratuit de nom de boutique" },
       { href: "/quiz", label: "Créer l'aperçu de ta boutique" },
+      { href: "/questions/comment-creer-une-adresse-e-mail-professionnelle-pour-sa-boutique", label: "Créer une adresse e-mail professionnelle" },
     ],
     sections: [
       { paragraphs: [
@@ -1506,6 +1507,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/peut-on-utiliser-les-photos-aliexpress-sur-sa-boutique", label: "Utiliser les photos du fournisseur" },
       { href: "/questions/faut-il-declarer-les-ventes-de-sa-boutique-en-ligne", label: "Déclarer les ventes de sa boutique" },
       { href: "/questions/comment-faire-une-facture-pour-une-vente-en-ligne", label: "Faire une facture pour une vente en ligne" },
+      { href: "/questions/site-vitrine-ou-boutique-en-ligne-que-choisir", label: "Site vitrine ou boutique en ligne" },
+      { href: "/questions/comment-vendre-en-ligne-quand-on-a-deja-un-magasin", label: "Vendre en ligne quand on a déjà un magasin" },
+      { href: "/questions/comment-creer-une-liste-d-attente-avant-d-ouvrir-sa-boutique", label: "Créer une liste d'attente avant l'ouverture" },
     ],
     sections: [
       { paragraphs: [
@@ -1613,6 +1617,7 @@ export const POSTS: BlogPost[] = [
           "Combien de temps avant la première vente ? Personne ne peut te le promettre : ça dépend du produit, de la boutique et de ta façon de la faire connaître. Publier régulièrement des vidéos et améliorer ta fiche produit chaque semaine augmente tes chances.",
           "Quelle est la toute première chose à faire pour créer sa boutique en ligne ? Choisir ce que tu vas vendre et à qui : le nom, le design et les textes en découlent.",
         "Faut-il un local pour créer une boutique en ligne ? Non : en micro-entreprise, tu peux en général déclarer ton domicile comme adresse de l'entreprise, et en dropshipping tu n'as même aucun stock à ranger. Si tu reçois des clients ou stockes beaucoup de marchandises chez toi, vérifie ce que permettent ton bail ou ton règlement de copropriété.",
+        "Site vitrine ou boutique en ligne : que créer en premier ? La boutique en ligne, si ce que tu vends s'envoie facilement par colis. Pour des services, du sur-mesure ou une vente seulement sur place, un site vitrine suffit souvent pour commencer.",
       ] },
     ],
   },
@@ -2689,6 +2694,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-personnaliser-son-theme-shopify", label: "Personnaliser son thème Shopify" },
       { href: "/questions/comment-creer-une-newsletter-pour-sa-boutique", label: "Créer une newsletter pour sa boutique" },
       { href: "/questions/comment-traduire-sa-boutique-shopify-en-anglais", label: "Traduire sa boutique Shopify en anglais" },
+      { href: "/questions/comment-creer-une-liste-d-attente-avant-d-ouvrir-sa-boutique", label: "Créer une liste d'attente avant l'ouverture" },
+      { href: "/questions/comment-creer-une-adresse-e-mail-professionnelle-pour-sa-boutique", label: "Créer une adresse e-mail professionnelle" },
     ],
     sections: [
       { paragraphs: ["En résumé : oui, tu peux créer une boutique Shopify sans écrire une ligne de code. Tout se règle avec des menus : tu crées ton compte, ajoutes ton produit, choisis un thème gratuit, crées tes pages, actives les paiements et la livraison, puis passes une commande test avant d'ouvrir.", "Bonne nouvelle : Shopify a été conçu pour les gens qui ne savent pas coder. Tout se fait avec des menus, des boutons et des champs à remplir. Ce qui bloque les débutants, ce n'est pas la technique, c'est de savoir par où commencer. Voici l'ordre à suivre."] },
@@ -2723,6 +2730,7 @@ export const POSTS: BlogPost[] = [
         "Peut-on créer sa boutique Shopify depuis son téléphone ? En partie, avec l'application Shopify, mais l'éditeur de thème reste bien plus confortable sur un ordinateur.",
         "Peut-on créer une boutique Shopify sans coder avec l'IA ? Oui : un générateur comme Vigenia prépare le design, les textes et les pages à partir du lien de ton produit, puis tu les installes sur ton compte sans toucher au code.", "Peut-on revenir en arrière après avoir modifié son thème ? Oui, si tu as fait une copie du thème avant : il suffit de republier la copie.",
         "Peut-on annuler une modification faite dans l'éditeur de thème ? Oui, tant que tu n'as pas enregistré : l'éditeur a un bouton pour revenir en arrière. Une fois les changements enregistrés, le plus sûr est d'avoir dupliqué ton thème avant de commencer, pour republier la copie si le résultat ne te plaît pas.",
+        "Peut-on modifier le code du thème si un jour c'est nécessaire ? Oui : Shopify donne accès au code depuis la liste des thèmes. Duplique toujours le thème avant d'y toucher, pour pouvoir revenir à la version qui fonctionne.",
       ] },
       { heading: "Aller plus vite", paragraphs: ["Les étapes 3 à 5 sont les plus longues : écrire les textes, faire le design et les pages peut prendre plusieurs jours. Un outil comme Vigenia les prépare à partir du lien de ton produit, en quelques minutes. Tu n'as plus qu'à relire, ajuster et passer aux étapes 6 et 7."] },
     ],
@@ -2898,6 +2906,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-creer-une-boutique-en-ligne-a-plusieurs", label: "Créer une boutique en ligne à plusieurs" },
       { href: "/questions/comment-choisir-un-freelance-pour-creer-sa-boutique-shopify", label: "Choisir un freelance Shopify" },
       { href: "/questions/comment-passer-une-commande-test-sur-shopify", label: "Passer une commande test sur Shopify" },
+      { href: "/questions/comment-creer-une-liste-d-attente-avant-d-ouvrir-sa-boutique", label: "Créer une liste d'attente avant l'ouverture" },
+      { href: "/questions/comment-creer-une-adresse-e-mail-professionnelle-pour-sa-boutique", label: "Créer une adresse e-mail professionnelle" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify qui vend, commence par le client et ce que tu lui promets, liste ses hésitations, construis ton offre, écris la fiche produit, et seulement ensuite choisis le design. Une fois la boutique ouverte, mesure chaque semaine et corrige un seul élément à la fois.", "La plupart des boutiques Shopify sont construites à l'envers : on choisit un thème, on remplit les blocs, puis on se demande à qui on vend. Résultat : des pages jolies qui ne convertissent pas. L'ordre ci-dessous part du client et finit par le design."] },
@@ -2936,6 +2946,7 @@ export const POSTS: BlogPost[] = [
         "Faut-il créer sa boutique Shopify avant d'avoir trouvé son fournisseur ? Tu peux préparer ta boutique et tes textes en parallèle, mais n'ouvre pas avant d'avoir commandé un échantillon et confirmé le délai réel avec ton fournisseur : ce sont eux qui décident de ce que tu peux promettre sur ta fiche.",
         "Peut-on ajouter plusieurs produits d'un coup en créant sa boutique Shopify ? Oui : la page des produits permet d'importer un fichier CSV qui les contient tous, en partant du modèle fourni par Shopify. Pour un ou deux produits, la saisie à la main reste plus simple et évite les erreurs de format.",
         "Peut-on créer sa boutique Shopify à plusieurs ? Oui : un seul propriétaire ouvre la boutique, puis ajoute les autres comme utilisateurs, chacun avec ses propres identifiants, dans la limite prévue par sa formule. Fixez aussi, noir sur blanc, le rôle de chacun et le partage des bénéfices.",
+        "Peut-on annoncer sa boutique avant d'avoir fini toutes les étapes ? Oui : laisse la boutique protégée par mot de passe et utilise la page d'attente pour recueillir des inscriptions. Tu préviens ensuite les inscrits le jour où tout est prêt.",
       ] },
     ],
   },

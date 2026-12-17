@@ -39,6 +39,7 @@ const FAQ = [
   { q: "Faut-il faire payer la livraison dans une boutique dropshipping ?", a: "Tu as le choix : l'inclure dans le prix et annoncer la livraison offerte, ou l'afficher à part. Dans les deux cas, le client doit connaître le montant total avant de payer, et ta marge doit rester positive une fois le transport compté." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
   { q: "Combien de temps faut-il pour créer une boutique dropshipping ?", a: "L'aperçu se prépare en quelques minutes avec Vigenia. Le plus long, c'est de valider le fournisseur : commander un échantillon, attendre qu'il arrive et mesurer le délai réel. Prévois aussi le temps de relire chaque page avant d'ouvrir." },
+  { q: "Faut-il une adresse e-mail professionnelle pour une boutique dropshipping ?", a: "Ce n'est pas obligatoire, mais une adresse au nom de ta boutique rassure les clients qui écrivent au service client. Avec un nom de domaine géré par Shopify, une simple redirection vers ta boîte actuelle suffit pour commencer." },
 ];
 
 export default function DropshippingStorePage() {
