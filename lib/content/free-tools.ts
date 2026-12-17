@@ -34,6 +34,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Pourquoi les noms proposés n'ont-ils pas de tiret ?", a: "Un tiret se perd quand on dit le nom à voix haute et se tape mal dans une adresse web. Le générateur propose donc des noms courts, sans tiret." },
       { q: "Peut-on utiliser le générateur pour renommer une boutique existante ?", a: "Oui. Décris ce que tu vends et ce qui ne te convient plus dans ton nom actuel : trop long, trop proche d'une autre marque, difficile à écrire. Les propositions tiendront compte de ces points." },
       { q: "Le générateur de nom de boutique fonctionne-t-il sur téléphone ?", a: "Oui, il s'utilise directement dans le navigateur de ton téléphone, sans application à installer. Note les noms qui te plaisent au fur et à mesure, pour les comparer ensuite au calme." },
+      { q: "Peut-on utiliser le générateur pour trouver le nom d'un produit ?", a: "Tu peux essayer en décrivant le produit dans « Ce que tu vends » : les propositions serviront de pistes pour nommer un produit ou une gamme. Vérifie-les ensuite comme un nom de boutique : prononciation, sens et marques existantes." },
     ],
     guide: [
       { h: "Ce que fait le générateur de nom de boutique", p: "Tu décris ce que tu vends et l'ambiance voulue ; l'IA propose 8 noms courts, faciles à dire et à écrire. Tu peux relancer pour d'autres idées, dans la limite de 5 essais par jour sur l'ensemble des outils gratuits." },
@@ -48,6 +49,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { h: "Le nom de ta boutique avec Vigenia", p: "Quand tu crées ta boutique avec Vigenia, le nom fait partie de l'aperçu gratuit : l'IA propose une marque adaptée à ton produit, avec son accroche et ses couleurs, et tu peux la changer en une phrase." },
       { h: "Générateur de nom de boutique : imaginer le nom en situation", p: "Pour départager tes derniers noms, place chacun dans les endroits où tes clients le liront : en haut d'un écran de téléphone, sur l'étiquette d'un colis, dans l'objet d'un e-mail « Ta commande est en route », dans une phrase comme « Je l'ai trouvé sur… ». Le nom qui sonne juste dans toutes ces situations est souvent le bon, même s'il n'était pas ton premier choix." },
       { h: "Générateur de nom de boutique : attention aux accents", p: "Un nom accentué comme « Éclat » ou « Forêt » rend bien sur la boutique, mais se complique dans une adresse web ou un e-mail : beaucoup de gens tapent sans accent, et un domaine accentué s'affiche mal dans certains outils. Si un nom avec accent te plaît, vérifie que sa version sans accent est libre, et utilise-la pour ton domaine, ton adresse e-mail et tes comptes sur les réseaux." },
+      { h: "Générateur de nom de boutique : lire le nom tout attaché", p: "Dans une adresse web ou un nom de compte, les mots sont collés et écrits en minuscules : deux mots anodins peuvent alors former un mot gênant, ou se lire de travers. Écris chaque nom retenu comme il apparaîtrait dans ton adresse, puis demande à quelqu'un de le lire à voix haute sans l'avoir vu avant. S'il hésite sur la coupure entre les mots, cherche une autre combinaison." },
     ],
     links: [
       { href: "/blog/trouver-nom-boutique-en-ligne", label: "Trouver un nom de boutique en ligne : 7 méthodes" },
@@ -56,6 +58,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { href: "/questions/faut-il-deposer-sa-marque-a-l-inpi", label: "Faut-il déposer sa marque à l'INPI ?" },
       { href: "/lexique/nom-de-domaine", label: "Nom de domaine : définition" },
       { href: "/questions/comment-creer-un-logo-gratuitement", label: "Créer un logo gratuitement" },
+      { href: "/questions/comment-ecrire-la-bio-instagram-de-sa-boutique", label: "Écrire la bio Instagram de sa boutique" },
     ],
   },
   {

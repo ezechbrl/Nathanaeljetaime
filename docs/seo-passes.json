@@ -2707,6 +2707,34 @@
       "fixes": "Maillage : liens vers les 5 nouvelles pages depuis 10 pages proches, le blog fiche produit et la page photos produit IA",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 13:55",
+      "type": "seo-top10",
+      "priority": [
+        "créer des photos produit avec l'ia → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique → /blog/creer-logo-boutique-en-ligne",
+        "thème shopify → /lexique/theme-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-creer-la-banniere-de-sa-page-d-accueil-shopify",
+        "/questions/comment-choisir-l-image-de-partage-de-sa-boutique-shopify",
+        "/questions/comment-faire-un-carrousel-instagram-pour-vendre-ses-produits",
+        "/questions/comment-ecrire-la-bio-instagram-de-sa-boutique",
+        "/questions/comment-faire-une-story-instagram-qui-donne-envie-d-acheter",
+        "/questions/comment-faire-une-video-de-deballage-pour-sa-boutique"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

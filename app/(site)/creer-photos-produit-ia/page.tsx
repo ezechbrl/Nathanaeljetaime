@@ -40,6 +40,7 @@ const FAQ = [
   { q: "Peut-on changer le fond d'une photo produit avec l'IA ?", a: "Oui, c'est l'un des usages les plus simples : l'IA garde le produit et remplace le décor. Vérifie ensuite les bords du produit et l'ombre au sol, qui trahissent souvent un fond mal ajusté." },
   { q: "Le shooting produit IA convient-il aux vêtements ?", a: "Oui pour les photos à plat, sur cintre ou en situation, avec une vigilance particulière sur la coupe, la longueur et la matière, qui doivent rester celles du vrai vêtement. Garde au moins une photo réelle du vêtement porté pour montrer son tombé." },
   { q: "Les personnes des scènes de vie sont-elles de vrais clients ?", a: "Non : ce sont des personnes créées par l'IA pour montrer le produit en situation. Ne les présente jamais comme des clients, ne leur prête aucun témoignage et ne les place pas à côté de tes avis : ce serait tromper tes visiteurs." },
+  { q: "Peut-on demander une scène de fêtes pour son shooting produit IA ?", a: "Oui : dans le studio de ta boutique, décris par exemple « le produit sur une table avec quelques décorations de Noël discrètes ». Garde le produit au centre de l'image, et retire ces photos de ta galerie une fois les fêtes passées." },
 ];
 
 export default function ProductPhotosAiPage() {
@@ -193,6 +194,16 @@ export default function ProductPhotosAiPage() {
             <li>Retrouver le fichier en haute définition pour une publicité ou un visuel imprimé</li>
           </ul>
           <p>Pour la photo principale, une vraie prise de vue reste une bonne base : <Link href="/questions/comment-faire-une-photo-de-produit-sur-fond-blanc" className="text-accent hover:underline">faire une photo de produit sur fond blanc</Link> demande peu de matériel.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Shooting produit IA : demander une nouvelle scène dans le studio</h2>
+          <p>Après la création, la page « Studio et bibliothèque » de ta boutique te laisse demander d&apos;autres images : tu décris la scène, tu choisis le type (mise en scène, packshot ou bannière) et le format (1:1, 4:5 ou 16:9), puis tu lances la génération. Une demande précise donne une image plus juste :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Le support et la matière : « posé sur une table en bois clair », « sur un drap de lin froissé »</li>
+            <li>La lumière et le moment : « lumière douce du matin », « éclairage chaud du soir »</li>
+            <li>L&apos;univers de ton client : « bureau rangé d&apos;étudiant », « salle de bain aux tons sable »</li>
+            <li>Un seul changement à la fois quand tu corriges une image</li>
+          </ul>
+          <p>Compare ensuite chaque image au vrai produit avant de l&apos;ajouter à ta galerie. Pour le haut de ta page d&apos;accueil, choisis le type bannière et lis <Link href="/questions/comment-creer-la-banniere-de-sa-page-d-accueil-shopify" className="text-accent hover:underline">comment créer la bannière de sa page d&apos;accueil Shopify</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>
