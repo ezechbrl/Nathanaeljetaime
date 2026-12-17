@@ -2518,6 +2518,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 03:47",
+      "type": "seo-top10",
+      "priority": [
+        "quoi vendre en ligne → /blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre → /questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping → /blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france → /questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify → /blog/premiere-vente-shopify",
+        "trouver ses premiers clients → /blog/trouver-premiers-clients-boutique-en-ligne",
+        "vendre sur tiktok → /blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping → /questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram → /blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify → /blog/ameliorer-taux-de-conversion-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-mettre-sa-boutique-shopify-en-pause",
+        "/questions/comment-securiser-son-compte-shopify",
+        "/questions/comment-proposer-un-emballage-cadeau-sur-sa-boutique-shopify",
+        "/questions/comment-vendre-des-plantes-en-ligne",
+        "/questions/comment-vendre-des-produits-alimentaires-en-ligne"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
