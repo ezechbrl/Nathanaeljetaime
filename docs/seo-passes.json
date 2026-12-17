@@ -2790,6 +2790,33 @@
       "fixes": "Pages Shopify gratuit, créer gratuitement, coût par mois et blog prix : la formule de pause n'est plus présentée comme disponible (réservée aux anciennes boutiques, d'après l'aide Shopify) ; on renvoie vers la désactivation (fin d'abonnement au terme de la période, sans remboursement, réactivation possible deux ans).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 14:41",
+      "type": "seo-top10",
+      "priority": [
+        "idée de produit à vendre → /idees-produits",
+        "quoi vendre en ligne → /blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre → /questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping → /blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france → /questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify → /blog/premiere-vente-shopify",
+        "trouver ses premiers clients → /blog/trouver-premiers-clients-boutique-en-ligne",
+        "vendre sur tiktok → /blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping → /questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram → /blog/vendre-sur-instagram-boutique"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-demander-un-echantillon-a-un-fournisseur",
+        "/questions/comment-trouver-un-grossiste-pour-sa-boutique-en-ligne",
+        "/questions/comment-trouver-une-idee-de-produit-avec-amazon",
+        "/questions/comment-faire-une-vente-flash-sur-sa-boutique-en-ligne",
+        "/questions/comment-vendre-avec-whatsapp-business"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

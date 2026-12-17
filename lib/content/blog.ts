@@ -273,6 +273,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping", label: "TikTok Shop ou boutique Shopify" },
       { href: "/questions/comment-faire-un-code-promo-pour-un-influenceur", label: "Créer un code promo pour un influenceur" },
       { href: "/questions/comment-faire-un-carrousel-instagram-pour-vendre-ses-produits", label: "Faire un carrousel Instagram pour vendre" },
+      { href: "/questions/comment-faire-un-live-tiktok-pour-vendre", label: "Faire un live TikTok pour vendre" },
+      { href: "/questions/comment-vendre-avec-whatsapp-business", label: "Vendre avec WhatsApp Business" },
     ],
     sections: [
       { paragraphs: [
@@ -315,6 +317,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Vendre sur Instagram : les réponses enregistrées", paragraphs: ["Quand tu vends sur Instagram, les mêmes questions reviennent en message privé : le prix, la livraison, les tailles, le délai. Avec un compte professionnel, tu peux enregistrer des réponses toutes prêtes et les insérer en quelques secondes.", "Prépare-en cinq ou six, puis personnalise toujours la première phrase avec le prénom de la personne ou un détail de sa question. Tu gagnes du temps sans donner l'impression de parler à un robot, et chaque réponse peut se terminer par le lien direct vers le bon produit."] },
       { heading: "Vendre sur Instagram avec les carrousels", paragraphs: ["Un carrousel réunit plusieurs images dans une même publication, que l'on fait défiler. C'est un bon format pour expliquer un produit sans vidéo :"], list: ["Une première image qui arrête le défilement : le produit en situation, avec une phrase courte.", "Puis les étapes d'utilisation, une par image.", "Un gros plan sur un détail : matière, finition, taille.", "Une image « avant / après » si le produit change vraiment quelque chose.", "Une dernière image qui indique où l'acheter."] },
       { heading: "Vendre sur Instagram avec des créateurs : signaler la publicité", paragraphs: ["Si tu offres ton produit à un créateur ou si tu le paies pour en parler, sa publication devient une communication commerciale. En France, elle doit être signalée clairement, avec une mention comme « Publicité » ou « Collaboration commerciale », et Instagram propose aussi une étiquette de partenariat rémunéré.", "Prévois-le dans votre accord écrit : en tant qu'annonceur, ta responsabilité peut aussi être engagée si les règles ne sont pas respectées. Ne demande jamais à un créateur de présenter ton produit comme une simple découverte personnelle."] },
+      { heading: "Vendre sur Instagram en live", paragraphs: ["Un live permet de montrer le produit en direct et de répondre aux questions en temps réel. Instagram a retiré en 2023 la possibilité d'identifier des produits pendant un live : montre donc le produit à l'écran, dis clairement où l'acheter, puis partage le lien dans une story juste après.", "Annonce ton live un ou deux jours avant en story, prévois trois ou quatre points à montrer (le produit en usage, la taille réelle, les questions fréquentes) et garde un téléphone sous la main pour lire les commentaires. Un live court et préparé vaut mieux qu'une longue improvisation."] },
       { heading: "Questions fréquentes sur la vente sur Instagram", paragraphs: [
         "Faut-il beaucoup d'abonnés pour vendre sur Instagram ? Non. Un petit compte avec des abonnés intéressés par ton univers vend mieux qu'un gros compte qui te suit par hasard.",
         "Faut-il payer de la publicité sur Instagram ? Pas au début. Commence par des Reels gratuits ; la publicité devient utile quand tu sais quelles vidéos marchent et que ta marge le permet.",
@@ -920,6 +923,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-ameliorer-sa-boutique-shopify", label: "Améliorer sa boutique Shopify" },
       { href: "/questions/comment-savoir-si-un-produit-est-tendance", label: "Savoir si un produit est tendance" },
       { href: "/questions/comment-respecter-le-rgpd-sur-sa-boutique", label: "Respecter le RGPD sur sa boutique" },
+      { href: "/questions/comment-vendre-avec-whatsapp-business", label: "Vendre avec WhatsApp Business" },
+      { href: "/questions/comment-faire-une-vente-flash-sur-sa-boutique-en-ligne", label: "Faire une vente flash sur sa boutique" },
     ],
     sections: [
       { paragraphs: [
@@ -982,6 +987,7 @@ export const POSTS: BlogPost[] = [
         "Comment trouver ses premiers clients sans réseau ? Commence par les communautés en ligne de ton univers et par les vidéos courtes : elles touchent des inconnus déjà intéressés par ton sujet, sans que tu aies besoin de connaître qui que ce soit.",
         "Combien de ventes faut-il pour couvrir ses frais ? Divise tes frais fixes du mois (abonnement, applications, domaine) par la marge d'une vente : tu obtiens le nombre de ventes à atteindre chaque mois.",
         "Peut-on acheter un fichier d'adresses e-mail pour trouver ses premiers clients ? Non : en France, un commerçant doit en principe obtenir l'accord préalable des particuliers avant de leur adresser des e-mails de prospection, et ces fichiers ne le garantissent pas. Construis ta propre liste avec des personnes qui s'inscrivent elles-mêmes ; la CNIL détaille les règles sur son site.",
+        "WhatsApp peut-il aider à trouver ses premiers clients ? Oui, surtout auprès de ton entourage et des personnes qui t'écrivent déjà : un profil WhatsApp Business avec ton catalogue rend la discussion plus simple, et le lien de la boutique permet de payer en sécurité.",
       ] },
       { heading: "Une boutique qui donne envie d'acheter avec Vigenia", paragraphs: [
         "Faire venir des visiteurs ne sert à rien si la boutique ne les convainc pas. Vigenia crée ta boutique Shopify avec l'IA : textes qui expliquent clairement le produit, photos, pages rassurantes et offres par lot. Tu peux voir l'aperçu gratuitement sur vigenia.com.",
@@ -1629,6 +1635,9 @@ export const POSTS: BlogPost[] = [
       { href: "/quiz", label: "Créer l'aperçu gratuit de ta boutique" },
       { href: "/lexique/niche", label: "Niche : définition" },
       { href: "/questions/faut-il-declarer-les-ventes-de-sa-boutique-en-ligne", label: "Faut-il déclarer ses ventes ?" },
+      { href: "/questions/comment-trouver-une-idee-de-produit-avec-amazon", label: "Trouver une idée de produit avec Amazon" },
+      { href: "/questions/comment-trouver-un-grossiste-pour-sa-boutique-en-ligne", label: "Trouver un grossiste pour sa boutique" },
+      { href: "/questions/comment-utiliser-google-trends-pour-trouver-un-produit", label: "Utiliser Google Trends pour trouver un produit" },
     ],
     sections: [
       { paragraphs: [
@@ -1694,6 +1703,7 @@ export const POSTS: BlogPost[] = [
         "Quoi vendre en ligne qui rapporte ? Aucun produit ne rapporte à coup sûr. Ceux qui laissent une bonne marge après tous les frais et qui visent un public précis ont plus de chances, mais seul un test auprès de vrais clients le confirme.",
         "Quoi vendre en ligne quand on est mineur ? Des règles particulières s'appliquent aux mineurs : renseigne-toi avec tes parents sur service-public.fr avant de vendre de façon régulière.",
         "Peut-on vendre ses propres affaires en ligne sans statut ? Oui, vendre de temps en temps des objets personnels dont tu n'as plus l'usage ne demande pas de statut. Dès que tu achètes pour revendre ou que tu vends de façon régulière, cela devient une activité commerciale à déclarer : service-public.fr explique où passe la limite.",
+        "Peut-on vendre en ligne des produits achetés chez un grossiste ? Oui : tu achètes un petit stock à prix de gros, puis tu le revends sur ta boutique. Prévois un numéro SIRET : il est souvent exigé pour accéder aux prix de gros.",
       ] },
       { heading: "Comment Vigenia peut t'aider", paragraphs: [
         "Si tu n'as pas encore d'idée, le quiz de Vigenia te propose des produits selon ce qui t'attire, ton budget et tes clients, puis crée l'aperçu de ta boutique Shopify gratuitement. Tu vois tout de suite à quoi ressemblerait ta boutique avec ce produit, avant de dépenser quoi que ce soit.",
@@ -2202,6 +2212,8 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/fournisseur", label: "Fournisseur : définition" },
       { href: "/questions/comment-savoir-si-un-produit-est-tendance", label: "Savoir si un produit est tendance" },
       { href: "/questions/comment-payer-un-fournisseur-alibaba-en-toute-securite", label: "Payer un fournisseur Alibaba en toute sécurité" },
+      { href: "/questions/comment-demander-un-echantillon-a-un-fournisseur", label: "Demander un échantillon à un fournisseur" },
+      { href: "/questions/comment-trouver-un-grossiste-pour-sa-boutique-en-ligne", label: "Trouver un grossiste pour sa boutique" },
     ],
     sections: [
       { paragraphs: [
@@ -2279,6 +2291,7 @@ export const POSTS: BlogPost[] = [
         "Quel est le meilleur fournisseur dropshipping ? Il n'y en a pas un pour tout le monde : le meilleur est celui qui livre ton produit vite, bien emballé, et qui répond à tes messages. Compare-en plusieurs pour ton produit précis.",
         "Combien de temps faut-il pour trouver un fournisseur ? Quelques jours suffisent souvent pour comparer et contacter plusieurs vendeurs ; c'est l'échantillon, à recevoir puis à tester, qui prend le plus de temps.",
         "Peut-on changer de fournisseur sans que les clients s'en aperçoivent ? Oui, si le nouveau produit est vraiment le même, de même qualité, et si tu mets à jour le délai de livraison annoncé. Commande d'abord un échantillon chez le nouveau fournisseur et compare-le à l'ancien côte à côte : la moindre différence de couleur ou de taille doit apparaître sur ta fiche.",
+        "L'échantillon est-il remboursé si je commande ensuite en gros ? Pas automatiquement : certains fournisseurs déduisent son prix de la première commande, d'autres non. Demande-le par écrit avant de payer l'échantillon.",
       ] },
       { heading: "En résumé", paragraphs: ["Pour choisir un fournisseur fiable : regarde les avis et les photos d'acheteurs, vérifie les délais vers la France, commande un échantillon, annonce des délais honnêtes et garde un fournisseur de secours. Ce sont des gestes simples, mais ce sont eux qui font revenir tes clients."] },
     ],
@@ -2503,6 +2516,7 @@ export const POSTS: BlogPost[] = [
       { href: "/blog/trouver-fournisseur-dropshipping", label: "Trouver un fournisseur dropshipping" },
       { href: "/questions/comment-securiser-son-compte-shopify", label: "Sécuriser son compte Shopify" },
       { href: "/questions/micro-entreprise-ou-societe-pour-l-e-commerce", label: "Micro-entreprise ou société" },
+      { href: "/questions/comment-faire-une-vente-flash-sur-sa-boutique-en-ligne", label: "Faire une vente flash sur sa boutique" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour faire ta première vente sur Shopify, amène des visiteurs chaque jour (vidéos courtes, communautés, entourage), puis rends ta boutique rassurante sur téléphone : prix, délais, retours et contact visibles près du bouton d'achat. Si des visiteurs viennent sans acheter, corrige la page avant de changer de produit.", "Une boutique en ligne sans visiteurs, c'est un magasin dans une rue où personne ne passe. Voici 10 actions concrètes, la plupart gratuites, pour faire venir du monde et décrocher ta première vente. Aucune n'est magique : c'est leur régularité qui fait la différence."] },
@@ -2551,6 +2565,7 @@ export const POSTS: BlogPost[] = [
         "Est-ce normal de ne faire aucune vente la première semaine ? Oui, c'est fréquent : il faut du temps pour amener des visiteurs et trouver la bonne accroche. Regarde surtout si les visites et les ajouts au panier progressent d'une semaine à l'autre.",
         "Comment être prévenu de sa première vente sur Shopify ? Installe l'application Shopify sur ton téléphone et active ses notifications : tu reçois une alerte à chaque nouvelle commande.",
         "Faut-il un statut avant sa première vente sur Shopify ? Pour vendre de façon régulière, oui : crée ton statut, souvent une micro-entreprise, avant d'ouvrir ta boutique au public plutôt qu'après les premières ventes. Les démarches se font en ligne et sont expliquées sur service-public.fr.",
+        "Une vente flash peut-elle déclencher la première vente ? Elle peut aider si des personnes connaissent déjà ta boutique, par exemple tes abonnés. Sans visiteurs, aucune réduction ne suffit : fais d'abord connaître le produit, puis annonce une offre courte avec une vraie date de fin.",
       ] },
       { heading: "Une boutique qui donne confiance", paragraphs: ["Une boutique propre, avec de belles photos et des textes clairs, rassure les visiteurs. Si la tienne ne te convainc pas toi-même, commence par là. Vigenia peut la créer ou la refaire à partir du lien de ton produit en quelques minutes, pour que tu puisses passer ton temps sur ce qui compte : faire venir des clients."] },
     ],
