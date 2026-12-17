@@ -2844,6 +2844,33 @@
       "fixes": "Fin du 8e tour : retour au début de la liste (9e tour).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 14:58",
+      "type": "seo-top10",
+      "priority": [
+        "générateur boutique shopify → /generateur-boutique-shopify",
+        "créer sa boutique shopify automatiquement → /questions/peut-on-creer-sa-boutique-shopify-automatiquement",
+        "création boutique shopify en 3 minutes → /",
+        "ia dropshipping → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "générateur de boutique e-commerce → /generateur-boutique-shopify",
+        "créer une boutique en ligne avec l'ia → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "boutique en ligne ia gratuite → /questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "site e-commerce ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer un site e-commerce avec l'ia → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-analyser-ses-ventes-avec-l-ia",
+        "/questions/comment-ecrire-un-bon-prompt-pour-sa-boutique-en-ligne",
+        "/questions/comment-proteger-les-donnees-de-ses-clients-quand-on-utilise-l-ia",
+        "/questions/l-ia-peut-elle-remplacer-un-graphiste-pour-sa-boutique",
+        "/questions/peut-on-vendre-des-images-creees-avec-l-ia"
+      ],
+      "fixes": "Contrôle technique de l'accueil et du générateur : titres, descriptions, FAQ et données structurées corrects.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "note": "Les ~100 recherches les plus proches de Vigenia (demandé par Ezechiel le 8 déc.) : objectif top 10 Google. Les recherches suivies de la tâche SEO se renforcent dans cet ordre. 'page' = page qui vise la recherche (remplie par la tâche SEO au 1er passage ; null si aucune n'existe encore : il faut la créer). 'passes' = nombre de renforcements.",
-  "next": 2,
+  "next": 12,
   "queries": [
     {
       "q": "créer une boutique shopify avec l'ia",
@@ -17,61 +17,61 @@
     {
       "q": "générateur boutique shopify",
       "page": "/generateur-boutique-shopify",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "créer sa boutique shopify automatiquement",
       "page": "/questions/peut-on-creer-sa-boutique-shopify-automatiquement",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "création boutique shopify en 3 minutes",
       "page": "/",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "ia dropshipping",
       "page": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "générateur de boutique e-commerce",
       "page": "/generateur-boutique-shopify",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "créer une boutique en ligne avec l'ia",
       "page": "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "boutique en ligne ia gratuite",
       "page": "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "site e-commerce ia",
       "page": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "créer un site e-commerce avec l'ia",
       "page": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {
       "q": "ia pour créer un site e-commerce",
       "page": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
-      "passes": 8,
+      "passes": 9,
       "pos": null
     },
     {

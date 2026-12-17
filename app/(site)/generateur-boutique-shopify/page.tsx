@@ -45,6 +45,7 @@ const FAQ = [
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
   { q: "Le générateur de boutique Shopify peut-il créer une boutique en anglais ?", a: "Oui. Choisis l'anglais dans la liste des langues au moment de créer ta boutique : les textes sont alors écrits directement en anglais. Onze autres langues sont proposées, dont le français, l'espagnol et l'allemand." },
   { q: "Que devient la boutique si j'arrête d'utiliser le générateur ?", a: "Rien ne disparaît : textes, photos et produits restent sur ton compte Shopify, où tu continues à tout modifier toi-même." },
+  { q: "Faut-il savoir écrire des prompts pour utiliser le générateur ?", a: "Non : une phrase simple, le lien d'un produit ou le quiz suffisent pour lancer la génération. Pour les retouches, dis simplement ce que tu veux changer, comme tu l'expliquerais à quelqu'un." },
 ];
 
 export default function ShopifyStoreGeneratorPage() {
