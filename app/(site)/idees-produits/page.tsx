@@ -31,6 +31,8 @@ const FAQ = [
   { q: "Une idée de produit à vendre doit-elle être unique ?", a: "Non. La plupart des boutiques qui marchent vendent des objets qui existent déjà ailleurs. Ce qui compte, c'est un public bien choisi, une présentation plus claire et un service soigné : délai annoncé honnêtement, réponses rapides, photos réalistes." },
   { q: "Comment savoir si une idée de produit se montrera bien en vidéo ?", a: "Essaie de décrire en une phrase ce qu'on verrait dans les trois premières secondes. Si tu n'y arrives pas, ou si l'effet du produit ne se voit qu'après un long usage, il sera plus difficile à présenter sur les réseaux." },
   { q: "Combien de ces idées mettre dans ma boutique ?", a: "Une seule pour commencer, avec deux ou trois produits complémentaires du même univers au maximum. Mélanger plusieurs univers brouille le message et rend la boutique moins crédible." },
+  { q: "Quelle idée de produit à vendre fabriquer soi-même ?", a: "Des objets que tu sais déjà réaliser avec régularité : bijoux, bougies, affiches, accessoires cousus, objets en bois. Choisis un modèle que tu peux reproduire à l'identique en un temps raisonnable, et vérifie les règles propres au produit, plus strictes pour les cosmétiques ou les jouets." },
+  { q: "Peut-on vendre une idée de produit sous sa propre marque ?", a: "Oui, de nombreux fournisseurs proposent d'ajouter ton logo sur leurs produits, souvent à partir d'une quantité minimum. Mais en vendant un produit sous ton nom, tu en deviens responsable comme un fabricant : vérifie sa conformité et garde les documents du fournisseur." },
 ];
 
 // Sélections transversales : les mêmes 72 idées, regroupées selon le profil de la personne qui débute.
@@ -178,6 +180,15 @@ export default function IdeasIndex() {
           <p>Chaque gêne peut devenir une idée de produit léger et facile à montrer. Garde celles dont le public est facile à trouver sur les réseaux, puis vérifie-les avec les 6 critères plus haut.</p>
           <h3 className="pt-2 text-lg font-semibold text-fg">Idée de produit à vendre : facile à montrer en photo et en vidéo</h3>
           <p>En ligne, ton client ne touche pas le produit : il le découvre en image. Avant de garder une idée, demande-toi si tu peux montrer en quelques secondes ce qu&apos;il fait, à quoi il sert et sa taille réelle. Un objet dont l&apos;effet se voit tout de suite, comme une lampe qui change l&apos;ambiance d&apos;une pièce, se présente bien plus facilement qu&apos;un produit dont l&apos;intérêt ne se voit qu&apos;après des semaines d&apos;usage.</p>
+          <h3 className="pt-2 text-lg font-semibold text-fg">Idée de produit à vendre selon la saison</h3>
+          <p>Certaines idées se vendent surtout à un moment précis de l&apos;année. Repère ces périodes dans ton univers et prépare-les en avance : il faut le temps de recevoir un échantillon, de faire tes photos et de publier tes vidéos avant que les gens commencent à chercher.</p>
+          <ul className="list-disc space-y-1 pl-5">
+            <li>Fin d&apos;année : cadeaux, décorations et objets à offrir, livrables avant les fêtes.</li>
+            <li>Fin du printemps : fête des mères et fête des pères, jardin, balcon.</li>
+            <li>Été : voyage, plage, fraîcheur et sorties en plein air.</li>
+            <li>Rentrée : bureau, organisation, sacs et reprise du sport.</li>
+          </ul>
+          <p>Pour ne pas dépendre d&apos;une seule période, associe une idée saisonnière à un produit qui se vend toute l&apos;année. Pour vérifier la courbe d&apos;une idée, lis comment <Link href="/questions/comment-savoir-si-un-produit-est-saisonnier" className="text-accent hover:underline">savoir si un produit est saisonnier</Link>.</p>
           <h3 className="pt-2 text-lg font-semibold text-fg">Tester un produit avant d&apos;y passer des semaines</h3>
           <p>Commande un échantillon, crée une fiche produit simple, publie trois ou quatre vidéos courtes du produit en action et regarde les réactions pendant une à deux semaines. Si personne ne réagit, change d&apos;abord d&apos;accroche ou de public avant de changer de produit. Pour les fêtes, vois aussi la <Link href="/classements/meilleurs-produits-a-vendre-noel" className="text-accent hover:underline">tier list des produits à vendre pour Noël</Link> et notre méthode pour <Link href="/blog/trouver-produit-gagnant-dropshipping" className="text-accent hover:underline">trouver un produit gagnant</Link>.</p>
           <p>Pour aller plus loin : les <Link href="/classements" className="text-accent hover:underline">classements de produits par univers</Link>, le guide <Link href="/blog/choisir-niche-ecommerce" className="text-accent hover:underline">choisir sa niche en e-commerce</Link>, ou directement le <Link href="/quiz" className="text-accent hover:underline">quiz qui te propose des produits selon ton profil</Link>.</p>

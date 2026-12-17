@@ -2491,6 +2491,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 02:52",
+      "type": "seo-top10",
+      "priority": [
+        "prix site shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy → /questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "alternative shopify → /questions/quelles-alternatives-a-shopify",
+        "produit gagnant → /questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant → /questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre → /idees-produits"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-vendre-des-affiches-en-ligne",
+        "/questions/comment-ouvrir-une-friperie-en-ligne",
+        "/questions/comment-vendre-des-sacs-en-ligne",
+        "/questions/peut-on-ecrire-ecologique-sur-sa-boutique-en-ligne",
+        "/questions/comment-vendre-des-chaussures-en-ligne"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

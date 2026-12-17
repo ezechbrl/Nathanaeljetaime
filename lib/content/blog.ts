@@ -1116,7 +1116,7 @@ export const POSTS: BlogPost[] = [
     category: "Shopify",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-16",
+    updated: "2026-12-17",
     links: [
       { href: "/blog/combien-coute-boutique-shopify", label: "Prix Shopify : combien coûte une boutique ?" },
       { href: "/questions/est-ce-que-shopify-est-payant", label: "Est-ce que Shopify est payant ?" },
@@ -1133,6 +1133,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois ?" },
       { href: "/blog/gerer-boutique-shopify-telephone", label: "Gérer sa boutique Shopify sur téléphone" },
       { href: "/questions/comment-creer-une-boutique-shopify-quand-on-debute", label: "Créer une boutique Shopify quand on débute" },
+      { href: "/questions/peut-on-vendre-des-produits-de-marque-en-dropshipping", label: "Peut-on vendre des produits de marque ?" },
     ],
     sections: [
       { paragraphs: [
@@ -1196,6 +1197,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Shopify en France : langue, paiement et aide", paragraphs: ["Shopify est une entreprise canadienne, mais son administration, ses e-mails aux clients et une grande partie de son aide sont disponibles en français. Tu peux vendre en euros et proposer le paiement par carte grâce à Shopify Payments, disponible en France.", "Les obligations liées à la vente en France restent les tiennes : conditions de vente, mentions légales, droit de rétractation et déclaration de tes revenus. Les démarches sont expliquées sur service-public.fr."] },
       { heading: "Shopify c'est quoi, sur téléphone ?", paragraphs: ["Shopify a une application mobile pour iPhone et Android. Elle te permet de voir et traiter tes commandes, de recevoir une notification à chaque vente, de modifier un produit ou un prix et de répondre aux questions de base sans ordinateur.", "Les réglages plus lourds, comme la personnalisation complète du thème ou l'installation d'une boutique, restent plus confortables sur un grand écran. Beaucoup de vendeurs construisent leur boutique sur ordinateur, puis la gèrent au quotidien depuis leur téléphone."] },
       { heading: "Shopify c'est quoi : une boutique, plusieurs façons de vendre", paragraphs: ["Shopify ne sert pas seulement à avoir un site. Depuis la même administration, avec les mêmes produits et le même stock, tu peux ajouter des canaux de vente :"], list: ["La boutique en ligne, à ton adresse, le canal de base.", "Facebook et Instagram, pour que tes produits soient identifiés dans tes publications.", "Google et YouTube, pour apparaître dans l'onglet Shopping.", "TikTok, pour relier ton catalogue à ton compte.", "Le point de vente, pour encaisser en personne sur un marché ou dans un magasin.", "Le bouton d'achat, pour vendre un produit depuis un autre site ou un blog."] },
+      { heading: "Shopify c'est quoi : ce qu'on a le droit d'y vendre", paragraphs: ["Shopify accepte la plupart des produits légaux, mais ses règles d'utilisation interdisent certaines ventes, à commencer par les contrefaçons et les produits qui reprennent sans autorisation la marque ou l'œuvre de quelqu'un d'autre. D'autres catégories sont refusées ou soumises à conditions par Shopify Payments, le système de paiement intégré, selon les pays.", "Avant de choisir ton produit, vérifie trois choses :"], list: ["La politique d'utilisation acceptable de Shopify, qui liste les contenus et les produits interdits.", "La liste des activités refusées par Shopify Payments dans ton pays, qui peut viser par exemple l'alcool, le tabac, certains compléments alimentaires ou les armes.", "Les règles françaises propres à ton produit : jouets, cosmétiques, appareils électriques et produits alimentaires ont leurs propres obligations."] },
       { heading: "Questions fréquentes sur Shopify", paragraphs: [
         "Faut-il savoir coder pour utiliser Shopify ? Non : tout se fait depuis l'administration, avec des thèmes et un éditeur visuel.",
         "Peut-on faire du dropshipping avec Shopify ? Oui, c'est l'une des plateformes les plus utilisées pour ça, grâce aux applications qui relient la boutique aux fournisseurs.",
@@ -1206,6 +1208,7 @@ export const POSTS: BlogPost[] = [
         "Peut-on avoir plusieurs boutiques avec un seul compte Shopify ? Oui, tu peux gérer plusieurs boutiques avec le même identifiant, mais chacune a son propre abonnement.",
         "Faut-il une entreprise pour ouvrir un compte Shopify ? Non pour s'inscrire et préparer ta boutique. Pour vendre de façon régulière, il faut en revanche un statut ; les démarches sont expliquées sur service-public.fr.",
         "À qui appartiennent la boutique et les clients ? À toi : ta marque, tes produits, la liste de tes clients et tes commandes. Tu peux les exporter en fichiers CSV depuis l'administration, par exemple pour les garder ou changer de solution.",
+        "Peut-on vendre des services avec Shopify ? Oui : un cours, une séance ou une prestation se vendent comme un produit sans livraison, en indiquant qu'il ne s'agit pas d'un produit physique. Pour des rendez-vous avec un calendrier, ajoute une application de réservation.",
       ] },
       { heading: "Créer ta boutique Shopify plus vite avec Vigenia", paragraphs: [
         "L'étape la plus longue, c'est souvent de transformer une boutique vide en boutique qui donne envie d'acheter. Vigenia crée ta boutique Shopify avec l'IA : nom, design, textes, photos et fiche produit, à partir de ton idée ou du lien de ton produit. L'aperçu est gratuit sur vigenia.com.",
