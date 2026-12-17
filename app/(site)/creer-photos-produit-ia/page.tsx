@@ -39,6 +39,7 @@ const FAQ = [
   { q: "Quelle différence entre un packshot et une mise en situation ?", a: "Le packshot montre le produit seul et entier, sur un fond neutre : c'est l'image qui permet de le reconnaître dans une liste. La mise en situation le place dans un décor de vie pour faire comprendre son usage et sa taille. Une bonne galerie a besoin des deux." },
   { q: "Peut-on changer le fond d'une photo produit avec l'IA ?", a: "Oui, c'est l'un des usages les plus simples : l'IA garde le produit et remplace le décor. Vérifie ensuite les bords du produit et l'ombre au sol, qui trahissent souvent un fond mal ajusté." },
   { q: "Le shooting produit IA convient-il aux vêtements ?", a: "Oui pour les photos à plat, sur cintre ou en situation, avec une vigilance particulière sur la coupe, la longueur et la matière, qui doivent rester celles du vrai vêtement. Garde au moins une photo réelle du vêtement porté pour montrer son tombé." },
+  { q: "Les personnes des scènes de vie sont-elles de vrais clients ?", a: "Non : ce sont des personnes créées par l'IA pour montrer le produit en situation. Ne les présente jamais comme des clients, ne leur prête aucun témoignage et ne les place pas à côté de tes avis : ce serait tromper tes visiteurs." },
 ];
 
 export default function ProductPhotosAiPage() {
@@ -182,6 +183,16 @@ export default function ProductPhotosAiPage() {
             <li>Une vérification côte à côte avec l&apos;échantillon de chaque couleur</li>
           </ul>
           <p>Si le fournisseur ne montre qu&apos;une couleur en photo, demande-lui les autres, ou photographie tes échantillons avant de lancer le shooting.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Photos produit IA : garder une trace de chaque image</h2>
+          <p>Range dans un même dossier la photo d&apos;origine du fournisseur, les images créées par l&apos;IA que tu publies et les photos de ton échantillon, avec un nom de fichier clair pour chacune. Ce petit classement sert plus souvent qu&apos;on ne le croit :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Répondre à <Link href="/questions/que-faire-si-un-client-dit-que-le-produit-ne-ressemble-pas-aux-photos" className="text-accent hover:underline">un client qui trouve que le produit reçu ne ressemble pas aux photos</Link>, preuves à l&apos;appui</li>
+            <li>Recréer une image dans le même style quand tu ajoutes une couleur ou un nouveau produit</li>
+            <li>Remplacer rapidement une photo si le fournisseur modifie le produit</li>
+            <li>Retrouver le fichier en haute définition pour une publicité ou un visuel imprimé</li>
+          </ul>
+          <p>Pour la photo principale, une vraie prise de vue reste une bonne base : <Link href="/questions/comment-faire-une-photo-de-produit-sur-fond-blanc" className="text-accent hover:underline">faire une photo de produit sur fond blanc</Link> demande peu de matériel.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûtent les photos produit IA ?</h2>
           <p>Les photos sont comprises dans chaque offre Vigenia : « Ma boutique » à 39 € une seule fois, Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;aperçu reste gratuit. Le détail des offres est sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>

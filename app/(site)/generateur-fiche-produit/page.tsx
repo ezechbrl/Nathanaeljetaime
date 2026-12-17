@@ -39,6 +39,8 @@ const FAQ = [
   { q: "Le générateur ajoute-t-il des avis ?", a: "Seulement des avis réels : ceux des acheteurs du produit chez le fournisseur, quand le lien en contient, traduits et présentés comme tels. Aucun avis n'est inventé." },
   { q: "Faut-il un compte Shopify pour essayer le générateur de fiche produit ?", a: "Non : l'aperçu de la fiche et de la boutique est gratuit, sans carte bancaire et sans compte Shopify. Ton compte Shopify ne sert qu'au moment d'installer la boutique." },
   { q: "Peut-on utiliser le générateur de fiche produit IA depuis son téléphone ?", a: "Oui : tu colles le lien de ton produit depuis le navigateur de ton téléphone et tu relis l'aperçu au même endroit. Pour comparer une fiche longue avec la page du fournisseur, un écran plus grand reste plus confortable." },
+  { q: "Le générateur de fiche produit IA écrit-il le texte alternatif des photos ?", a: "Oui, une base : chaque photo du produit part sur Shopify avec un texte alternatif qui reprend le nom du produit, en précisant « détail » ou « en situation » selon l'image. Tu peux ensuite le compléter photo par photo depuis ton administration Shopify." },
+  { q: "Le générateur de fiche produit ajoute-t-il un code-barres ?", a: "Non : un code-barres officiel ne s'invente pas. Si ton produit en possède un, saisis-le toi-même dans Shopify, sur la bonne variante ; sinon, laisse simplement le champ vide." },
 ];
 
 export default function ProductPageGeneratorPage() {
@@ -162,6 +164,16 @@ export default function ProductPageGeneratorPage() {
             <li>Une seule version du produit, plutôt qu&apos;une annonce qui mélange plusieurs articles dans ses variantes</li>
           </ul>
           <p>Si aucune annonce n&apos;est complète, note les informations qui manquent : tu les ajouteras à la fiche pendant ta relecture, une fois vérifiées sur ton échantillon.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de fiche produit IA : les informations de sécurité à compléter</h2>
+          <p>La fiche générée décrit ton produit et son usage, mais certaines informations ne peuvent venir que du fabricant ou de ton fournisseur. Pour un produit vendu en ligne dans l&apos;Union européenne, la fiche doit permettre d&apos;identifier le produit et la personne responsable de sa sécurité. Ajoute-les toi-même avant de publier, dans un onglet de la fiche :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li>Le nom et l&apos;adresse du fabricant, ou de la personne responsable dans l&apos;Union européenne</li>
+            <li>Le type ou la référence du produit, avec une photo qui permet de le reconnaître</li>
+            <li>Les avertissements et consignes de sécurité, dans la langue de tes clients</li>
+            <li>L&apos;âge minimum ou les précautions d&apos;usage quand le produit en demande</li>
+          </ul>
+          <p>Demande ces éléments à ton fournisseur et compare-les à l&apos;emballage de ton échantillon. Le détail se trouve dans <Link href="/questions/quelles-informations-de-securite-afficher-sur-une-fiche-produit" className="text-accent hover:underline">les informations de sécurité à afficher sur une fiche produit</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur de fiche produit ?</h2>
           <p>L&apos;aperçu est gratuit et sans carte bancaire : tu vois la fiche et la boutique générées avant de payer. Pour les installer sur Shopify, tu choisis « Ma boutique » à 39 € une seule fois, ou un abonnement Starter à 29 € par mois ou Pro à 59 € par mois, sans engagement. L&apos;abonnement Shopify se paie à part : vérifie son prix sur le site officiel. Tout est détaillé sur la page <Link href="/tarifs" className="text-accent hover:underline">Tarifs</Link>.</p>

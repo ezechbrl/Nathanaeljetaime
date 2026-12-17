@@ -90,6 +90,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Puis-je générer toute la fiche produit, pas seulement la description ?", a: "Oui, avec Vigenia : à partir du lien de ton produit, l'IA prépare la fiche entière (titre, points forts, onglets, lots, FAQ, photos) avec la boutique autour. L'aperçu est gratuit." },
       { q: "Peut-on générer une description pour un produit fait main ?", a: "Oui. Indique la matière, les dimensions, la façon dont tu le fabriques et ce qui le rend unique. Le générateur s'en sert pour écrire un texte à ton image ; vérifie ensuite que chaque détail correspond bien à ta pièce." },
       { q: "Le générateur de description produit garde-t-il mes chiffres exacts ?", a: "Il s'appuie sur ce que tu colles, mais relis toujours les valeurs : une IA peut arrondir ou mal recopier un chiffre. Pour les mesures et les capacités, garde une liste séparée que tu remplis toi-même." },
+      { q: "Peut-on générer une description à partir d'une photo ou d'un lien ?", a: "Non : ce générateur part uniquement du nom et des caractéristiques que tu écris. Si tu as le lien de la page du produit chez ton fournisseur, c'est le générateur de fiche produit qui saura l'utiliser." },
     ],
     guide: [
       { h: "Ce que fait le générateur de description produit", p: "Tu donnes le nom de ton produit et ses caractéristiques ; l'IA écrit une accroche d'une ou deux phrases qui dit ce que le produit change, puis 3 à 5 bénéfices en liste. Le bouton « Copier le HTML pour Shopify » garde cette mise en forme : tu la colles dans le champ Description de ton produit, en affichage du code." },
@@ -104,6 +105,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { h: "Générateur de description produit : choisir le ton selon ton client", p: "Un même produit ne se décrit pas de la même façon pour un parent pressé, un sportif ou une personne qui cherche un cadeau. Précise à qui tu vends dans les caractéristiques, puis relis le résultat en te demandant si ce client utiliserait ces mots. Si le texte sonne trop publicitaire pour ton public, demande une version plus simple et plus directe." },
       { h: "Générateur de description produit : comparer deux versions", p: "Génère deux descriptions pour le même produit, en changeant seulement le ton ou le public visé. Lis-les à une personne de ton entourage qui ressemble à ton client et demande-lui laquelle lui donne le plus envie d'acheter, et pourquoi. Garde la gagnante, et reprends la meilleure phrase de l'autre si elle apporte une information utile." },
       { h: "Générateur de description produit : que faire des caractéristiques techniques", p: "Les chiffres (puissance, autonomie, capacité) ne se placent pas dans le texte comme les bénéfices. Colle-les dans le générateur pour qu'il explique ce qu'ils changent pour le client, puis recopie toi-même les valeurs exactes dans une liste à part sur ta fiche, sous les puces ou dans un onglet « caractéristiques ». Ainsi, un chiffre mal repris par l'IA ne se glisse pas dans la description." },
+      { h: "Générateur de description produit : par quelles fiches commencer", p: "Si ta boutique compte déjà plusieurs produits, ne réécris pas tout d'un coup. Commence par les fiches les plus visitées, que tu repères dans les statistiques de Shopify, puis par celles qui portent encore le texte du fournisseur. Pour chacune, colle les caractéristiques vérifiées dans le générateur, relis le résultat et note la date du changement : tu pourras comparer les ventes avant et après." },
     ],
     links: [
       { href: "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit", label: "Description produit IA : méthode et limites" },
@@ -112,6 +114,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { href: "/questions/comment-ecrire-une-bonne-description-de-produit", label: "Écrire une bonne description de produit" },
       { href: "/outils-gratuits/generateur-faq-produit", label: "Générateur de FAQ produit gratuit" },
       { href: "/lexique/description-produit", label: "Description produit : définition" },
+      { href: "/questions/comment-presenter-les-caracteristiques-techniques-d-un-produit", label: "Présenter les caractéristiques techniques" },
     ],
   },
   {
