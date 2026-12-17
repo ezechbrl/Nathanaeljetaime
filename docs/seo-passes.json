@@ -2763,6 +2763,33 @@
       "fixes": "Pages pause et fermeture temporaire Shopify corrigées : la formule de pause n'est plus proposée aux nouvelles boutiques (aide Shopify), désactivation réversible deux ans.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 14:29",
+      "type": "seo-top10",
+      "priority": [
+        "combien coûte une boutique shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy → /questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "alternative shopify → /questions/quelles-alternatives-a-shopify",
+        "produit gagnant → /questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant → /questions/comment-trouver-un-produit-gagnant"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-fermer-definitivement-sa-boutique-shopify",
+        "/questions/comment-transferer-un-nom-de-domaine-achete-sur-shopify",
+        "/questions/comment-sauvegarder-sa-boutique-shopify",
+        "/questions/comment-utiliser-google-trends-pour-trouver-un-produit",
+        "/questions/shopify-ou-site-sur-mesure-que-choisir"
+      ],
+      "fixes": "Pages Shopify gratuit, créer gratuitement, coût par mois et blog prix : la formule de pause n'est plus présentée comme disponible (réservée aux anciennes boutiques, d'après l'aide Shopify) ; on renvoie vers la désactivation (fin d'abonnement au terme de la période, sans remboursement, réactivation possible deux ans).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
