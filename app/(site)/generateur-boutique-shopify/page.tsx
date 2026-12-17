@@ -43,6 +43,7 @@ const FAQ = [
   { q: "Comment décrire son idée au générateur de boutique Shopify ?", a: "En une phrase qui dit quoi, pour qui et dans quel style, par exemple « une lampe de chevet douce pour chambre d'enfant, style naturel ». Tu pourras ensuite retoucher chaque texte et chaque couleur." },
   { q: "Le générateur de boutique e-commerce convient-il à un produit de saison ?", a: "Oui, il fonctionne pour tout type de produit. Pour un article de Noël ou d'été, lance la génération plusieurs semaines avant la période, le temps de relire la boutique, de recevoir ton échantillon et de publier tes premières vidéos." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
+  { q: "Le générateur de boutique Shopify peut-il créer une boutique en anglais ?", a: "Oui. Choisis l'anglais dans la liste des langues au moment de créer ta boutique : les textes sont alors écrits directement en anglais. Onze autres langues sont proposées, dont le français, l'espagnol et l'allemand." },
 ];
 
 export default function ShopifyStoreGeneratorPage() {
@@ -168,6 +169,15 @@ export default function ShopifyStoreGeneratorPage() {
             <li><strong className="text-fg">Plus précis :</strong> « des bougies parfumées à offrir, pour des personnes qui aiment les intérieurs épurés ».</li>
             <li><strong className="text-fg">Trop vague :</strong> « un accessoire pour chien ».</li>
             <li><strong className="text-fg">Plus précis :</strong> « une gamelle de voyage pliable pour les propriétaires de chiens qui partent souvent en randonnée ».</li>
+          </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de boutique Shopify : choisir la langue de ta boutique</h2>
+          <p>Au moment de créer ta boutique, tu choisis sa langue parmi douze : français, anglais, espagnol, allemand, italien, néerlandais, portugais, polonais, suédois, danois, tchèque et roumain. Les textes sont écrits directement dans cette langue, sans traduction mot à mot, et les avis d&apos;acheteurs récupérés chez le fournisseur sont traduits dedans.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Fais relire :</strong> si tu ne maîtrises pas la langue choisie, demande à une personne qui la parle de relire la fiche produit et les pages d&apos;aide.</li>
+            <li><strong className="text-fg">Vérifie les petits textes :</strong> le bouton d&apos;achat, le panier et les autres libellés du thème se modifient dans les réglages du thème, dans Shopify.</li>
+            <li><strong className="text-fg">Règle aussi Shopify :</strong> choisis la même langue par défaut dans les paramètres de ta boutique, pour les pages gérées par Shopify comme le paiement.</li>
+            <li><strong className="text-fg">Plusieurs langues :</strong> après l&apos;installation, l&apos;application Translate &amp; Adapt de Shopify permet d&apos;en ajouter d&apos;autres.</li>
           </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
