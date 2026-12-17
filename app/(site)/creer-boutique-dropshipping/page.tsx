@@ -38,6 +38,7 @@ const FAQ = [
   { q: "Faut-il un numéro de suivi pour chaque commande en dropshipping ?", a: "C'est fortement conseillé. Choisis une option de livraison avec suivi chez ton fournisseur : sans numéro, tu ne peux ni rassurer un client qui attend, ni prouver l'envoi en cas de litige." },
   { q: "Faut-il faire payer la livraison dans une boutique dropshipping ?", a: "Tu as le choix : l'inclure dans le prix et annoncer la livraison offerte, ou l'afficher à part. Dans les deux cas, le client doit connaître le montant total avant de payer, et ta marge doit rester positive une fois le transport compté." },
   { q: "Combien coûte la création ?", a: "L'aperçu est gratuit. La boutique se débloque pour 39 € une fois, ou avec un abonnement Starter à 29 € par mois si tu veux tester plusieurs produits. Il faut ajouter l'abonnement Shopify et ton échantillon." },
+  { q: "Combien de temps faut-il pour créer une boutique dropshipping ?", a: "L'aperçu se prépare en quelques minutes avec Vigenia. Le plus long, c'est de valider le fournisseur : commander un échantillon, attendre qu'il arrive et mesurer le délai réel. Prévois aussi le temps de relire chaque page avant d'ouvrir." },
 ];
 
 export default function DropshippingStorePage() {
@@ -162,6 +163,25 @@ export default function DropshippingStorePage() {
             <li>L&apos;adresse à laquelle te contacter en cas de question.</li>
           </ul>
           <p>Passe une commande test pour lire le message tel que ton client le verra.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping Shopify : transmettre chaque commande au fournisseur</h2>
+          <p>Avec Vigenia, les commandes ne partent pas toutes seules chez le fournisseur : c&apos;est toi qui les transmets. Le circuit tient en quatre gestes :</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Vérifier la commande :</strong> paiement accepté, adresse complète et aucune alerte dans l&apos;analyse de fraude de Shopify.</li>
+            <li><strong className="text-fg">La passer chez le fournisseur :</strong> avec l&apos;adresse de ton client, en demandant un colis sans facture ni prix à l&apos;intérieur.</li>
+            <li><strong className="text-fg">Garder la trace :</strong> note dans la commande Shopify le numéro de commande du fournisseur, pour la retrouver à la moindre question.</li>
+            <li><strong className="text-fg">Clore la boucle :</strong> dès que le numéro de suivi arrive, marque la commande comme expédiée, comme expliqué plus haut.</li>
+          </ul>
+          <p>Le pas-à-pas complet se trouve dans <Link href="/questions/comment-passer-une-commande-aliexpress-pour-un-client-de-sa-boutique" className="text-accent hover:underline">passer une commande AliExpress pour un client</Link> et <Link href="/questions/comment-traiter-une-commande-sur-shopify" className="text-accent hover:underline">traiter une commande sur Shopify</Link>. Pense aussi aux <Link href="/questions/quelles-informations-de-securite-afficher-sur-une-fiche-produit" className="text-accent hover:underline">informations de sécurité à afficher sur chaque fiche</Link>.</p>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Créer une boutique dropshipping Shopify : préparer tes réponses aux clients</h2>
+          <p>Avant d&apos;ouvrir, écris tes réponses aux questions qui reviendront le plus souvent : tu répondras plus vite, et toujours de la même façon.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">« Où est mon colis ? » :</strong> le lien de suivi, le délai annoncé sur la fiche et le jour où tu relanceras le fournisseur.</li>
+            <li><strong className="text-fg">« Je veux le renvoyer » :</strong> l&apos;adresse de retour, le délai pour se rétracter et qui paie le renvoi.</li>
+            <li><strong className="text-fg">« Il est arrivé abîmé » :</strong> une demande de photo, puis le renvoi d&apos;un produit neuf ou le remboursement.</li>
+          </ul>
+          <p>Garde ces modèles dans un document et personnalise-les pour chaque client. Pour aller plus loin, lis comment <Link href="/questions/comment-gerer-le-service-client-en-dropshipping" className="text-accent hover:underline">gérer le service client en dropshipping</Link> et comment <Link href="/questions/comment-repondre-a-un-client-mecontent" className="text-accent hover:underline">répondre à un client mécontent</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Après la création : lancer ta boutique</h2>
           <p>Une fois la boutique en place, le vrai travail commence : trouver tes premiers visiteurs et apprendre de leurs réactions. Notre <Link href="/blog/lancer-boutique-dropshipping-debutant" className="text-accent hover:underline">plan pour lancer une boutique dropshipping semaine par semaine</Link> t&apos;accompagne jusqu&apos;aux premières ventes. Si tu découvres le sujet, commence par <Link href="/blog/dropshipping-c-est-quoi" className="text-accent hover:underline">le dropshipping, c&apos;est quoi ?</Link>, et pour gagner du temps sur les textes et les vidéos, lis <Link href="/questions/peut-on-faire-du-dropshipping-avec-l-ia" className="text-accent hover:underline">ce que l&apos;IA fait vraiment en dropshipping</Link>.</p>
