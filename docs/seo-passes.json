@@ -2653,6 +2653,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 09:45",
+      "type": "seo-top10",
+      "priority": [
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/que-faire-si-un-concurrent-copie-sa-boutique-en-ligne",
+        "/questions/comment-ajouter-une-fenetre-pop-up-d-inscription-sur-shopify",
+        "/questions/comment-trouver-des-mots-cles-pour-sa-boutique-en-ligne",
+        "/questions/comment-vendre-de-la-papeterie-en-ligne",
+        "/questions/comment-vendre-des-accessoires-pour-cheveux-en-ligne"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
