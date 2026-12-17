@@ -2925,6 +2925,33 @@
       "fixes": "Passage de 15 h 37 interrompu avant toute écriture (description trop longue, aucun fichier modifié) ; repris et terminé à ce passage. Pages « que vendre en hiver » et « comptes clients » écartées : déjà couvertes. Faits vérifiés sur l'aide Shopify (redirection d'e-mails, page de mot de passe, Shopify POS) et sur entreprendre.service-public.gouv.fr (commerce ambulant).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 21:44",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique dropshipping shopify → /creer-boutique-dropshipping",
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-savoir-si-un-vendeur-aliexpress-est-fiable",
+        "/questions/comment-reecrire-une-fiche-produit-aliexpress",
+        "/questions/comment-utiliser-dsers-avec-shopify",
+        "/questions/comment-faire-des-videos-produit-sans-montrer-son-visage",
+        "/questions/comment-repondre-aux-commentaires-sous-ses-publicites"
+      ],
+      "fixes": "Fonctions de DSers vérifiées sur sa fiche de l'App Store de Shopify et son site. Pages sur le dropshipping via Etsy et Amazon écartées : leurs règles n'ont pas pu être lues à la source.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
