@@ -44,6 +44,7 @@ const FAQ = [
   { q: "Le générateur de boutique e-commerce convient-il à un produit de saison ?", a: "Oui, il fonctionne pour tout type de produit. Pour un article de Noël ou d'été, lance la génération plusieurs semaines avant la période, le temps de relire la boutique, de recevoir ton échantillon et de publier tes premières vidéos." },
   { q: "Faut-il un compte Shopify pour essayer ?", a: "Non pour l'aperçu : tu peux voir ta boutique sans compte Shopify. Il t'en faut un au moment de l'installer et de la publier." },
   { q: "Le générateur de boutique Shopify peut-il créer une boutique en anglais ?", a: "Oui. Choisis l'anglais dans la liste des langues au moment de créer ta boutique : les textes sont alors écrits directement en anglais. Onze autres langues sont proposées, dont le français, l'espagnol et l'allemand." },
+  { q: "Que devient la boutique si j'arrête d'utiliser le générateur ?", a: "Rien ne disparaît : textes, photos et produits restent sur ton compte Shopify, où tu continues à tout modifier toi-même." },
 ];
 
 export default function ShopifyStoreGeneratorPage() {
@@ -178,6 +179,14 @@ export default function ShopifyStoreGeneratorPage() {
             <li><strong className="text-fg">Vérifie les petits textes :</strong> le bouton d&apos;achat, le panier et les autres libellés du thème se modifient dans les réglages du thème, dans Shopify.</li>
             <li><strong className="text-fg">Règle aussi Shopify :</strong> choisis la même langue par défaut dans les paramètres de ta boutique, pour les pages gérées par Shopify comme le paiement.</li>
             <li><strong className="text-fg">Plusieurs langues :</strong> après l&apos;installation, l&apos;application Translate &amp; Adapt de Shopify permet d&apos;en ajouter d&apos;autres.</li>
+          </ul>
+
+          <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur de boutique e-commerce : ce qui t&apos;appartient</h2>
+          <p>La boutique générée est installée sur ton propre compte Shopify, pas sur un site hébergé par Vigenia. Ses textes, ses photos, sa fiche produit et, plus tard, tes commandes et tes clients restent sur ce compte, même si tu arrêtes Vigenia.</p>
+          <ul className="space-y-2 border-l border-accent/30 pl-5">
+            <li><strong className="text-fg">Tu modifies tout :</strong> dans l&apos;éditeur de thème et l&apos;administration de Shopify, comme pour n&apos;importe quelle boutique.</li>
+            <li><strong className="text-fg">Tu gardes une copie :</strong> duplique ton thème dans Shopify avant une grosse modification, pour pouvoir revenir en arrière.</li>
+            <li><strong className="text-fg">Tu choisis ta formule :</strong> « Ma boutique » se paie une seule fois, et les abonnements Starter et Pro sont sans engagement.</li>
           </ul>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte le générateur ?</h2>
