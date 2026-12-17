@@ -41,6 +41,7 @@ const FAQ = [
   { q: "Peut-on utiliser le générateur de fiche produit IA depuis son téléphone ?", a: "Oui : tu colles le lien de ton produit depuis le navigateur de ton téléphone et tu relis l'aperçu au même endroit. Pour comparer une fiche longue avec la page du fournisseur, un écran plus grand reste plus confortable." },
   { q: "Le générateur de fiche produit IA écrit-il le texte alternatif des photos ?", a: "Oui, une base : chaque photo du produit part sur Shopify avec un texte alternatif qui reprend le nom du produit, en précisant « détail » ou « en situation » selon l'image. Tu peux ensuite le compléter photo par photo depuis ton administration Shopify." },
   { q: "Le générateur de fiche produit ajoute-t-il un code-barres ?", a: "Non : un code-barres officiel ne s'invente pas. Si ton produit en possède un, saisis-le toi-même dans Shopify, sur la bonne variante ; sinon, laisse simplement le champ vide." },
+  { q: "Faut-il relire les promesses d'une fiche produit générée ?", a: "Oui : vérifie qu'elle ne promet rien que tu ne puisses prouver, comme un effet sur la santé ou une mention écologique vague. Tu restes responsable de ce qui est publié sur ta boutique." },
 ];
 
 export default function ProductPageGeneratorPage() {

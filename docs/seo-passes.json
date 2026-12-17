@@ -2952,6 +2952,33 @@
       "fixes": "Fonctions de DSers vérifiées sur sa fiche de l'App Store de Shopify et son site. Pages sur le dropshipping via Etsy et Amazon écartées : leurs règles n'ont pas pu être lues à la source.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-17 22:49",
+      "type": "seo-top10",
+      "priority": [
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit → /generateur-fiche-produit",
+        "générateur fiche produit ia → /generateur-fiche-produit",
+        "fiche produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit → /blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit → /blog/fiche-produit-qui-convertit",
+        "description produit ia → /questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit → /outils-gratuits/generateur-description-produit"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-choisir-la-photo-principale-d-un-produit",
+        "/questions/comment-organiser-les-onglets-d-une-fiche-produit",
+        "/questions/comment-ajouter-des-elements-de-reassurance-sur-une-fiche-produit",
+        "/questions/quels-mots-eviter-dans-une-fiche-produit",
+        "/questions/comment-tester-deux-versions-de-sa-fiche-produit"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

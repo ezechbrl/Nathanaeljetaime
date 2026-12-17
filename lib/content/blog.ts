@@ -2982,6 +2982,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-ecrire-le-titre-d-un-produit", label: "Écrire le titre d'un produit" },
       { href: "/questions/comment-presenter-les-caracteristiques-techniques-d-un-produit", label: "Présenter les caractéristiques techniques" },
       { href: "/questions/comment-faire-une-photo-de-produit-sur-fond-blanc", label: "Faire une photo produit sur fond blanc" },
+      { href: "/questions/comment-tester-deux-versions-de-sa-fiche-produit", label: "Tester deux versions de sa fiche produit" },
+      { href: "/questions/quels-mots-eviter-dans-une-fiche-produit", label: "Mots à éviter dans une fiche produit" },
+      { href: "/questions/comment-ajouter-des-elements-de-reassurance-sur-une-fiche-produit", label: "Éléments de réassurance sur une fiche produit" },
     ],
     sections: [
       { paragraphs: ["En résumé : une fiche produit qui convertit montre dès le premier écran une photo en situation, un titre clair, le prix, le bénéfice principal et le bouton d'achat. Juste dessous, elle rassure (livraison, retours, paiement), puis elle explique, prouve et répond aux hésitations avant qu'elles fassent partir le client.", "Sur mobile, ton client décide en quelques secondes s'il continue à défiler. Tout ce qui compte doit donc tenir dans le premier écran."] },
@@ -3029,6 +3032,7 @@ export const POSTS: BlogPost[] = [
         "Combien de temps faut-il pour rédiger une fiche produit ? La première fiche complète demande souvent plusieurs heures entre la recherche, l'écriture et les photos ; les suivantes vont plus vite avec un modèle que tu réutilises. Un générateur peut te donner un premier jet, que tu relis ensuite l'échantillon en main.",
         "Faut-il mettre des emojis dans une fiche produit ? Avec modération : un ou deux peuvent aérer une liste de bénéfices pour un public jeune, mais ils ne remplacent jamais une information. Évite-les dans le titre du produit, où ils gênent la lecture, et garde le même usage sur toutes tes fiches.",
         "Peut-on s'inspirer de la fiche produit d'un concurrent ? Pour la structure, oui : titre, photos, bénéfices, FAQ et réassurance se retrouvent sur beaucoup de boutiques. Les phrases, les photos et les idées précises, en revanche, ne se reprennent pas : écris à partir de ton échantillon et des questions de tes propres clients.",
+        "Comment savoir si une nouvelle version de fiche vend mieux ? Change un seul élément, puis compare le taux de conversion de la fiche sur des périodes comparables, ou avec une application de test A/B. Attends assez de visites avant de conclure.",
       ] },
     ],
   },

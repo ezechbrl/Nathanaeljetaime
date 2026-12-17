@@ -94,6 +94,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Peut-on générer une description pour un produit fait main ?", a: "Oui. Indique la matière, les dimensions, la façon dont tu le fabriques et ce qui le rend unique. Le générateur s'en sert pour écrire un texte à ton image ; vérifie ensuite que chaque détail correspond bien à ta pièce." },
       { q: "Le générateur de description produit garde-t-il mes chiffres exacts ?", a: "Il s'appuie sur ce que tu colles, mais relis toujours les valeurs : une IA peut arrondir ou mal recopier un chiffre. Pour les mesures et les capacités, garde une liste séparée que tu remplis toi-même." },
       { q: "Peut-on générer une description à partir d'une photo ou d'un lien ?", a: "Non : ce générateur part uniquement du nom et des caractéristiques que tu écris. Si tu as le lien de la page du produit chez ton fournisseur, c'est le générateur de fiche produit qui saura l'utiliser." },
+      { q: "La description générée peut-elle contenir des promesses à retirer ?", a: "C'est possible : relis-la et supprime tout ce que tu ne peux pas prouver, comme un bienfait pour la santé ou un argument écologique vague, avant de la coller dans ta fiche." },
     ],
     guide: [
       { h: "Ce que fait le générateur de description produit", p: "Tu donnes le nom de ton produit et ses caractéristiques ; l'IA écrit une accroche d'une ou deux phrases qui dit ce que le produit change, puis 3 à 5 bénéfices en liste. Le bouton « Copier le HTML pour Shopify » garde cette mise en forme : tu la colles dans le champ Description de ton produit, en affichage du code." },
@@ -118,6 +119,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { href: "/outils-gratuits/generateur-faq-produit", label: "Générateur de FAQ produit gratuit" },
       { href: "/lexique/description-produit", label: "Description produit : définition" },
       { href: "/questions/comment-presenter-les-caracteristiques-techniques-d-un-produit", label: "Présenter les caractéristiques techniques" },
+      { href: "/questions/quels-mots-eviter-dans-une-fiche-produit", label: "Mots à éviter dans une fiche produit" },
     ],
   },
   {
