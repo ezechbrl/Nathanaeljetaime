@@ -2774,6 +2774,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-ajouter-un-chat-en-direct-sur-sa-boutique-shopify", label: "Ajouter un chat en direct" },
       { href: "/questions/comment-ajouter-des-filtres-sur-sa-boutique-shopify", label: "Ajouter des filtres sur sa boutique" },
       { href: "/questions/comment-mettre-sa-boutique-shopify-en-pause", label: "Mettre sa boutique Shopify en pause" },
+      { href: "/questions/comment-mettre-a-jour-son-theme-shopify", label: "Mettre à jour son thème Shopify" },
     ],
     sections: [
       { paragraphs: [
@@ -2882,6 +2883,7 @@ export const POSTS: BlogPost[] = [
         "Le prix de Shopify comprend-il les e-mails envoyés aux clients ? Les e-mails liés aux commandes, comme la confirmation ou l'avis d'expédition, sont inclus. Les e-mails marketing, comme une newsletter, passent par une application : Shopify Email offre un quota gratuit chaque mois, puis se paie selon le volume.",
         "Vendre à l'étranger coûte-t-il plus cher sur Shopify ? L'abonnement ne change pas, mais d'autres frais apparaissent souvent : conversion quand le client paie dans une autre devise, livraison internationale plus chère et, hors de l'Union européenne, droits de douane à annoncer clairement avant l'achat.",
         "Peut-on se faire rembourser son abonnement Shopify ? Non : Shopify applique une politique stricte de non-remboursement de ses abonnements. Profite de la période d'essai pour vérifier que l'outil te convient avant de t'engager.",
+        "Les mises à jour du thème sont-elles payantes ? Pour un thème installé depuis la boutique de thèmes officielle, la mise à jour se fait depuis la page Thèmes, sans racheter le thème. Vérifie les conditions de ton thème sur sa fiche, et les tarifs à jour de Shopify sur son site officiel.",
       ] },
       { heading: "Garder un budget de départ raisonnable", paragraphs: [
           "Commence avec la formule de base payée au mois, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos gratuites avant de payer de la publicité. Et calcule ta marge avec tous les frais avant de fixer ton prix.",
