@@ -362,27 +362,6 @@ export async function dailyOrders(shop: string, token: string, days = 30) {
   return byDay;
 }
 
-// Visites par jour via ShopifyQL (scope read_reports). Renvoie une carte vide si indisponible.
-export async function dailySessions(shop: string, token: string, days = 30) {
-  const out = new Map<string, number>();
-  try {
-    const d = await graphql<{ shopifyqlQuery: { tableData?: { columns: { name: string }[]; rows: unknown } | null; parseErrors?: unknown } }>(shop, token,
-      `query ($q: String!) { shopifyqlQuery(query: $q) { tableData { columns { name } rows } parseErrors } }`,
-      { q: `FROM sessions SHOW sessions TIMESERIES day SINCE -${days}d UNTIL today` });
-    const t = d.shopifyqlQuery.tableData;
-    if (!t || !Array.isArray(t.rows)) return out;
-    const cols = t.columns.map((c) => c.name);
-    for (const row of t.rows as (Record<string, unknown> | unknown[])[]) {
-      const get = (name: string) => (Array.isArray(row) ? row[cols.indexOf(name)] : (row as Record<string, unknown>)[name]);
-      const day = String(get("day") ?? "").slice(0, 10);
-      if (day) out.set(day, Number(get("sessions") ?? 0));
-    }
-  } catch (e) {
-    console.warn("ShopifyQL indisponible :", (e as Error).message);
-  }
-  return out;
-}
-
 // Installe le thème Vigenia de la boutique (archive générée par /api/shopify/theme) et, si demandé, le met en ligne.
 // L'ancien thème Vigenia non publié est supprimé pour ne pas encombrer la bibliothèque de thèmes.
 export async function installTheme(shop: string, token: string, opts: { zipUrl: string; name: string; publish: boolean; previousThemeId?: string }) {

@@ -1,3 +1,6 @@
+> ⚠️ ANCIEN FICHIER (octobre 2026), à ne plus utiliser : prix, adresses et e-mail ne sont plus à jour.
+> Les textes actuels de la fiche sont dans docs/app-store-shopify.md (partie 5).
+
 # Fiche Shopify App Store — textes à copier-coller
 
 > Paiement repassé par Shopify (Billing API, lib/server/shopify-billing.ts) le 23/10/2026 : la fiche peut être soumise.

@@ -6,7 +6,7 @@ import { Reviews } from "@/components/site/Reviews";
 import { StickyCta } from "@/components/site/StickyCta";
 import type { Metadata } from "next";
 import { HOME_FAQ } from "@/lib/content/faq";
-import { PAID_PLANS, SINGLE } from "@/lib/content/pricing";
+import { appLd } from "@/lib/seo/brand";
 
 export const metadata: Metadata = {
   title: { absolute: "Vigenia : créer une boutique Shopify avec l'IA en 3 minutes" },
@@ -23,12 +23,7 @@ export default function HomePage() {
       {/* Données structurées pour Google : le site et le logiciel, avec les vrais prix (aucune note inventée). */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
         { "@context": "https://schema.org", "@type": "WebSite", name: "Vigenia", url: "https://vigenia.com", inLanguage: "fr-FR" },
-        { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Vigenia", applicationCategory: "BusinessApplication", operatingSystem: "Web", url: "https://vigenia.com", inLanguage: "fr-FR",
-          description: "Vigenia crée ta boutique Shopify avec l'IA en 3 minutes : nom, design, textes, photos et fiche produit.",
-          offers: [
-            { "@type": "Offer", name: "Ma boutique (paiement unique)", price: String(SINGLE.price), priceCurrency: "EUR" },
-            ...PAID_PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} (par mois)`, price: String(p.monthly), priceCurrency: "EUR" })),
-          ] },
+        appLd("Vigenia crée ta boutique Shopify avec l'IA en 3 minutes : nom, design, textes, photos et fiche produit."),
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HOME_FAQ.slice(0, 5).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       ]) }} />
       {/* Accueil raccourci (30 nov.) : titre et création, démo, 3 étapes, boutiques, avis réels, questions. */}

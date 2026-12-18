@@ -6,7 +6,7 @@ import { safeEqual } from "@/lib/server/crypto";
 import { env } from "@/lib/server/env";
 import { sendOfferReminders } from "@/lib/server/offer-reminders";
 import { syncFromStripe } from "@/lib/server/billing";
-import { accessToken, dailyOrders, dailySessions, shopInfo } from "@/lib/server/shopify";
+import { accessToken, dailyOrders, shopInfo } from "@/lib/server/shopify";
 import { db, must } from "@/lib/server/supabase";
 import type { StorePlan } from "@/lib/store-schema";
 
@@ -28,7 +28,10 @@ export async function GET(req: Request) {
     if (!conn || conn.status !== "active" || !conn.access_token_encrypted) continue;
     try {
       const token = await accessToken(conn);
-      const [orders, sessions] = await Promise.all([dailyOrders(conn.shop_domain, token, 30), dailySessions(conn.shop_domain, token, 30)]);
+      // Plus de visites via ShopifyQL : ce champ exige l'accès de niveau 2 aux données clients, que l'app ne demande pas.
+      // Chaque appel était refusé et comptait dans le taux d'erreurs GraphQL de l'app (Dev Dashboard Shopify).
+      const orders = await dailyOrders(conn.shop_domain, token, 30).catch((e) => { console.warn("Commandes Shopify indisponibles :", (e as Error).message); return new Map<string, { orders: number; revenue: number }>(); });
+      const sessions = new Map<string, number>();
       const days = new Set([...orders.keys(), ...sessions.keys()]);
       const rows = [...days].map((date) => ({ store_id: s.id, date, sessions: sessions.get(date) ?? 0, orders: orders.get(date)?.orders ?? 0, revenue_cents: orders.get(date)?.revenue ?? 0 }));
       if (rows.length) await db().from("metrics_daily").upsert(rows, { onConflict: "store_id,date" });

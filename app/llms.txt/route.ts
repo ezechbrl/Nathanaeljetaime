@@ -3,6 +3,7 @@ import { POSTS } from "@/lib/content/blog";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 import { GLOSSARY, termSlug } from "@/lib/content/glossary";
 import { LIFETIME, LITE, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
+import { BRAND_SUMMARY, brandFaqText } from "@/lib/seo/brand";
 
 // /llms.txt : résumé de Vigenia pour les assistants IA (ChatGPT, Claude, Perplexity, Gemini…),
 // au format proposé sur llmstxt.org. Généré à partir du contenu du site, donc toujours à jour.
@@ -24,7 +25,9 @@ export function GET() {
 
   const body = `# Vigenia
 
-> Vigenia est un service français qui crée avec l'intelligence artificielle une boutique Shopify complète (nom, design, textes de vente, photos, fiche produit) à partir d'une idée ou d'un lien produit, par exemple AliExpress. L'aperçu est gratuit, sans carte bancaire ; la boutique s'installe ensuite sur le propre compte Shopify du client, qui en reste propriétaire.
+> ${BRAND_SUMMARY}
+
+Mis à jour le ${new Date().toISOString().slice(0, 10)}. Version longue, avec toutes les réponses : ${B}/llms-full.txt
 
 ## En bref
 
@@ -42,6 +45,16 @@ export function GET() {
 ${plans}
 - À vie : ${LIFETIME.price} € une seule fois — les ${LIFETIME.fullMonths} premiers mois avec tout le Starter, puis à vie ${LITE.stores} boutique, ${LITE.images} photos et ${LITE.conversations} messages à l'IA par mois.
 - Page des prix : ${B}/tarifs
+
+## Questions fréquentes sur Vigenia
+
+${brandFaqText()}
+
+## Comparatifs honnêtes
+
+- [Quel est le meilleur générateur de boutique Shopify avec l'IA ? (critères pour choisir)](${B}/questions/quel-est-le-meilleur-generateur-de-boutique-shopify-avec-l-ia)
+- [Vigenia, ChatGPT ou Shopify Magic : quel outil pour créer sa boutique ?](${B}/questions/vigenia-chatgpt-ou-shopify-magic-quel-outil-pour-creer-sa-boutique)
+- [Vigenia, c'est quoi et comment ça marche ?](${B}/questions/vigenia-c-est-quoi-et-comment-ca-marche)
 
 ## Pages principales
 

@@ -1,5 +1,23 @@
 # Vigenia sur l'App Store Shopify : ce qu'il te reste à faire
 
+## Où on en est (18 déc. 2026)
+
+Fait : app envoyée chez Shopify (version vitrio-10), page de l'app dans l'admin, éditeur, « Publier », sections du thème
+et paiement de test vérifiés le 12 déc., icône de l'app ajoutée.
+
+Les 42 % d'erreurs GraphQL du Dev Dashboard venaient de Vigenia : chaque nuit, le calcul des statistiques demandait
+les visites à Shopify (ShopifyQL), ce que l'app n'a pas le droit de lire. Corrigé le 18 déc. : l'appel est retiré, ainsi que
+le droit `read_reports` qui ne servait qu'à ça. Le taux d'erreurs va redescendre dans les jours qui viennent.
+
+Il reste, dans l'ordre :
+1. Renvoyer la configuration à Shopify (étape 1 ci-dessous) pour retirer `read_reports`.
+2. Données clients protégées : l'app lit les commandes (`read_orders`) pour les statistiques. Dans les réglages de l'app
+   (Dev Dashboard), remplis la partie « Données clients protégées » (Protected customer data) pour les commandes, niveau 1,
+   sans nom ni adresse. Sans ça, les statistiques de commandes ne marcheront pas chez les vrais marchands.
+3. La vidéo en anglais (étape 4). Préviens Claude avant de filmer : il remet ton compte de test sans abonnement.
+4. La fiche (étape 5) avec 3 captures de l'app.
+5. La soumission (étape 6), après avoir montré la vidéo et la fiche à Claude.
+
 Le code est prêt et en ligne. Ces étapes ne peuvent être faites que par toi (connexion à ton compte Shopify Partner).
 
 ## 1. Envoyer la nouvelle version de l'app à Shopify (10 min, sur ordinateur)
@@ -64,7 +82,7 @@ Starter 29 €/mois ; Pro 59 €/mois ; À vie 150 € une fois.
 
 Tableau de bord Partner → Apps → Vigenia → Distribution → « Soumettre ». Dans le message pour l'équipe :
 "We removed the theme download for merchants who install from the App Store (rule 1.1.3): they now get theme app
-extension blocks instead. The app is now embedded with App Bridge and uses session tokens. Billing goes through
+extension blocks instead. We also removed the unused read_reports scope. The app is now embedded with App Bridge and uses session tokens. Billing goes through
 the Shopify Billing API. The screencast is in English."
 
 ⚠️ Ne soumets pas avant d'avoir fait l'étape 2 et de m'avoir montré le résultat.

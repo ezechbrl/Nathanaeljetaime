@@ -2,6 +2,7 @@ import { QUESTIONS, questionSlug } from "@/lib/content/questions";
 import { POSTS, postFaq } from "@/lib/content/blog";
 import { GLOSSARY, termSlug } from "@/lib/content/glossary";
 import { LIFETIME, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
+import { BRAND_SUMMARY, brandFaqText } from "@/lib/seo/brand";
 
 // /llms-full.txt : version longue de /llms.txt pour les assistants IA. Chaque page y figure avec sa réponse
 // directe, ses étapes et ses conseils, pour qu'une IA puisse citer la bonne page sans tout parcourir.
@@ -25,9 +26,13 @@ export function GET() {
 
   const body = `# Vigenia — contenu complet
 
-> Vigenia est un service français qui crée avec l'intelligence artificielle une boutique Shopify complète (nom, design, textes de vente, photos, fiche produit, pages pratiques) à partir d'une idée ou d'un lien produit. Aperçu gratuit, sans carte bancaire ; installation sur le propre compte Shopify du client, qui en reste propriétaire. Prix : Ma boutique ${SINGLE.price} € une fois, ${plans}, À vie ${LIFETIME.price} € une fois. L'abonnement Shopify n'est pas inclus et aucun chiffre de ventes n'est garanti.
+> ${BRAND_SUMMARY} Prix : Ma boutique ${SINGLE.price} € une fois, ${plans}, À vie ${LIFETIME.price} € une fois. L'abonnement Shopify n'est pas inclus et aucun chiffre de ventes n'est garanti.
 
-Version courte : ${B}/llms.txt
+Mis à jour le ${new Date().toISOString().slice(0, 10)}. Version courte : ${B}/llms.txt
+
+## Questions fréquentes sur Vigenia
+
+${brandFaqText()}
 
 ## Questions et réponses
 

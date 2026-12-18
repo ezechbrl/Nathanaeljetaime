@@ -34,7 +34,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
   const t = find(slug);
   if (!t) notFound();
   const related = (t.related ?? []).map((r) => GLOSSARY.find((x) => x.term === r)).filter(Boolean) as typeof GLOSSARY;
-  const ld = { "@context": "https://schema.org", "@type": "DefinedTerm", name: t.term, description: t.def, inDefinedTermSet: "https://vigenia.com/lexique" };
+  const ld = { "@context": "https://schema.org", "@type": "DefinedTerm", name: t.term, description: t.def, url: `https://vigenia.com/lexique/${slug}`, inLanguage: "fr-FR", inDefinedTermSet: { "@type": "DefinedTermSet", "@id": "https://vigenia.com/lexique", name: "Lexique de l'e-commerce Vigenia", url: "https://vigenia.com/lexique" } };
   const faqLd = t.faq?.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
   return (
     <>
