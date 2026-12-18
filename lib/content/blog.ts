@@ -1156,6 +1156,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/peut-on-vendre-des-produits-de-marque-en-dropshipping", label: "Peut-on vendre des produits de marque ?" },
       { href: "/questions/comment-fermer-definitivement-sa-boutique-shopify", label: "Fermer définitivement sa boutique Shopify" },
       { href: "/questions/comment-sauvegarder-sa-boutique-shopify", label: "Sauvegarder sa boutique Shopify" },
+      { href: "/questions/shopify-est-il-fiable", label: "Shopify est-il fiable ?" },
+      { href: "/questions/comment-choisir-son-forfait-shopify", label: "Choisir son forfait Shopify" },
+      { href: "/questions/comment-vendre-dans-plusieurs-pays-avec-shopify", label: "Vendre dans plusieurs pays avec Shopify" },
     ],
     sections: [
       { paragraphs: [
@@ -1233,6 +1236,7 @@ export const POSTS: BlogPost[] = [
         "À qui appartiennent la boutique et les clients ? À toi : ta marque, tes produits, la liste de tes clients et tes commandes. Tu peux les exporter en fichiers CSV depuis l'administration, par exemple pour les garder ou changer de solution.",
         "Peut-on vendre des services avec Shopify ? Oui : un cours, une séance ou une prestation se vendent comme un produit sans livraison, en indiquant qu'il ne s'agit pas d'un produit physique. Pour des rendez-vous avec un calendrier, ajoute une application de réservation.",
         "Shopify garde-t-il ma boutique si j'arrête ? Oui, pendant deux ans après la désactivation : tu peux la réactiver dans ce délai en choisissant une formule. Fais tout de même un export de tes données avant de partir.",
+        "Shopify est-il fiable et sécurisé ? C'est une grande entreprise cotée en bourse, dont les paiements respectent la norme PCI DSS et qui fournit un certificat SSL à chaque boutique. Protège aussi ton compte avec la double authentification.",
       ] },
       { heading: "Créer ta boutique Shopify plus vite avec Vigenia", paragraphs: [
         "L'étape la plus longue, c'est souvent de transformer une boutique vide en boutique qui donne envie d'acheter. Vigenia crée ta boutique Shopify avec l'IA : nom, design, textes, photos et fiche produit, à partir de ton idée ou du lien de ton produit. L'aperçu est gratuit sur vigenia.com.",
@@ -2775,6 +2779,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-ajouter-des-filtres-sur-sa-boutique-shopify", label: "Ajouter des filtres sur sa boutique" },
       { href: "/questions/comment-mettre-sa-boutique-shopify-en-pause", label: "Mettre sa boutique Shopify en pause" },
       { href: "/questions/comment-mettre-a-jour-son-theme-shopify", label: "Mettre à jour son thème Shopify" },
+      { href: "/questions/comment-choisir-son-forfait-shopify", label: "Choisir son forfait Shopify" },
     ],
     sections: [
       { paragraphs: [
@@ -2884,6 +2889,7 @@ export const POSTS: BlogPost[] = [
         "Vendre à l'étranger coûte-t-il plus cher sur Shopify ? L'abonnement ne change pas, mais d'autres frais apparaissent souvent : conversion quand le client paie dans une autre devise, livraison internationale plus chère et, hors de l'Union européenne, droits de douane à annoncer clairement avant l'achat.",
         "Peut-on se faire rembourser son abonnement Shopify ? Non : Shopify applique une politique stricte de non-remboursement de ses abonnements. Profite de la période d'essai pour vérifier que l'outil te convient avant de t'engager.",
         "Les mises à jour du thème sont-elles payantes ? Pour un thème installé depuis la boutique de thèmes officielle, la mise à jour se fait depuis la page Thèmes, sans racheter le thème. Vérifie les conditions de ton thème sur sa fiche, et les tarifs à jour de Shopify sur son site officiel.",
+        "Faut-il prendre la formule Shopify la plus complète dès le départ ? Rarement : commence par celle qui couvre tes besoins de lancement, et compare plus tard abonnement et frais de paiement avec tes vrais chiffres de ventes avant de monter en gamme.",
       ] },
       { heading: "Garder un budget de départ raisonnable", paragraphs: [
           "Commence avec la formule de base payée au mois, un thème gratuit, peu d'applications et un seul produit bien présenté. Trouve tes premiers clients avec des vidéos gratuites avant de payer de la publicité. Et calcule ta marge avec tous les frais avant de fixer ton prix.",

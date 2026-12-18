@@ -3033,6 +3033,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 01:41",
+      "type": "seo-top10",
+      "priority": [
+        "combien coûte shopify → /blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify → /questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi → /blog/shopify-c-est-quoi",
+        "shopify gratuit → /questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix → /questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce → /questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy → /questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "alternative shopify → /questions/quelles-alternatives-a-shopify",
+        "produit gagnant → /questions/c-est-quoi-un-produit-gagnant-en-e-commerce"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/shopify-est-il-fiable",
+        "/questions/quelles-erreurs-eviter-quand-on-cree-sa-boutique-shopify",
+        "/questions/que-faire-si-son-compte-shopify-est-suspendu",
+        "/questions/comment-choisir-son-forfait-shopify",
+        "/questions/comment-vendre-dans-plusieurs-pays-avec-shopify"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
