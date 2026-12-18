@@ -3044,6 +3044,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-tester-deux-versions-de-sa-fiche-produit", label: "Tester deux versions de sa fiche produit" },
       { href: "/questions/quels-mots-eviter-dans-une-fiche-produit", label: "Mots à éviter dans une fiche produit" },
       { href: "/questions/comment-ajouter-des-elements-de-reassurance-sur-une-fiche-produit", label: "Éléments de réassurance sur une fiche produit" },
+      { href: "/questions/comment-mettre-en-avant-les-benefices-d-un-produit-dans-sa-fiche", label: "Mettre en avant les bénéfices d'un produit" },
+      { href: "/questions/comment-vendre-un-produit-qui-n-a-pas-encore-d-avis", label: "Vendre un produit sans avis" },
+      { href: "/questions/comment-ecrire-une-fiche-produit-pour-un-cadeau", label: "Fiche produit pour un cadeau" },
     ],
     sections: [
       { paragraphs: ["En résumé : une fiche produit qui convertit montre dès le premier écran une photo en situation, un titre clair, le prix, le bénéfice principal et le bouton d'achat. Juste dessous, elle rassure (livraison, retours, paiement), puis elle explique, prouve et répond aux hésitations avant qu'elles fassent partir le client.", "Sur mobile, ton client décide en quelques secondes s'il continue à défiler. Tout ce qui compte doit donc tenir dans le premier écran."] },
@@ -3092,6 +3095,8 @@ export const POSTS: BlogPost[] = [
         "Faut-il mettre des emojis dans une fiche produit ? Avec modération : un ou deux peuvent aérer une liste de bénéfices pour un public jeune, mais ils ne remplacent jamais une information. Évite-les dans le titre du produit, où ils gênent la lecture, et garde le même usage sur toutes tes fiches.",
         "Peut-on s'inspirer de la fiche produit d'un concurrent ? Pour la structure, oui : titre, photos, bénéfices, FAQ et réassurance se retrouvent sur beaucoup de boutiques. Les phrases, les photos et les idées précises, en revanche, ne se reprennent pas : écris à partir de ton échantillon et des questions de tes propres clients.",
         "Comment savoir si une nouvelle version de fiche vend mieux ? Change un seul élément, puis compare le taux de conversion de la fiche sur des périodes comparables, ou avec une application de test A/B. Attends assez de visites avant de conclure.",
+        "Comment rédiger une fiche produit qui parle des bénéfices sans exagérer ? Pars de chaque caractéristique réelle, demande-toi ce qu'elle change pour le client, et garde seulement les bénéfices que tu peux prouver par une photo, une mesure ou l'avis d'un vrai client.",
+        "Faut-il adapter sa fiche produit avant les fêtes ? Ajoute un paragraphe pour ceux qui offrent, une photo du produit prêt à offrir et une date limite de commande réaliste, que tu retires une fois passée.",
       ] },
     ],
   },

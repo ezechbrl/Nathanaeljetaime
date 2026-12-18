@@ -3222,6 +3222,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 09:39",
+      "type": "seo-top10",
+      "priority": [
+        "importer avis aliexpress shopify → /questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store → /questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit → /generateur-fiche-produit",
+        "générateur fiche produit ia → /generateur-fiche-produit",
+        "fiche produit shopify → /questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit → /blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit → /blog/fiche-produit-qui-convertit",
+        "description produit ia → /questions/l-ia-peut-elle-ecrire-mes-fiches-produit"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-mettre-en-avant-les-benefices-d-un-produit-dans-sa-fiche",
+        "/questions/comment-ecrire-une-fiche-produit-pour-un-cadeau",
+        "/questions/comment-creer-la-page-d-accueil-d-une-boutique-a-un-seul-produit",
+        "/questions/comment-ecrire-une-fiche-produit-pour-des-vetements",
+        "/questions/comment-vendre-un-produit-qui-n-a-pas-encore-d-avis"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
