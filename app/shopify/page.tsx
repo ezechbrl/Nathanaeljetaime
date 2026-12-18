@@ -215,14 +215,12 @@ export default function ShopifyApp() {
           <p className="flex items-center gap-2 text-fg-muted"><CircleCheck className="h-5 w-5 text-[#3dff9a]" />Tu as l&apos;offre « À vie ».</p>
         ) : (
           <div className="grid gap-3 sm:grid-cols-3">
-            {starter && <Offer name="Starter" price={starter.monthly} unit="/mois" sub={`ou ${starter.yearly} €/an`}
-              perks={["Boutiques illimitées", `${parseInt(starter.limits.images)} photos / mois`, `${parseInt(starter.limits.conversations)} messages IA / mois`]}
-              onMonth={() => go("pro-m", { action: "subscribe", plan: "pro", interval: "month" })}
-              onYear={() => go("pro-y", { action: "subscribe", plan: "pro", interval: "year" })} busy={!!busy} featured />}
-            {pro && <Offer name="Pro" price={pro.monthly} unit="/mois" sub={`ou ${pro.yearly} €/an`}
+            {starter && <Offer name="Starter" price={starter.monthly} unit="/mois" sub="Sans engagement"
+              perks={["1 boutique Shopify, créations illimitées", `${parseInt(starter.limits.images)} photos / mois`, `${parseInt(starter.limits.conversations)} messages IA / mois`]}
+              onMonth={() => go("pro-m", { action: "subscribe", plan: "pro", interval: "month" })} busy={!!busy} featured />}
+            {pro && <Offer name="Pro" price={pro.monthly} unit="/mois" sub="Sans engagement"
               perks={["3 boutiques Shopify", `${parseInt(pro.limits.images)} photos / mois`, `${parseInt(pro.limits.conversations)} messages IA / mois`]}
-              onMonth={() => go("ag-m", { action: "subscribe", plan: "agency", interval: "month" })}
-              onYear={() => go("ag-y", { action: "subscribe", plan: "agency", interval: "year" })} busy={!!busy} />}
+              onMonth={() => go("ag-m", { action: "subscribe", plan: "agency", interval: "month" })} busy={!!busy} />}
             <div className="flex flex-col rounded-ctl border border-white/[0.08] bg-white/[0.02] p-4">
               <p className="font-medium">À vie</p>
               <p className="mt-1"><span className="font-display text-2xl">{LIFETIME.price} €</span></p>
@@ -295,17 +293,15 @@ function Perks({ items }: { items: string[] }) {
   );
 }
 
-function Offer({ name, price, unit, sub, perks, onMonth, onYear, busy, featured }: { name: string; price: number; unit: string; sub: string; perks: string[]; onMonth: () => void; onYear: () => void; busy: boolean; featured?: boolean }) {
+// Abonnements au mois seulement, comme sur le site (pas de prix annuel), pour que la fiche App Store corresponde à l'app.
+function Offer({ name, price, unit, sub, perks, onMonth, busy, featured }: { name: string; price: number; unit: string; sub: string; perks: string[]; onMonth: () => void; busy: boolean; featured?: boolean }) {
   return (
     <div className={cn("flex flex-col rounded-ctl border p-4", featured ? "border-[#14b886]/50 bg-[#14b886]/[0.06]" : "border-white/[0.08] bg-white/[0.02]")}>
       <p className="font-medium">{name}</p>
       <p className="mt-1"><span className="font-display text-2xl">{price} €</span><span className="text-sm text-fg-muted">{unit}</span></p>
       <p className="text-xs text-fg-muted">{sub}</p>
       <Perks items={perks} />
-      <div className="mt-auto flex gap-2">
-        <Button size="sm" className="flex-1" disabled={busy} onClick={onMonth}>Mensuel</Button>
-        <Button size="sm" variant="secondary" className="flex-1" disabled={busy} onClick={onYear}>Annuel</Button>
-      </div>
+      <Button size="sm" className="mt-auto w-full" disabled={busy} onClick={onMonth}>Choisir</Button>
     </div>
   );
 }
