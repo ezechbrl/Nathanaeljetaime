@@ -1,0 +1,77 @@
+import { QUESTIONS, QUESTION_CATS, questionSlug } from "@/lib/content/questions";
+import { POSTS } from "@/lib/content/blog";
+import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
+import { GLOSSARY, termSlug } from "@/lib/content/glossary";
+import { LIFETIME, LITE, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
+
+// /llms.txt : résumé de Vigenia pour les assistants IA (ChatGPT, Claude, Perplexity, Gemini…),
+// au format proposé sur llmstxt.org. Généré à partir du contenu du site, donc toujours à jour.
+export const dynamic = "force-static";
+
+const B = "https://vigenia.com";
+
+export function GET() {
+  const plans = PAID_PLANS.map((p) => `- ${p.name} : ${p.monthly} € par mois, sans engagement. ${p.tagline}`).join("\n");
+  const cats = [...QUESTION_CATS, ...Array.from(new Set(QUESTIONS.map((q) => q.cat))).filter((c) => !(QUESTION_CATS as readonly string[]).includes(c))];
+  const questions = cats
+    .map((c) => {
+      const list = QUESTIONS.filter((q) => q.cat === c);
+      if (!list.length) return "";
+      return `### ${c}\n\n` + list.map((q) => `- [${q.q}](${B}/questions/${questionSlug(q.q)})`).join("\n");
+    })
+    .filter(Boolean)
+    .join("\n\n");
+
+  const body = `# Vigenia
+
+> Vigenia est un service français qui crée avec l'intelligence artificielle une boutique Shopify complète (nom, design, textes de vente, photos, fiche produit) à partir d'une idée ou d'un lien produit, par exemple AliExpress. L'aperçu est gratuit, sans carte bancaire ; la boutique s'installe ensuite sur le propre compte Shopify du client, qui en reste propriétaire.
+
+## En bref
+
+- Site : ${B}
+- Langue : français (boutiques possibles dans d'autres langues)
+- Pour qui : débutants qui veulent lancer une boutique en ligne ou une boutique de dropshipping sans savoir coder, et vendeurs Shopify qui veulent aller plus vite.
+- Fonctionnement : 1) on décrit son idée ou on colle un lien produit ; 2) l'IA étudie le produit et crée la boutique (textes, photos, design, pages) en quelques minutes ; 3) on relit l'aperçu gratuit, on modifie ce qu'on veut, puis on installe la boutique dans son compte Shopify en deux étapes guidées.
+- Ce qui n'est pas inclus : l'abonnement Shopify (tarifs sur le site officiel de Shopify), le produit lui-même, la publicité. Vigenia ne garantit aucun chiffre de ventes : les ventes dépendent du produit, du prix et du travail pour faire connaître la boutique.
+- Contact : ${B}/contact — parler directement au créateur : ${B}/parler-au-createur
+
+## Prix (en euros, TTC)
+
+- Aperçu de la boutique : gratuit, sans carte bancaire.
+- Ma boutique : ${SINGLE.price} € une seule fois — une boutique complète, à garder pour toujours, sans abonnement.
+${plans}
+- À vie : ${LIFETIME.price} € une seule fois — les ${LIFETIME.fullMonths} premiers mois avec tout le Starter, puis à vie ${LITE.stores} boutique, ${LITE.images} photos et ${LITE.conversations} messages à l'IA par mois.
+- Page des prix : ${B}/tarifs
+
+## Pages principales
+
+- [Créer sa boutique avec l'IA (aperçu gratuit)](${B}/quiz)
+- [Générateur de boutique Shopify](${B}/generateur-boutique-shopify)
+- [Créer une boutique de dropshipping](${B}/creer-boutique-dropshipping)
+- [Boutique Shopify clé en main](${B}/boutique-shopify-cle-en-main)
+- [Générateur de fiche produit](${B}/generateur-fiche-produit)
+- [Photos produit créées par l'IA](${B}/creer-photos-produit-ia)
+- [Refonte de boutique Shopify](${B}/refonte-boutique-shopify)
+- [Exemples de boutiques](${B}/exemples)
+- [Idées de produits à vendre](${B}/idees-produits)
+- [Prix](${B}/tarifs)
+
+## Outils gratuits
+
+${FREE_TOOL_PAGES.map((t) => `- [${t.title}](${B}/outils-gratuits/${t.slug})`).join("\n")}
+
+## Guides
+
+${POSTS.map((p) => `- [${p.title}](${B}/blog/${p.slug})`).join("\n")}
+
+## Questions et réponses
+
+${questions}
+
+## Lexique de l'e-commerce
+
+${GLOSSARY.map((t) => `- [${t.term}](${B}/lexique/${termSlug(t.term)})`).join("\n")}
+`;
+
+  return new Response(body, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
+}
