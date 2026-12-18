@@ -3249,6 +3249,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 12:40",
+      "type": "seo-top10",
+      "priority": [
+        "générateur description produit → /outils-gratuits/generateur-description-produit",
+        "photos produit ia → /creer-photos-produit-ia",
+        "créer des photos produit avec l'ia → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit → /questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia → /creer-photos-produit-ia",
+        "visuels publicitaires ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia → /questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique → /outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne → /blog/trouver-nom-boutique-en-ligne",
+        "idée nom boutique en ligne → /blog/trouver-nom-boutique-en-ligne"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-ecrire-un-prompt-pour-une-photo-produit-avec-l-ia",
+        "/questions/comment-trouver-le-nom-d-un-produit",
+        "/questions/comment-creer-un-mockup-de-produit",
+        "/questions/comment-garder-un-style-coherent-sur-toutes-ses-photos-produit",
+        "/questions/comment-preparer-sa-boutique-en-ligne-pour-les-soldes-d-hiver"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

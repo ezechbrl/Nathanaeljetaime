@@ -1987,6 +1987,8 @@ export const POSTS: BlogPost[] = [
       { href: "/lexique/marque", label: "Marque : définition" },
       { href: "/questions/comment-ecrire-la-bio-instagram-de-sa-boutique", label: "Écrire la bio Instagram de sa boutique" },
       { href: "/questions/comment-verifier-si-un-nom-de-boutique-est-deja-pris", label: "Vérifier si un nom de boutique est déjà pris" },
+      { href: "/questions/comment-trouver-le-nom-d-un-produit", label: "Trouver le nom d'un produit" },
+      { href: "/questions/comment-creer-un-mockup-de-produit", label: "Créer un mockup de produit" },
     ],
     sections: [
       { paragraphs: [
@@ -2059,6 +2061,8 @@ export const POSTS: BlogPost[] = [
         "Peut-on mettre un chiffre dans le nom de sa boutique ? Oui, mais il pose une question chaque fois qu'on le dit à voix haute : faut-il l'écrire en chiffres ou en lettres ? Si le chiffre fait vraiment partie de ton identité, réserve si possible les deux écritures, pour le nom de domaine comme pour tes comptes sur les réseaux.",
         "Peut-on prendre le même nom qu'une boutique qui vend tout autre chose ? Parfois : une marque déposée est protégée pour certaines catégories de produits, mais les marques très connues bénéficient d'une protection plus large, et toute confusion est à éviter. Vérifie dans la base des marques de l'INPI avant de te décider.",
         "Où vérifier qu'un nom n'est pas déjà une marque ? Dans la base gratuite de l'INPI, sur data.inpi.fr, en cherchant aussi les orthographes proches. Complète avec l'annuaire des entreprises et une recherche sur Google avant de valider ton choix.",
+        "Faut-il trouver aussi un nom pour chaque produit ? Pas obligatoirement : un titre descriptif suffit souvent. Un nom de modèle court aide surtout pour un produit phare que tu montres en vidéo ou en publicité.",
+        "Comment trouver une idée de nom quand on vend des créations imprimées ? Pars de ton univers graphique et de ton style plutôt que du support (t-shirt, mug), qui peut changer. Montre ensuite le nom sur un mockup pour voir s'il fonctionne.",
       ] },
       { heading: "Avec Vigenia", paragraphs: ["Quand tu crées ta boutique avec Vigenia, l'IA te propose un nom de marque adapté à ton produit, avec ton accroche et tes couleurs. Tu peux le garder, le modifier ou en demander d'autres. L'aperçu de ta boutique est gratuit sur vigenia.com : c'est un bon moyen de voir ton nom « en vrai » avant de te décider."] },
     ],

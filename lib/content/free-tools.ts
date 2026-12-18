@@ -36,6 +36,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Le générateur de nom de boutique fonctionne-t-il sur téléphone ?", a: "Oui, il s'utilise directement dans le navigateur de ton téléphone, sans application à installer. Note les noms qui te plaisent au fur et à mesure, pour les comparer ensuite au calme." },
       { q: "Peut-on utiliser le générateur pour trouver le nom d'un produit ?", a: "Tu peux essayer en décrivant le produit dans « Ce que tu vends » : les propositions serviront de pistes pour nommer un produit ou une gamme. Vérifie-les ensuite comme un nom de boutique : prononciation, sens et marques existantes." },
       { q: "Les noms proposés par le générateur sont-ils forcément libres ?", a: "Non : le générateur ne vérifie ni les marques déposées ni les entreprises existantes. Avant de choisir, contrôle chaque nom dans la base de l'INPI, l'annuaire des entreprises et chez un vendeur de noms de domaine." },
+      { q: "Peut-on utiliser le même nom pour la boutique et pour son produit phare ?", a: "Oui, c'est fréquent pour une boutique à un seul produit. Si tu prévois d'ajouter d'autres produits, garde un nom de boutique plus large et donne au produit un nom de modèle à part." },
     ],
     guide: [
       { h: "Ce que fait le générateur de nom de boutique", p: "Tu décris ce que tu vends et l'ambiance voulue ; l'IA propose 8 noms courts, faciles à dire et à écrire. Tu peux relancer pour d'autres idées, dans la limite de 5 essais par jour sur l'ensemble des outils gratuits." },
@@ -97,6 +98,7 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Le générateur de description produit garde-t-il mes chiffres exacts ?", a: "Il s'appuie sur ce que tu colles, mais relis toujours les valeurs : une IA peut arrondir ou mal recopier un chiffre. Pour les mesures et les capacités, garde une liste séparée que tu remplis toi-même." },
       { q: "Peut-on générer une description à partir d'une photo ou d'un lien ?", a: "Non : ce générateur part uniquement du nom et des caractéristiques que tu écris. Si tu as le lien de la page du produit chez ton fournisseur, c'est le générateur de fiche produit qui saura l'utiliser." },
       { q: "La description générée peut-elle contenir des promesses à retirer ?", a: "C'est possible : relis-la et supprime tout ce que tu ne peux pas prouver, comme un bienfait pour la santé ou un argument écologique vague, avant de la coller dans ta fiche." },
+      { q: "Le générateur de description produit convient-il à un produit cadeau ?", a: "Oui : précise dans les caractéristiques pour qui le produit est un bon cadeau et à quelle occasion. Ajoute ensuite toi-même la date limite de commande et l'option d'emballage si tu en proposes." },
     ],
     guide: [
       { h: "Ce que fait le générateur de description produit", p: "Tu donnes le nom de ton produit et ses caractéristiques ; l'IA écrit une accroche d'une ou deux phrases qui dit ce que le produit change, puis 3 à 5 bénéfices en liste. Le bouton « Copier le HTML pour Shopify » garde cette mise en forme : tu la colles dans le champ Description de ton produit, en affichage du code." },
