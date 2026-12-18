@@ -3195,6 +3195,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 07:40",
+      "type": "seo-top10",
+      "priority": [
+        "créer une boutique dropshipping → /creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify → /creer-boutique-dropshipping",
+        "lancer une boutique dropshipping → /blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping → /questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant → /blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi → /blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable → /questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia → /questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify → /questions/peut-on-faire-du-dropshipping-avec-aliexpress",
+        "importer un produit aliexpress sur shopify → /questions/comment-importer-un-produit-aliexpress-sur-shopify"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quelles-applications-shopify-utiliser-pour-le-dropshipping",
+        "/questions/comment-ajouter-une-page-de-suivi-de-commande-sur-sa-boutique-shopify",
+        "/questions/comment-gerer-une-commande-avec-plusieurs-fournisseurs-en-dropshipping",
+        "/questions/comment-gerer-sa-tresorerie-en-dropshipping",
+        "/questions/comment-preparer-sa-boutique-de-dropshipping-pour-le-nouvel-an-chinois"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

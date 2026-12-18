@@ -1771,6 +1771,7 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/dropshipping-ou-stock-que-choisir-pour-debuter", label: "Dropshipping ou stock : que choisir" },
       { href: "/questions/comment-savoir-si-un-vendeur-aliexpress-est-fiable", label: "Savoir si un vendeur AliExpress est fiable" },
       { href: "/questions/comment-utiliser-dsers-avec-shopify", label: "Utiliser DSers avec Shopify" },
+      { href: "/questions/comment-gerer-une-commande-avec-plusieurs-fournisseurs-en-dropshipping", label: "Commande avec plusieurs fournisseurs" },
     ],
     sections: [
       { paragraphs: [
@@ -1870,6 +1871,7 @@ export const POSTS: BlogPost[] = [
           "Le dropshipping est-il autorisé sur Shopify ? Oui, Shopify l'autorise et propose des applications pour ça ; ce sont tes produits et tes pratiques qui doivent respecter les règles.",
         "Le dropshipping est-il une arnaque ? Non, c'est un mode de vente légal. Ce qui pose problème, ce sont certaines pratiques : délais cachés, produits médiocres vendus très cher, formations qui promettent des gains rapides. Une boutique honnête annonce ses vrais délais, décrit fidèlement le produit et répond à ses clients.",
         "Qui choisit le fournisseur en dropshipping ? Toi : tu compares les vendeurs, tu testes leur produit avec un échantillon et tu restes responsable de ce choix face à tes clients.",
+        "Qui expédie quand une commande contient des produits de plusieurs fournisseurs ? Chaque fournisseur envoie ses propres articles : le client reçoit alors plusieurs colis, chacun avec son numéro de suivi.",
       ] },
     ],
   },
@@ -2424,6 +2426,9 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-faire-des-videos-produit-sans-montrer-son-visage", label: "Vidéos produit sans montrer son visage" },
       { href: "/questions/comment-repondre-aux-commentaires-sous-ses-publicites", label: "Répondre aux commentaires sous ses publicités" },
       { href: "/questions/comment-savoir-si-un-vendeur-aliexpress-est-fiable", label: "Savoir si un vendeur AliExpress est fiable" },
+      { href: "/questions/quelles-applications-shopify-utiliser-pour-le-dropshipping", label: "Applications Shopify pour le dropshipping" },
+      { href: "/questions/comment-gerer-sa-tresorerie-en-dropshipping", label: "Gérer sa trésorerie en dropshipping" },
+      { href: "/questions/comment-preparer-sa-boutique-de-dropshipping-pour-le-nouvel-an-chinois", label: "Dropshipping et Nouvel An chinois" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour lancer une boutique dropshipping, choisis un produit et un fournisseur fiable, crée une boutique claire centrée sur ce produit, prépare paiements, livraison et pages légales, puis fais venir tes premiers visiteurs avec des vidéos gratuites. Compte quelques semaines, et souvent plusieurs tests avant un produit qui marche.", "Le dropshipping, c'est vendre un produit sans le stocker : quand un client commande sur ta boutique, ton fournisseur l'expédie directement chez lui. C'est une façon accessible de démarrer, mais ce n'est pas de l'argent facile. Voici un plan réaliste sur 4 semaines pour un débutant."] },
@@ -2465,6 +2470,8 @@ export const POSTS: BlogPost[] = [
         "Peut-on lancer une boutique de dropshipping sans montrer son visage ? Oui. Beaucoup de vendeurs publient des vidéos où l'on voit seulement les mains et le produit en action.",
         "Que faire de l'échantillon commandé avant de lancer sa boutique ? Garde-le : il te sert à faire tes propres photos et vidéos, à répondre précisément aux questions des clients et à comparer chaque nouvelle livraison du fournisseur avec ce que tu as validé. S'il a servi, ne le revends pas comme neuf.",
         "Que faire des commentaires sous sa première publicité ? Lis-les chaque jour et réponds calmement aux questions, avec des faits : délai, taille, retours. Ne supprime que les insultes et le spam, et note les remarques qui reviennent pour améliorer ta fiche.",
+        "Quelle application installer en premier pour lancer sa boutique de dropshipping ? Celle qui relie Shopify à ton fournisseur. Attends d'avoir des commandes pour ajouter le reste, et note la fin de chaque essai gratuit.",
+        "Quand éviter de lancer sa boutique de dropshipping ? Juste avant le Nouvel An chinois, beaucoup de fournisseurs ferment : vérifie leurs dates et préviens tes clients si ton lancement tombe à ce moment-là.",
       ] },
       { heading: "Ce qu'il faut savoir avant de se lancer", paragraphs: ["Le dropshipping demande de la régularité : la plupart des gens testent plusieurs produits avant d'en trouver un qui se vend. En France, c'est une vraie activité commerciale : au-delà d'un petit test, il faut un statut (micro-entreprise par exemple) et respecter les règles de vente à distance. Si tu es mineur, renseigne-toi avec tes parents : leur accord et leur aide sont nécessaires."] },
     ],
