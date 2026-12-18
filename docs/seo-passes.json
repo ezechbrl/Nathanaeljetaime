@@ -3276,6 +3276,34 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 15:52",
+      "type": "seo-top10",
+      "priority": {
+        "créer un logo de boutique": "/blog/creer-logo-boutique-en-ligne",
+        "thème shopify": "/lexique/theme-shopify",
+        "meilleur thème shopify": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit": "/questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify": "/questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify": "/questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "ajouter des avis sur shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-savoir-quel-theme-utilise-une-boutique-shopify",
+        "/questions/comment-ajouter-une-section-sur-sa-boutique-shopify",
+        "/questions/comment-creer-une-page-sur-shopify",
+        "/questions/comment-personnaliser-la-page-404-de-sa-boutique-shopify",
+        "/questions/comment-ajouter-des-badges-sur-ses-produits-shopify",
+        "/questions/quelle-taille-d-image-utiliser-sur-shopify"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
