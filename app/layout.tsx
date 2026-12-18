@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify([
-            { "@context": "https://schema.org", "@type": "Organization", "@id": "https://vigenia.com/#org", name: site.name, alternateName: ["Vigenia.com", "Vigenia IA"], url: "https://vigenia.com", logo: "https://vigenia.com/brand/icon-512.png", image: "https://vigenia.com/brand/icon-512.png" },
+            { "@context": "https://schema.org", "@type": "Organization", "@id": "https://vigenia.com/#org", name: site.name, alternateName: ["Vigenia.com", "Vigenia IA"], url: "https://vigenia.com", logo: "https://vigenia.com/brand/icon-512.png", image: "https://vigenia.com/brand/icon-512.png", description: "Service français qui crée avec l'intelligence artificielle une boutique Shopify complète (nom, design, textes, photos, fiche produit) à partir d'une idée ou d'un lien produit, avec un aperçu gratuit et une installation sur le compte Shopify du client.", areaServed: { "@type": "Country", name: "France" }, knowsAbout: ["Shopify", "Création de boutique en ligne", "Dropshipping", "E-commerce", "Intelligence artificielle", "Fiche produit", "Photos produit"], contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: site.email, url: "https://vigenia.com/contact", availableLanguage: ["French"] } },
             { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://vigenia.com/#site", name: site.name, alternateName: "Vigenia.com", url: "https://vigenia.com", inLanguage: "fr-FR", publisher: { "@id": "https://vigenia.com/#org" } },
           ]) }}
         />

@@ -40,13 +40,21 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
     { "@type": "ListItem", position: 2, name: "Questions", item: "https://vigenia.com/questions" },
     { "@type": "ListItem", position: 3, name: x.q, item: `https://vigenia.com/questions/${slug}` },
   ] };
+  // Page et réponse courte repérables par les assistants vocaux et IA ; étapes en HowTo pour les questions « Comment… ».
+  const url = `https://vigenia.com/questions/${slug}`;
+  const pageLd = { "@context": "https://schema.org", "@type": "WebPage", "@id": url, url, name: x.q, description: x.a, inLanguage: "fr-FR", isPartOf: { "@id": "https://vigenia.com/#site" }, publisher: { "@id": "https://vigenia.com/#org" }, speakable: { "@type": "SpeakableSpecification", cssSelector: [".reponse-courte"] } };
+  const howLd = x.steps && x.steps.length > 1 && /^Comment /.test(x.q)
+    ? { "@context": "https://schema.org", "@type": "HowTo", name: x.q, description: x.a, inLanguage: "fr-FR", step: x.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s, text: s })) }
+    : null;
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageLd) }} />
+      {howLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howLd) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd) }} />
       <PageHero eyebrow={`Questions · ${x.cat}`} title={x.q} />
       <Container className="max-w-[760px]">
-        <div className="rounded-[18px] border border-[#3dff9a]/30 bg-[#3dff9a]/[0.05] p-5 text-[17px] leading-relaxed"><b>La réponse : </b>{x.a}</div>
+        <div className="reponse-courte rounded-[18px] border border-[#3dff9a]/30 bg-[#3dff9a]/[0.05] p-5 text-[17px] leading-relaxed"><b>La réponse : </b>{x.a}</div>
         {x.details && x.details.length > 0 && (
           <section className="mt-8 space-y-6 text-[16px] leading-relaxed text-fg-muted">
             {x.details.map((d) => (

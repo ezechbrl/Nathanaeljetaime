@@ -2,10 +2,17 @@ import type { MetadataRoute } from "next";
 
 const base = (process.env.NEXT_PUBLIC_APP_URL ?? "https://vigenia.com").replace(/\/$/, "");
 
+const PRIVATE = ["/app", "/api", "/ventes", "/dashboard", "/connexion", "/inscription", "/connecter-shopify", "/r/"];
+const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User"];
+
 // Pages publiques ouvertes aux moteurs de recherche ; l'espace client et l'API restent privés.
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/", disallow: ["/app", "/api", "/ventes", "/dashboard", "/connexion", "/inscription", "/connecter-shopify", "/r/"] },
+    rules: [
+      { userAgent: "*", allow: "/", disallow: PRIVATE },
+      // Robots des moteurs et assistants IA (ChatGPT, Claude, Perplexity, Gemini, Copilot, Apple) : bienvenus sur les pages publiques.
+      { userAgent: AI_BOTS, allow: ["/", "/llms.txt", "/llms-full.txt"], disallow: PRIVATE },
+    ],
     sitemap: `${base}/sitemap.xml`,
     host: base,
   };

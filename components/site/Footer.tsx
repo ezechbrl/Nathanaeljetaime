@@ -17,7 +17,7 @@ const COLUMNS: { title: string; desktopOnly?: boolean; links: FooterLink[] }[] =
   {
     title: site.name,
     desktopOnly: true,
-    links: [["/fondateurs", "Notre histoire"], ["/contact", "Contact"], ["/affiliation", "Devenir partenaire"]],
+    links: [["/questions/vigenia-c-est-quoi-et-comment-ca-marche", "Vigenia, c'est quoi ?"], ["/fondateurs", "Notre histoire"], ["/parler-au-createur", "Parler au créateur"], ["/contact", "Contact"], ["/affiliation", "Devenir partenaire"]],
   },
 ];
 
