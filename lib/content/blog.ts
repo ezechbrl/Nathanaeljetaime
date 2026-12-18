@@ -2955,6 +2955,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-passer-une-commande-test-sur-shopify", label: "Passer une commande test sur Shopify" },
       { href: "/questions/comment-creer-une-liste-d-attente-avant-d-ouvrir-sa-boutique", label: "Créer une liste d'attente avant l'ouverture" },
       { href: "/questions/comment-creer-une-adresse-e-mail-professionnelle-pour-sa-boutique", label: "Créer une adresse e-mail professionnelle" },
+      { href: "/questions/que-verifier-quand-on-recoit-sa-boutique-shopify-cle-en-main", label: "Que vérifier en recevant sa boutique clé en main" },
+      { href: "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir", label: "Boutique clé en main ou créer soi-même" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify qui vend, commence par le client et ce que tu lui promets, liste ses hésitations, construis ton offre, écris la fiche produit, et seulement ensuite choisis le design. Une fois la boutique ouverte, mesure chaque semaine et corrige un seul élément à la fois.", "La plupart des boutiques Shopify sont construites à l'envers : on choisit un thème, on remplit les blocs, puis on se demande à qui on vend. Résultat : des pages jolies qui ne convertissent pas. L'ordre ci-dessous part du client et finit par le design."] },
@@ -2994,6 +2996,7 @@ export const POSTS: BlogPost[] = [
         "Peut-on ajouter plusieurs produits d'un coup en créant sa boutique Shopify ? Oui : la page des produits permet d'importer un fichier CSV qui les contient tous, en partant du modèle fourni par Shopify. Pour un ou deux produits, la saisie à la main reste plus simple et évite les erreurs de format.",
         "Peut-on créer sa boutique Shopify à plusieurs ? Oui : un seul propriétaire ouvre la boutique, puis ajoute les autres comme utilisateurs, chacun avec ses propres identifiants, dans la limite prévue par sa formule. Fixez aussi, noir sur blanc, le rôle de chacun et le partage des bénéfices.",
         "Peut-on annoncer sa boutique avant d'avoir fini toutes les étapes ? Oui : laisse la boutique protégée par mot de passe et utilise la page d'attente pour recueillir des inscriptions. Tu préviens ensuite les inscrits le jour où tout est prêt.",
+        "Faut-il créer sa boutique Shopify soi-même ou la faire faire ? Les deux se font : seul, tu apprends chaque réglage ; avec un prestataire ou un générateur, tu gagnes du temps mais tu dois tout vérifier à la livraison, de la propriété du compte aux délais affichés.",
       ] },
     ],
   },

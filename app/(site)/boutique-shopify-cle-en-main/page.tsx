@@ -46,6 +46,8 @@ const FAQ = [
   { q: "Que faut-il vérifier avant d'acheter une boutique clé en main ?", a: "Qu'elle est installée sur ton propre compte Shopify, que les textes sont uniques, qu'aucun avis ou chiffre de vente n'est inventé, que les produits ne sont pas des contrefaçons, et ce qui est inclus exactement (pages légales, réglages, retouches)." },
   { q: "Une boutique Shopify clé en main inclut-elle un nom de domaine ?", a: "En général non : le nom de domaine est un achat séparé, fait directement dans Shopify ou auprès d'un registraire, que tu connectes ensuite à ta boutique dans les réglages des domaines. Avec Vigenia, tu le choisis et l'achètes toi-même, ce qui garantit qu'il est bien à ton nom." },
   { q: "Peut-on faire retoucher sa boutique clé en main par un freelance ensuite ?", a: "Oui : c'est ta boutique Shopify, à ton nom. Un freelance peut y travailler avec un accès collaborateur, sans que tu lui donnes ton mot de passe, et tu retires cet accès quand il a terminé." },
+  { q: "Comment reconnaître une offre de boutique clé en main sérieuse ?", a: "Elle détaille le prix total, ce qui est livré et ce qui reste à ta charge, installe la boutique sur ton propre compte et ne promet aucun chiffre de vente. Méfie-toi des comptes à rebours et des captures de revenus." },
+  { q: "Que faire en premier quand on reçoit sa boutique Shopify prête à vendre ?", a: "Vérifie que tu en es propriétaire, retire les accès inutiles, relis textes, prix et délais, règle paiements et livraison, puis passe une commande test avant d'en parler autour de toi." },
 ];
 
 // Checklist pour choisir une boutique Shopify clé en main (vraies vérifications, sans promesse).

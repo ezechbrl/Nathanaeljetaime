@@ -3141,6 +3141,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 05:40",
+      "type": "seo-top10",
+      "priority": [
+        "ia pour créer un site e-commerce → /questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia → /questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic → /questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main → /boutique-shopify-cle-en-main",
+        "boutique clé en main → /questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main → /questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify → /questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre → /boutique-shopify-cle-en-main",
+        "créer une boutique shopify → /blog/creer-boutique-shopify-etapes"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-revendre-sa-boutique-shopify",
+        "/questions/comment-reperer-une-arnaque-a-la-boutique-shopify-cle-en-main",
+        "/questions/shopify-sidekick-c-est-quoi",
+        "/questions/que-verifier-quand-on-recoit-sa-boutique-shopify-cle-en-main",
+        "/questions/que-faire-si-sa-boutique-cle-en-main-ne-vend-pas"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }
