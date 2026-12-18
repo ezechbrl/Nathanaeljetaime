@@ -3060,6 +3060,33 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-18 02:39",
+      "type": "seo-top10",
+      "priority": [
+        "trouver un produit gagnant → /questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre → /idees-produits",
+        "quoi vendre en ligne → /blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre → /questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping → /blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france → /questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify → /blog/premiere-vente-shopify",
+        "trouver ses premiers clients → /blog/trouver-premiers-clients-boutique-en-ligne",
+        "vendre sur tiktok → /blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping → /questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping"
+      ],
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-faire-connaitre-sa-boutique-a-son-entourage",
+        "/questions/comment-changer-de-fournisseur-en-dropshipping",
+        "/questions/combien-de-videos-publier-sur-tiktok-pour-vendre",
+        "/questions/comment-utiliser-le-tiktok-creative-center-pour-trouver-des-produits",
+        "/questions/comment-analyser-la-concurrence-avant-de-vendre-un-produit"
+      ],
+      "fixes": "",
+      "ok": true,
+      "error": ""
     }
   ]
 }

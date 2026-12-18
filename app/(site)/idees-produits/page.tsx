@@ -34,6 +34,7 @@ const FAQ = [
   { q: "Quelle idée de produit à vendre fabriquer soi-même ?", a: "Des objets que tu sais déjà réaliser avec régularité : bijoux, bougies, affiches, accessoires cousus, objets en bois. Choisis un modèle que tu peux reproduire à l'identique en un temps raisonnable, et vérifie les règles propres au produit, plus strictes pour les cosmétiques ou les jouets." },
   { q: "Peut-on vendre une idée de produit sous sa propre marque ?", a: "Oui, de nombreux fournisseurs proposent d'ajouter ton logo sur leurs produits, souvent à partir d'une quantité minimum. Mais en vendant un produit sous ton nom, tu en deviens responsable comme un fabricant : vérifie sa conformité et garde les documents du fournisseur." },
   { q: "Peut-on trouver une idée de produit en regardant les meilleures ventes ?", a: "Oui, à condition de retenir un type de produit et non une marque : les classements montrent une demande existante. Vérifie ensuite la tendance de la recherche, ta marge avec tous les frais et la qualité d'un échantillon avant de te lancer." },
+  { q: "Comment choisir entre plusieurs idées de produits ?", a: "Note chaque idée dans un tableau avec la demande observée, la concurrence, ta marge estimée et le délai du fournisseur. Analyse ensuite les boutiques qui la vendent déjà : celle où tu peux faire mieux sur un point précis est souvent la bonne." },
 ];
 
 // Sélections transversales : les mêmes 72 idées, regroupées selon le profil de la personne qui débute.
