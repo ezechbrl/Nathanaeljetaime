@@ -2493,6 +2493,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/quelles-informations-de-securite-afficher-sur-une-fiche-produit", label: "Informations de sécurité sur une fiche produit" },
       { href: "/questions/comment-sauvegarder-sa-boutique-shopify", label: "Sauvegarder sa boutique Shopify" },
       { href: "/questions/shopify-ou-site-sur-mesure-que-choisir", label: "Shopify ou site sur mesure" },
+      { href: "/questions/quelles-sont-les-limites-de-l-ia-pour-creer-une-boutique-en-ligne", label: "Limites de l'IA pour créer une boutique" },
+      { href: "/questions/comment-personnaliser-une-boutique-creee-avec-l-ia", label: "Personnaliser une boutique créée avec l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : un bon générateur de boutique Shopify par IA te montre un aperçu avant de payer, écrit des textes propres à ton produit, crée des photos nettes sans logo, adapte le design à ta niche, se modifie sans code et installe la boutique dans ton compte Shopify avec des étapes guidées, pour un prix clair.", "Les générateurs de boutique Shopify par IA se multiplient. Certains créent une vraie boutique prête à vendre, d'autres changent juste les couleurs d'un modèle. Voici les questions à se poser pour choisir sans se tromper."] },
@@ -2531,6 +2533,7 @@ export const POSTS: BlogPost[] = [
         "Un générateur IA convient-il à une boutique de plusieurs produits ? Selon les outils, la boutique est construite autour d'un produit principal ou d'un petit catalogue. Les produits suivants peuvent toujours être ajoutés ensuite dans Shopify, avec le même style.",
         "Le générateur fixe-t-il le prix de vente ? Il peut proposer un prix de départ : chez Vigenia, l'aperçu en affiche un, que tu peux ensuite changer dans Shopify. C'est toi qui décides du prix final, après avoir calculé ta marge avec le coût du produit, la livraison, les frais de paiement et tes abonnements.",
         "Peut-on sauvegarder une boutique créée par un générateur IA ? Oui : une fois dans Shopify, c'est une boutique comme une autre. Exporte les produits en fichier CSV et télécharge une copie du thème depuis la bibliothèque de thèmes.",
+        "Quelles sont les limites d'un générateur de boutique Shopify IA ? Il prépare vite une boutique complète, mais il peut se tromper sur une caractéristique, il ne connaît pas tes coûts et il ne fait pas connaître ta boutique à ta place. La relecture et la promotion restent ton travail.",
       ] },
       { heading: "Et Vigenia dans tout ça ?", paragraphs: ["Nous avons créé Vigenia en suivant justement ces règles : un aperçu de ta boutique avant de payer, des textes écrits pour ton produit, des photos créées par l'IA sans logo de marque, 4 styles de boutique choisis selon ta niche, un éditeur où tu écris tes modifications, une installation dans Shopify en 2 étapes guidées, et un abonnement sans engagement. À toi de comparer."] },
     ],
@@ -2651,6 +2654,8 @@ export const POSTS: BlogPost[] = [
       { href: "/questions/comment-sauvegarder-sa-boutique-shopify", label: "Sauvegarder sa boutique Shopify" },
       { href: "/questions/comment-gerer-une-boutique-en-ligne-pendant-ses-etudes", label: "Gérer une boutique pendant ses études" },
       { href: "/questions/comment-parler-de-son-projet-de-boutique-en-ligne-a-ses-parents", label: "Parler de son projet à ses parents" },
+      { href: "/questions/comment-creer-une-boutique-shopify-avec-chatgpt", label: "Créer une boutique Shopify avec ChatGPT" },
+      { href: "/questions/que-preparer-avant-de-creer-sa-boutique-avec-l-ia", label: "Que préparer avant de créer sa boutique avec l'IA" },
     ],
     sections: [
       { paragraphs: ["En résumé : pour créer une boutique Shopify avec l'IA, tu décris ton produit ou tu colles son lien, l'outil génère le nom, le design, les textes, les photos et les pages, tu relis et modifies, puis tu installes la boutique sur ton compte Shopify. L'IA fait gagner des heures ; le produit, les prix et la vente restent à toi.", "Les outils d'IA promettent une boutique Shopify « en un clic ». La réalité est plus nuancée : l'IA fait très bien une grande partie du travail le plus long, mais certaines décisions restent les tiennes. Voici, sans exagérer, ce qu'elle fait et ce qu'elle ne fait pas."] },
@@ -2700,6 +2705,7 @@ export const POSTS: BlogPost[] = [
         "L'IA peut-elle traduire ma boutique Shopify ? Oui, pour un premier jet. Shopify propose l'application Translate & Adapt, gratuite, qui traduit automatiquement tes pages, et un assistant d'IA peut t'aider à ajuster le ton. Fais toujours relire le résultat par une personne qui parle la langue, en particulier les tailles, les délais et les conditions de retour.",
         "Peut-on lancer une publicité dès que la boutique créée par l'IA est prête ? Oui, une fois la boutique relue : vérifie la fiche produit sur téléphone, passe une commande test et installe le pixel de la plateforme avant de dépenser le moindre euro.",
         "Peut-on créer sa boutique Shopify avec l'IA quand on est étudiant ou mineur ? Créer la boutique, oui ; la gérer et vendre demande du temps et, pour un mineur, l'accord et l'aide de ses parents pour les démarches. Commence par l'aperçu gratuit pour voir ce que ça donne.",
+        "Faut-il utiliser ChatGPT pour créer sa boutique Shopify avec l'IA ? Ce n'est pas obligatoire : un assistant aide à écrire des textes, alors qu'un générateur de boutique prépare aussi le design et les pages. Les deux peuvent se compléter.",
       ] },
       { heading: "Comment ça se passe avec Vigenia", paragraphs: ["Avec Vigenia, tu colles le lien d'un produit (AliExpress, Amazon ou autre). L'IA lit la page, puis crée la boutique complète : design, textes, photos, fiche produit et pages importantes. Tu vois un aperçu, tu modifies ce que tu veux en écrivant simplement ta demande (« mets un fond noir », « ton plus premium »), puis tu l'installes sur ta boutique Shopify.", "Vigenia s'occupe de la partie longue. Toi, tu gardes les décisions importantes : le produit, les prix et la façon de vendre."] },
     ],

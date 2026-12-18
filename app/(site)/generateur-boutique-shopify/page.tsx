@@ -46,6 +46,8 @@ const FAQ = [
   { q: "Le générateur de boutique Shopify peut-il créer une boutique en anglais ?", a: "Oui. Choisis l'anglais dans la liste des langues au moment de créer ta boutique : les textes sont alors écrits directement en anglais. Onze autres langues sont proposées, dont le français, l'espagnol et l'allemand." },
   { q: "Que devient la boutique si j'arrête d'utiliser le générateur ?", a: "Rien ne disparaît : textes, photos et produits restent sur ton compte Shopify, où tu continues à tout modifier toi-même." },
   { q: "Faut-il savoir écrire des prompts pour utiliser le générateur ?", a: "Non : une phrase simple, le lien d'un produit ou le quiz suffisent pour lancer la génération. Pour les retouches, dis simplement ce que tu veux changer, comme tu l'expliquerais à quelqu'un." },
+  { q: "Générateur de boutique Shopify ou ChatGPT : quelle différence ?", a: "Un assistant comme ChatGPT écrit des textes que tu dois ensuite copier et assembler dans Shopify. Un générateur de boutique prépare d'un coup le design, les pages et les contenus, que tu relis avant l'installation." },
+  { q: "Que préparer avant d'utiliser un générateur de boutique e-commerce ?", a: "Une idée ou un produit précis, le lien du fournisseur si tu en as un, une estimation de tes coûts et le ton voulu. Ces éléments rendent la boutique générée plus juste dès le départ." },
 ];
 
 export default function ShopifyStoreGeneratorPage() {
