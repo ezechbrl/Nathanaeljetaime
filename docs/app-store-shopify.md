@@ -22,7 +22,7 @@ d'écran (Win + Maj + S sur ton PC) et je te dis où cliquer.
 - Ton compte de test est prêt pour la vidéo (il pourra refaire un aperçu gratuit).
 
 **Ce qu'il reste (c'est le programme de samedi) :**
-- A. Envoyer la nouvelle configuration à Shopify (10 min, avec moi)
+- ~~A. Envoyer la nouvelle configuration à Shopify~~ ✅ fait le 19 déc. à 10h46 (version vitrio-11, sans `read_reports`)
 - B. Remplir le formulaire « données clients protégées » (20 min)
 - C. Désinstaller l'app de ta boutique de test (5 min)
 - D. Filmer la vidéo de démonstration (1 h)
