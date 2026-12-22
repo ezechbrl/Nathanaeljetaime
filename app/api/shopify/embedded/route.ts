@@ -15,11 +15,18 @@ export const maxDuration = 300;
 export const GET = route(async (req) => {
   const { shop, user, connectionId } = await embeddedSession(req);
   if (!user) return json({ shop, linked: false });
-  const stores = must(await db().from("stores").select("id, name, status, shopify, single_paid_at, updated_at").eq("user_id", user.id).order("updated_at", { ascending: false }).limit(20)) as { id: string; name: string; status: string; shopify: { productId?: string } | null; single_paid_at: string | null; updated_at: string }[];
+  const stores = must(await db().from("stores").select("id, name, status, shopify, single_paid_at, updated_at, teaser").eq("user_id", user.id).order("updated_at", { ascending: false }).limit(20)) as { id: string; name: string; status: string; shopify: { productId?: string } | null; single_paid_at: string | null; updated_at: string; teaser: { image?: string } | null }[];
+  // Une photo par boutique pour la liste : la grande photo d'accueil, sinon la photo produit.
+  const pics = new Map<string, string>();
+  if (stores.length) {
+    const rows = must(await db().from("assets").select("store_id, kind, storage_path, url").in("store_id", stores.map((s) => s.id)).in("kind", ["banner", "product"]).order("created_at", { ascending: true })) as { store_id: string; kind: string; storage_path: string | null; url: string }[];
+    for (const r of rows) if (r.kind === "banner" || /\/hero-/.test(r.storage_path ?? "")) pics.set(r.store_id, r.url);
+    for (const r of rows) if (!pics.has(r.store_id)) pics.set(r.store_id, r.url);
+  }
   return json({
     shop, linked: true, email: user.email, plan: user.plan, single: !!user.single, lifetime: !!user.lifetime,
     singleStoreId: user.single_store_id ?? null, connectionId,
-    stores: stores.map((s) => ({ id: s.id, name: s.name, status: s.status, published: !!s.shopify?.productId, paid: !!s.single_paid_at })),
+    stores: stores.map((s) => ({ id: s.id, name: s.name, status: s.status, published: !!s.shopify?.productId, paid: !!s.single_paid_at, image: pics.get(s.id) ?? s.teaser?.image ?? null })),
     links: sectionLinks(shop),
   });
 });

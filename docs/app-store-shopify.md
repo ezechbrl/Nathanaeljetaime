@@ -132,6 +132,7 @@ Autre possibilité : la Xbox Game Bar (Win + Alt + R pour démarrer et arrêter)
 **Avant de filmer :**
 - Ferme les onglets et notifications inutiles (Discord, mails…). Rien de personnel ne doit apparaître à l'écran.
 - Mets Chrome en plein écran, zoom à 100 %.
+- **Thème de vitrio-test : publie un thème Shopify gratuit (Horizon)** avant de filmer. Admin → Boutique en ligne → Thèmes → Ajouter un thème → Horizon → Publier. Sinon les boutons Étape 1-2-3 ouvrent l'ancien thème « vitrio-de-lie » (la boutique CarPlay) et « Enregistrer » reste grisé à l'étape 1.
 - Prépare la description du produit dans le bloc-notes, pour la coller vite. Par exemple :
   « Gourde isotherme en inox qui garde l'eau froide 24 h, pour le sport et le bureau ».
 

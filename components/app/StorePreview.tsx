@@ -185,7 +185,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
         <p className="mt-3 flex items-center justify-center gap-2 text-[15px]"><Stars rating={reviews!.average} size={17} /><strong>{reviews!.average.toFixed(1).replace(".", ",")}/5</strong><span className="opacity-60">· {reviews!.total.toLocaleString("fr-FR")} avis</span></p>
       </div>
       {/* Les meilleurs avis (4 et 5 étoiles), en grand, qui défilent tout seuls (pause au survol). */}
-      <div className="group mt-8 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">
+      <div className="group mt-8 overflow-hidden [contain:inline-size] [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">
         <div className="flex w-max gap-4 group-hover:[animation-play-state:paused]" style={{ animation: `sp-mq ${Math.max(24, bestReviews.length * 6)}s linear infinite` }}>
           {[...bestReviews, ...bestReviews].map((r, i) => (
             <figure key={i} aria-hidden={i >= bestReviews.length || undefined} className={cn("grid shrink-0 content-start gap-3 rounded-[20px] border p-6", mobile ? "w-[78vw] max-w-[320px]" : "w-[340px]")} style={{ borderColor: `${primary}1f`, background: `${primary}05` }}>
@@ -214,7 +214,8 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   const mqPics = [imgs.moments[0], imgs.life[0], imgs.moments[1], imgs.life[1], imgs.life[2]].filter((a): a is Asset => !!a);
   const SCHEMES = { base: { background, color: primary }, tint: { background: tint, color: primary }, dark: { background: primary, color: background }, accent: { background: accent, color: onAccent } };
   const marquee = (scheme: keyof typeof SCHEMES, reverse: boolean, big: boolean, withImages: boolean) => mqTexts.length >= 2 ? (
-    <div className="overflow-hidden border-y py-4" style={{ ...SCHEMES[scheme], borderColor: `${primary}1a` }}>
+    // contain inline-size : la bande qui défile (très large) ne doit jamais élargir l'aperçu (sinon tout part hors écran).
+    <div className="overflow-hidden border-y py-4 [contain:inline-size]" style={{ ...SCHEMES[scheme], borderColor: `${primary}1a` }}>
       <div className="flex w-max" style={{ animation: `sp-mq ${big ? 38 : 30}s linear infinite${reverse ? " reverse" : ""}` }}>
         {[0, 1].map((g) => (
           <div key={g} aria-hidden={g === 1} className="flex items-center gap-8 pr-8">

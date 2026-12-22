@@ -270,7 +270,7 @@ export default function EditorPage() {
           </div>
         </section>
 
-        <section aria-label="Aperçu de la boutique" className={cn("min-h-0 flex-1 flex-col bg-bg-2 lg:flex", view === "preview" ? "flex" : "hidden")}>
+        <section aria-label="Aperçu de la boutique" className={cn("min-h-0 min-w-0 flex-1 flex-col bg-bg-2 lg:flex", view === "preview" ? "flex" : "hidden")}>
           <div className="flex gap-1 overflow-x-auto px-4 pt-3">
             {PAGES.map((p) => (
               <button key={p.id} onClick={() => setPage(p.id)} aria-pressed={page === p.id} className={cn("shrink-0 rounded-t-ctl px-4 py-2 text-[13px] transition-colors", page === p.id ? "bg-white/[0.06] text-fg" : "text-fg-faint hover:text-fg")}>{p.label}</button>
