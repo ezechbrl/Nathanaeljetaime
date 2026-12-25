@@ -191,6 +191,8 @@ export async function applyOneTimePurchase(p: { userId: string; kind: OneTime; s
   const { userId, kind, storeId } = p;
   const now = new Date().toISOString();
   const user = must(await db().from("users").select("email, single_until").eq("id", userId).maybeSingle()) as { email: string; single_until: string | null } | null;
+  // Un client qui paie n'attend jamais une pause d'IA d'avant son achat : la création complète démarre tout de suite.
+  await db().from("users").update({ ai_blocked_until: null, ai_spent_micros: 0, ai_window_start: now, ai_session_start: null, ai_session_spent_micros: 0 }).eq("id", userId).not("ai_blocked_until", "is", null);
   let label = "Ma boutique (paiement unique)";
   if (kind === "single") {
     const until = new Date(Date.now() + SINGLE.days * 86_400_000).toISOString();

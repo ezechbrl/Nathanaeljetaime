@@ -78,7 +78,11 @@ export async function assertAiBudget(userId: string, plan?: BudgetPlan) {
 
 export async function chargeAi(userId: string, cost: number) {
   if (cost <= 0) return;
-  const l = AI_LIMITS[await planOf(userId)];
+  const p = await planOf(userId);
+  // Sans offre (ex. « Ma boutique » terminée pendant l'appel) : rien à décompter. Avec un budget de 0 €, l'IA
+  // serait mise en pause 24 h, et le client resterait bloqué même après avoir payé.
+  if (p === "free") return;
+  const l = AI_LIMITS[p];
   must(await db().rpc("ai_budget_add", { p_user: userId, p_micros: cost, p_week_budget: micros(l.week) }));
 }
 
