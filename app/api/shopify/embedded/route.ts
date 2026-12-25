@@ -15,7 +15,9 @@ export const maxDuration = 300;
 export const GET = route(async (req) => {
   const { shop, user, connectionId } = await embeddedSession(req);
   if (!user) return json({ shop, linked: false });
-  const stores = must(await db().from("stores").select("id, name, status, shopify, single_paid_at, updated_at, teaser").eq("user_id", user.id).order("updated_at", { ascending: false }).limit(20)) as { id: string; name: string; status: string; shopify: { productId?: string } | null; single_paid_at: string | null; updated_at: string; teaser: { image?: string } | null }[];
+  const stores = must(await db().from("stores").select("id, name, status, shopify, shop_connection_id, single_paid_at, updated_at, teaser").eq("user_id", user.id).order("updated_at", { ascending: false }).limit(20)) as { id: string; name: string; status: string; shopify: { productId?: string; productHandle?: string } | null; shop_connection_id: string | null; single_paid_at: string | null; updated_at: string; teaser: { image?: string } | null }[];
+  // Dernier produit publié sur cette boutique Shopify : l'étape « Fiche produit » s'ouvre sur lui.
+  const handle = (stores.find((s) => s.shopify?.productHandle && s.shop_connection_id === connectionId) ?? stores.find((s) => s.shopify?.productHandle))?.shopify?.productHandle ?? null;
   // Une photo par boutique pour la liste : la grande photo d'accueil, sinon la photo produit.
   const pics = new Map<string, string>();
   if (stores.length) {
@@ -27,7 +29,7 @@ export const GET = route(async (req) => {
     shop, linked: true, email: user.email, plan: user.plan, single: !!user.single, lifetime: !!user.lifetime,
     singleStoreId: user.single_store_id ?? null, connectionId,
     stores: stores.map((s) => ({ id: s.id, name: s.name, status: s.status, published: !!s.shopify?.productId, paid: !!s.single_paid_at, image: pics.get(s.id) ?? s.teaser?.image ?? null })),
-    links: sectionLinks(shop),
+    links: sectionLinks(shop, handle),
   });
 });
 

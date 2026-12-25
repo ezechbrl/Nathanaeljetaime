@@ -79,14 +79,16 @@ export async function loginLink(email: string, next = "/app") {
 }
 
 // Liens directs vers l'éditeur de thème : ajouter les sections Vigenia (blocs d'app) et activer les couleurs de marque.
-export function sectionLinks(shop: string) {
+export function sectionLinks(shop: string, productHandle?: string | null) {
   const key = env.shopifyKey();
   const base = `https://${shop}/admin/themes/current/editor`;
+  // Fiche produit : l'éditeur de thème s'ouvre sur le produit créé par Vigenia, pas sur un autre produit de la boutique.
+  const preview = productHandle ? `&previewPath=${encodeURIComponent(`/products/${productHandle}`)}` : "";
   return {
     brand: `${base}?context=apps&template=index&activateAppId=${key}/brand`,
     home: `${base}?template=index&addAppBlockId=${key}/home&target=newAppsSection`,
-    product: `${base}?template=product&addAppBlockId=${key}/product&target=mainSection`,
-    reviews: `${base}?template=product&addAppBlockId=${key}/reviews&target=newAppsSection`,
+    product: `${base}?template=product&addAppBlockId=${key}/product&target=mainSection${preview}`,
+    reviews: `${base}?template=product&addAppBlockId=${key}/reviews&target=newAppsSection${preview}`,
     marquee: `${base}?template=index&addAppBlockId=${key}/marquee&target=sectionGroup:header`,
   };
 }
