@@ -1,59 +1,87 @@
 1
-00:00:00,000 --> 00:00:06,000
+00:00:00,000 --> 00:00:08,000
 Vigenia builds a complete store with AI, from a short product description.
 
 2
-00:00:06,000 --> 00:00:14,000
-I install Vigenia on my development store. The app asks only for the access it needs.
+00:00:08,000 --> 00:00:25,000
+After installation, the app opens inside the Shopify admin. The Vigenia account is created automatically, no login needed.
 
 3
-00:00:14,000 --> 00:00:22,000
-The app opens inside the Shopify admin. No login needed: the Vigenia account is created automatically.
-
-4
-00:00:22,000 --> 00:00:32,000
+00:00:25,000 --> 00:00:33,000
 "Créer une boutique" (Create a store) opens the Vigenia editor in a new tab.
 
+4
+00:00:33,000 --> 00:00:42,000
+I describe my product, or paste a supplier link.
+
 5
-00:00:32,000 --> 00:00:42,000
-I describe my product, or paste a supplier link, and click "Générer" (Generate).
+00:00:42,000 --> 00:00:56,000
+I click "Générer" (Generate).
 
 6
-00:00:42,000 --> 00:00:54,000
+00:00:56,000 --> 00:01:16,000
 The AI writes a first version of the store and creates a product photo: this is the free preview.
 
 7
-00:00:54,000 --> 00:01:04,000
-Back in the Shopify admin, I click "Débloquer" (Unlock) to get the complete store.
+00:01:16,000 --> 00:01:30,000
+I click "Débloquer" (Unlock) to get the complete store.
 
 8
-00:01:04,000 --> 00:01:12,000
+00:01:30,000 --> 00:01:42,000
 The charge goes through Shopify Billing. On a development store, it is a test charge.
 
 9
-00:01:12,000 --> 00:01:24,000
+00:01:42,000 --> 00:02:03,000
 The AI builds the full store: home page, product page, FAQ, About page and product photos.
 
 10
-00:01:24,000 --> 00:01:34,000
-I can change any part of the store by chatting with the AI in the editor.
+00:02:03,000 --> 00:02:22,000
+The complete store is ready.
 
 11
-00:01:34,000 --> 00:01:44,000
-"Publier dans ma boutique" (Publish to my store) creates the product and its pages in Shopify.
+00:02:22,000 --> 00:02:44,000
+Every text and photo was created by the AI, and every part can be edited.
 
 12
-00:01:44,000 --> 00:01:56,000
-Step 1, "Couleurs Vigenia", adds the brand colors and fonts to my current theme. I click Save.
+00:02:44,000 --> 00:02:56,000
+I can change any part of the store by chatting with the AI in the editor.
 
 13
-00:01:56,000 --> 00:02:06,000
-Steps 2 and 3 add the Vigenia home page and product page sections. I click Save.
+00:02:56,000 --> 00:03:08,000
+The AI applies the change and shows what was modified.
 
 14
-00:02:06,000 --> 00:02:16,000
-Here is the store online, with the Vigenia sections in my theme.
+00:03:08,000 --> 00:03:22,000
+"Publier dans ma boutique" (Publish to my store) sends the store to Shopify.
 
 15
-00:02:16,000 --> 00:02:22,000
+00:03:22,000 --> 00:03:36,000
+The product, its photos and its texts are created in my Shopify store.
+
+16
+00:03:36,000 --> 00:03:52,000
+Step 1, "Couleurs Vigenia", opens the theme editor to turn on the brand colors and fonts in my current theme.
+
+17
+00:03:52,000 --> 00:04:18,000
+Other products visible in the theme are older test products from this development store.
+
+18
+00:04:18,000 --> 00:04:40,000
+Step 2 adds the Vigenia home page section to my theme.
+
+19
+00:04:40,000 --> 00:05:03,000
+The section shows the texts and photos of the store created by Vigenia.
+
+20
+00:05:03,000 --> 00:05:26,000
+Step 3 adds the Vigenia product page section to my theme.
+
+21
+00:05:26,000 --> 00:05:36,000
+Reviews and the scrolling banner are optional sections.
+
+22
+00:05:36,000 --> 00:05:42,000
 Thank you for reviewing Vigenia.
