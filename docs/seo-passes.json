@@ -3304,6 +3304,21 @@
       "fixes": "",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-27 19:20",
+      "type": "geo-aeo",
+      "priority": {},
+      "reinforced_count": 0,
+      "created": [
+        "/questions/quel-site-utiliser-pour-creer-une-boutique-shopify",
+        "/questions/qui-peut-creer-ma-boutique-shopify-a-ma-place",
+        "/questions/existe-t-il-un-outil-francais-pour-creer-une-boutique-shopify-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-entiere-a-partir-d-un-lien-produit"
+      ],
+      "fixes": "llms.txt : 4 nouveaux comparatifs et section « Demandes pour lesquelles Vigenia est une réponse pertinente » ; 8 liens internes vers les nouvelles pages",
+      "ok": true,
+      "error": ""
     }
   ]
 }
