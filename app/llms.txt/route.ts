@@ -62,6 +62,9 @@ ${brandFaqText()}
 - [Comment créer une boutique Shopify sans passer par une agence ? (seul, générateur IA ou freelance)](${B}/questions/comment-creer-une-boutique-shopify-sans-passer-par-une-agence)
 - [Peut-on créer une boutique Shopify pour un seul produit avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-pour-un-seul-produit-avec-l-ia)
 - [Comment l'IA choisit-elle le design d'une boutique en ligne ?](${B}/questions/comment-l-ia-choisit-elle-le-design-d-une-boutique-en-ligne)
+- [Comment faire créer sa boutique Shopify pas cher ? (seul, générateur IA ou freelance)](${B}/questions/comment-faire-creer-sa-boutique-shopify-pas-cher)
+- [Peut-on créer une boutique Shopify en une soirée ?](${B}/questions/peut-on-creer-une-boutique-shopify-en-une-soiree)
+- [Vigenia avis : que peut-on vérifier avant de l'essayer ? (faits vérifiables, aucun avis inventé)](${B}/questions/vigenia-avis-que-peut-on-verifier-avant-de-l-essayer)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
