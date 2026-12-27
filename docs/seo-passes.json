@@ -3457,6 +3457,33 @@
       "fixes": "Page marque /questions/qui-peut-creer-ma-boutique-shopify-a-ma-place : 2 sous-parties (coût de chaque option, ce qui reste à faire), 2 FAQ, 2 liens sortants, 2 liens entrants ; 1 FAQ posée comme à une IA (acheter une boutique toute faite) ; recherches 10-19 reliées ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 00:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer une boutique shopify": "/blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement": "/questions/peut-on-creer-une-boutique-shopify-gratuitement",
+        "comment créer une boutique shopify": "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique shopify étape par étape": "/blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify sans coder": "/blog/creer-boutique-shopify-sans-coder",
+        "créer une boutique shopify débutant": "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne": "/blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit": "/questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant": "/blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne": "/blog/creer-boutique-en-ligne-debutant"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quel-generateur-de-boutique-choisir-pour-le-dropshipping",
+        "/questions/generateur-de-boutique-shopify-ou-createur-de-site-comme-wix-quelle-difference",
+        "/questions/que-faut-il-pour-creer-une-boutique-shopify",
+        "/questions/comment-creer-une-collection-manuelle-sur-shopify",
+        "/questions/comment-mettre-un-produit-en-vedette-sur-la-page-d-accueil-shopify"
+      ],
+      "fixes": "Page marque /questions/existe-t-il-un-outil-francais-pour-creer-une-boutique-shopify-avec-l-ia : 2 sous-parties (vendre en France, installation), 2 FAQ, 2 liens sortants, 3 liens entrants ; recherches 20-29 reliées depuis les pages récentes ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

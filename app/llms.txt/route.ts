@@ -73,6 +73,9 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify depuis son téléphone ?](${B}/questions/peut-on-creer-une-boutique-shopify-depuis-son-telephone)
 - [Vigenia : quelle offre choisir entre Ma boutique, Starter, Pro et À vie ? (ce que comprend chaque offre)](${B}/questions/vigenia-quelle-offre-choisir-entre-ma-boutique-starter-pro-et-a-vie)
 - [Faut-il créer une boutique Shopify par produit pour tester ?](${B}/questions/faut-il-creer-une-boutique-shopify-par-produit-pour-tester)
+- [Quel générateur de boutique choisir pour le dropshipping ? (critères)](${B}/questions/quel-generateur-de-boutique-choisir-pour-le-dropshipping)
+- [Générateur de boutique Shopify ou créateur de site comme Wix : quelle différence ?](${B}/questions/generateur-de-boutique-shopify-ou-createur-de-site-comme-wix-quelle-difference)
+- [Que faut-il pour créer une boutique Shopify ? (la liste complète)](${B}/questions/que-faut-il-pour-creer-une-boutique-shopify)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
