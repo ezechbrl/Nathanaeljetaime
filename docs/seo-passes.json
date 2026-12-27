@@ -3375,6 +3375,34 @@
       "fixes": "Page marque /questions/quel-est-le-meilleur-generateur-de-boutique-shopify-avec-l-ia : 2 sous-parties (conditions avant de payer, un seul produit ou dropshipping), 2 FAQ, 2 liens ; page avis reliée depuis 2 pages marque ; 2 FAQ posées comme à une IA sur les pages produit gagnant ; liens vers les recherches 81-90 ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-27 21:37",
+      "type": "seo-geo",
+      "priority": {
+        "tiktok shop dropshipping": "/questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram": "/blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify": "/blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify": "/questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "gagner de l'argent en ligne ado": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "boutique en ligne rentable": "/blog/boutique-en-ligne-rentable",
+        "augmenter les ventes shopify": "/questions/comment-augmenter-ses-ventes-sur-shopify"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/que-vaut-une-boutique-shopify-creee-par-l-ia",
+        "/questions/generateur-ia-ou-theme-shopify-payant-que-choisir",
+        "/questions/l-ia-peut-elle-gerer-une-boutique-shopify-a-ma-place",
+        "/questions/comment-ajouter-un-champ-de-personnalisation-sur-une-fiche-produit-shopify",
+        "/questions/comment-ajouter-un-produit-a-plusieurs-collections-sur-shopify",
+        "/questions/comment-changer-l-url-d-un-produit-sur-shopify"
+      ],
+      "fixes": "Page marque /questions/vigenia-chatgpt-ou-shopify-magic-quel-outil-pour-creer-sa-boutique : 2 sous-parties (boutique à créer, boutique déjà en ligne), 2 FAQ, 2 liens sortants, 2 liens entrants ; 3 FAQ posées comme à une IA (audit, refaire, augmenter ses ventes) ; liens vers les recherches 91-100 ; tour 11 des 100 recherches commencé ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
