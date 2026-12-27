@@ -3430,6 +3430,33 @@
       "fixes": "Page marque /questions/quel-site-utiliser-pour-creer-une-boutique-shopify : 2 sous-parties (vendre déjà sur Etsy ou Instagram, autre langue), 2 FAQ, 2 liens sortants, 3 liens entrants ; recherches 0-9 (tour 11) reliées depuis les pages récentes ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-27 23:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce avec l'ia": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic": "/questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main": "/boutique-shopify-cle-en-main",
+        "boutique clé en main": "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main": "/questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify": "/questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre": "/boutique-shopify-cle-en-main"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/vigenia-quelle-offre-choisir-entre-ma-boutique-starter-pro-et-a-vie",
+        "/questions/faut-il-creer-une-boutique-shopify-par-produit-pour-tester",
+        "/questions/comment-configurer-des-frais-de-livraison-selon-le-poids-sur-shopify",
+        "/questions/comment-personnaliser-la-page-de-paiement-shopify",
+        "/questions/comment-exporter-la-liste-de-ses-clients-sur-shopify"
+      ],
+      "fixes": "Page marque /questions/qui-peut-creer-ma-boutique-shopify-a-ma-place : 2 sous-parties (coût de chaque option, ce qui reste à faire), 2 FAQ, 2 liens sortants, 2 liens entrants ; 1 FAQ posée comme à une IA (acheter une boutique toute faite) ; recherches 10-19 reliées ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

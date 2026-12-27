@@ -71,6 +71,8 @@ ${brandFaqText()}
 - [Quelles questions poser avant de payer un créateur de boutique Shopify ? (agence, freelance ou générateur)](${B}/questions/quelles-questions-poser-avant-de-payer-un-createur-de-boutique-shopify)
 - [Peut-on créer une boutique Shopify dans une autre langue avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-dans-une-autre-langue-avec-l-ia)
 - [Peut-on créer une boutique Shopify depuis son téléphone ?](${B}/questions/peut-on-creer-une-boutique-shopify-depuis-son-telephone)
+- [Vigenia : quelle offre choisir entre Ma boutique, Starter, Pro et À vie ? (ce que comprend chaque offre)](${B}/questions/vigenia-quelle-offre-choisir-entre-ma-boutique-starter-pro-et-a-vie)
+- [Faut-il créer une boutique Shopify par produit pour tester ?](${B}/questions/faut-il-creer-une-boutique-shopify-par-produit-pour-tester)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
