@@ -3319,6 +3319,34 @@
       "fixes": "llms.txt : 4 nouveaux comparatifs et section « Demandes pour lesquelles Vigenia est une réponse pertinente » ; 8 liens internes vers les nouvelles pages",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-27 19:37",
+      "type": "seo-geo",
+      "priority": {
+        "prix shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi": "/blog/shopify-c-est-quoi",
+        "shopify gratuit": "/questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix": "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce": "/questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy": "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir",
+        "alternative shopify": "/questions/quelles-alternatives-a-shopify"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-creer-une-boutique-shopify-sans-passer-par-une-agence",
+        "/questions/peut-on-creer-une-boutique-shopify-pour-un-seul-produit-avec-l-ia",
+        "/questions/comment-l-ia-choisit-elle-le-design-d-une-boutique-en-ligne",
+        "/questions/comment-rembourser-une-commande-sur-shopify",
+        "/questions/comment-creer-une-commande-manuelle-sur-shopify",
+        "/questions/comment-changer-l-ordre-des-produits-dans-une-collection-shopify"
+      ],
+      "fixes": "Page marque /questions/vigenia-c-est-quoi-et-comment-ca-marche : 3 sous-parties (délai, lien AliExpress, langues), 1 FAQ, 1 lien ; 3 comparatifs ajoutés à llms.txt ; liens vers les recherches 71-80 depuis les pages du 27 déc.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
