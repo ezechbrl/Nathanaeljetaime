@@ -68,6 +68,9 @@ ${brandFaqText()}
 - [Générateur IA ou thème Shopify payant : que choisir ?](${B}/questions/generateur-ia-ou-theme-shopify-payant-que-choisir)
 - [Que vaut une boutique Shopify créée par l'IA ? (grille pour juger la qualité)](${B}/questions/que-vaut-une-boutique-shopify-creee-par-l-ia)
 - [L'IA peut-elle gérer une boutique Shopify à ma place ? (ce qui s'automatise, ce qui reste au vendeur)](${B}/questions/l-ia-peut-elle-gerer-une-boutique-shopify-a-ma-place)
+- [Quelles questions poser avant de payer un créateur de boutique Shopify ? (agence, freelance ou générateur)](${B}/questions/quelles-questions-poser-avant-de-payer-un-createur-de-boutique-shopify)
+- [Peut-on créer une boutique Shopify dans une autre langue avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-dans-une-autre-langue-avec-l-ia)
+- [Peut-on créer une boutique Shopify depuis son téléphone ?](${B}/questions/peut-on-creer-une-boutique-shopify-depuis-son-telephone)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
