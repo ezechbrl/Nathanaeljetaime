@@ -152,6 +152,12 @@ ${brandFaqText()}
 - [Comment ajouter un collaborateur à sa boutique Shopify ?](${B}/questions/comment-ajouter-un-collaborateur-a-sa-boutique-shopify)
 - [Comment lire les statistiques de sa boutique Shopify ?](${B}/questions/comment-lire-les-statistiques-de-sa-boutique-shopify)
 - [Peut-on créer une boutique Shopify de linge de maison avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-linge-de-maison-avec-l-ia)
+- [Comment ajouter des métachamps sur Shopify ?](${B}/questions/comment-ajouter-des-metachamps-sur-shopify)
+- [Comment créer un lot de produits sur Shopify ?](${B}/questions/comment-creer-un-lot-de-produits-sur-shopify)
+- [Comment gérer les échanges sur sa boutique Shopify ?](${B}/questions/comment-gerer-les-echanges-sur-sa-boutique-shopify)
+- [Comment vendre par abonnement sur Shopify ?](${B}/questions/comment-vendre-par-abonnement-sur-shopify)
+- [Peut-on créer une boutique Shopify avec Le Chat de Mistral ?](${B}/questions/peut-on-creer-une-boutique-shopify-avec-le-chat-de-mistral)
+- [Peut-on créer une boutique Shopify de maillots de bain avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-maillots-de-bain-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

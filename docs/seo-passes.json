@@ -4145,6 +4145,36 @@
       "fixes": "Recherches 60-69 (nom et logo de boutique, thèmes Shopify, page produit, page d'accueil, avis) : pages déjà très complètes (jusqu'à 21 FAQ), renforcées par le maillage automatique ; page générateur /generateur-boutique-shopify : liens entrants depuis « Quelle IA crée un site e-commerce complet ? », « Quel thème Shopify choisir pour débuter ? » et les nouvelles pages Belgique et Suisse ; 3 pages pays francophones (Belgique, Suisse, Québec) reliées aux pages livraison, devise, plusieurs pays et langues ; 2 mots au lexique : Devise, Session ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:27",
+      "type": "seo-geo",
+      "priority": {
+        "ajouter des avis sur shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi": "/blog/shopify-c-est-quoi",
+        "shopify gratuit": "/questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix": "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce": "/questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy": "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-ajouter-des-metachamps-sur-shopify",
+        "/questions/comment-creer-un-lot-de-produits-sur-shopify",
+        "/questions/comment-gerer-les-echanges-sur-sa-boutique-shopify",
+        "/questions/comment-vendre-par-abonnement-sur-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-avec-le-chat-de-mistral",
+        "/questions/peut-on-creer-une-boutique-shopify-de-maillots-de-bain-avec-l-ia",
+        "/lexique/echange",
+        "/lexique/remise-automatique"
+      ],
+      "fixes": "Recherches 70-79 (avis Shopify, prix de Shopify, Shopify c'est quoi, Shopify gratuit, Shopify ou Wix/WooCommerce/Etsy) : pages déjà très complètes, renforcées par le maillage automatique ; page /boutique-shopify-cle-en-main : liens entrants depuis « Qui peut créer ma boutique Shopify à ma place ? », « Faire créer sa boutique pas cher » et « Créer une boutique sans aucune expérience » (sauf ceux qui existaient déjà) ; nouvelle page Le Chat de Mistral reliée à la page marque « outil français », à Claude et à Gemini/Perplexity/Copilot ; 2 mots au lexique : Échange, Remise automatique ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
