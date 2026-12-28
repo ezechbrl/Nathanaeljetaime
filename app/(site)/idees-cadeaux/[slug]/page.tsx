@@ -32,8 +32,13 @@ export default async function GiftPage({ params }: { params: Promise<{ slug: str
   const g = GIFT_GUIDES.find((x) => x.slug === slug);
   if (!g) notFound();
   const others = GIFT_GUIDES.filter((x) => x.slug !== g.slug);
+  // Données structurées : la liste des idées (avec leur page) et, si elle existe, la FAQ de la page.
+  const listLd = { "@context": "https://schema.org", "@type": "ItemList", name: `Idées cadeaux pour ${g.who}`, url: `https://vigenia.com/idees-cadeaux/${g.slug}`, itemListElement: g.picks.map((name, i) => ({ "@type": "ListItem", position: i + 1, name, url: `https://vigenia.com/vendre/${productSlug(name)}` })) };
+  const faqLd = g.faq?.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(listLd) }} />
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <PageHero eyebrow="Idées cadeaux" title={<>Idée cadeau pour {g.who}</>} subtitle={g.intro} />
       <Container className="max-w-[900px]">
         <ol className="grid gap-3 sm:grid-cols-2">
@@ -50,6 +55,23 @@ export default async function GiftPage({ params }: { params: Promise<{ slug: str
           })}
         </ol>
         <p className="mt-6 rounded-[16px] border border-white/10 bg-white/[0.03] p-4 text-[15px]"><b>Le conseil :</b> <span className="text-fg-muted">{g.tip}</span></p>
+
+        {g.guide && g.guide.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-h2">Bien choisir</h2>
+            <div className="mt-6 divide-y divide-white/[0.07] border-y border-white/[0.07]">
+              {g.guide.map((x) => <div key={x.h} className="py-5"><h3 className="text-lg font-medium">{x.h}</h3><p className="mt-1.5 text-[15px] text-fg-muted">{x.p}</p></div>)}
+            </div>
+          </section>
+        )}
+        {g.faq && g.faq.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-h2">Questions fréquentes</h2>
+            <div className="mt-6 divide-y divide-white/[0.07] border-y border-white/[0.07]">
+              {g.faq.map((x) => <div key={x.q} className="py-5"><h3 className="text-lg font-medium">{x.q}</h3><p className="mt-1.5 text-[15px] text-fg-muted">{x.a}</p></div>)}
+            </div>
+          </section>
+        )}
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>

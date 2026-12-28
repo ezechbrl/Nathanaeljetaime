@@ -4602,6 +4602,16 @@
       "fixes": "Lexique : les 24 dernières définitions courtes sont enrichies (description, guide en 2 parties, FAQ de 3 questions avec FAQPage, 2 liens) ; plus aucune page du lexique n'a qu'une ligne. Termes : Fichier CSV (séparateur des Excel français), Texte alternatif, Agent de sourcing, Hors taxes (prix TTC affichés aux particuliers), Cyber Monday (29 novembre 2027, règle des 30 jours), Live shopping, Date limite de commande, Charte graphique, OEM, Produits liés (Search & Discovery), Saisonnier, Mise en ligne (forfait payant pour retirer le mot de passe), Niche saturée, Fournisseur de secours, Angle marketing, Produit phare, Devis, Transitaire (Incoterms), Bouton de paiement accéléré, Produit générique, Taux de retour, Avant / après, Période de test, Valeur perçue.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:30",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 20,
+      "created": [],
+      "fixes": "Idées cadeaux : les 20 pages reçoivent une partie « Bien choisir » (2 conseils), une FAQ de 3 questions et des données structurées (ItemList des idées avec leur page /vendre, FAQPage). Dates 2027 vérifiées : fête des mères 30 mai, fête des pères 20 juin, fête des grands-mères 7 mars, fête des grands-pères 3 octobre, Noël un samedi.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
