@@ -3484,6 +3484,33 @@
       "fixes": "Page marque /questions/existe-t-il-un-outil-francais-pour-creer-une-boutique-shopify-avec-l-ia : 2 sous-parties (vendre en France, installation), 2 FAQ, 2 liens sortants, 3 liens entrants ; recherches 20-29 reliées depuis les pages récentes ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 01:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping": "/creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify": "/creer-boutique-dropshipping",
+        "lancer une boutique dropshipping": "/blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping": "/questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant": "/blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi": "/blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable": "/questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify": "/questions/peut-on-faire-du-dropshipping-avec-aliexpress"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-a-partir-d-une-capture-d-ecran-de-produit",
+        "/questions/peut-on-creer-une-boutique-shopify-a-partir-d-un-produit-vu-sur-tiktok",
+        "/questions/peut-on-creer-une-boutique-shopify-a-partir-d-une-simple-idee",
+        "/questions/comment-ecrire-une-fiche-produit-pour-des-bijoux",
+        "/questions/comment-ecrire-une-fiche-produit-pour-un-produit-de-beaute"
+      ],
+      "fixes": "Page marque /questions/peut-on-creer-une-boutique-shopify-entiere-a-partir-d-un-lien-produit : 2 sous-parties (site qui bloque la lecture, lien d'une autre boutique), 2 FAQ, 2 liens sortants, 3 liens entrants ; 2 FAQ posées comme à une IA (lien AliExpress, rentabilité) ; recherches 30-39 reliées ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

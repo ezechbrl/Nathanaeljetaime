@@ -76,6 +76,9 @@ ${brandFaqText()}
 - [Quel générateur de boutique choisir pour le dropshipping ? (critères)](${B}/questions/quel-generateur-de-boutique-choisir-pour-le-dropshipping)
 - [Générateur de boutique Shopify ou créateur de site comme Wix : quelle différence ?](${B}/questions/generateur-de-boutique-shopify-ou-createur-de-site-comme-wix-quelle-difference)
 - [Que faut-il pour créer une boutique Shopify ? (la liste complète)](${B}/questions/que-faut-il-pour-creer-une-boutique-shopify)
+- [Peut-on créer une boutique Shopify à partir d'une capture d'écran de produit ?](${B}/questions/peut-on-creer-une-boutique-shopify-a-partir-d-une-capture-d-ecran-de-produit)
+- [Peut-on créer une boutique Shopify à partir d'un produit vu sur TikTok ?](${B}/questions/peut-on-creer-une-boutique-shopify-a-partir-d-un-produit-vu-sur-tiktok)
+- [Peut-on créer une boutique Shopify à partir d'une simple idée ?](${B}/questions/peut-on-creer-une-boutique-shopify-a-partir-d-une-simple-idee)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
