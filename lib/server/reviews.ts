@@ -33,8 +33,15 @@ async function aliExpressReviews(productId: string): Promise<RawReviews | undefi
   return undefined;
 }
 
+// Photo d'un avis : seulement une vraie adresse d'image en https (les liens « //… » d'AliExpress sont complétés).
+function photoUrl(u: unknown): string | undefined {
+  if (typeof u !== "string") return undefined;
+  const url = u.startsWith("//") ? `https:${u}` : u;
+  return /^https:\/\/[^\s"'<>]+$/i.test(url) ? url : undefined;
+}
+
 // Avis réels des acheteurs du produit, chez le fournisseur : jamais inventés ni réécrits, seulement
-// traduits dans la langue de la boutique. Affichés sans photo : étoiles et texte seulement.
+// traduits dans la langue de la boutique, avec la photo de l'acheteur quand il en a publié une (demandé le 28 déc.).
 export async function supplierReviews(opts: { url: string; fromPage?: RawReviews; storeId: string; language: string; userId: string }): Promise<Reviews | undefined> {
   const id = opts.url.match(/aliexpress\.[a-z.]+\/item\/(?:[^/]*\/)?(\d{6,})/i)?.[1];
   const found = (id ? await aliExpressReviews(id).catch(() => undefined) : undefined) ?? opts.fromPage;
@@ -49,6 +56,7 @@ export async function supplierReviews(opts: { url: string; fromPage?: RawReviews
     country: r.country,
     rating: r.rating,
     text: texts?.[i] ?? "",
+    ...(photoUrl(r.photo) ? { photo: photoUrl(r.photo) } : {}),
   })));
   return { average: Math.round(found.average * 10) / 10, total: found.total, source: id ? "aliexpress" : new URL(opts.url).hostname, items: items.filter((r) => r.text) };
 }

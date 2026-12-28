@@ -310,7 +310,6 @@ p{margin:0}
 .quotes{columns:3;column-gap:20px}
 .quote{break-inside:avoid;margin:0 0 20px;border:1px solid color-mix(in srgb,var(--fgc) 14%,transparent);border-radius:22px;padding:22px;display:grid;gap:12px;align-content:start;background:color-mix(in srgb,var(--bgc,#fff) 92%,var(--fgc))}
 .quote p{margin:0;line-height:1.55}
-.quote__img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}
 .stars{display:inline-flex;gap:1px;color:#f5b301;font-size:17px;letter-spacing:0;line-height:1}
 .stars .off{color:color-mix(in srgb,var(--fgc,#000) 22%,transparent)}
 .rv-sum{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;font-size:17px}
@@ -407,6 +406,38 @@ img.reveal{transform:scale(1.04)}
 @media (prefers-reduced-motion:reduce){.reveal,.reveal--left,.reveal--right,.reveal--zoom{opacity:1;transform:none}.words .w>span,.reveal .media img{transform:none}.hero__c>*{animation:none}.ph::before,.hero__bg img{animation:none}}
 @media (max-width:900px){.sec{padding:60px 0}.head{margin-bottom:32px}}
 .form input[type=email],.form input[type=password],.form input[type=text]{width:100%;min-height:52px;border:1.5px solid color-mix(in srgb,var(--c-primary) 18%,transparent);border-radius:14px;background:transparent;color:inherit;font:inherit;padding:0 14px;margin-bottom:12px}
+.quote__img{float:right;width:76px;height:76px;object-fit:cover;border-radius:14px;margin:0 0 10px 12px;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.quote:hover .quote__img{transform:scale(1.08) rotate(-2deg)}
+.stars--anim span{animation:star-pop .5s cubic-bezier(.34,1.56,.64,1) both}
+.stars--anim span:nth-child(2){animation-delay:.1s}.stars--anim span:nth-child(3){animation-delay:.2s}.stars--anim span:nth-child(4){animation-delay:.3s}.stars--anim span:nth-child(5){animation-delay:.4s}
+@keyframes star-pop{from{opacity:0;transform:scale(.2) rotate(-40deg)}to{opacity:1;transform:none}}
+.fly{position:fixed;z-index:9999;object-fit:cover;pointer-events:none;border-radius:14px;box-shadow:0 18px 40px -12px rgba(0,0,0,.45);will-change:transform}
+.btn.is-added{position:relative;background:var(--c-primary);color:transparent;animation:btn-ok .45s cubic-bezier(.34,1.56,.64,1)}
+.btn.is-added::after{content:attr(data-done);position:absolute;inset:0;display:grid;place-items:center;color:var(--c-bg)}
+@keyframes btn-ok{40%{transform:scale(.96)}to{transform:none}}
+.sw{margin:20px 0 4px}.sw .opt-label{margin:0 0 10px}
+.sw__list{display:flex;flex-wrap:wrap;gap:10px}
+.sw__b{position:relative;display:grid;place-items:center;min-width:46px;height:46px;padding:3px;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;color:inherit;font:600 13px/1 var(--f-body);transition:transform .25s cubic-bezier(.34,1.56,.64,1),border-color .2s}
+.sw__b:hover{transform:scale(1.08)}
+.sw__b.is-on{border-color:var(--c-accent);transform:scale(1.06)}
+.sw__b img,.sw__b i{width:36px;height:36px;border-radius:50%;object-fit:cover;display:block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.sw__b i{background:var(--sw,#ccc)}
+.sw__b span{padding:0 12px;border-radius:99px;height:36px;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--c-primary) 18%,transparent)}
+.sw__b:has(span){border-radius:99px}
+.field--sw{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.gallery__main img.is-swap{animation:sw-in .45s ease both}
+@keyframes sw-in{from{opacity:.2;transform:scale(1.03)}to{opacity:1;transform:none}}
+.eta{margin-top:18px;padding:16px 18px;border-radius:18px;background:color-mix(in srgb,var(--c-accent) 8%,var(--c-bg));border:1px solid color-mix(in srgb,var(--c-accent) 22%,transparent)}
+.eta__t{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.eta__t .ico{color:var(--c-accent);font-size:20px;margin-top:2px}
+.eta__track{position:relative;height:4px;margin:18px 8px 10px;border-radius:9px;background:color-mix(in srgb,var(--c-primary) 12%,transparent)}
+.eta__fill{position:absolute;inset:0 auto 0 0;width:0;border-radius:9px;background:var(--c-accent);transition:width 1.4s cubic-bezier(.65,0,.35,1)}
+.eta__dot{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--c-bg);border:3px solid color-mix(in srgb,var(--c-primary) 20%,transparent);transition:border-color .3s,transform .3s}
+.eta__dot.is-on{border-color:var(--c-accent);transform:scale(1.15)}
+.eta__steps{display:flex;justify-content:space-between;font-size:12.5px;font-weight:600}
+.eta__steps span{display:grid;text-align:center}.eta__steps span:first-child{text-align:left}.eta__steps span:last-child{text-align:right}
+.eta__steps small{font-weight:400;opacity:.65}
+@media (prefers-reduced-motion:reduce){.stars--anim span,.btn.is-added,.gallery__main img.is-swap{animation:none}.eta__fill{transition:none}}
 `;
 
 const JS = `(function(){
@@ -416,6 +447,29 @@ const JS = `(function(){
   function money(c){ try { return (c/100).toLocaleString(loc, { style: 'currency', currency: cur }); } catch(e) { return (c/100).toFixed(2) + ' ' + cur; } }
   function toast(t){ if(!toastEl) return; toastEl.textContent = t; toastEl.classList.add('is-on'); clearTimeout(toast._t); toast._t = setTimeout(function(){ toastEl.classList.remove('is-on') }, 2200); }
   function esc(s){ var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  var still = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || (window.Shopify && Shopify.designMode);
+  function seen(el){ var r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; }
+  // Envol dans le panier : la photo du produit part du bouton (ou de la galerie) et file vers l'icône du panier.
+  function fly(form, btn){
+    var to = document.querySelector('.cart-link'); if (still || !to || !to.animate) return 0;
+    var p = form.closest('.product'), img = (p && p.querySelector('.gallery__main img')) || document.querySelector('.sticky-atc img') || form.querySelector('img');
+    if (!img || !seen(to)) return 0;
+    var a = seen(img) ? img.getBoundingClientRect() : null, b = to.getBoundingClientRect();
+    if (!a) { var r = (btn || form).getBoundingClientRect(); a = { left: r.left + r.width / 2 - 40, top: r.top - 20, width: 80, height: 80 }; }
+    var c = document.createElement('img'); c.src = img.currentSrc || img.src; c.alt = ''; c.className = 'fly';
+    c.style.left = a.left + 'px'; c.style.top = a.top + 'px'; c.style.width = a.width + 'px'; c.style.height = a.height + 'px';
+    document.body.appendChild(c);
+    var dx = b.left + b.width / 2 - (a.left + a.width / 2), dy = b.top + b.height / 2 - (a.top + a.height / 2), k = 34 / Math.max(a.width, 1);
+    c.animate([
+      { transform: 'translate(0,0) scale(1)', opacity: 1, borderRadius: '14px' },
+      { transform: 'translate(' + dx * .3 + 'px,' + (dy * .3 - 90) + 'px) scale(' + Math.max(k * 3, .3) + ') rotate(-8deg)', opacity: 1, offset: .45 },
+      { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + k + ') rotate(0)', opacity: .7, borderRadius: '50%' }
+    ], { duration: 800, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' }).onfinish = function(){
+      c.remove();
+      to.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.3) rotate(-10deg)' }, { transform: 'scale(1)' }], { duration: 500, easing: 'cubic-bezier(.34,1.56,.64,1)' });
+    };
+    return 820;
+  }
   function render(cart){
     document.querySelectorAll('.cart-count').forEach(function(el){ el.textContent = cart.item_count; el.animate && el.animate([{transform:'scale(1.6)'},{transform:'scale(1)'}],{duration:450,easing:'cubic-bezier(.34,1.56,.64,1)'}) });
     if (!drawer) return;
@@ -453,7 +507,11 @@ const JS = `(function(){
       var btn = f.querySelector('[data-add]'); if (btn) { btn.disabled = true; btn.style.opacity = '.7'; }
       fetch('/cart/add.js', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) })
         .then(function(r){ if (!r.ok) throw r; return r.json(); })
-        .then(function(){ toast(D.lAdded || '✓'); open(); })
+        .then(function(){
+          if (btn) { btn.setAttribute('data-done', D.lAdded || '✓'); btn.classList.add('is-added'); setTimeout(function(){ btn.classList.remove('is-added'); }, 1600); }
+          var wait = fly(f, btn);
+          if (wait) setTimeout(open, wait); else { toast(D.lAdded || '✓'); open(); }
+        })
         .catch(function(){ toast(D.lUnavailable || '!'); })
         .finally(function(){ if (btn) { btn.disabled = false; btn.style.opacity = ''; } });
     });
@@ -470,6 +528,53 @@ const JS = `(function(){
   });
   document.querySelectorAll('[data-variant-select]').forEach(function(s){
     s.addEventListener('change', function(){ var o = s.options[s.selectedIndex]; var form = s.closest('form'); var p = form.closest('.product'); (p || form).querySelectorAll('[data-btn-price]').forEach(function(x){ x.textContent = o.dataset.price; }); var btn = form.querySelector('[data-add]'); if (btn) btn.disabled = o.dataset.available !== 'true'; });
+  });
+  // Pastilles de couleur : choisissent la variante (liste cachée) et montrent sa photo.
+  document.querySelectorAll('[data-swatches]').forEach(function(box){
+    var form = box.closest('form'), sel = form && form.querySelector('[data-variant-select]'), pos = Number(box.dataset.pos || 0), name = box.querySelector('[data-sw-name]');
+    if (!sel) return;
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.sw__b'); if (!b) return;
+      var want = (sel.options[sel.selectedIndex].dataset.opts || '').split('||'); want[pos] = b.dataset.value;
+      var pick = null, loose = null;
+      [].forEach.call(sel.options, function(o){ var op = (o.dataset.opts || '').split('||'); if (op[pos] !== b.dataset.value) return; if (!loose) loose = o; if (op.join('||') === want.join('||')) pick = o; });
+      pick = pick || loose; if (!pick) return;
+      sel.value = pick.value; sel.dispatchEvent(new Event('change', { bubbles: true }));
+      box.querySelectorAll('.sw__b').forEach(function(x){ x.classList.toggle('is-on', x === b); });
+      if (name) name.textContent = b.dataset.value;
+      var p = form.closest('.product'), main = p && p.querySelector('.gallery__main img');
+      if (main && b.dataset.img) { main.removeAttribute('srcset'); main.src = b.dataset.img; main.classList.remove('is-swap'); void main.offsetWidth; main.classList.add('is-swap'); }
+    });
+  });
+  // Date de livraison : jours ouvrés (sans samedi ni dimanche) à partir d'aujourd'hui, d'après le délai réglé dans le thème.
+  document.querySelectorAll('[data-eta]').forEach(function(box){
+    var min = Number(box.dataset.min || 0), max = Number(box.dataset.max || 0); if (!(max > 0)) return;
+    function add(n){ var d = new Date(); while (n > 0) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) n--; } return d; }
+    function fmt(d, o){ try { return d.toLocaleDateString(loc, o); } catch(e) { return d.toDateString(); } }
+    var long = { weekday: 'long', day: 'numeric', month: 'long' }, short = { day: 'numeric', month: 'short' };
+    var a = add(Math.min(min, max)), z = add(max);
+    var same = a.toDateString() === z.toDateString();
+    box.querySelector('[data-eta-text]').innerHTML = esc(same ? box.dataset.lOne : box.dataset.lRange).replace('[debut]', '<strong>' + esc(fmt(a, long)) + '</strong>').replace('[fin]', '<strong>' + esc(fmt(z, long)) + '</strong>');
+    box.querySelector('[data-eta-today]').textContent = fmt(new Date(), short);
+    box.querySelector('[data-eta-end]').textContent = same ? fmt(z, short) : fmt(a, short) + ' – ' + fmt(z, short);
+    box.hidden = false;
+    var fill = box.querySelector('.eta__fill'), dots = box.querySelectorAll('.eta__dot');
+    function go(){ fill.style.width = '100%'; [].forEach.call(dots, function(d, i){ setTimeout(function(){ d.classList.add('is-on'); }, still ? 0 : 150 + i * 600); }); }
+    if (still || !('IntersectionObserver' in window)) { go(); return; }
+    var o = new IntersectionObserver(function(es){ if (es[0].isIntersecting) { o.disconnect(); setTimeout(go, 200); } }, { threshold: .6 }); o.observe(box);
+  });
+  // Note des avis : le chiffre monte jusqu'à la vraie note et les étoiles apparaissent une à une.
+  document.querySelectorAll('.p-rating strong, .rv-sum strong').forEach(function(el){
+    var raw = el.textContent.trim(), m = raw.match(/^(\\d)([.,])(\\d)(.*)$/); if (!m || still) return;
+    var target = Number(m[1] + '.' + m[3]), sep = m[2], rest = m[4], stars = el.parentNode.querySelector('.stars');
+    function run(){
+      if (stars) stars.classList.add('stars--anim');
+      var t0 = null;
+      function step(t){ if (t0 === null) t0 = t; var p = Math.min(1, (t - t0) / 1400), e = 1 - Math.pow(1 - p, 3); el.textContent = (target * e).toFixed(1).replace('.', sep) + rest; if (p < 1) requestAnimationFrame(step); else el.textContent = raw; }
+      requestAnimationFrame(step);
+    }
+    if (!('IntersectionObserver' in window)) return;
+    var o = new IntersectionObserver(function(es){ if (es[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: .8 }); o.observe(el);
   });
   document.querySelectorAll('[data-gallery]').forEach(function(g){
     var box = g.querySelector('.gallery__main'), main = box.querySelector('img'), thumbs = [].slice.call(g.querySelectorAll('.gallery__thumbs button')), count = g.querySelector('.gal-count'), i = 0;
@@ -587,8 +692,20 @@ const PRODUCT_CORE = `{%- assign current = product.selected_or_first_available_v
         <button type="submit" class="btn btn--block" data-add {% if section.settings.sticky %}data-main-add{% endif %} {% unless current.available %}disabled{% endunless %}>{{ settings.label_add }} — <span data-btn-price>{{ current.price | money }}</span></button>
       {%- else -%}
         {%- unless product.has_only_default_variant -%}
-          <div class="field"><label for="v-{{ section.id }}">{{ product.options | join: ' / ' }}</label>
-            <select id="v-{{ section.id }}" name="id" data-variant-select>{%- for v in product.variants -%}<option value="{{ v.id }}" data-price="{{ v.price | money }}" data-available="{{ v.available }}" {% if v.id == current.id %}selected{% endif %}>{{ v.title }}{% unless v.available %} — {{ settings.label_soldout }}{% endunless %}</option>{%- endfor -%}</select></div>
+          {%- assign color_opt = false -%}
+          {%- for opt in product.options_with_values -%}{%- assign on = opt.name | downcase | strip -%}{%- if on == 'couleur' or on == 'coloris' or on == 'color' or on == 'colour' or on == 'farbe' or on == 'colore' or on == 'cor' or on == 'kleur' -%}{%- assign color_opt = opt -%}{%- endif -%}{%- endfor -%}
+          {%- if color_opt -%}{%- assign idx = color_opt.position | minus: 1 -%}
+            <div class="sw" data-swatches data-pos="{{ idx }}">
+              <p class="opt-label">{{ color_opt.name }} : <strong data-sw-name>{{ current.options[idx] }}</strong></p>
+              <div class="sw__list">{%- for value in color_opt.values -%}{%- assign vname = value.name | default: value -%}{%- assign vimg = '' -%}
+                {%- for v in product.variants -%}{%- if v.options[idx] == vname and v.featured_image and vimg == '' -%}{%- assign vimg = v.featured_image -%}{%- endif -%}{%- endfor -%}
+                <button type="button" class="sw__b{% if vname == current.options[idx] %} is-on{% endif %}" data-value="{{ vname | escape }}"{% if vimg != '' %} data-img="{{ vimg | image_url: width: 1400 }}"{% endif %} aria-label="{{ vname | escape }}" title="{{ vname | escape }}"{% if value.swatch.color %} style="--sw:{{ value.swatch.color }}"{% endif %}>
+                  {%- if vimg != '' -%}<img src="{{ vimg | image_url: width: 120 }}" alt="" width="36" height="36" loading="lazy">{%- elsif value.swatch.image -%}<img src="{{ value.swatch.image | image_url: width: 120 }}" alt="" width="36" height="36" loading="lazy">{%- elsif value.swatch.color -%}<i></i>{%- else -%}<span>{{ vname }}</span>{%- endif -%}
+                </button>{%- endfor -%}</div>
+            </div>
+          {%- endif -%}
+          <div class="field{% if color_opt and product.options.size == 1 %} field--sw{% endif %}"><label for="v-{{ section.id }}">{{ product.options | join: ' / ' }}</label>
+            <select id="v-{{ section.id }}" name="id" data-variant-select>{%- for v in product.variants -%}<option value="{{ v.id }}" data-price="{{ v.price | money }}" data-available="{{ v.available }}" data-opts="{{ v.options | join: '||' | escape }}" {% if v.id == current.id %}selected{% endif %}>{{ v.title }}{% unless v.available %} — {{ settings.label_soldout }}{% endunless %}</option>{%- endfor -%}</select></div>
         {%- else -%}<input type="hidden" name="id" value="{{ current.id }}">{%- endunless -%}
         <div class="buy__row">
           <div class="stepper stepper--lg"><button type="button" data-step="-1" aria-label="-">−</button><input type="number" name="quantity" value="1" min="1" aria-label="{{ settings.label_quantity }}"><button type="button" data-step="1" aria-label="+">+</button></div>
@@ -597,6 +714,13 @@ const PRODUCT_CORE = `{%- assign current = product.selected_or_first_available_v
       {%- endif -%}
       {%- if section.settings.dynamic_checkout -%}{{ form | payment_button }}{%- endif -%}
     {%- endform -%}
+    {%- if settings.delivery_max > 0 -%}
+    <div class="eta" data-eta data-min="{% if settings.delivery_min > 0 %}{{ settings.delivery_min }}{% else %}{{ settings.delivery_max }}{% endif %}" data-max="{{ settings.delivery_max }}" data-l-range="{{ settings.label_eta | escape }}" data-l-one="{{ settings.label_eta_one | escape }}" hidden>
+      <p class="eta__t">{% render 'icon', name: 'truck' %}<span data-eta-text></span></p>
+      <div class="eta__track" aria-hidden="true"><span class="eta__fill"></span><span class="eta__dot" style="left:0"></span><span class="eta__dot" style="left:50%"></span><span class="eta__dot" style="left:100%"></span></div>
+      <div class="eta__steps" aria-hidden="true"><span>{{ settings.label_eta_ordered }}<small data-eta-today></small></span><span>{{ settings.label_eta_shipped }}</span><span>{{ settings.label_eta_home }}<small data-eta-end></small></span></div>
+    </div>
+    {%- endif -%}
     {% if section.settings.guarantee != blank %}<p class="guarantee">{% render 'icon', name: 'shield' %}<span>{{ section.settings.guarantee }}</span></p>{% endif %}
     <div class="trustbox">
       {% if section.settings.t1 != blank %}<div>{% render 'icon', name: 'truck' %}{{ section.settings.t1 }}</div>{% endif %}
@@ -822,7 +946,7 @@ ${schema({ name: "Fiche produit", settings: [SCHEME, { type: "select", id: "head
       {%- if settings.rating != blank -%}<p class="rv-sum">{% render 'stars', rating: settings.rating %}<strong>{{ settings.rating }}/5</strong>{% if settings.rating_count > 0 %}<span class="muted">· {{ settings.rating_count }} {{ settings.label_reviews }}</span>{% endif %}</p>{%- endif -%}
     </div>
     <div class="rv-marquee"><div class="rv-track">{%- for pass in (1..2) -%}{%- for block in section.blocks -%}<figure class="quote"{% if pass == 2 %} aria-hidden="true"{% else %} {{ block.shopify_attributes }}{% endif %}>
-      {%- if block.settings.photo != blank -%}<img class="quote__img" src="{{ block.settings.photo }}" alt="" width="600" height="600" loading="lazy">{%- endif -%}
+      {%- if block.settings.photo != blank -%}<img class="quote__img" src="{{ block.settings.photo | escape }}" alt="" width="600" height="600" loading="lazy">{%- endif -%}
       {% render 'stars', rating: block.settings.stars %}
       <p>{{ block.settings.quote }}</p>
       <figcaption><strong>{{ block.settings.author }}</strong>{% if block.settings.country != blank %} <span class="muted">{{ block.settings.country }}</span>{% endif %}</figcaption>
@@ -968,6 +1092,8 @@ export const SETTINGS_SCHEMA = [
     { type: "text", id: "rating", label: "Note moyenne des avis (ex. 4.8, vide = masquée)" },
     { type: "text", id: "product_video", label: "Vidéo du produit (adresse .mp4, vide = masquée)" },
     { type: "number", id: "rating_count", label: "Nombre d'avis", default: 0 },
+    { type: "number", id: "delivery_min", label: "Livraison : délai le plus court (jours ouvrés)", default: 0 },
+    { type: "number", id: "delivery_max", label: "Livraison : délai le plus long (jours ouvrés, 0 = date de livraison masquée)", default: 0 },
   ] },
   { name: "Textes", settings: LABEL_KEYS.map((k) => ({ type: "text", id: `label_${k}`, label: k, default: DEFAULT_LABELS[k] })) },
 ];

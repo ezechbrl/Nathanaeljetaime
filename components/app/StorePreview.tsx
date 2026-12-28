@@ -11,6 +11,7 @@ import type { Asset, Store } from "@/lib/api/types";
 import { cn } from "@/lib/cn";
 import { shortReview } from "@/lib/format";
 import { sanitizeHtml } from "@/lib/sanitize";
+import { deliveryWindow } from "@/lib/store-delivery";
 import type { IconName } from "@/lib/store-schema";
 import { marqueeFor, marqueeStyle, marqueeTexts, onColor, orderFor } from "@/lib/store-style";
 import { PayLogos } from "./PayLogos";
@@ -30,6 +31,96 @@ const mix = (a: string, b: string, t: number) => {
   const [x, y] = [p(a), p(b)];
   return `#${x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join("")}`;
 };
+
+const still = () => typeof window === "undefined" || matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Déclenche une seule fois quand l'élément arrive à l'écran (tout de suite si le mouvement réduit est demandé).
+function useSeen<T extends HTMLElement>(threshold = 0.6, anim = true) {
+  const ref = useRef<T>(null);
+  const [seen, setSeen] = useState(!anim);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !anim) return;
+    if (still() || !("IntersectionObserver" in window)) { const t = setTimeout(() => setSeen(true), 0); return () => clearTimeout(t); }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setSeen(true); io.disconnect(); } }, { threshold });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [threshold, anim]);
+  return [ref, seen] as const;
+}
+// Note qui monte de 0 jusqu'à la vraie note, et étoiles qui apparaissent une à une (comme dans la boutique).
+function RatingCount({ value, suffix = "", anim = true }: { value: number; suffix?: string; anim?: boolean }) {
+  const [ref, seen] = useSeen<HTMLSpanElement>(0.8, anim);
+  const fmt = (v: number) => `${v.toFixed(1).replace(".", ",")}${suffix}`;
+  useEffect(() => {
+    const node = ref.current?.firstChild;
+    if (!anim || !seen || !node || still()) return;
+    let raf = 0, t0 = 0;
+    const step = (t: number) => { t0 ||= t; const p = Math.min(1, (t - t0) / 1400); node.nodeValue = fmt(value * (1 - Math.pow(1 - p, 3))); if (p < 1) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step);
+    return () => { cancelAnimationFrame(raf); node.nodeValue = fmt(value); };
+  }, [seen, value, anim]); // eslint-disable-line react-hooks/exhaustive-deps
+  return <span ref={ref}>{fmt(value)}</span>;
+}
+function PopStars({ rating, size = 15, anim = true }: { rating: number; size?: number; anim?: boolean }) {
+  const [ref, seen] = useSeen<HTMLSpanElement>(0.8, anim);
+  return (
+    <span ref={ref} className="inline-flex gap-px" aria-label={`${rating}/5`}>
+      {[1, 2, 3, 4, 5].map((i) => <Star key={i} style={{ width: size, height: size, animation: seen && anim ? `sp-star .5s ${(i - 1) * 0.1}s cubic-bezier(.34,1.56,.64,1) both` : undefined, opacity: seen ? undefined : 0 }} className={rating >= i - 0.5 ? "fill-[#f5b301] text-[#f5b301]" : "fill-current opacity-20"} />)}
+    </span>
+  );
+}
+// Date de livraison : jours ouvrés à partir d'aujourd'hui, seulement si la boutique écrit un délai.
+function addWorkdays(n: number) { const d = new Date(); while (n > 0) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) n--; } return d; }
+function Eta({ min, max, accent, primary, background, anim = true }: { min: number; max: number; accent: string; primary: string; background: string; anim?: boolean }) {
+  const [ref, seen] = useSeen<HTMLDivElement>(0.6, anim);
+  const [dates, setDates] = useState<{ a: Date; z: Date; today: Date } | null>(null);
+  useEffect(() => { const t = setTimeout(() => setDates({ a: addWorkdays(min), z: addWorkdays(max), today: new Date() }), 0); return () => clearTimeout(t); }, [min, max]);
+  const long = (d: Date) => d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  const short = (d: Date) => d.toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+  const same = dates ? dates.a.toDateString() === dates.z.toDateString() : false;
+  return (
+    <div ref={ref} className="mt-5 rounded-[18px] border p-4" style={{ background: mix(background, accent, 0.08), borderColor: `${accent}38`, visibility: dates ? undefined : "hidden" }}>
+      <p className="flex items-start gap-2.5 text-[14px]"><Truck className="mt-0.5 h-5 w-5 shrink-0" style={{ color: accent }} />
+        {dates && (same ? <span>Commande aujourd&apos;hui, chez toi le <strong>{long(dates.z)}</strong></span> : <span>Commande aujourd&apos;hui, chez toi entre le <strong>{long(dates.a)}</strong> et le <strong>{long(dates.z)}</strong></span>)}
+      </p>
+      <div className="relative mx-2 mb-2.5 mt-4 h-1 rounded-full" style={{ background: `${primary}1f` }} aria-hidden>
+        <span className="absolute inset-y-0 left-0 rounded-full" style={{ width: seen ? "100%" : "0%", background: accent, transition: "width 1.4s cubic-bezier(.65,0,.35,1)" }} />
+        {[0, 50, 100].map((l, i) => <span key={l} className="absolute top-1/2 -ml-[7px] -mt-[7px] h-3.5 w-3.5 rounded-full border-[3px]" style={{ left: `${l}%`, background, borderColor: seen ? accent : `${primary}33`, transform: seen ? "scale(1.15)" : undefined, transition: `border-color .3s ${0.15 + i * 0.6}s, transform .3s ${0.15 + i * 0.6}s` }} />)}
+      </div>
+      {dates && <div className="flex justify-between text-[12px] font-semibold" aria-hidden>
+        <span className="grid">Commandé<small className="font-normal opacity-65">{short(dates.today)}</small></span>
+        <span className="grid text-center">Expédié</span>
+        <span className="grid text-right">Chez toi<small className="font-normal opacity-65">{same ? short(dates.z) : `${short(dates.a)} – ${short(dates.z)}`}</small></span>
+      </div>}
+    </div>
+  );
+}
+// Envol dans le panier : la photo du produit vole jusqu'à l'icône du panier (ou vers le haut à droite si elle n'est pas à l'écran).
+function flyToCart(img: HTMLImageElement | null | undefined, cart: HTMLElement | null, root: HTMLElement | null, btn: HTMLElement): number {
+  if (!img || still() || !img.animate) return 0;
+  // Photo pas à l'écran (on a défilé jusqu'au bouton) : une vignette part du bouton.
+  let a: { left: number; top: number; width: number; height: number } = img.getBoundingClientRect();
+  if (!a.width || a.top + a.height < 40 || a.top > innerHeight) { const r = btn.getBoundingClientRect(); a = { left: r.left + r.width / 2 - 45, top: r.top - 30, width: 90, height: 90 }; }
+  const c = cart?.getBoundingClientRect();
+  const r = root?.getBoundingClientRect();
+  const visible = c && c.width && c.top >= 0 && c.bottom <= innerHeight;
+  const tx = visible ? c.left + c.width / 2 : Math.min((r?.right ?? innerWidth) - 30, innerWidth - 30);
+  const ty = visible ? c.top + c.height / 2 : 24;
+  const el = img.cloneNode() as HTMLImageElement;
+  el.removeAttribute("class"); el.removeAttribute("srcset"); el.src = img.currentSrc || img.src;
+  Object.assign(el.style, { position: "fixed", left: `${a.left}px`, top: `${a.top}px`, width: `${a.width}px`, height: `${a.height}px`, objectFit: "cover", borderRadius: "16px", zIndex: "9999", pointerEvents: "none", boxShadow: "0 18px 40px -12px rgba(0,0,0,.45)" });
+  document.body.appendChild(el);
+  const dx = tx - (a.left + a.width / 2), dy = ty - (a.top + a.height / 2), k = 34 / a.width;
+  el.animate([
+    { transform: "translate(0,0) scale(1)", opacity: 1 },
+    { transform: `translate(${dx * 0.3}px,${dy * 0.3 - 90}px) scale(${Math.max(k * 3, 0.3)}) rotate(-8deg)`, opacity: 1, offset: 0.45 },
+    { transform: `translate(${dx}px,${dy}px) scale(${k})`, opacity: visible ? 0.7 : 0, borderRadius: "50%" },
+  ], { duration: 800, easing: "cubic-bezier(.5,0,.3,1)", fill: "forwards" }).onfinish = () => {
+    el.remove();
+    if (visible) cart!.animate([{ transform: "scale(1)" }, { transform: "scale(1.3) rotate(-10deg)" }, { transform: "scale(1)" }], { duration: 500, easing: "cubic-bezier(.34,1.56,.64,1)" });
+  };
+  return 820;
+}
 
 // Visuels par emplacement (même logique que la publication) : héros, moments, histoire, galerie.
 function pickImages(assets: Asset[]) {
@@ -118,6 +209,9 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   const [bundle, setBundle] = useState(0);
   const [open, setOpen] = useState(-1);
   const [faqOpen, setFaqOpen] = useState(0);
+  const cartBtnRef = useRef<HTMLButtonElement>(null);
+  const galleryRef = useRef<HTMLDivElement>(null);
+  const [added, setAdded] = useState(false);
   useEffect(() => {
     const el = rootRef.current?.parentElement;
     if (!el || device !== "auto") return;
@@ -155,6 +249,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   // Livraison et retours, sans doublon (l'IA met parfois les deux dans la même phrase).
   const trustOffers = [...new Set([shipOffer, returnOffer].filter((t): t is string => !!t))];
   const shipFree = !!shipOffer && /offert|gratuit|free/i.test(shipOffer);
+  const eta = deliveryWindow(plan);
   const freeFrom = shipFree ? Number(shipOffer!.match(/(\d+(?:[.,]\d{1,2})?)\s*€/)?.[1]?.replace(",", ".")) || 0 : 0;
 
   const Img = ({ a, className: c, ratio }: { a?: Asset; className?: string; ratio?: string }) => (
@@ -182,14 +277,14 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
     <section className={cn(pad, sec)}>
       <div className="text-center">
         <h3 className={cn("text-[2rem] tracking-tight", H)}>Ce qu&apos;en disent les acheteurs</h3>
-        <p className="mt-3 flex items-center justify-center gap-2 text-[15px]"><Stars rating={reviews!.average} size={17} /><strong>{reviews!.average.toFixed(1).replace(".", ",")}/5</strong><span className="opacity-60">· {reviews!.total.toLocaleString("fr-FR")} avis</span></p>
+        <p className="mt-3 flex items-center justify-center gap-2 text-[15px]"><PopStars rating={reviews!.average} size={17} anim={animate} /><strong><RatingCount value={reviews!.average} suffix="/5" anim={animate} /></strong><span className="opacity-60">· {reviews!.total.toLocaleString("fr-FR")} avis</span></p>
       </div>
       {/* Les meilleurs avis (4 et 5 étoiles), en grand, qui défilent tout seuls (pause au survol). */}
       <div className="group mt-8 overflow-hidden [contain:inline-size] [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">
         <div className="flex w-max gap-4 group-hover:[animation-play-state:paused]" style={{ animation: `sp-mq ${Math.max(24, bestReviews.length * 6)}s linear infinite` }}>
           {[...bestReviews, ...bestReviews].map((r, i) => (
             <figure key={i} aria-hidden={i >= bestReviews.length || undefined} className={cn("grid shrink-0 content-start gap-3 rounded-[20px] border p-6", mobile ? "w-[78vw] max-w-[320px]" : "w-[340px]")} style={{ borderColor: `${primary}1f`, background: `${primary}05` }}>
-              <Stars rating={r.rating} size={18} />
+              <div className="flex items-start justify-between gap-3"><Stars rating={r.rating} size={18} />{r.photo && /^https:\/\//.test(r.photo) && <img loading="lazy" decoding="async" src={r.photo} alt="" className="-mb-2 h-16 w-16 shrink-0 rounded-[12px] object-cover" />}</div>
               <p className="text-[16px] leading-relaxed">« {shortReview(r.text)} »</p>
               <figcaption className="text-[13px]"><strong>{r.author || "Acheteur"}</strong> {flag(r.country)}</figcaption>
             </figure>
@@ -267,7 +362,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   const productBlock = (
     <div className={cn("grid gap-8", !mobile && "grid-cols-[1.08fr_1fr] items-start gap-12")}>
       <div className={cn("space-y-3", !mobile && "sticky top-4")}>
-        <div className="relative">
+        <div className="relative" ref={galleryRef}>
           <Img a={imgs.gallery[shot % Math.max(imgs.gallery.length, 1)]} ratio="1" />
           {imgs.gallery.length > 1 && (
             <>
@@ -292,7 +387,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
       </div>
       <div>
         {/* Modèle « fiche produit qui vend » : note d'abord, petit nom de marque, puis le titre en grand. */}
-        {reviews && reviews.average >= 1 && <p className="flex items-center gap-2 text-sm"><Stars rating={reviews.average} /><span>Noté <strong>{reviews.average.toFixed(1).replace(".", ",")}/5</strong>{reviews.total > 0 && <span className="opacity-70"> · {reviews.total.toLocaleString("fr-FR")} avis</span>}</span></p>}
+        {reviews && reviews.average >= 1 && <p className="flex items-center gap-2 text-sm"><PopStars rating={reviews.average} anim={animate} /><span>Noté <strong><RatingCount value={reviews.average} suffix="/5" anim={animate} /></strong>{reviews.total > 0 && <span className="opacity-70"> · {reviews.total.toLocaleString("fr-FR")} avis</span>}</span></p>}
         <p className="mt-3 text-[12px] font-bold uppercase tracking-[0.14em]" style={{ color: accent }}>{plan.brand.name}</p>
         <h2 className={cn("mt-1 text-[2rem] leading-[1.05] tracking-[-0.02em]", H, mobile && "text-[1.7rem]")}>{prod.title}</h2>
         <p className="mt-2 text-[15px] opacity-70">{prod.subtitle}</p>
@@ -320,9 +415,16 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
             })}
           </div>
         )}
+        {eta && <Eta min={Math.min(eta.min, eta.max)} max={eta.max} accent={accent} primary={primary} background={background} anim={animate} />}
         {shipOffer && <p className="mt-5 flex items-center justify-center gap-2 text-[13px]"><span className="h-2 w-2 rounded-full bg-[#22c55e]" />{shipOffer}</p>}
-        <button type="button" onClick={() => { const b = bundles[bundle]; setCart({ qty: b?.quantity ?? 1, unit: b ? price * (1 - b.discountPercent / 100) : price, label: b ? b.label : prod.title }); setCartOpen(true); }} className="mt-3 flex w-full items-center justify-center rounded-[14px] py-[18px] text-[15px] font-bold uppercase tracking-[0.06em] shadow-lg transition-transform hover:scale-[1.01]" style={{ background: accent, color: onAccent }}>
-          Ajouter au panier{bundles.length ? ` — ${eur(price * bundles[bundle].quantity * (1 - bundles[bundle].discountPercent / 100))}` : ""}
+        <button type="button" onClick={(e) => {
+          const b = bundles[bundle];
+          setCart({ qty: b?.quantity ?? 1, unit: b ? price * (1 - b.discountPercent / 100) : price, label: b ? b.label : prod.title });
+          setAdded(true); setTimeout(() => setAdded(false), 1600);
+          const wait = animate ? flyToCart(galleryRef.current?.querySelector("img"), cartBtnRef.current, rootRef.current, e.currentTarget) : 0;
+          if (wait) setTimeout(() => setCartOpen(true), wait); else setCartOpen(true);
+        }} className="mt-3 flex w-full items-center justify-center rounded-[14px] py-[18px] text-[15px] font-bold uppercase tracking-[0.06em] shadow-lg transition-all hover:scale-[1.01]" style={added ? { background: primary, color: background, animation: "sp-ok .45s cubic-bezier(.34,1.56,.64,1)" } : { background: accent, color: onAccent }}>
+          {added ? "Ajouté au panier ✓" : <>Ajouter au panier{bundles.length ? ` — ${eur(price * bundles[bundle].quantity * (1 - bundles[bundle].discountPercent / 100))}` : ""}</>}
         </button>
         <PayBadges />
         {/* Garantie en grand, comme une bannière (texte réel de la boutique). */}
@@ -365,7 +467,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
   return (
     <div ref={rootRef} className={cn("relative overflow-clip text-left transition-[max-width] duration-500 ease-out", device === "mobile" ? "mx-auto max-w-[390px]" : "max-w-none", className)} style={{ background, color: primary, fontFamily: `'${store.theme.bodyFont}', system-ui, sans-serif`, ["--sp-h" as string]: `'${store.theme.headingFont}', ${serif ? "Georgia, serif" : "system-ui, sans-serif"}` }}>
       <link rel="stylesheet" href={fontsUrl} precedence="default" />
-      <style>{"@keyframes sp-mq{to{transform:translateX(-50%)}}.sp-rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease-out,transform .55s cubic-bezier(.2,.8,.2,1)}img.sp-rv{transform:scale(1.04);transition:opacity .5s ease-out,transform .8s cubic-bezier(.2,.8,.2,1)}.sp-rv.sp-in{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){[style*=sp-mq]{animation:none!important}.sp-rv{opacity:1;transform:none}}"}</style>
+      <style>{"@keyframes sp-mq{to{transform:translateX(-50%)}}@keyframes sp-star{from{opacity:0;transform:scale(.2) rotate(-40deg)}to{opacity:1;transform:none}}@keyframes sp-ok{40%{transform:scale(.96)}to{transform:none}}.sp-rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease-out,transform .55s cubic-bezier(.2,.8,.2,1)}img.sp-rv{transform:scale(1.04);transition:opacity .5s ease-out,transform .8s cubic-bezier(.2,.8,.2,1)}.sp-rv.sp-in{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){[style*=sp-mq]{animation:none!important}.sp-rv{opacity:1;transform:none}}"}</style>
       <div className="flex h-9 items-center justify-center gap-2 px-4 text-center text-[11.5px]" style={{ background: primary, color: background }}>
         <Truck className="h-3.5 w-3.5" />{home.announcements?.[0] ?? offers[0] ?? plan.brand.tagline}
       </div>
@@ -376,7 +478,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
         {!mobile
           ? <nav className="flex gap-7 text-[13px]">{NAV.map(([p, l]) => <button key={p} type="button" onClick={() => go(p)} className={cn("transition-opacity hover:opacity-100", page === p ? "font-semibold opacity-100 underline underline-offset-4" : "opacity-75")} style={page === p ? { textDecorationColor: accent } : undefined}>{l}</button>)}</nav>
           : <button type="button" onClick={() => go("accueil")} className={cn("text-xl tracking-tight", H)}>{plan.brand.name}</button>}
-        <button type="button" onClick={() => setCartOpen(true)} aria-label="Panier" className="relative justify-self-end"><ShoppingBag className="h-5 w-5" /><span className="absolute -right-2 -top-1.5 grid h-4 min-w-4 place-items-center rounded-full px-1 text-[9px] font-bold" style={{ background: accent, color: onAccent }}>{cart?.qty ?? 0}</span></button>
+        <button ref={cartBtnRef} type="button" onClick={() => setCartOpen(true)} aria-label="Panier" className="relative justify-self-end"><ShoppingBag className="h-5 w-5" /><span className="absolute -right-2 -top-1.5 grid h-4 min-w-4 place-items-center rounded-full px-1 text-[9px] font-bold" style={{ background: accent, color: onAccent }}>{cart?.qty ?? 0}</span></button>
         {mobile && menuOpen && (
           <nav className="absolute inset-x-0 top-full z-30 border-b shadow-lg" style={{ background, borderColor: `${primary}1a` }}>
             {NAV.map(([p, l]) => <button key={p} type="button" onClick={() => go(p)} className="flex w-full items-center justify-between border-t px-5 py-4 text-left text-[15px]" style={{ borderColor: `${primary}12`, fontWeight: page === p ? 600 : 400 }}>{l}<ChevronRight className="h-4 w-4 opacity-50" /></button>)}
