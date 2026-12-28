@@ -4652,6 +4652,16 @@
       "fixes": "Pages « Vendre un produit » : 97 produits de plus (49 tech, 48 bébé) reçoivent un public propre au produit et une ligne « Avec quoi le proposer » ; rappels de sécurité pour les produits bébé (couchage dégagé pour les nourrissons, bain toujours sous surveillance).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:45",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 94,
+      "created": [],
+      "fixes": "Pages « Vendre un produit » : 94 produits de plus (47 beauté, 47 voyage) reçoivent un public propre au produit et une ligne « Avec quoi le proposer » ; rappels de conformité pour les cosmétiques et pas de promesse médicale.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
