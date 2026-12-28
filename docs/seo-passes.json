@@ -4622,6 +4622,16 @@
       "fixes": "Pages « Vendre un produit » : les 72 produits du quiz reçoivent un public propre au produit (au lieu du texte commun à tout l'univers) et une ligne « Avec quoi le proposer » (lots et produits complémentaires), ajoutés aussi à la FAQ et à ses données structurées FAQPage.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:37",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 133,
+      "created": [],
+      "fixes": "Pages « Vendre un produit » : 133 produits de plus (78 maison et déco, 55 cuisine) reçoivent un public propre au produit et une ligne « Avec quoi le proposer », reprises dans la FAQ et ses données structurées.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
