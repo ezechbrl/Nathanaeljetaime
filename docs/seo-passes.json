@@ -4582,6 +4582,16 @@
       "fixes": "Lexique : 14 définitions enrichies (description, guide en 2 parties, FAQ de 3 questions avec FAQPage, 2 liens) : Carte cadeau, Liste de souhaits, Affiliation (partenariat à signaler), Ambassadeur, Algorithme, Engagement (pas de faux abonnés), Communauté, Hashtag, Reels (musiques autorisées pour les comptes pro), Merchandising, Bannière, Mobile first (Google explore la version mobile), Abonnement (résiliation en ligne obligatoire ; offres Vigenia avec les vrais prix), API (aucun mot de passe à donner).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:18",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 14,
+      "created": [],
+      "fixes": "Lexique : 14 définitions enrichies (description, guide en 2 parties, FAQ de 3 questions avec FAQPage, 2 liens) : Lead magnet (désinscription en un clic), Commande test (mode test Shopify), Fulfillment, Taux d'abandon de panier, Produit d'appel (revente à perte interdite), Personnalisation (exclue de la rétractation), Page collection, Bandeau d'annonce (pas de fausse urgence), Redirection 301, Emballage neutre (déclaration en douane hors UE), Code-barres EAN (GS1 France), Vitesse de chargement (Core Web Vitals), Fiche de taille, Brouillon.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
