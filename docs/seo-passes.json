@@ -4393,6 +4393,16 @@
       "fixes": "8 pages renforcées avec un pas-à-pas et une nouvelle partie : musique dans une pub, photos libres de droits, code promo de première commande, live TikTok, adresse d'une commande AliExpress, prix à partir de la marge voulue, chargeback sur Shopify, taux de conversion par source de trafic.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:13",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 9,
+      "created": [],
+      "fixes": "9 pages renforcées avec un pas-à-pas et une nouvelle partie : agent de sourcing, Google Ads ou Meta, emballage personnalisé, affiliation, garantie légale de conformité (délai de trente jours), colis fragile, temps par jour en dropshipping, commande AliExpress annulée, redirection d'URL Shopify. robots.txt : Applebot (Siri, Spotlight, Safari), Amazonbot (Alexa), Meta AI, Common Crawl, You.com et Cohere ajoutés explicitement à la liste des robots IA bienvenus (ils étaient déjà autorisés par la règle générale).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
