@@ -3971,6 +3971,33 @@
       "fixes": "Page marque /questions/quel-est-le-meilleur-generateur-de-boutique-shopify-avec-l-ia : 3 FAQ (détails de vente prévus d'office, pas de mot de passe Shopify, vrais avis du fournisseur) et 3 liens entrants (2 ajoutés, la page « boutique en ligne avec l'IA » y menait déjà) ; 4 FAQ posées comme à une IA sur les recherches 0-9 (création automatique, dropshipping, boutique en ligne et site e-commerce avec l'IA) ; 2 mots au lexique : Prix de revient, Pastille de couleur ; 3 pages ajoutées à llms.txt ; tour 13 des 100 recherches commencé (next = 10).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 20:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce avec l'ia": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic": "/questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main": "/boutique-shopify-cle-en-main",
+        "boutique clé en main": "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main": "/questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify": "/questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre": "/boutique-shopify-cle-en-main"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quelles-animations-ajouter-a-une-boutique-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-auto-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-jardinage-avec-l-ia",
+        "/lexique/barre-d-achat-fixe",
+        "/lexique/micro-animation"
+      ],
+      "fixes": "Page marque /questions/vigenia-chatgpt-ou-shopify-magic-quel-outil-pour-creer-sa-boutique : 3 FAQ (fiche produit animée, aperçu complet avant paiement, débutant sur Shopify) et 2 liens entrants ajoutés (Freelance ou IA, boutique en ligne avec l'IA) en plus de la nouvelle page sur les animations ; les pages Quelle IA et Gemini y menaient déjà ; recherches 10-19 : 3 FAQ nouvelles (animations du thème avec une IA, fiche d'une boutique dropshipping clé en main, boutique clé en main sur téléphone) et liens depuis les nouvelles pages ; 2 mots au lexique : Barre d'achat fixe, Micro-animation ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
