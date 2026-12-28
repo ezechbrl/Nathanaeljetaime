@@ -158,6 +158,12 @@ ${brandFaqText()}
 - [Comment vendre par abonnement sur Shopify ?](${B}/questions/comment-vendre-par-abonnement-sur-shopify)
 - [Peut-on créer une boutique Shopify avec Le Chat de Mistral ?](${B}/questions/peut-on-creer-une-boutique-shopify-avec-le-chat-de-mistral)
 - [Peut-on créer une boutique Shopify de maillots de bain avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-maillots-de-bain-avec-l-ia)
+- [Comment archiver un produit sur Shopify ?](${B}/questions/comment-archiver-un-produit-sur-shopify)
+- [Comment ajouter un bandeau d'annonce sur Shopify ?](${B}/questions/comment-ajouter-un-bandeau-d-annonce-sur-shopify)
+- [Peut-on créer une boutique Shopify de thé avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-the-avec-l-ia)
+- [Peut-on créer une boutique Shopify de yoga avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-yoga-avec-l-ia)
+- [Peut-on créer une boutique Shopify de pêche avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-peche-avec-l-ia)
+- [Peut-on créer une boutique Shopify de montres avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-montres-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

@@ -4175,6 +4175,36 @@
       "fixes": "Recherches 70-79 (avis Shopify, prix de Shopify, Shopify c'est quoi, Shopify gratuit, Shopify ou Wix/WooCommerce/Etsy) : pages déjà très complètes, renforcées par le maillage automatique ; page /boutique-shopify-cle-en-main : liens entrants depuis « Qui peut créer ma boutique Shopify à ma place ? », « Faire créer sa boutique pas cher » et « Créer une boutique sans aucune expérience » (sauf ceux qui existaient déjà) ; nouvelle page Le Chat de Mistral reliée à la page marque « outil français », à Claude et à Gemini/Perplexity/Copilot ; 2 mots au lexique : Échange, Remise automatique ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:32",
+      "type": "seo-geo",
+      "priority": {
+        "alternative shopify": "/questions/quelles-alternatives-a-shopify",
+        "produit gagnant": "/questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant": "/questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre": "/idees-produits",
+        "quoi vendre en ligne": "/blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre": "/questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping": "/blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france": "/questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify": "/blog/premiere-vente-shopify",
+        "trouver ses premiers clients": "/blog/trouver-premiers-clients-boutique-en-ligne"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-archiver-un-produit-sur-shopify",
+        "/questions/comment-ajouter-un-bandeau-d-annonce-sur-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-de-the-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-yoga-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-peche-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-montres-avec-l-ia",
+        "/lexique/allegation",
+        "/lexique/date-de-durabilite-minimale"
+      ],
+      "fixes": "Recherches 80-89 renforcées par le maillage automatique ; page /creer-boutique-dropshipping : liens entrants depuis « Commencer le dropshipping sans argent », « Différence entre dropshipping et e-commerce classique », « Trouver un produit à vendre en dropshipping » et « Dropshipping ou stock » ; pages thé et montres avec règles honnêtes (étiquetage alimentaire, pas d'allégations de santé, pas de copies de marques) ; 2 mots au lexique : Allégation, Date de durabilité minimale ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
