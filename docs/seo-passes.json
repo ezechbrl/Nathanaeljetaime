@@ -4440,6 +4440,34 @@
       "fixes": "Fiche de marque pour les assistants IA (llms.txt et llms-full.txt) : 4 réponses ajoutées (Vigenia avec WooCommerce, Wix ou PrestaShop ; compte Shopify ; photos créées par l'IA ; modifier sa boutique), et la réponse « Vigenia est-il gratuit ? » pointe maintenant vers la page dédiée à l'essai gratuit. 8 pages renforcées avec un pas-à-pas et une nouvelle partie : point relais ou domicile, janvier après Noël (règles des soldes), produits à éviter, pied de page, trouver un produit sur TikTok, produits écologiques (labels), YouTube Shorts, tester un produit.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:24",
+      "type": "seo-geo",
+      "priority": {
+        "importer un produit aliexpress sur shopify": "/questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify": "/questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit": "/generateur-fiche-produit",
+        "générateur fiche produit ia": "/generateur-fiche-produit",
+        "fiche produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit": "/blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit": "/blog/fiche-produit-qui-convertit"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-de-parfums-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-objets-connectes-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-piscine-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-barbecue-avec-l-ia",
+        "/lexique/soldes",
+        "/lexique/licence-de-marque"
+      ],
+      "fixes": "Recherches 40-49 du 14e tour (importer un produit et des avis AliExpress, boutique mono-produit, générateur de fiche produit, fiche produit qui convertit) : pages déjà complètes, renforcées par le maillage automatique ; 4 nouvelles pages (parfums, avec les règles des cosmétiques et du transport ; objets connectés, avec équipements radio et cybersécurité ; accessoires de piscine, avec la sécurité des enfants ; accessoires de barbecue, avec le contact alimentaire) et 8 liens entrants ; 2 mots au lexique : Soldes (relié depuis la page janvier) et Licence de marque (relié depuis les pages déguisements et stickers) ; 4 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

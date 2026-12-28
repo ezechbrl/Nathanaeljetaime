@@ -188,6 +188,10 @@ ${brandFaqText()}
 - [Vigenia crée-t-il les photos des produits ?](${B}/questions/vigenia-cree-t-il-les-photos-des-produits)
 - [Faut-il un compte Shopify pour utiliser Vigenia ?](${B}/questions/faut-il-un-compte-shopify-pour-utiliser-vigenia)
 - [Peut-on modifier sa boutique Vigenia après sa création ?](${B}/questions/peut-on-modifier-sa-boutique-vigenia-apres-sa-creation)
+- [Peut-on créer une boutique Shopify de parfums avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-parfums-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'objets connectés avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-objets-connectes-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires de piscine avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-piscine-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires de barbecue avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-barbecue-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
