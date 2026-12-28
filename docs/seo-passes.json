@@ -3565,6 +3565,33 @@
       "fixes": "Page marque /boutique-shopify-cle-en-main : 3 FAQ (sans lien produit, 12 langues, durée des retouches) et un paragraphe de liens vers les pages débutant et comparatifs ; 2 liens entrants ; 1 FAQ posée comme à une IA sur les visuels publicitaires ; recherches 50-59 reliées ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 04:37",
+      "type": "seo-geo",
+      "priority": {
+        "idée nom boutique en ligne": "/blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique": "/blog/creer-logo-boutique-en-ligne",
+        "thème shopify": "/lexique/theme-shopify",
+        "meilleur thème shopify": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit": "/questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify": "/questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify": "/questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/une-boutique-creee-par-l-ia-est-elle-bien-referencee-sur-google",
+        "/questions/peut-on-modifier-le-design-de-sa-boutique-shopify-en-parlant-a-l-ia",
+        "/questions/comment-l-ia-ecrit-elle-les-textes-d-une-boutique-en-ligne",
+        "/questions/comment-previsualiser-un-theme-shopify-avant-de-le-publier",
+        "/questions/quelles-sections-mettre-sur-la-page-d-accueil-d-une-boutique-shopify"
+      ],
+      "fixes": "Page marque /creer-boutique-dropshipping : 3 FAQ (capture d'écran, avis fournisseur traduits, langue) et un paragraphe de liens vers les comparatifs ; 2 liens entrants ; 2 FAQ posées comme à une IA (thème choisi par l'IA, avis écrits par l'IA) ; recherches 60-69 reliées ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

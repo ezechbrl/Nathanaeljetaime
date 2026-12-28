@@ -85,6 +85,9 @@ ${brandFaqText()}
 - [Quels outils d'IA utiliser pour créer une boutique Shopify ? (texte, images, IA de Shopify, générateur complet)](${B}/questions/quels-outils-d-ia-utiliser-pour-creer-une-boutique-shopify)
 - [Peut-on créer une boutique Shopify sans aucune expérience ?](${B}/questions/peut-on-creer-une-boutique-shopify-sans-aucune-experience)
 - [Une IA peut-elle trouver le nom de marque de sa boutique ?](${B}/questions/une-ia-peut-elle-trouver-le-nom-de-marque-de-sa-boutique)
+- [Une boutique créée par l'IA est-elle bien référencée sur Google ?](${B}/questions/une-boutique-creee-par-l-ia-est-elle-bien-referencee-sur-google)
+- [Peut-on modifier le design de sa boutique Shopify en parlant à l'IA ?](${B}/questions/peut-on-modifier-le-design-de-sa-boutique-shopify-en-parlant-a-l-ia)
+- [Comment l'IA écrit-elle les textes d'une boutique en ligne ?](${B}/questions/comment-l-ia-ecrit-elle-les-textes-d-une-boutique-en-ligne)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
