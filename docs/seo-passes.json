@@ -4478,6 +4478,16 @@
       "fixes": "8 pages renforcées avec un pas-à-pas et une nouvelle partie : Shopify ou PrestaShop (avec un lien vers la page Vigenia et WooCommerce, Wix ou PrestaShop), produit numérique, dropshipping ou stock, blog (et réponses des IA), paiement refusé, soldes d'hiver (prix de référence sur 30 jours, lien vers le mot Soldes), TikTok ou Instagram, précommande. Le mot Soldes renvoie maintenant vers la page sur les dates des soldes d'hiver.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:29",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 16,
+      "created": [],
+      "fixes": "16 pages renforcées avec un pas-à-pas et une nouvelle partie : variantes avec photos, trouver sa niche (et l'IA), accessibilité (outils), favicon (résultats Google), logo gratuit (dépôt INPI), contenu UGC, erreurs en dropshipping, budget de test publicitaire, boutique généraliste ou de niche (avec Vigenia), numéro de suivi, seuil de rentabilité, panier moyen, concours Instagram (faux comptes et arnaques), politique de confidentialité, produits interdits (Rappel Conso), cosmétiques en dropshipping (allégations).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
