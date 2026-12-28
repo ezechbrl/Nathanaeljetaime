@@ -3944,6 +3944,33 @@
       "fixes": "Page marque /questions/vigenia-c-est-quoi-et-comment-ca-marche : 3 FAQ (prix de vente et lots suggérés, vrais avis fournisseur traduits, nombre de boutiques reliées selon l'offre) et 3 liens entrants (2 ajoutés, la page freelance y menait déjà) ; 3 FAQ posées comme à une IA sur les recherches 90-100 (améliorer sa boutique, TikTok et Shopify, mineurs) ; 2 mots au lexique : Taux d'ajout au panier, Social commerce ; 3 pages ajoutées à llms.txt ; fin du tour 12 des 100 recherches (next = 0, round 13).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 19:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer une boutique shopify avec l'ia": "/blog/creer-boutique-shopify-avec-ia",
+        "générateur de boutique shopify ia": "/blog/generateur-boutique-shopify-ia",
+        "générateur boutique shopify": "/generateur-boutique-shopify",
+        "créer sa boutique shopify automatiquement": "/questions/peut-on-creer-sa-boutique-shopify-automatiquement",
+        "création boutique shopify en 3 minutes": "/",
+        "ia dropshipping": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "générateur de boutique e-commerce": "/generateur-boutique-shopify",
+        "créer une boutique en ligne avec l'ia": "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "boutique en ligne ia gratuite": "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia",
+        "site e-commerce ia": "/questions/comment-creer-un-site-e-commerce-avec-l-ia"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quels-details-l-ia-oublie-t-elle-sur-une-boutique-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-de-bougies-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-papeterie-avec-l-ia",
+        "/lexique/prix-de-revient",
+        "/lexique/pastille-de-couleur"
+      ],
+      "fixes": "Page marque /questions/quel-est-le-meilleur-generateur-de-boutique-shopify-avec-l-ia : 3 FAQ (détails de vente prévus d'office, pas de mot de passe Shopify, vrais avis du fournisseur) et 3 liens entrants (2 ajoutés, la page « boutique en ligne avec l'IA » y menait déjà) ; 4 FAQ posées comme à une IA sur les recherches 0-9 (création automatique, dropshipping, boutique en ligne et site e-commerce avec l'IA) ; 2 mots au lexique : Prix de revient, Pastille de couleur ; 3 pages ajoutées à llms.txt ; tour 13 des 100 recherches commencé (next = 10).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
