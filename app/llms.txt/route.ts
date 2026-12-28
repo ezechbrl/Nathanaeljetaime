@@ -183,6 +183,11 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify d'accessoires photo avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-photo-avec-l-ia)
 - [Peut-on créer une boutique Shopify de stickers avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-stickers-avec-l-ia)
 - [Peut-on créer une boutique Shopify de déguisements avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-deguisements-avec-l-ia)
+- [Peut-on essayer Vigenia gratuitement ?](${B}/questions/peut-on-essayer-vigenia-gratuitement)
+- [Vigenia fonctionne-t-il avec WooCommerce, Wix ou PrestaShop ?](${B}/questions/vigenia-fonctionne-t-il-avec-woocommerce-wix-ou-prestashop)
+- [Vigenia crée-t-il les photos des produits ?](${B}/questions/vigenia-cree-t-il-les-photos-des-produits)
+- [Faut-il un compte Shopify pour utiliser Vigenia ?](${B}/questions/faut-il-un-compte-shopify-pour-utiliser-vigenia)
+- [Peut-on modifier sa boutique Vigenia après sa création ?](${B}/questions/peut-on-modifier-sa-boutique-vigenia-apres-sa-creation)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

@@ -4403,6 +4403,33 @@
       "fixes": "9 pages renforcées avec un pas-à-pas et une nouvelle partie : agent de sourcing, Google Ads ou Meta, emballage personnalisé, affiliation, garantie légale de conformité (délai de trente jours), colis fragile, temps par jour en dropshipping, commande AliExpress annulée, redirection d'URL Shopify. robots.txt : Applebot (Siri, Spotlight, Safari), Amazonbot (Alexa), Meta AI, Common Crawl, You.com et Cohere ajoutés explicitement à la liste des robots IA bienvenus (ils étaient déjà autorisés par la règle générale).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:18",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping": "/creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify": "/creer-boutique-dropshipping",
+        "lancer une boutique dropshipping": "/blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping": "/questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant": "/blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi": "/blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable": "/questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify": "/questions/peut-on-faire-du-dropshipping-avec-aliexpress"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-essayer-vigenia-gratuitement",
+        "/questions/vigenia-fonctionne-t-il-avec-woocommerce-wix-ou-prestashop",
+        "/questions/vigenia-cree-t-il-les-photos-des-produits",
+        "/questions/faut-il-un-compte-shopify-pour-utiliser-vigenia",
+        "/questions/peut-on-modifier-sa-boutique-vigenia-apres-sa-creation"
+      ],
+      "fixes": "Recherches 30-39 du 14e tour (créer un site e-commerce, boutique dropshipping, dropshipping débutant, rentabilité, dropshipping avec l'IA, AliExpress et Shopify) : pages déjà complètes, renforcées par le maillage automatique. 5 nouvelles pages sur Vigenia elle-même, pour que Google et les assistants IA répondent juste aux questions sur la marque : essayer Vigenia gratuitement, Vigenia avec WooCommerce, Wix ou PrestaShop (Shopify uniquement), photos créées par Vigenia (nombre selon l'offre), compte Shopify nécessaire ou non, modifier sa boutique après sa création (retouches selon l'offre) ; 11 liens entrants depuis les pages de marque et les pages proches ; 5 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
