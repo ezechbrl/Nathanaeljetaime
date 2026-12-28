@@ -3592,6 +3592,33 @@
       "fixes": "Page marque /creer-boutique-dropshipping : 3 FAQ (capture d'écran, avis fournisseur traduits, langue) et un paragraphe de liens vers les comparatifs ; 2 liens entrants ; 2 FAQ posées comme à une IA (thème choisi par l'IA, avis écrits par l'IA) ; recherches 60-69 reliées ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 05:37",
+      "type": "seo-geo",
+      "priority": {
+        "ajouter des avis sur shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi": "/blog/shopify-c-est-quoi",
+        "shopify gratuit": "/questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix": "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce": "/questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy": "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/combien-coute-une-boutique-shopify-creee-avec-l-ia",
+        "/questions/peut-on-creer-sa-boutique-shopify-avec-l-ia-pendant-l-essai-gratuit-de-shopify",
+        "/questions/une-ia-peut-elle-fixer-le-prix-de-vente-de-mes-produits",
+        "/questions/comment-passer-d-etsy-a-sa-propre-boutique-shopify",
+        "/questions/que-se-passe-t-il-a-la-fin-de-l-essai-gratuit-de-shopify"
+      ],
+      "fixes": "Page marque /tarifs : 3 FAQ (contenu de Starter, contenu de Pro, comparaison avec un freelance), reprises automatiquement dans le FAQPage ; 3 liens entrants ; 2 FAQ posées comme à une IA (WooCommerce, durée de l'essai Shopify) ; recherches 70-79 reliées ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

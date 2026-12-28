@@ -88,6 +88,9 @@ ${brandFaqText()}
 - [Une boutique créée par l'IA est-elle bien référencée sur Google ?](${B}/questions/une-boutique-creee-par-l-ia-est-elle-bien-referencee-sur-google)
 - [Peut-on modifier le design de sa boutique Shopify en parlant à l'IA ?](${B}/questions/peut-on-modifier-le-design-de-sa-boutique-shopify-en-parlant-a-l-ia)
 - [Comment l'IA écrit-elle les textes d'une boutique en ligne ?](${B}/questions/comment-l-ia-ecrit-elle-les-textes-d-une-boutique-en-ligne)
+- [Combien coûte une boutique Shopify créée avec l'IA ? (générateur, Shopify, freelance, fait main)](${B}/questions/combien-coute-une-boutique-shopify-creee-avec-l-ia)
+- [Peut-on créer sa boutique Shopify avec l'IA pendant l'essai gratuit de Shopify ?](${B}/questions/peut-on-creer-sa-boutique-shopify-avec-l-ia-pendant-l-essai-gratuit-de-shopify)
+- [Une IA peut-elle fixer le prix de vente de mes produits ?](${B}/questions/une-ia-peut-elle-fixer-le-prix-de-vente-de-mes-produits)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

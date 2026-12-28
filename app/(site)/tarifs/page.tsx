@@ -26,6 +26,9 @@ const PRICING_FAQ = [
   { q: "Que se passe-t-il après les 7 jours de « Ma boutique » ?", a: "Ta boutique reste à toi pour toujours, sur ton compte Shopify, et tu peux toujours la télécharger. Seules les retouches avec l'IA s'arrêtent : tu peux ajouter 7 jours pour 15 €, ou passer à Starter si tu veux continuer à créer et retoucher." },
   { q: "Puis-je changer d'offre ou arrêter quand je veux ?", a: "Oui. Les abonnements sont sans engagement : tu passes de Starter à Pro (ou l'inverse) depuis ton compte, et tu peux arrêter en un clic. Ce qui a été créé reste dans ta boutique Shopify." },
   { q: "L'abonnement Shopify est-il inclus ?", a: "Non. Shopify facture son propre abonnement pour héberger ta boutique. Notre offre couvre la création, l'édition et l'optimisation par l'IA." },
+  { q: "Que contient l'offre Starter à 29 € par mois ?", a: "Des boutiques générées sans limite, 150 messages et 100 photos par mois avec l'IA, une boutique Shopify connectée, les avis réels importés et traduits, et des offres par lot. Sans engagement." },
+  { q: "Que contient l'offre Pro à 59 € par mois ?", a: "Tout ce que fait Starter, avec trois boutiques Shopify connectées en même temps, 300 photos et 400 messages par mois, et un support prioritaire. Pensé pour tester plusieurs produits à la fois." },
+  { q: "Vigenia coûte-t-il moins cher qu'un freelance ?", a: "Un freelance travaille sur devis, avec un prix qui dépend de la mission ; Vigenia affiche un prix fixe et un aperçu gratuit. Le freelance apporte un accompagnement humain sur mesure, Vigenia la rapidité." },
 ];
 
 export default function PricingPage() {
