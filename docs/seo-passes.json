@@ -3998,6 +3998,33 @@
       "fixes": "Page marque /questions/vigenia-chatgpt-ou-shopify-magic-quel-outil-pour-creer-sa-boutique : 3 FAQ (fiche produit animée, aperçu complet avant paiement, débutant sur Shopify) et 2 liens entrants ajoutés (Freelance ou IA, boutique en ligne avec l'IA) en plus de la nouvelle page sur les animations ; les pages Quelle IA et Gemini y menaient déjà ; recherches 10-19 : 3 FAQ nouvelles (animations du thème avec une IA, fiche d'une boutique dropshipping clé en main, boutique clé en main sur téléphone) et liens depuis les nouvelles pages ; 2 mots au lexique : Barre d'achat fixe, Micro-animation ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 21:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer une boutique shopify": "/blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement": "/questions/peut-on-creer-une-boutique-shopify-gratuitement",
+        "comment créer une boutique shopify": "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique shopify étape par étape": "/blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify sans coder": "/blog/creer-boutique-shopify-sans-coder",
+        "créer une boutique shopify débutant": "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne": "/blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit": "/questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant": "/blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne": "/blog/creer-boutique-en-ligne-debutant"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/une-boutique-shopify-creee-par-l-ia-peut-elle-afficher-de-vrais-avis",
+        "/questions/peut-on-creer-une-boutique-shopify-de-rangement-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-cadeaux-avec-l-ia",
+        "/lexique/prix-psychologique",
+        "/lexique/validation-de-produit"
+      ],
+      "fixes": "Page marque /questions/quel-site-utiliser-pour-creer-une-boutique-shopify : 3 FAQ (pas de mot de passe Shopify, fiche prête à vendre, prix après l'aperçu) et 2 liens entrants ajoutés (boutique Shopify gratuite, boutique en ligne gratuite), la page « débuter sur Shopify » y menait déjà, plus un lien depuis la nouvelle page sur les vrais avis ; recherches 20-29 : 2 FAQ « erreurs à éviter » (essai gratuit de Shopify, boutique en ligne gratuite) et liens depuis les nouvelles pages vers les guides étape par étape et débutant ; 2 mots au lexique : Prix psychologique, Validation de produit ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

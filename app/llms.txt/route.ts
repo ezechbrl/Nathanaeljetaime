@@ -125,6 +125,9 @@ ${brandFaqText()}
 - [Quelles animations ajouter à une boutique Shopify ?](${B}/questions/quelles-animations-ajouter-a-une-boutique-shopify)
 - [Peut-on créer une boutique Shopify d'accessoires auto avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-auto-avec-l-ia)
 - [Peut-on créer une boutique Shopify de jardinage avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-jardinage-avec-l-ia)
+- [Une boutique Shopify créée par l'IA peut-elle afficher de vrais avis ?](${B}/questions/une-boutique-shopify-creee-par-l-ia-peut-elle-afficher-de-vrais-avis)
+- [Peut-on créer une boutique Shopify de rangement avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-rangement-avec-l-ia)
+- [Peut-on créer une boutique Shopify de cadeaux avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-cadeaux-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
