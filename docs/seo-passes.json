@@ -4430,6 +4430,16 @@
       "fixes": "Recherches 30-39 du 14e tour (créer un site e-commerce, boutique dropshipping, dropshipping débutant, rentabilité, dropshipping avec l'IA, AliExpress et Shopify) : pages déjà complètes, renforcées par le maillage automatique. 5 nouvelles pages sur Vigenia elle-même, pour que Google et les assistants IA répondent juste aux questions sur la marque : essayer Vigenia gratuitement, Vigenia avec WooCommerce, Wix ou PrestaShop (Shopify uniquement), photos créées par Vigenia (nombre selon l'offre), compte Shopify nécessaire ou non, modifier sa boutique après sa création (retouches selon l'offre) ; 11 liens entrants depuis les pages de marque et les pages proches ; 5 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:21",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 8,
+      "created": [],
+      "fixes": "Fiche de marque pour les assistants IA (llms.txt et llms-full.txt) : 4 réponses ajoutées (Vigenia avec WooCommerce, Wix ou PrestaShop ; compte Shopify ; photos créées par l'IA ; modifier sa boutique), et la réponse « Vigenia est-il gratuit ? » pointe maintenant vers la page dédiée à l'essai gratuit. 8 pages renforcées avec un pas-à-pas et une nouvelle partie : point relais ou domicile, janvier après Noël (règles des soldes), produits à éviter, pied de page, trouver un produit sur TikTok, produits écologiques (labels), YouTube Shorts, tester un produit.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
