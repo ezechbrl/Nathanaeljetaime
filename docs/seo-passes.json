@@ -4354,6 +4354,35 @@
       "fixes": "Recherches 10-19 du 14e tour (site e-commerce avec l'IA, IA Shopify, Shopify Magic, boutique clé en main, acheter une boutique Shopify, boutique prête à vendre) : pages déjà complètes, renforcées par le maillage automatique ; 6 nouvelles pages (meubles, bricolage, art de la table, soins pour homme, accessoires pour smartphone, épicerie fine) avec 10 liens entrants depuis des pages proches ; 2 mots au lexique : Pop-up, Taux d'ouverture, chacun relié depuis une page existante ; 8 pages anciennes renforcées avec un pas-à-pas et une nouvelle partie (rentrée scolaire, date limite d'envoi pour Noël 2027, hiver, été, AliExpress Choice, Shopify ou Squarespace avec un lien vers le générateur, ton de la boutique, Halloween 2027) ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:08",
+      "type": "seo-geo",
+      "priority": {
+        "créer une boutique shopify": "/blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify gratuitement": "/questions/peut-on-creer-une-boutique-shopify-gratuitement",
+        "comment créer une boutique shopify": "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique shopify étape par étape": "/blog/creer-boutique-shopify-etapes",
+        "créer une boutique shopify sans coder": "/blog/creer-boutique-shopify-sans-coder",
+        "créer une boutique shopify débutant": "/questions/comment-creer-une-boutique-shopify-quand-on-debute",
+        "créer une boutique en ligne": "/blog/creer-boutique-en-ligne-debutant",
+        "créer une boutique en ligne gratuit": "/questions/comment-creer-une-boutique-en-ligne-gratuitement",
+        "créer une boutique en ligne débutant": "/blog/creer-boutique-en-ligne-debutant",
+        "comment créer une boutique en ligne": "/blog/creer-boutique-en-ligne-debutant"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-de-produits-faits-main-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-produits-zero-dechet-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-photo-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-stickers-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-deguisements-avec-l-ia",
+        "/lexique/contrefacon",
+        "/lexique/eco-participation"
+      ],
+      "fixes": "Recherches 20-29 du 14e tour (créer une boutique Shopify, gratuitement, étape par étape, sans coder, débutant, créer une boutique en ligne) : pages déjà complètes, renforcées par le maillage automatique ; 5 nouvelles pages (produits faits main, zéro déchet avec les règles sur les allégations écologiques, accessoires photo, stickers, déguisements) avec 10 liens entrants ; 2 mots au lexique : Contrefaçon (reliée depuis les pages produits de marque et contrefaçon AliExpress) et Éco-participation (reliée depuis la page meubles) ; 5 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
