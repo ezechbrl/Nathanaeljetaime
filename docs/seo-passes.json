@@ -3538,6 +3538,33 @@
       "fixes": "Page marque /generateur-boutique-shopify : 3 FAQ (capture d'écran, nombre de boutiques selon l'offre, avis fournisseur) et un paragraphe de liens vers les comparatifs ; 2 liens entrants ; recherches 40-49 reliées depuis les nouvelles pages ; 3 pages ajoutées à llms.txt ; une page en double évitée (fermer sa boutique existait déjà) et page logo recentrée pour ne pas doubler la page favicon.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 03:37",
+      "type": "seo-geo",
+      "priority": {
+        "description produit ia": "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit": "/outils-gratuits/generateur-description-produit",
+        "photos produit ia": "/creer-photos-produit-ia",
+        "créer des photos produit avec l'ia": "/questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit": "/questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia": "/creer-photos-produit-ia",
+        "visuels publicitaires ia": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique": "/outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne": "/blog/trouver-nom-boutique-en-ligne"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-sans-aucune-experience",
+        "/questions/une-ia-peut-elle-trouver-le-nom-de-marque-de-sa-boutique",
+        "/questions/quels-outils-d-ia-utiliser-pour-creer-une-boutique-shopify",
+        "/questions/comment-ecrire-la-meta-description-d-une-page-shopify",
+        "/questions/comment-eclairer-une-photo-de-produit-chez-soi"
+      ],
+      "fixes": "Page marque /boutique-shopify-cle-en-main : 3 FAQ (sans lien produit, 12 langues, durée des retouches) et un paragraphe de liens vers les pages débutant et comparatifs ; 2 liens entrants ; 1 FAQ posée comme à une IA sur les visuels publicitaires ; recherches 50-59 reliées ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
