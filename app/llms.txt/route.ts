@@ -146,6 +146,12 @@ ${brandFaqText()}
 - [Comment créer une page de livraison sur Shopify ?](${B}/questions/comment-creer-une-page-de-livraison-sur-shopify)
 - [Peut-on créer une boutique Shopify d'accessoires de vélo avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-velo-avec-l-ia)
 - [Peut-on créer une boutique Shopify de décoration de fête avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-decoration-de-fete-avec-l-ia)
+- [Comment créer une boutique Shopify en Belgique ?](${B}/questions/comment-creer-une-boutique-shopify-en-belgique)
+- [Comment créer une boutique Shopify en Suisse ?](${B}/questions/comment-creer-une-boutique-shopify-en-suisse)
+- [Comment créer une boutique Shopify au Québec ?](${B}/questions/comment-creer-une-boutique-shopify-au-quebec)
+- [Comment ajouter un collaborateur à sa boutique Shopify ?](${B}/questions/comment-ajouter-un-collaborateur-a-sa-boutique-shopify)
+- [Comment lire les statistiques de sa boutique Shopify ?](${B}/questions/comment-lire-les-statistiques-de-sa-boutique-shopify)
+- [Peut-on créer une boutique Shopify de linge de maison avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-linge-de-maison-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

@@ -4027,7 +4027,7 @@
       "error": ""
     },
     {
-      "at": "2026-12-28 22:10",
+      "at": "2026-12-28 22:03",
       "type": "seo-geo",
       "priority": {
         "créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
@@ -4057,7 +4057,7 @@
       "error": ""
     },
     {
-      "at": "2026-12-28 22:32",
+      "at": "2026-12-28 22:10",
       "type": "seo-geo",
       "priority": {
         "importer un produit aliexpress sur shopify": "/questions/comment-importer-un-produit-aliexpress-sur-shopify",
@@ -4087,7 +4087,7 @@
       "error": ""
     },
     {
-      "at": "2026-12-28 22:50",
+      "at": "2026-12-28 22:16",
       "type": "seo-geo",
       "priority": {
         "description produit ia": "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
@@ -4113,6 +4113,36 @@
         "/lexique/fil-d-ariane"
       ],
       "fixes": "Recherches 50-59 (descriptions et photos produit IA, visuels publicitaires IA, nom de boutique) : pages déjà très complètes, renforcées par le maillage automatique (questions proches, mots du lexique) ; page marque /questions/peut-on-creer-une-boutique-shopify-entiere-a-partir-d-un-lien-produit : 3 FAQ (liens acceptés, offres par lot, depuis un téléphone) et 1 lien entrant depuis la page dropshipping AliExpress (les pages « copier un lien AliExpress » et « importer un produit AliExpress » y menaient déjà) ; nouvelle page « Créer une boutique Shopify avec Claude » reliée aux pages ChatGPT, Gemini/Perplexity/Copilot et « quelle IA avec Shopify » ; 2 mots au lexique : Robots.txt, Fil d'Ariane ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "at": "2026-12-28 22:21",
+      "type": "seo-geo",
+      "priority": {
+        "idée nom boutique en ligne": "/blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique": "/blog/creer-logo-boutique-en-ligne",
+        "thème shopify": "/lexique/theme-shopify",
+        "meilleur thème shopify": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit": "/questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify": "/questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify": "/questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-creer-une-boutique-shopify-en-belgique",
+        "/questions/comment-creer-une-boutique-shopify-en-suisse",
+        "/questions/comment-creer-une-boutique-shopify-au-quebec",
+        "/questions/comment-ajouter-un-collaborateur-a-sa-boutique-shopify",
+        "/questions/comment-lire-les-statistiques-de-sa-boutique-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-de-linge-de-maison-avec-l-ia",
+        "/lexique/devise",
+        "/lexique/session"
+      ],
+      "fixes": "Recherches 60-69 (nom et logo de boutique, thèmes Shopify, page produit, page d'accueil, avis) : pages déjà très complètes (jusqu'à 21 FAQ), renforcées par le maillage automatique ; page générateur /generateur-boutique-shopify : liens entrants depuis « Quelle IA crée un site e-commerce complet ? », « Quel thème Shopify choisir pour débuter ? » et les nouvelles pages Belgique et Suisse ; 3 pages pays francophones (Belgique, Suisse, Québec) reliées aux pages livraison, devise, plusieurs pays et langues ; 2 mots au lexique : Devise, Session ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
     }
