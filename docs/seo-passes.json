@@ -3619,6 +3619,33 @@
       "fixes": "Page marque /tarifs : 3 FAQ (contenu de Starter, contenu de Pro, comparaison avec un freelance), reprises automatiquement dans le FAQPage ; 3 liens entrants ; 2 FAQ posées comme à une IA (WooCommerce, durée de l'essai Shopify) ; recherches 70-79 reliées ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 06:37",
+      "type": "seo-geo",
+      "priority": {
+        "alternative shopify": "/questions/quelles-alternatives-a-shopify",
+        "produit gagnant": "/questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant": "/questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre": "/idees-produits",
+        "quoi vendre en ligne": "/blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre": "/questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping": "/blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france": "/questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify": "/blog/premiere-vente-shopify",
+        "trouver ses premiers clients": "/blog/trouver-premiers-clients-boutique-en-ligne"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/une-ia-peut-elle-trouver-un-produit-gagnant",
+        "/questions/quelle-alternative-a-shopify-pour-creer-une-boutique-avec-l-ia",
+        "/questions/une-ia-peut-elle-m-aider-a-trouver-mes-premiers-clients",
+        "/questions/comment-annoncer-le-lancement-de-sa-boutique-en-ligne",
+        "/questions/comment-comparer-deux-fournisseurs-pour-le-meme-produit"
+      ],
+      "fixes": "Page marque /questions/vigenia-c-est-quoi-et-comment-ca-marche : 2 sous-parties (choix du produit avec le quiz, étapes après l'installation), 2 FAQ (dropshipping, sans lien produit), 2 liens sortants, 3 liens entrants ; 2 FAQ posées comme à une IA (ChatGPT et produit, fournisseur français) ; catégorie des pages fiches bijoux et beauté alignée sur « Créer sa boutique » ; recherches 80-89 reliées ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

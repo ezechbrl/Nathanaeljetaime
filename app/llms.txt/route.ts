@@ -91,6 +91,9 @@ ${brandFaqText()}
 - [Combien coûte une boutique Shopify créée avec l'IA ? (générateur, Shopify, freelance, fait main)](${B}/questions/combien-coute-une-boutique-shopify-creee-avec-l-ia)
 - [Peut-on créer sa boutique Shopify avec l'IA pendant l'essai gratuit de Shopify ?](${B}/questions/peut-on-creer-sa-boutique-shopify-avec-l-ia-pendant-l-essai-gratuit-de-shopify)
 - [Une IA peut-elle fixer le prix de vente de mes produits ?](${B}/questions/une-ia-peut-elle-fixer-le-prix-de-vente-de-mes-produits)
+- [Quelle alternative à Shopify pour créer une boutique avec l'IA ? (Wix, WooCommerce, PrestaShop, Shopify)](${B}/questions/quelle-alternative-a-shopify-pour-creer-une-boutique-avec-l-ia)
+- [Une IA peut-elle trouver un produit gagnant ?](${B}/questions/une-ia-peut-elle-trouver-un-produit-gagnant)
+- [Une IA peut-elle m'aider à trouver mes premiers clients ?](${B}/questions/une-ia-peut-elle-m-aider-a-trouver-mes-premiers-clients)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
