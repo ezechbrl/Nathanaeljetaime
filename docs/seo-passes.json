@@ -4562,6 +4562,16 @@
       "fixes": "Lexique : 22 définitions qui n'avaient qu'une ligne reçoivent une description, un guide en 2 parties, une FAQ de 3 questions (données structurées FAQPage) et 2 liens internes : Application Shopify, Visiteur, Collaboration commerciale (mention obligatoire), Accroche, Vidéo courte, Marque (INPI), Boutique généraliste, Produit numérique (rétractation), Précommande, Service client, FAQ, Responsive, Saisonnalité, E-commerce, Catalogue, Collection, Variante produit, Frais de port (remboursement en cas de rétractation), Expédition, Logistique, Entrepôt, Délai de préparation.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:12",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 24,
+      "created": [],
+      "fixes": "Lexique : 24 définitions de plus reçoivent une description, un guide en 2 parties, une FAQ de 3 questions (FAQPage) et 2 liens : Colis perdu (responsabilité du vendeur jusqu'à la réception), Facture (avoir, mention 293 B), Remboursement (14 jours, tarif de livraison standard), Passerelle de paiement, Frais de transaction (pas de supplément pour paiement par carte), Fraude au paiement (3D Secure), Hébergement, HTTPS, Analytics (consentement aux cookies), Audience similaire (RGPD), Parcours client, Objection, Réassurance, Proposition de valeur, Positionnement, Identité visuelle, Storytelling, Packaging, Marque blanche, Sourcing, Prospect (accord pour les e-mails), Fidélisation, Rétention client, Programme de fidélité.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
