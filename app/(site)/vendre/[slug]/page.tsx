@@ -53,11 +53,14 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   // Pour chaque idée : une phrase qui donne envie (le besoin qu'elle règle).
   const hook = (name: string) => [...PRODUCT_PAGES, ...EXTRA_PRODUCTS].find((x) => x.name === name)?.why ?? niche.products.find(([n]) => n === name)?.[1] ?? "";
   const quiz = `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;
+  // Public propre au produit quand il est écrit, sinon celui de son univers.
+  const who = p.who ?? idea.buyers;
   const faq = [
     { q: `Pourquoi vendre ce produit ?`, a: p.why },
     { q: "Quelle vidéo faire pour le montrer ?", a: p.video },
     { q: "Qu'est-ce qu'il faut vérifier avant de le vendre ?", a: p.watch },
-    { q: "À qui le vendre ?", a: idea.buyers },
+    { q: "À qui le vendre ?", a: who },
+    ...(p.pair ? [{ q: "Avec quels produits le proposer ?", a: p.pair }] : []),
     { q: "À quel prix le vendre ?", a: idea.price },
   ];
   const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) };
@@ -78,7 +81,7 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
         <section className="mt-12">
           <h2 className="text-h2">Bien le vendre</h2>
           <div className="mt-6 divide-y divide-white/[0.07] border-y border-white/[0.07]">
-            {[["À qui le vendre", idea.buyers], ["À quel prix", idea.price], ["Où trouver tes clients", idea.channels], ["L'erreur à éviter dans cet univers", idea.avoid]].map(([q, a]) => (
+            {[["À qui le vendre", who], ...(p.pair ? [["Avec quoi le proposer", p.pair]] : []), ["À quel prix", idea.price], ["Où trouver tes clients", idea.channels], ["L'erreur à éviter dans cet univers", idea.avoid]].map(([q, a]) => (
               <div key={q} className="py-5"><h3 className="text-lg font-medium">{q}</h3><p className="mt-1.5 text-[15px] text-fg-muted">{a}</p></div>
             ))}
           </div>

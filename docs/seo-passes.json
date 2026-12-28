@@ -4612,6 +4612,16 @@
       "fixes": "Idées cadeaux : les 20 pages reçoivent une partie « Bien choisir » (2 conseils), une FAQ de 3 questions et des données structurées (ItemList des idées avec leur page /vendre, FAQPage). Dates 2027 vérifiées : fête des mères 30 mai, fête des pères 20 juin, fête des grands-mères 7 mars, fête des grands-pères 3 octobre, Noël un samedi.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:33",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 72,
+      "created": [],
+      "fixes": "Pages « Vendre un produit » : les 72 produits du quiz reçoivent un public propre au produit (au lieu du texte commun à tout l'univers) et une ligne « Avec quoi le proposer » (lots et produits complémentaires), ajoutés aussi à la FAQ et à ses données structurées FAQPage.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

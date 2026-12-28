@@ -1,6 +1,6 @@
 // Idées de produits en plus de celles du quiz : mêmes pages /vendre/<produit>, avec leur univers et leur description.
 // Texte propre à chaque produit ; aucun chiffre de vente ni promesse de résultat.
-export type ExtraProduct = { name: string; niche: string; brief: string; why: string; video: string; watch: string };
+export type ExtraProduct = { name: string; niche: string; brief: string; why: string; video: string; watch: string; who?: string; pair?: string };
 
 export const EXTRA_PRODUCTS: ExtraProduct[] = [
   // Beauté
