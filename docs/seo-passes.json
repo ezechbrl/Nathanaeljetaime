@@ -4215,6 +4215,36 @@
       "fixes": "Doublons corrigés : 8 pages créées ce soir reprenaient des questions déjà traitées (ajouter un collaborateur, comptes clients, vente par abonnement, statistiques, bandeau d'annonce, archiver un produit, page livraison, frais de livraison) ; chacune est redirigée (301) vers la page d'origine, qui reçoit leurs meilleures parties (12 sections et 12 questions-réponses en plus) ; liens internes, llms.txt et journal des nouvelles pages mis à jour ; contrôle de similarité des titres et des textes ajouté avant chaque nouvelle page.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:42",
+      "type": "seo-geo",
+      "priority": {
+        "vendre sur tiktok": "/blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping": "/questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram": "/blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify": "/blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify": "/questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "gagner de l'argent en ligne ado": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "boutique en ligne rentable": "/blog/boutique-en-ligne-rentable"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-trouver-le-sitemap-de-sa-boutique-shopify",
+        "/questions/comment-supprimer-sa-boutique-shopify",
+        "/questions/comment-exporter-ses-produits-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-de-cafe-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-lunettes-de-soleil-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-mariage-avec-l-ia",
+        "/lexique/marquage-ce",
+        "/lexique/profil-d-expedition"
+      ],
+      "fixes": "Recherches 90-99 renforcées par le maillage automatique ; page /tarifs : liens entrants depuis « Créer une boutique Shopify gratuitement », « Générateur de boutique Shopify gratuit », « Faire créer sa boutique pas cher » et « Boutique en ligne avec un petit budget » ; chaque nouveau titre vérifié contre les questions existantes (contrôle de similarité) ; pages lunettes de soleil et café avec règles honnêtes (marquage CE et catégorie de filtre, étiquetage alimentaire) ; 2 mots au lexique : Marquage CE, Profil d'expédition ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

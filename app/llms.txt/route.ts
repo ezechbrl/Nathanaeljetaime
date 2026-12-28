@@ -156,6 +156,12 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify de yoga avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-yoga-avec-l-ia)
 - [Peut-on créer une boutique Shopify de pêche avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-peche-avec-l-ia)
 - [Peut-on créer une boutique Shopify de montres avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-montres-avec-l-ia)
+- [Comment trouver le sitemap de sa boutique Shopify ?](${B}/questions/comment-trouver-le-sitemap-de-sa-boutique-shopify)
+- [Comment supprimer sa boutique Shopify ?](${B}/questions/comment-supprimer-sa-boutique-shopify)
+- [Comment exporter ses produits Shopify ?](${B}/questions/comment-exporter-ses-produits-shopify)
+- [Peut-on créer une boutique Shopify de café avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-cafe-avec-l-ia)
+- [Peut-on créer une boutique Shopify de lunettes de soleil avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-lunettes-de-soleil-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires de mariage avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-mariage-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
