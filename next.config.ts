@@ -31,6 +31,14 @@ const nextConfig: NextConfig = {
       { source: "/vendre/bandes-de-resistance-en-tissu", destination: "/vendre/bandes-elastiques", permanent: true },
       { source: "/questions/comment-utiliser-l-ia-pour-creer-une-boutique-en-ligne", destination: "/questions/comment-creer-une-boutique-en-ligne-avec-l-ia", permanent: true },
       { source: "/questions/comment-mettre-sa-boutique-shopify-en-maintenance", destination: "/questions/comment-fermer-temporairement-sa-boutique-shopify", permanent: true },
+      { source: "/questions/comment-ajouter-un-collaborateur-a-sa-boutique-shopify", destination: "/questions/comment-ajouter-un-collaborateur-sur-sa-boutique-shopify", permanent: true },
+      { source: "/questions/comment-activer-les-comptes-clients-sur-shopify", destination: "/questions/faut-il-activer-les-comptes-clients-sur-shopify", permanent: true },
+      { source: "/questions/comment-vendre-par-abonnement-sur-shopify", destination: "/questions/comment-vendre-par-abonnement-sur-sa-boutique-shopify", permanent: true },
+      { source: "/questions/comment-lire-les-statistiques-de-sa-boutique-shopify", destination: "/questions/comment-voir-les-statistiques-de-sa-boutique-shopify", permanent: true },
+      { source: "/questions/comment-ajouter-un-bandeau-d-annonce-sur-shopify", destination: "/questions/comment-ajouter-une-banniere-d-annonce-sur-shopify", permanent: true },
+      { source: "/questions/comment-archiver-un-produit-sur-shopify", destination: "/questions/comment-cacher-un-produit-sur-shopify-sans-le-supprimer", permanent: true },
+      { source: "/questions/comment-creer-une-page-de-livraison-sur-shopify", destination: "/questions/comment-ecrire-la-page-livraison-de-sa-boutique", permanent: true },
+      { source: "/questions/comment-configurer-les-frais-de-livraison-sur-shopify", destination: "/questions/comment-configurer-les-zones-de-livraison-sur-shopify", permanent: true },
       // Deux articles sur le prix de Shopify : fusionnés dans l'ancien (déjà connu de Google).
       { source: "/blog/combien-coute-shopify", destination: "/blog/combien-coute-boutique-shopify", permanent: true },
       // Ouverture de l'app depuis Shopify (installation ou admin) : l'adresse de l'app reçoit ?shop=…&hmac=…

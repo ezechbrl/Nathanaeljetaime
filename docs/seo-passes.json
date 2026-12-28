@@ -4205,6 +4205,16 @@
       "fixes": "Recherches 80-89 renforcées par le maillage automatique ; page /creer-boutique-dropshipping : liens entrants depuis « Commencer le dropshipping sans argent », « Différence entre dropshipping et e-commerce classique », « Trouver un produit à vendre en dropshipping » et « Dropshipping ou stock » ; pages thé et montres avec règles honnêtes (étiquetage alimentaire, pas d'allégations de santé, pas de copies de marques) ; 2 mots au lexique : Allégation, Date de durabilité minimale ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:38",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 8,
+      "created": [],
+      "fixes": "Doublons corrigés : 8 pages créées ce soir reprenaient des questions déjà traitées (ajouter un collaborateur, comptes clients, vente par abonnement, statistiques, bandeau d'annonce, archiver un produit, page livraison, frais de livraison) ; chacune est redirigée (301) vers la page d'origine, qui reçoit leurs meilleures parties (12 sections et 12 questions-réponses en plus) ; liens internes, llms.txt et journal des nouvelles pages mis à jour ; contrôle de similarité des titres et des textes ajouté avant chaque nouvelle page.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
