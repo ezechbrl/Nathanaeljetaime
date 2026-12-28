@@ -4512,6 +4512,16 @@
       "fixes": "3 nouvelles pages : boutique de livres (prix unique du livre fixé par l'éditeur, livraison gratuite interdite sur les livres neufs, occasion libre, livres numériques), boutique d'accessoires d'aquarium (appareils électriques près de l'eau, animaux vivants déconseillés au début), boutique de mercerie (vente au mètre, couleurs fidèles, composition obligatoire des textiles) ; 6 liens entrants ; 3 pages ajoutées à llms.txt. Les 100 recherches ne sont pas avancées dans ce passage.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:50",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 30,
+      "created": [],
+      "fixes": "AEO : 30 réponses courtes (13 à 25 mots) réécrites en réponses autonomes de 40 à 60 mots qui nomment le sujet, pour l'encadré « La réponse » lu par les assistants vocaux (speakable) et repris par Google et les IA : panier moyen, janvier, été, Pâques (28 mars 2027), e-mails de commande, produit numérique, produits écologiques, fête des pères (20 juin 2027), dupliquer, offre par lot, rembourser, slogan, groupes Facebook, code promo, photos libres de droits, Halloween (dimanche 31 octobre 2027), jouets, produit cassé, coût d'acquisition, taux de conversion, import CSV, colis en attente, application mobile, blog, rupture AliExpress, tableau des tailles, numéro de suivi, précommande, boutique sur téléphone, musique dans une pub.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
