@@ -97,6 +97,9 @@ ${brandFaqText()}
 - [Une IA peut-elle faire l'audit de sa boutique Shopify ?](${B}/questions/une-ia-peut-elle-faire-l-audit-de-sa-boutique-shopify)
 - [Une IA peut-elle améliorer le taux de conversion de sa boutique ?](${B}/questions/une-ia-peut-elle-ameliorer-le-taux-de-conversion-de-sa-boutique)
 - [Peut-on utiliser un chatbot IA pour répondre aux clients de sa boutique ?](${B}/questions/peut-on-utiliser-un-chatbot-ia-pour-repondre-aux-clients-de-sa-boutique)
+- [Gemini, Perplexity ou Copilot peuvent-ils créer une boutique Shopify ? (assistants généralistes ou générateur de boutique)](${B}/questions/gemini-perplexity-ou-copilot-peuvent-ils-creer-une-boutique-shopify)
+- [Peut-on créer une boutique Shopify avec plusieurs produits grâce à l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-avec-plusieurs-produits-grace-a-l-ia)
+- [Une IA peut-elle créer le logo de sa boutique ?](${B}/questions/une-ia-peut-elle-creer-le-logo-de-sa-boutique)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
