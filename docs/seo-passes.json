@@ -4311,7 +4311,7 @@
       "priority": {},
       "reinforced_count": 8,
       "created": [],
-      "fixes": "8 pages clés renforcées avec un pas-à-pas (balisage HowTo pour Google et les IA) et une nouvelle partie : rentabilité d'un produit (exemple chiffré), carte bancaire ou PayPal, slogan, coût d'acquisition client, numéro SIRET, ROAS, stock sur Shopify, TVA dans Shopify.",
+      "fixes": "8 pages clés renforcées avec un pas-à-pas (balisage HowTo sur les 6 pages qui commencent par « Comment ») et une nouvelle partie : rentabilité d'un produit (exemple chiffré), carte bancaire ou PayPal, slogan, coût d'acquisition client, numéro SIRET, ROAS, stock sur Shopify, TVA dans Shopify.",
       "ok": true,
       "error": ""
     },
@@ -4322,6 +4322,36 @@
       "reinforced_count": 8,
       "created": [],
       "fixes": "8 pages renforcées avec un pas-à-pas et une nouvelle partie : charte graphique, vendre sur Snapchat, visites nécessaires pour une vente, dupliquer un produit Shopify, accroche vidéo, rembourser un client sur Shopify, page d'accueil, médiateur de la consommation.",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "at": "2026-12-28 23:04",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce avec l'ia": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic": "/questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main": "/boutique-shopify-cle-en-main",
+        "boutique clé en main": "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main": "/questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify": "/questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre": "/boutique-shopify-cle-en-main"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-de-meubles-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-bricolage-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-art-de-la-table-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-soins-pour-homme-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-pour-smartphone-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-epicerie-fine-avec-l-ia",
+        "/lexique/pop-up",
+        "/lexique/taux-d-ouverture"
+      ],
+      "fixes": "Recherches 10-19 du 14e tour (site e-commerce avec l'IA, IA Shopify, Shopify Magic, boutique clé en main, acheter une boutique Shopify, boutique prête à vendre) : pages déjà complètes, renforcées par le maillage automatique ; 6 nouvelles pages (meubles, bricolage, art de la table, soins pour homme, accessoires pour smartphone, épicerie fine) avec 10 liens entrants depuis des pages proches ; 2 mots au lexique : Pop-up, Taux d'ouverture, chacun relié depuis une page existante ; 8 pages anciennes renforcées avec un pas-à-pas et une nouvelle partie (rentrée scolaire, date limite d'envoi pour Noël 2027, hiver, été, AliExpress Choice, Shopify ou Squarespace avec un lien vers le générateur, ton de la boutique, Halloween 2027) ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
     }

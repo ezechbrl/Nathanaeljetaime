@@ -172,6 +172,12 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify d'équitation avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-equitation-avec-l-ia)
 - [Peut-on créer une boutique Shopify de luminaires avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-luminaires-avec-l-ia)
 - [Peut-on créer une boutique Shopify de vêtements de seconde main avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-vetements-de-seconde-main-avec-l-ia)
+- [Peut-on créer une boutique Shopify de meubles avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-meubles-avec-l-ia)
+- [Peut-on créer une boutique Shopify de bricolage avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-bricolage-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'art de la table avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-art-de-la-table-avec-l-ia)
+- [Peut-on créer une boutique Shopify de soins pour homme avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-soins-pour-homme-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires pour smartphone avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-pour-smartphone-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'épicerie fine avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-epicerie-fine-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
