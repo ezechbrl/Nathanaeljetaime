@@ -4498,6 +4498,20 @@
       "fixes": "22 pages renforcées avec un pas-à-pas, la plupart avec une nouvelle partie : groupes Facebook, micro-entreprise ou société, prix barré, service client, import CSV, livraison à l'étranger, produits personnalisés, RGPD (fuite de données et CNIL), boutique sur téléphone, e-mail de bienvenue, Belgique et Suisse, avis négatif, page contact, titre produit, zones de livraison (livraison offerte dès un montant), jouets, offre par lot, cacher un produit, tableau des tailles, Google Shopping (fiches gratuites), nombre de photos (photos IA), page livraison. Toutes les questions du site ont maintenant un pas-à-pas.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:36",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 0,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-de-livres-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-d-aquarium-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-mercerie-avec-l-ia"
+      ],
+      "fixes": "3 nouvelles pages : boutique de livres (prix unique du livre fixé par l'éditeur, livraison gratuite interdite sur les livres neufs, occasion libre, livres numériques), boutique d'accessoires d'aquarium (appareils électriques près de l'eau, animaux vivants déconseillés au début), boutique de mercerie (vente au mètre, couleurs fidèles, composition obligatoire des textiles) ; 6 liens entrants ; 3 pages ajoutées à llms.txt. Les 100 recherches ne sont pas avancées dans ce passage.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

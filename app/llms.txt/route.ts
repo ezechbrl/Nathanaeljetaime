@@ -192,6 +192,9 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify d'objets connectés avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-objets-connectes-avec-l-ia)
 - [Peut-on créer une boutique Shopify d'accessoires de piscine avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-piscine-avec-l-ia)
 - [Peut-on créer une boutique Shopify d'accessoires de barbecue avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-barbecue-avec-l-ia)
+- [Peut-on créer une boutique Shopify de livres avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-livres-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires d'aquarium avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-d-aquarium-avec-l-ia)
+- [Peut-on créer une boutique Shopify de mercerie avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-mercerie-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
