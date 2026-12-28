@@ -4572,6 +4572,16 @@
       "fixes": "Lexique : 24 définitions de plus reçoivent une description, un guide en 2 parties, une FAQ de 3 questions (FAQPage) et 2 liens : Colis perdu (responsabilité du vendeur jusqu'à la réception), Facture (avoir, mention 293 B), Remboursement (14 jours, tarif de livraison standard), Passerelle de paiement, Frais de transaction (pas de supplément pour paiement par carte), Fraude au paiement (3D Secure), Hébergement, HTTPS, Analytics (consentement aux cookies), Audience similaire (RGPD), Parcours client, Objection, Réassurance, Proposition de valeur, Positionnement, Identité visuelle, Storytelling, Packaging, Marque blanche, Sourcing, Prospect (accord pour les e-mails), Fidélisation, Rétention client, Programme de fidélité.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:15",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 14,
+      "created": [],
+      "fixes": "Lexique : 14 définitions enrichies (description, guide en 2 parties, FAQ de 3 questions avec FAQPage, 2 liens) : Carte cadeau, Liste de souhaits, Affiliation (partenariat à signaler), Ambassadeur, Algorithme, Engagement (pas de faux abonnés), Communauté, Hashtag, Reels (musiques autorisées pour les comptes pro), Merchandising, Bannière, Mobile first (Google explore la version mobile), Abonnement (résiliation en ligne obligatoire ; offres Vigenia avec les vrais prix), API (aucun mot de passe à donner).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
