@@ -134,6 +134,12 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify d'affiches avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-affiches-avec-l-ia)
 - [Peut-on créer une boutique Shopify de camping avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-camping-avec-l-ia)
 - [Peut-on créer une boutique Shopify d'accessoires de bureau avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-bureau-avec-l-ia)
+- [Comment configurer les frais de livraison sur Shopify ?](${B}/questions/comment-configurer-les-frais-de-livraison-sur-shopify)
+- [Comment activer les comptes clients sur Shopify ?](${B}/questions/comment-activer-les-comptes-clients-sur-shopify)
+- [Comment créer un programme de fidélité sur Shopify ?](${B}/questions/comment-creer-un-programme-de-fidelite-sur-shopify)
+- [Comment ajouter une liste de souhaits sur Shopify ?](${B}/questions/comment-ajouter-une-liste-de-souhaits-sur-shopify)
+- [Peut-on créer une boutique Shopify d'accessoires pour cheveux avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-pour-cheveux-avec-l-ia)
+- [Peut-on créer une boutique Shopify de loisirs créatifs avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-loisirs-creatifs-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

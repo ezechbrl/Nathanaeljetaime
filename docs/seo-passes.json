@@ -4055,6 +4055,36 @@
       "fixes": "Maillage interne automatique sur tout le site (commit précédent) : chaque question relie désormais 8 questions proches par le sujet, dont 2 voisines de sa catégorie (plus aucune page sans lien entrant, avant seules les 8 premières de chaque catégorie étaient citées), « Les mots à connaître » relie jusqu'à 5 définitions du lexique, le lexique et le blog relient les questions du même sujet, et llms-full.txt inclut les questions associées de chaque page ; recherches 30-39 renforcées par ce maillage, plus 1 FAQ sur la page dropshipping depuis la France ; page marque /questions/qui-peut-creer-ma-boutique-shopify-a-ma-place : 3 FAQ (ce qui reste à faire après l'IA, débutant complet, changer de prestataire) et 1 lien entrant (freelance ou IA) ; 2 mots au lexique : GEO, Données structurées ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:32",
+      "type": "seo-geo",
+      "priority": {
+        "importer un produit aliexpress sur shopify": "/questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify": "/questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit": "/generateur-fiche-produit",
+        "générateur fiche produit ia": "/generateur-fiche-produit",
+        "fiche produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit": "/blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit": "/blog/fiche-produit-qui-convertit"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-configurer-les-frais-de-livraison-sur-shopify",
+        "/questions/comment-activer-les-comptes-clients-sur-shopify",
+        "/questions/comment-creer-un-programme-de-fidelite-sur-shopify",
+        "/questions/comment-ajouter-une-liste-de-souhaits-sur-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-pour-cheveux-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-loisirs-creatifs-avec-l-ia",
+        "/lexique/zone-d-expedition",
+        "/lexique/compte-client"
+      ],
+      "fixes": "Recherches 40-49 (import AliExpress, avis AliExpress, boutique à un seul produit, fiche produit) : 1 FAQ sur l'import AliExpress (revoir les frais de livraison après l'import) et lien vers le nouveau guide des frais de livraison ; ces pages profitent aussi du maillage automatique ; page marque /questions/existe-t-il-un-outil-francais-pour-creer-une-boutique-shopify-avec-l-ia : 3 FAQ (Shopify uniquement, prix après l'aperçu, textes en français) et liens entrants depuis le comparatif des générateurs, la page ChatGPT et la page langues ; 2 mots au lexique : Zone d'expédition, Compte client ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
