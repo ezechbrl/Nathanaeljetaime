@@ -162,6 +162,12 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify de café avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-cafe-avec-l-ia)
 - [Peut-on créer une boutique Shopify de lunettes de soleil avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-lunettes-de-soleil-avec-l-ia)
 - [Peut-on créer une boutique Shopify d'accessoires de mariage avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-mariage-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires gaming avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-gaming-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires moto avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-moto-avec-l-ia)
+- [Peut-on créer une boutique Shopify de jouets avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-jouets-avec-l-ia)
+- [Peut-on créer une boutique Shopify de jeux de société avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-jeux-de-societe-avec-l-ia)
+- [Comment obtenir des liens vers sa boutique en ligne ?](${B}/questions/comment-obtenir-des-liens-vers-sa-boutique-en-ligne)
+- [Comment écrire un article de blog pour sa boutique Shopify ?](${B}/questions/comment-ecrire-un-article-de-blog-pour-sa-boutique-shopify)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

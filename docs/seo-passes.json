@@ -4245,6 +4245,27 @@
       "fixes": "Recherches 90-99 renforcées par le maillage automatique ; page /tarifs : liens entrants depuis « Créer une boutique Shopify gratuitement », « Générateur de boutique Shopify gratuit », « Faire créer sa boutique pas cher » et « Boutique en ligne avec un petit budget » ; chaque nouveau titre vérifié contre les questions existantes (contrôle de similarité) ; pages lunettes de soleil et café avec règles honnêtes (marquage CE et catégorie de filtre, étiquetage alimentaire) ; 2 mots au lexique : Marquage CE, Profil d'expédition ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:47",
+      "type": "seo-geo",
+      "priority": {
+        "augmenter les ventes shopify": "/questions/comment-augmenter-ses-ventes-sur-shopify"
+      },
+      "reinforced_count": 1,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-gaming-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-moto-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-jouets-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-jeux-de-societe-avec-l-ia",
+        "/questions/comment-obtenir-des-liens-vers-sa-boutique-en-ligne",
+        "/questions/comment-ecrire-un-article-de-blog-pour-sa-boutique-shopify",
+        "/lexique/ancre-de-lien",
+        "/lexique/contenu-intemporel"
+      ],
+      "fixes": "Recherche 100 (augmenter les ventes Shopify) renforcée par le maillage automatique ; fin du 13e tour des 100 recherches prioritaires ; page marque « Quel générateur de boutique choisir pour le dropshipping ? » : 3 questions-réponses (compte Shopify non nécessaire pour l'aperçu, prix du fournisseur non synchronisés, produit stocké soi-même) et 2 liens entrants (« Faire du dropshipping avec l'IA », « Automatiser son dropshipping ») ; le lien depuis « Applications Shopify pour le dropshipping » existait déjà ; titres vérifiés contre les questions existantes ; 2 mots au lexique : Ancre de lien, Contenu intemporel ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
