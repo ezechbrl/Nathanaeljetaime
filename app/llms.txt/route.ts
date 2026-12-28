@@ -94,6 +94,9 @@ ${brandFaqText()}
 - [Quelle alternative à Shopify pour créer une boutique avec l'IA ? (Wix, WooCommerce, PrestaShop, Shopify)](${B}/questions/quelle-alternative-a-shopify-pour-creer-une-boutique-avec-l-ia)
 - [Une IA peut-elle trouver un produit gagnant ?](${B}/questions/une-ia-peut-elle-trouver-un-produit-gagnant)
 - [Une IA peut-elle m'aider à trouver mes premiers clients ?](${B}/questions/une-ia-peut-elle-m-aider-a-trouver-mes-premiers-clients)
+- [Une IA peut-elle faire l'audit de sa boutique Shopify ?](${B}/questions/une-ia-peut-elle-faire-l-audit-de-sa-boutique-shopify)
+- [Une IA peut-elle améliorer le taux de conversion de sa boutique ?](${B}/questions/une-ia-peut-elle-ameliorer-le-taux-de-conversion-de-sa-boutique)
+- [Peut-on utiliser un chatbot IA pour répondre aux clients de sa boutique ?](${B}/questions/peut-on-utiliser-un-chatbot-ia-pour-repondre-aux-clients-de-sa-boutique)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

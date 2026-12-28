@@ -3646,6 +3646,33 @@
       "fixes": "Page marque /questions/vigenia-c-est-quoi-et-comment-ca-marche : 2 sous-parties (choix du produit avec le quiz, étapes après l'installation), 2 FAQ (dropshipping, sans lien produit), 2 liens sortants, 3 liens entrants ; 2 FAQ posées comme à une IA (ChatGPT et produit, fournisseur français) ; catégorie des pages fiches bijoux et beauté alignée sur « Créer sa boutique » ; recherches 80-89 reliées ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 07:37",
+      "type": "seo-geo",
+      "priority": {
+        "vendre sur tiktok": "/blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping": "/questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram": "/blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify": "/blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify": "/questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "gagner de l'argent en ligne ado": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "boutique en ligne rentable": "/blog/boutique-en-ligne-rentable"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/une-ia-peut-elle-faire-l-audit-de-sa-boutique-shopify",
+        "/questions/une-ia-peut-elle-ameliorer-le-taux-de-conversion-de-sa-boutique",
+        "/questions/peut-on-utiliser-un-chatbot-ia-pour-repondre-aux-clients-de-sa-boutique",
+        "/questions/comment-faire-une-publicite-tiktok-quand-on-debute",
+        "/questions/comment-faire-une-vente-additionnelle-sur-shopify"
+      ],
+      "fixes": "Page marque /questions/quel-est-le-meilleur-generateur-de-boutique-shopify-avec-l-ia : 2 sous-parties (produit mal compris, photos), 2 FAQ (plusieurs produits, débutant), 3 liens sortants, 3 liens entrants ; 2 FAQ posées comme à une IA (ChatGPT pour améliorer sa boutique, IA et ventes) ; recherches 90-99 reliées ; fin du tour 11 (next=0, round=12) ; 3 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
