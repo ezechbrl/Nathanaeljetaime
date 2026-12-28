@@ -29,6 +29,8 @@ const PRICING_FAQ = [
   { q: "Que contient l'offre Starter à 29 € par mois ?", a: "Des boutiques générées sans limite, 150 messages et 100 photos par mois avec l'IA, une boutique Shopify connectée, les avis réels importés et traduits, et des offres par lot. Sans engagement." },
   { q: "Que contient l'offre Pro à 59 € par mois ?", a: "Tout ce que fait Starter, avec trois boutiques Shopify connectées en même temps, 300 photos et 400 messages par mois, et un support prioritaire. Pensé pour tester plusieurs produits à la fois." },
   { q: "Vigenia coûte-t-il moins cher qu'un freelance ?", a: "Un freelance travaille sur devis, avec un prix qui dépend de la mission ; Vigenia affiche un prix fixe et un aperçu gratuit. Le freelance apporte un accompagnement humain sur mesure, Vigenia la rapidité." },
+  { q: "Quelle offre choisir pour tester une seule idée de produit ?", a: "Pour une seule idée, « Ma boutique » à 39 € une fois suffit : une boutique complète et 7 jours de retouches, sans abonnement. Si tu veux comparer plusieurs produits, le Starter à 29 € par mois te laisse créer une boutique pour chacun avant de choisir." },
+  { q: "Faut-il une carte bancaire pour voir l'aperçu gratuit ?", a: "Non. L'aperçu de ta boutique se génère sans paiement ni carte bancaire ; tu ne paies que si tu décides de prendre la boutique complète, avec l'offre de ton choix." },
 ];
 
 export default function PricingPage() {

@@ -3889,6 +3889,33 @@
       "fixes": "Page marque /creer-boutique-dropshipping : 2 FAQ (Shopify se paie à part, produit arrêté par le fournisseur) et un paragraphe de liens vers les guides par univers et la page sur le coût de Shopify ; 3 liens entrants vers elle ; 3 FAQ posées comme à une IA sur les recherches 70-79 (Wix, Etsy, Shopify payant) ; 2 mots au lexique : Domaine myshopify, Essai gratuit ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 17:37",
+      "type": "seo-geo",
+      "priority": {
+        "alternative shopify": "/questions/quelles-alternatives-a-shopify",
+        "produit gagnant": "/questions/c-est-quoi-un-produit-gagnant-en-e-commerce",
+        "trouver un produit gagnant": "/questions/comment-trouver-un-produit-gagnant",
+        "idée de produit à vendre": "/idees-produits",
+        "quoi vendre en ligne": "/blog/quoi-vendre-en-ligne",
+        "produit tendance à vendre": "/questions/comment-savoir-si-un-produit-est-tendance",
+        "trouver un fournisseur dropshipping": "/blog/trouver-fournisseur-dropshipping",
+        "fournisseur dropshipping france": "/questions/peut-on-faire-du-dropshipping-avec-des-fournisseurs-francais",
+        "première vente shopify": "/blog/premiere-vente-shopify",
+        "trouver ses premiers clients": "/blog/trouver-premiers-clients-boutique-en-ligne"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-avec-l-ia-sans-avoir-encore-de-produit",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-cuisine-avec-l-ia",
+        "/questions/comment-choisir-entre-deux-produits-a-vendre",
+        "/lexique/coefficient-multiplicateur",
+        "/lexique/veille-concurrentielle"
+      ],
+      "fixes": "Page marque /tarifs : 2 FAQ (offre pour tester une seule idée, aperçu sans carte bancaire), 1 nouveau lien entrant vers /tarifs (2 pages proches y menaient déjà) ; 3 FAQ posées comme à une IA sur les recherches 80-89 (alternatives à Shopify, produit tendance, fournisseurs français) et liens vers /blog/premiere-vente-shopify et les pages produits ; 2 mots au lexique : Coefficient multiplicateur, Veille concurrentielle ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
