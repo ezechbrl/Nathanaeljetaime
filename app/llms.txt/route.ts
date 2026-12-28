@@ -104,6 +104,8 @@ ${brandFaqText()}
 - [À qui appartient une boutique Shopify créée avec l'IA ?](${B}/questions/a-qui-appartient-une-boutique-shopify-creee-avec-l-ia)
 - [Peut-on créer une boutique Shopify de vêtements avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-vetements-avec-l-ia)
 - [Peut-on s'inspirer d'une boutique concurrente pour créer la sienne avec l'IA ?](${B}/questions/peut-on-s-inspirer-d-une-boutique-concurrente-pour-creer-la-sienne-avec-l-ia)
+- [Quels sont les risques d'une boutique de dropshipping créée par l'IA ? (risques de l'IA, du dropshipping, financiers et juridiques)](${B}/questions/quels-sont-les-risques-d-une-boutique-de-dropshipping-creee-par-l-ia)
+- [Peut-on créer une boutique Shopify de produits de beauté avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-produits-de-beaute-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

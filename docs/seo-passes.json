@@ -3754,6 +3754,33 @@
       "fixes": "Page marque « Qui peut créer ma boutique Shopify à ma place ? » : 2 sous-parties (petit budget, proche), 2 FAQ (accès sans mot de passe, support), 3 liens sortants, liens entrants ; 3 FAQ posées comme à une IA sur les recherches 20-29 ; nouveau mot du lexique : Métachamp ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 12:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping": "/creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify": "/creer-boutique-dropshipping",
+        "lancer une boutique dropshipping": "/blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping": "/questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant": "/blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi": "/blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable": "/questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify": "/questions/peut-on-faire-du-dropshipping-avec-aliexpress"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-de-produits-de-beaute-avec-l-ia",
+        "/questions/quels-sont-les-risques-d-une-boutique-de-dropshipping-creee-par-l-ia",
+        "/questions/comment-ecrire-une-fiche-produit-pour-un-jouet",
+        "/questions/comment-gerer-sa-boutique-en-ligne-pendant-ses-vacances",
+        "/lexique/avoir"
+      ],
+      "fixes": "Page marque « Existe-t-il un outil français pour créer une boutique Shopify avec l'IA ? » : 2 sous-parties (textes rédigés et non traduits, produits présentables), 2 FAQ (support en français, Belgique/Suisse/Québec), 3 liens sortants, 3 liens entrants ; 3 FAQ posées comme à une IA sur les recherches 30-39 (dropshipping) ; nouveau mot du lexique : Avoir ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
