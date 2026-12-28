@@ -7,6 +7,8 @@ import { Reveal } from "@/components/ui/Reveal";
 import { LightRays } from "@/components/ui/LightRays";
 import { FinalCta } from "@/components/site/FinalCta";
 import { POSTS, postFaq } from "@/lib/content/blog";
+import { questionSlug } from "@/lib/content/questions";
+import { questionsForPost, relatedPosts } from "@/lib/content/related";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { formatDate } from "@/lib/format";
 
@@ -30,7 +32,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = POSTS.find((x) => x.slug === slug);
   if (!post) notFound();
-  const others = POSTS.filter((p) => p.slug !== slug).slice(0, 2);
+  // Articles et questions sur le même sujet (maillage interne calculé à la construction du site).
+  const others = relatedPosts(post, 2);
+  const asked = questionsForPost(post, 6);
 
   // Données structurées lues par Google (titre, date, auteur) pour mieux présenter l'article.
   const ld = { "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.excerpt, datePublished: post.date, dateModified: post.updated ?? post.date, inLanguage: "fr-FR", author: { "@type": "Organization", name: "Vigenia", url: "https://vigenia.com" }, publisher: { "@type": "Organization", name: "Vigenia", logo: { "@type": "ImageObject", url: "https://vigenia.com/brand/icon-512.png" } }, mainEntityOfPage: `https://vigenia.com/blog/${post.slug}` };
@@ -111,6 +115,14 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             <Link key={p.slug} href={`/blog/${p.slug}`} className="block py-6 text-xl tracking-tight transition-colors hover:text-accent">{p.title}</Link>
           ))}
         </div>
+        {asked.length > 0 && (
+          <>
+            <p className="mt-12 text-sm text-fg-faint">Questions sur le même sujet</p>
+            <div className="mt-4 divide-y divide-white/[0.07] border-y border-white/[0.07]">
+              {asked.map((o) => <Link key={o.q} href={`/questions/${questionSlug(o.q)}`} className="block py-3 text-[15px] transition-colors hover:text-accent">{o.q}</Link>)}
+            </div>
+          </>
+        )}
       </Container>
       <FinalCta />
     </>

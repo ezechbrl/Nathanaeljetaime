@@ -6,6 +6,8 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { GLOSSARY, termSlug } from "@/lib/content/glossary";
+import { questionSlug } from "@/lib/content/questions";
+import { questionsForTerm } from "@/lib/content/related";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 const find = (slug: string) => GLOSSARY.find((t) => termSlug(t.term) === slug);
@@ -34,6 +36,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
   const t = find(slug);
   if (!t) notFound();
   const related = (t.related ?? []).map((r) => GLOSSARY.find((x) => x.term === r)).filter(Boolean) as typeof GLOSSARY;
+  const asked = questionsForTerm(t, 6);
   const ld = { "@context": "https://schema.org", "@type": "DefinedTerm", name: t.term, description: t.def, url: `https://vigenia.com/lexique/${slug}`, inLanguage: "fr-FR", inDefinedTermSet: { "@type": "DefinedTermSet", "@id": "https://vigenia.com/lexique", name: "Lexique de l'e-commerce Vigenia", url: "https://vigenia.com/lexique" } };
   const faqLd = t.faq?.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
   return (
@@ -78,6 +81,12 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
             <div className="mt-4 flex flex-wrap gap-2">
               {related.map((r) => <Link key={r.term} href={`/lexique/${termSlug(r.term)}`} className="rounded-full border border-white/15 px-4 py-2 text-sm hover:border-white/40 hover:text-accent">{r.term}</Link>)}
             </div>
+          </section>
+        )}
+        {asked.length > 0 && (
+          <section className="mt-10">
+            <h2 className="text-xl font-semibold">Questions sur ce sujet</h2>
+            <div className="mt-4 divide-y divide-white/[0.07] border-y border-white/[0.07]">{asked.map((o) => <Link key={o.q} href={`/questions/${questionSlug(o.q)}`} className="block py-3 text-[15px] hover:text-accent">{o.q}</Link>)}</div>
           </section>
         )}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">

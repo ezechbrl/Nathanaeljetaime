@@ -6,6 +6,8 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { QUESTIONS, questionSlug } from "@/lib/content/questions";
+import { termSlug } from "@/lib/content/glossary";
+import { relatedQuestions, termsInQuestion } from "@/lib/content/related";
 
 const find = (slug: string) => QUESTIONS.find((x) => questionSlug(x.q) === slug);
 
@@ -32,7 +34,9 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const x = find(slug);
   if (!x) notFound();
-  const same = QUESTIONS.filter((o) => o.cat === x.cat && o.q !== x.q).slice(0, 8);
+  // Questions proches (même sujet, puis voisines de la catégorie) et mots du lexique cités dans la page.
+  const same = relatedQuestions(x, 8);
+  const words = termsInQuestion(x, 5);
   const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: [x.a, ...(x.details ?? []).map((d) => d.p), ...(x.steps ?? []), ...(x.tips ?? [])].join(" ") } }, ...(x.faq ?? []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))] };
   // Fil d'Ariane (Accueil › Questions › question) pour Google.
   const crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -90,6 +94,12 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
             </div>
           </section>
         )}
+        {words.length > 0 && (
+          <section className="mt-8">
+            <h2 className="text-xl font-semibold">Les mots à connaître</h2>
+            <div className="mt-3 flex flex-wrap gap-2">{words.map((t) => <Link key={t.term} href={`/lexique/${termSlug(t.term)}`} className="rounded-full border border-white/15 px-4 py-2 text-sm hover:border-white/40 hover:text-accent">{t.term}</Link>)}</div>
+          </section>
+        )}
         {x.links && x.links.length > 0 && (
           <nav className="mt-8" aria-label="À lire aussi">
             <h2 className="text-xl font-semibold">À lire aussi</h2>
@@ -105,7 +115,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
         </div>
         {same.length > 0 && (
           <section className="mt-12">
-            <h2 className="text-xl font-semibold">D&apos;autres questions : {x.cat}</h2>
+            <h2 className="text-xl font-semibold">Questions proches</h2>
             <div className="mt-4 divide-y divide-white/[0.07] border-y border-white/[0.07]">{same.map((o) => <Link key={o.q} href={`/questions/${questionSlug(o.q)}`} className="block py-3 text-[15px] hover:text-accent">{o.q}</Link>)}</div>
             <p className="mt-4 text-sm"><Link href="/questions" className="text-accent hover:underline">Toutes les questions →</Link></p>
           </section>

@@ -5,7 +5,7 @@ import { LIFETIME, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 import { BRAND_SUMMARY, brandFaqText } from "@/lib/seo/brand";
 
 // /llms-full.txt : version longue de /llms.txt pour les assistants IA. Chaque page y figure avec sa réponse
-// directe, ses étapes et ses conseils, pour qu'une IA puisse citer la bonne page sans tout parcourir.
+// directe, ses étapes, ses conseils et ses questions associées, pour qu'une IA puisse citer la bonne page sans tout parcourir.
 export const dynamic = "force-static";
 
 const B = "https://vigenia.com";
@@ -16,6 +16,7 @@ export function GET() {
     const parts = [`### ${x.q}`, `Source : ${B}/questions/${questionSlug(x.q)}`, "", x.a];
     if (x.steps?.length) parts.push("", "Étapes :", ...x.steps.map((s, i) => `${i + 1}. ${s}`));
     if (x.tips?.length) parts.push("", "Conseils :", ...x.tips.map((t) => `- ${t}`));
+    if (x.faq?.length) parts.push("", "Questions associées :", ...x.faq.map((f) => `- ${f.q} ${f.a}`));
     return parts.join("\n");
   }).join("\n\n");
   const blog = POSTS.map((p) => {
