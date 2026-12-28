@@ -3835,6 +3835,33 @@
       "fixes": "Page marque /generateur-boutique-shopify : 2 FAQ (prix conseillé et offres groupées, univers mode/beauté/déco) et un paragraphe de liens vers les 6 guides par univers et la page des risques ; 3 liens entrants vers elle ; 3 FAQ posées comme à une IA sur les recherches 50-59 (descriptions, photos, visuels pub) ; 2 mots au lexique : Prompt, IA générative ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 15:37",
+      "type": "seo-geo",
+      "priority": {
+        "idée nom boutique en ligne": "/blog/trouver-nom-boutique-en-ligne",
+        "créer un logo de boutique": "/blog/creer-logo-boutique-en-ligne",
+        "thème shopify": "/lexique/theme-shopify",
+        "meilleur thème shopify": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify gratuit": "/questions/quel-theme-shopify-choisir-pour-debuter",
+        "thème shopify pour un seul produit": "/questions/quel-theme-shopify-pour-un-seul-produit",
+        "personnaliser thème shopify": "/questions/comment-personnaliser-son-theme-shopify",
+        "page produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "page d'accueil shopify": "/questions/comment-faire-une-page-d-accueil-qui-vend",
+        "avis clients shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-de-sport-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-pour-bebe-avec-l-ia",
+        "/questions/comment-changer-la-couleur-des-boutons-sur-shopify",
+        "/lexique/section",
+        "/lexique/favicon"
+      ],
+      "fixes": "Page marque /boutique-shopify-cle-en-main : 2 FAQ (vrais avis importés, prix suggéré et lots) et un paragraphe de liens vers les 8 guides par univers ; 3 liens entrants vers elle ; 3 FAQ posées comme à une IA sur les recherches 60-69 (thème gratuit, avis clients, page d'accueil) ; 2 mots au lexique : Section, Favicon ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
