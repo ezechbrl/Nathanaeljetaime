@@ -4383,6 +4383,16 @@
       "fixes": "Recherches 20-29 du 14e tour (créer une boutique Shopify, gratuitement, étape par étape, sans coder, débutant, créer une boutique en ligne) : pages déjà complètes, renforcées par le maillage automatique ; 5 nouvelles pages (produits faits main, zéro déchet avec les règles sur les allégations écologiques, accessoires photo, stickers, déguisements) avec 10 liens entrants ; 2 mots au lexique : Contrefaçon (reliée depuis les pages produits de marque et contrefaçon AliExpress) et Éco-participation (reliée depuis la page meubles) ; 5 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:10",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 8,
+      "created": [],
+      "fixes": "8 pages renforcées avec un pas-à-pas et une nouvelle partie : musique dans une pub, photos libres de droits, code promo de première commande, live TikTok, adresse d'une commande AliExpress, prix à partir de la marge voulue, chargeback sur Shopify, taux de conversion par source de trafic.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
