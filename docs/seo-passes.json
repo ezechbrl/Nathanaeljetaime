@@ -4488,6 +4488,16 @@
       "fixes": "16 pages renforcées avec un pas-à-pas et une nouvelle partie : variantes avec photos, trouver sa niche (et l'IA), accessibilité (outils), favicon (résultats Google), logo gratuit (dépôt INPI), contenu UGC, erreurs en dropshipping, budget de test publicitaire, boutique généraliste ou de niche (avec Vigenia), numéro de suivi, seuil de rentabilité, panier moyen, concours Instagram (faux comptes et arnaques), politique de confidentialité, produits interdits (Rappel Conso), cosmétiques en dropshipping (allégations).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 23:32",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 22,
+      "created": [],
+      "fixes": "22 pages renforcées avec un pas-à-pas, la plupart avec une nouvelle partie : groupes Facebook, micro-entreprise ou société, prix barré, service client, import CSV, livraison à l'étranger, produits personnalisés, RGPD (fuite de données et CNIL), boutique sur téléphone, e-mail de bienvenue, Belgique et Suisse, avis négatif, page contact, titre produit, zones de livraison (livraison offerte dès un montant), jouets, offre par lot, cacher un produit, tableau des tailles, Google Shopping (fiches gratuites), nombre de photos (photos IA), page livraison. Toutes les questions du site ont maintenant un pas-à-pas.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
