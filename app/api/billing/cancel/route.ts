@@ -2,9 +2,7 @@ import { z } from "zod";
 import { requireUser } from "@/lib/server/auth";
 import { cancelSubscriptionNow } from "@/lib/server/billing";
 import { noContent, route } from "@/lib/server/http";
-import { notifyOwner } from "@/lib/server/notify";
 import { db } from "@/lib/server/supabase";
-import { CANCEL_REASONS, CANCEL_WISHES, cancelLabel } from "@/lib/content/cancel";
 
 const Input = z.object({
   reason: z.string().max(20).optional(),
@@ -23,7 +21,6 @@ export const POST = route(async (req) => {
   if (f.reason || f.wish || f.details) {
     try {
       await db().from("cancel_feedback").insert({ user_id: user.id, email: user.email, plan: user.plan, reason: f.reason ?? null, wish: f.wish ?? null, details: f.details || null });
-      await notifyOwner("👋 Un client arrête son abonnement", `${user.email} : ${cancelLabel(CANCEL_REASONS, f.reason) || "—"} · aurait aimé : ${cancelLabel(CANCEL_WISHES, f.wish) || "—"}${f.details ? ` · « ${f.details.slice(0, 200)} »` : ""}`);
     } catch (e) {
       console.warn("cancel_feedback", e);
     }

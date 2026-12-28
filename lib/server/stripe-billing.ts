@@ -1,12 +1,11 @@
 import "server-only";
-import { CANCEL_REASONS, cancelLabel } from "@/lib/content/cancel";
 import Stripe from "stripe";
 import type { Invoice, PlanId, Subscription } from "@/lib/api/types";
 import { formatMoney } from "@/lib/format";
 import { ADPACK, EXTEND, LAUNCH_OFFER, LIFETIME, PLANS, QUARTER, SINGLE, UPGRADE, WAITLIST_PRICES, withOffer } from "@/lib/content/pricing";
 import { env } from "./env";
 import { HttpError } from "./http";
-import { notifyOwner, purchaseMessage, saleMessage } from "./notify";
+import { notifyOwner, purchaseMessage, renewalMessage, saleMessage } from "./notify";
 import { db, must } from "./supabase";
 import { isWaitlistMember } from "./waitlist";
 import { referralPaid } from "./referral";
@@ -263,16 +262,11 @@ export async function syncSubscription(sub: Stripe.Subscription) {
   await db().from("users").update({ plan }).eq("id", userId);
 
   // Arrêt programmé depuis l'espace Stripe : on garde la réponse à l'enquête de résiliation de Stripe.
+  // Pas de notification sur le téléphone pour un arrêt (choix du fondateur) : seules les ventes en envoient.
   const why = sub.cancellation_details;
-  // Arrêt programmé sans réponse à l'enquête : on prévient quand même le fondateur (une seule fois).
-  if (sub.cancel_at_period_end && !before?.cancel_at_period_end && !why?.feedback && !why?.comment && sub.livemode) {
-    const { error: seen } = await db().from("webhook_events").insert({ id: `notify:ending:${sub.id}` });
-    if (!seen) await notifyOwner("👋 Un client arrête son abonnement", `${user?.email ?? "Un client"} a programmé l'arrêt de son abonnement : il reste payé jusqu'à la fin de la période.`, { source: "stripe" }).catch(() => {});
-  }
   if (sub.cancel_at_period_end && !before?.cancel_at_period_end && (why?.feedback || why?.comment)) {
     try {
       await db().from("cancel_feedback").insert({ user_id: userId, email: user?.email ?? null, plan: before?.plan ?? plan, reason: why.feedback ? `stripe:${why.feedback}` : null, wish: null, details: why.comment || null });
-      await notifyOwner("👋 Un client arrête son abonnement", `${user?.email ?? "Un client"} (via Stripe) : ${cancelLabel(CANCEL_REASONS, why.feedback ? `stripe:${why.feedback}` : null) || "—"}${why.comment ? ` · « ${why.comment.slice(0, 200)} »` : ""}`, { source: "stripe" });
     } catch (e) {
       console.warn("cancel_feedback stripe", e);
     }
@@ -291,7 +285,6 @@ export async function syncSubscription(sub: Stripe.Subscription) {
       await db().from("revenue_events").update({ plan }).eq("user_id", userId).eq("kind", "payment").eq("plan", "free");
     }
   } else if (was !== "free" && plan === "free") {
-    await notifyOwner("Abonné parti", `${user?.email ?? "Un client"} a arrêté son abonnement Vigenia.`, { source: "stripe" });
     if (sub.livemode && !before?.test && before?.plan && before.plan !== "free") await logRevenue({ user_id: userId, kind: "cancel", plan: before.plan, external_id: `cancel:${sub.id}` });
   }
 }
@@ -299,9 +292,16 @@ export async function syncSubscription(sub: Stripe.Subscription) {
 // Facture payée : historique des encaissements (tableau de bord) et commission d'affiliation.
 export async function invoicePaid(invoice: Stripe.Invoice) {
   if (!invoice.amount_paid || !invoice.customer || !invoice.livemode) return;
-  const user = must(await db().from("users").select("id, plan, referred_by").eq("stripe_customer_id", String(invoice.customer)).maybeSingle()) as { id: string; plan: PlanId; referred_by: string | null } | null;
+  const user = must(await db().from("users").select("id, email, plan, referred_by").eq("stripe_customer_id", String(invoice.customer)).maybeSingle()) as { id: string; email: string | null; plan: PlanId; referred_by: string | null } | null;
   if (!user) return;
   await logRevenue({ user_id: user.id, kind: "payment", plan: user.plan, amount_cents: invoice.amount_paid, currency: invoice.currency.toUpperCase(), external_id: `pay:${invoice.id}` });
+  // Renouvellement mensuel (le 1er paiement est déjà annoncé comme « Nouvelle vente ») : notification « Vente MRR ».
+  if (invoice.billing_reason === "subscription_cycle") {
+    const { error: seen } = await db().from("webhook_events").insert({ id: `notify:mrr:${invoice.id}` });
+    const test = (await subRow(user.id))?.test === true;
+    const info = PLANS.find((p) => p.id === user.plan);
+    if (!seen) await notifyOwner(`💰 Vente MRR${test ? " (test)" : ""}`, renewalMessage(user.email ?? "Un client", info?.name ?? "Vigenia", formatMoney(invoice.amount_paid, invoice.currency.toUpperCase())), { source: "stripe" }).catch(() => {});
+  }
   await referralPaid(user.id, invoice.amount_paid);
   if (!user.referred_by) return;
   const aff = must(await db().from("affiliates").select("user_id, commission_rate").eq("code", user.referred_by).maybeSingle()) as { user_id: string; commission_rate: number } | null;

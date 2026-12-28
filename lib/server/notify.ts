@@ -12,7 +12,7 @@ const SOURCE_NAME: Record<SaleSource, string> = { shopify: "Shopify", stripe: "S
 // (sac d'argent pour Shopify, billets pour Stripe).
 const SOURCE_EMOJI: Record<SaleSource, string> = { shopify: "💰", stripe: "💵" };
 
-// Notifications sur le téléphone du fondateur (nouvel abonné, désabonnement).
+// Notifications sur le téléphone du fondateur : ventes et renouvellements (« Vente MRR »), jamais les arrêts d'abonnement.
 // - Pushover (PUSHOVER_APP_TOKEN + PUSHOVER_USER_KEY) : son « caisse enregistreuse » ;
 // - ntfy (NTFY_TOPIC) : gratuit, le son se choisit dans l'app ntfy ;
 // - l'app « Vigenia Ventes » sur l'écran d'accueil (push web, VAPID_PRIVATE_KEY + NEXT_PUBLIC_VAPID_PUBLIC_KEY), avec la pastille rouge.
@@ -53,6 +53,8 @@ export async function notifyOwner(rawTitle: string, message: string, opts: { sou
 // Ex. « marie@gmail.com vient de s'abonner à Starter (29 €/mois). »
 export const saleMessage = (who: string, planName: string, price: string) => `${who} vient de s'abonner à ${planName} (${price}).`;
 // Paiement unique (« Ma boutique », « À vie », +7 jours) : ce n'est pas un abonnement.
+// Renouvellement d'un abonnement (2e paiement et suivants) : notification « Vente MRR ».
+export const renewalMessage = (who: string, planName: string, price: string) => `${who} a renouvelé son abonnement ${planName} (${price}).`;
 export const purchaseMessage = (who: string, label: string, price: string) => `${who} vient d'acheter ${label} (${price}).`;
 
 // Push web vers chaque téléphone abonné ; les abonnements expirés (404/410) sont supprimés.

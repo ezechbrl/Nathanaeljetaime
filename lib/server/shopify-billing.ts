@@ -5,7 +5,7 @@ import { ADPACK, EXTEND, LAUNCH_OFFER, LIFETIME, PLANS, SINGLE, WAITLIST_PRICES 
 import { applyOneTimePurchase, type OneTime } from "./stripe-billing";
 import { env } from "./env";
 import { HttpError } from "./http";
-import { notifyOwner, saleMessage } from "./notify";
+import { notifyOwner, renewalMessage, saleMessage } from "./notify";
 import { connectionFor, graphql } from "./shopify";
 import { db, must } from "./supabase";
 import { isWaitlistMember } from "./waitlist";
@@ -115,7 +115,6 @@ export async function syncFromShopify(userId: string) {
       await db().from("subscriptions").update({ plan: "free", status: "canceled", updated_at: new Date().toISOString() }).eq("user_id", userId);
       if (!before.test) await logRevenue({ user_id: userId, kind: "cancel", plan: before.plan, external_id: `cancel:${before.shopify_subscription_id}` });
       await db().from("users").update({ plan: "free" }).eq("id", userId);
-      if (user?.plan !== "free") await notifyOwner("Abonné parti", `${user?.email ?? "Un client"} a arrêté son abonnement Vigenia.`, { source: "shopify" });
     }
     return;
   }
@@ -142,6 +141,12 @@ export async function syncFromShopify(userId: string) {
     const currency = p?.price?.currencyCode ?? "EUR";
     if (before?.shopify_subscription_id !== sub.id) await logRevenue({ user_id: userId, kind: "new", plan, amount_cents: amount, currency, external_id: `new:${sub.id}` });
     if (sub.currentPeriodEnd) await logRevenue({ user_id: userId, kind: "payment", plan, amount_cents: amount, currency, external_id: `pay:${sub.id}:${sub.currentPeriodEnd}` });
+    // Même abonnement, nouvelle période payée : c'est un renouvellement → notification « Vente MRR ».
+    const prevEnd = before?.shopify_subscription_id === sub.id && before.current_period_end ? new Date(before.current_period_end).getTime() : 0;
+    if (info && prevEnd && sub.currentPeriodEnd && new Date(sub.currentPeriodEnd).getTime() - prevEnd > 7 * 86_400_000) {
+      const { error: seen } = await db().from("webhook_events").insert({ id: `notify:mrr:${sub.id}:${sub.currentPeriodEnd}` });
+      if (!seen) await notifyOwner("💰 Vente MRR", renewalMessage(user?.email ?? "Un client", info.name, formatMoney(amount, currency)), { source: "shopify" }).catch(() => {});
+    }
   }
   // Nouvelle période payée : commission d'affiliation (12 premiers mois).
   if (!sub.test && sub.currentPeriodEnd && sub.currentPeriodEnd !== before?.current_period_end) await creditAffiliate(userId, user?.referred_by ?? null, amount, `${sub.id}:${sub.currentPeriodEnd}`);
