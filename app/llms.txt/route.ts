@@ -79,6 +79,9 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify à partir d'une capture d'écran de produit ?](${B}/questions/peut-on-creer-une-boutique-shopify-a-partir-d-une-capture-d-ecran-de-produit)
 - [Peut-on créer une boutique Shopify à partir d'un produit vu sur TikTok ?](${B}/questions/peut-on-creer-une-boutique-shopify-a-partir-d-un-produit-vu-sur-tiktok)
 - [Peut-on créer une boutique Shopify à partir d'une simple idée ?](${B}/questions/peut-on-creer-une-boutique-shopify-a-partir-d-une-simple-idee)
+- [Existe-t-il un générateur de boutique Shopify gratuit ? (ce qui l'est, ce qui devient payant)](${B}/questions/existe-t-il-un-generateur-de-boutique-shopify-gratuit)
+- [Est-il légal de vendre avec une boutique créée par l'IA ?](${B}/questions/est-il-legal-de-vendre-avec-une-boutique-creee-par-l-ia)
+- [Peut-on créer une boutique Shopify de bijoux avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-bijoux-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

@@ -3511,6 +3511,33 @@
       "fixes": "Page marque /questions/peut-on-creer-une-boutique-shopify-entiere-a-partir-d-un-lien-produit : 2 sous-parties (site qui bloque la lecture, lien d'une autre boutique), 2 FAQ, 2 liens sortants, 3 liens entrants ; 2 FAQ posées comme à une IA (lien AliExpress, rentabilité) ; recherches 30-39 reliées ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 02:37",
+      "type": "seo-geo",
+      "priority": {
+        "importer un produit aliexpress sur shopify": "/questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify": "/questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit": "/generateur-fiche-produit",
+        "générateur fiche produit ia": "/generateur-fiche-produit",
+        "fiche produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit": "/blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit": "/blog/fiche-produit-qui-convertit"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/existe-t-il-un-generateur-de-boutique-shopify-gratuit",
+        "/questions/est-il-legal-de-vendre-avec-une-boutique-creee-par-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-bijoux-avec-l-ia",
+        "/questions/comment-afficher-des-produits-similaires-sur-une-fiche-produit-shopify",
+        "/questions/comment-ajouter-son-logo-sur-shopify"
+      ],
+      "fixes": "Page marque /generateur-boutique-shopify : 3 FAQ (capture d'écran, nombre de boutiques selon l'offre, avis fournisseur) et un paragraphe de liens vers les comparatifs ; 2 liens entrants ; recherches 40-49 reliées depuis les nouvelles pages ; 3 pages ajoutées à llms.txt ; une page en double évitée (fermer sa boutique existait déjà) et page logo recentrée pour ne pas doubler la page favicon.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
