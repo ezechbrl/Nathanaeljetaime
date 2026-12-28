@@ -4085,6 +4085,36 @@
       "fixes": "Recherches 40-49 (import AliExpress, avis AliExpress, boutique à un seul produit, fiche produit) : 1 FAQ sur l'import AliExpress (revoir les frais de livraison après l'import) et lien vers le nouveau guide des frais de livraison ; ces pages profitent aussi du maillage automatique ; page marque /questions/existe-t-il-un-outil-francais-pour-creer-une-boutique-shopify-avec-l-ia : 3 FAQ (Shopify uniquement, prix après l'aperçu, textes en français) et liens entrants depuis le comparatif des générateurs, la page ChatGPT et la page langues ; 2 mots au lexique : Zone d'expédition, Compte client ; 6 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:50",
+      "type": "seo-geo",
+      "priority": {
+        "description produit ia": "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit": "/outils-gratuits/generateur-description-produit",
+        "photos produit ia": "/creer-photos-produit-ia",
+        "créer des photos produit avec l'ia": "/questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit": "/questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia": "/creer-photos-produit-ia",
+        "visuels publicitaires ia": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique": "/outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne": "/blog/trouver-nom-boutique-en-ligne"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-avec-claude",
+        "/questions/comment-modifier-le-fichier-robots-txt-sur-shopify",
+        "/questions/comment-ajouter-un-fil-d-ariane-sur-shopify",
+        "/questions/comment-creer-une-page-de-livraison-sur-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-velo-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-decoration-de-fete-avec-l-ia",
+        "/lexique/robots-txt",
+        "/lexique/fil-d-ariane"
+      ],
+      "fixes": "Recherches 50-59 (descriptions et photos produit IA, visuels publicitaires IA, nom de boutique) : pages déjà très complètes, renforcées par le maillage automatique (questions proches, mots du lexique) ; page marque /questions/peut-on-creer-une-boutique-shopify-entiere-a-partir-d-un-lien-produit : 3 FAQ (liens acceptés, offres par lot, depuis un téléphone) et 1 lien entrant depuis la page dropshipping AliExpress (les pages « copier un lien AliExpress » et « importer un produit AliExpress » y menaient déjà) ; nouvelle page « Créer une boutique Shopify avec Claude » reliée aux pages ChatGPT, Gemini/Perplexity/Copilot et « quelle IA avec Shopify » ; 2 mots au lexique : Robots.txt, Fil d'Ariane ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

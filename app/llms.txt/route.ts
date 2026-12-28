@@ -140,6 +140,12 @@ ${brandFaqText()}
 - [Comment ajouter une liste de souhaits sur Shopify ?](${B}/questions/comment-ajouter-une-liste-de-souhaits-sur-shopify)
 - [Peut-on créer une boutique Shopify d'accessoires pour cheveux avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-pour-cheveux-avec-l-ia)
 - [Peut-on créer une boutique Shopify de loisirs créatifs avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-loisirs-creatifs-avec-l-ia)
+- [Peut-on créer une boutique Shopify avec Claude ?](${B}/questions/peut-on-creer-une-boutique-shopify-avec-claude)
+- [Comment modifier le fichier robots.txt sur Shopify ?](${B}/questions/comment-modifier-le-fichier-robots-txt-sur-shopify)
+- [Comment ajouter un fil d'Ariane sur Shopify ?](${B}/questions/comment-ajouter-un-fil-d-ariane-sur-shopify)
+- [Comment créer une page de livraison sur Shopify ?](${B}/questions/comment-creer-une-page-de-livraison-sur-shopify)
+- [Peut-on créer une boutique Shopify d'accessoires de vélo avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-velo-avec-l-ia)
+- [Peut-on créer une boutique Shopify de décoration de fête avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-decoration-de-fete-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
