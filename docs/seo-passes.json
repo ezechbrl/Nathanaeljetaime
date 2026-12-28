@@ -3808,6 +3808,33 @@
       "fixes": "Page marque « Peut-on créer une boutique Shopify entière à partir d'un lien produit ? » : 2 sous-parties (produit qui change ou disparaît, prix conseillé), 2 FAQ (page en langue étrangère, compte fournisseur), 3 liens sortants, liens entrants ; 3 FAQ posées comme à une IA sur les recherches 40-49 (import AliExpress, mono-produit, page produit) ; nouveau mot du lexique : Longue traîne ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 14:37",
+      "type": "seo-geo",
+      "priority": {
+        "description produit ia": "/questions/l-ia-peut-elle-ecrire-mes-fiches-produit",
+        "générateur description produit": "/outils-gratuits/generateur-description-produit",
+        "photos produit ia": "/creer-photos-produit-ia",
+        "créer des photos produit avec l'ia": "/questions/comment-faire-des-photos-produit-avec-l-ia",
+        "photo produit ia gratuit": "/questions/comment-faire-des-photos-produit-avec-l-ia",
+        "shooting produit ia": "/creer-photos-produit-ia",
+        "visuels publicitaires ia": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "créer une publicité avec l'ia": "/questions/comment-creer-des-visuels-publicitaires-avec-l-ia",
+        "générateur nom de boutique": "/outils-gratuits/generateur-nom-de-boutique",
+        "trouver un nom de boutique en ligne": "/blog/trouver-nom-boutique-en-ligne"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-pour-animaux-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-gadgets-high-tech-avec-l-ia",
+        "/questions/comment-ecrire-le-texte-d-une-publicite-avec-l-ia",
+        "/lexique/prompt",
+        "/lexique/ia-generative"
+      ],
+      "fixes": "Page marque /generateur-boutique-shopify : 2 FAQ (prix conseillé et offres groupées, univers mode/beauté/déco) et un paragraphe de liens vers les 6 guides par univers et la page des risques ; 3 liens entrants vers elle ; 3 FAQ posées comme à une IA sur les recherches 50-59 (descriptions, photos, visuels pub) ; 2 mots au lexique : Prompt, IA générative ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

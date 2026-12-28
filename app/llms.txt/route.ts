@@ -108,6 +108,8 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify de produits de beauté avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-produits-de-beaute-avec-l-ia)
 - [Peut-on créer une boutique Shopify avec l'IA sans abonnement ? (paiement unique, forfait Shopify, frais récurrents)](${B}/questions/peut-on-creer-une-boutique-shopify-avec-l-ia-sans-abonnement)
 - [Peut-on créer une boutique Shopify de décoration avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-decoration-avec-l-ia)
+- [Peut-on créer une boutique Shopify pour animaux avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-pour-animaux-avec-l-ia)
+- [Peut-on créer une boutique Shopify de gadgets high-tech avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-gadgets-high-tech-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
