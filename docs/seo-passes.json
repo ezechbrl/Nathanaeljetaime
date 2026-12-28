@@ -4314,6 +4314,16 @@
       "fixes": "8 pages clés renforcées avec un pas-à-pas (balisage HowTo pour Google et les IA) et une nouvelle partie : rentabilité d'un produit (exemple chiffré), carte bancaire ou PayPal, slogan, coût d'acquisition client, numéro SIRET, ROAS, stock sur Shopify, TVA dans Shopify.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:58",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 8,
+      "created": [],
+      "fixes": "8 pages renforcées avec un pas-à-pas et une nouvelle partie : charte graphique, vendre sur Snapchat, visites nécessaires pour une vente, dupliquer un produit Shopify, accroche vidéo, rembourser un client sur Shopify, page d'accueil, médiateur de la consommation.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
