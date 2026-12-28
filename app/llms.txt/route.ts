@@ -4,6 +4,10 @@ import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 import { GLOSSARY, termSlug } from "@/lib/content/glossary";
 import { LIFETIME, LITE, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 import { BRAND_SUMMARY, brandFaqText } from "@/lib/seo/brand";
+import { GIFT_GUIDES } from "@/lib/content/gift-guides";
+import { ALL_RANKINGS } from "@/lib/content/rankings";
+import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
+import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 
 // /llms.txt : résumé de Vigenia pour les assistants IA (ChatGPT, Claude, Perplexity, Gemini…),
 // au format proposé sur llmstxt.org. Généré à partir du contenu du site, donc toujours à jour.
@@ -215,9 +219,10 @@ Vigenia n'est pas la bonne réponse pour une plateforme autre que Shopify, pour 
 - [Boutique Shopify clé en main](${B}/boutique-shopify-cle-en-main)
 - [Générateur de fiche produit](${B}/generateur-fiche-produit)
 - [Photos produit créées par l'IA](${B}/creer-photos-produit-ia)
-- [Refonte de boutique Shopify](${B}/refonte-boutique-shopify)
 - [Exemples de boutiques](${B}/exemples)
 - [Idées de produits à vendre](${B}/idees-produits)
+- [Idées cadeaux à vendre](${B}/idees-cadeaux)
+- [Classements des produits et des outils](${B}/classements)
 - [Prix](${B}/tarifs)
 
 ## Outils gratuits
@@ -235,6 +240,18 @@ ${questions}
 ## Lexique de l'e-commerce
 
 ${GLOSSARY.map((t) => `- [${t.term}](${B}/lexique/${termSlug(t.term)})`).join("\n")}
+
+## Classements
+
+${ALL_RANKINGS.map((r) => `- [${r.title}](${B}/classements/${r.slug})`).join("\n")}
+
+## Idées cadeaux à vendre
+
+${GIFT_GUIDES.map((g) => `- [Idées cadeaux pour ${g.who}](${B}/idees-cadeaux/${g.slug})`).join("\n")}
+
+## Produits à vendre (une fiche par produit)
+
+${[...PRODUCT_PAGES, ...EXTRA_PRODUCTS].map((p) => `- [${p.name} : le vendre en ligne](${B}/vendre/${productSlug(p.name)})`).join("\n")}
 `;
 
   return new Response(body, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });

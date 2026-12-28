@@ -13,6 +13,10 @@ import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 
 const base = (process.env.NEXT_PUBLIC_APP_URL ?? "https://vigenia.com").replace(/\/$/, "");
 
+// Date de la dernière vraie mise à jour du texte de chaque section (balise lastmod lue par Google et Bing).
+// À changer seulement quand le contenu des pages de la section change vraiment, jamais pour un simple déploiement.
+const UPDATED = { vendre: "2026-12-28", lexique: "2026-12-28", cadeaux: "2026-12-28", questions: "2026-12-28" };
+
 // Plan du site lu par Google : toutes les pages publiques du site vitrine.
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: [string, number][] = [
@@ -24,11 +28,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...POSTS.map((p) => ({ url: `${base}/blog/${p.slug}`, lastModified: p.updated ?? p.date, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...FREE_TOOL_PAGES.map((t) => ({ url: `${base}/outils-gratuits/${t.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...IDEA_PAGES.map((p) => ({ url: `${base}/idees-produits/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
-    ...[...PRODUCT_PAGES, ...EXTRA_PRODUCTS].map((p) => ({ url: `${base}/vendre/${productSlug(p.name)}`, changeFrequency: "monthly" as const, priority: 0.6 })),
-    ...GLOSSARY.map((t) => ({ url: `${base}/lexique/${termSlug(t.term)}`, changeFrequency: "monthly" as const, priority: 0.5 })),
-    ...GIFT_GUIDES.map((g) => ({ url: `${base}/idees-cadeaux/${g.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...[...PRODUCT_PAGES, ...EXTRA_PRODUCTS].map((p) => ({ url: `${base}/vendre/${productSlug(p.name)}`, lastModified: UPDATED.vendre, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...GLOSSARY.map((t) => ({ url: `${base}/lexique/${termSlug(t.term)}`, lastModified: UPDATED.lexique, changeFrequency: "monthly" as const, priority: 0.5 })),
+    ...GIFT_GUIDES.map((g) => ({ url: `${base}/idees-cadeaux/${g.slug}`, lastModified: UPDATED.cadeaux, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...RANKINGS.map((r) => ({ url: `${base}/classements/${r.slug}`, changeFrequency: "weekly" as const, priority: 0.8 })),
-    ...QUESTIONS.map((q) => ({ url: `${base}/questions/${questionSlug(q.q)}`, changeFrequency: "monthly" as const, priority: 0.7 })),
+    ...QUESTIONS.map((q) => ({ url: `${base}/questions/${questionSlug(q.q)}`, lastModified: UPDATED.questions, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...SHOWCASE.map((s) => ({ url: `${base}/exemples/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.5 })),
     ...LEGAL.map((d) => ({ url: `${base}/legal/${d.slug}`, changeFrequency: "yearly" as const, priority: 0.2 })),
   ];
