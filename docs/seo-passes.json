@@ -4642,6 +4642,16 @@
       "fixes": "Pages « Vendre un produit » : 107 produits de plus (55 mode et bijoux, 52 animaux) reçoivent un public propre au produit et une ligne « Avec quoi le proposer », reprises dans la FAQ et ses données structurées.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:43",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 97,
+      "created": [],
+      "fixes": "Pages « Vendre un produit » : 97 produits de plus (49 tech, 48 bébé) reçoivent un public propre au produit et une ligne « Avec quoi le proposer » ; rappels de sécurité pour les produits bébé (couchage dégagé pour les nourrissons, bain toujours sous surveillance).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
