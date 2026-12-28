@@ -116,6 +116,9 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify de sacs avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-sacs-avec-l-ia)
 - [Peut-on créer une boutique Shopify avec l'IA sans avoir encore de produit ?](${B}/questions/peut-on-creer-une-boutique-shopify-avec-l-ia-sans-avoir-encore-de-produit)
 - [Peut-on créer une boutique Shopify d'accessoires de cuisine avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-cuisine-avec-l-ia)
+- [Freelance ou IA pour créer sa boutique Shopify : que choisir ?](${B}/questions/freelance-ou-ia-pour-creer-sa-boutique-shopify-que-choisir)
+- [Leboncoin ou boutique en ligne : que choisir pour vendre ?](${B}/questions/leboncoin-ou-boutique-en-ligne-que-choisir-pour-vendre)
+- [Peut-on créer une boutique Shopify d'accessoires de voyage avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-voyage-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

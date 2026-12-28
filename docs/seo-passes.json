@@ -3916,6 +3916,34 @@
       "fixes": "Page marque /tarifs : 2 FAQ (offre pour tester une seule idée, aperçu sans carte bancaire), 1 nouveau lien entrant vers /tarifs (2 pages proches y menaient déjà) ; 3 FAQ posées comme à une IA sur les recherches 80-89 (alternatives à Shopify, produit tendance, fournisseurs français) et liens vers /blog/premiere-vente-shopify et les pages produits ; 2 mots au lexique : Coefficient multiplicateur, Veille concurrentielle ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 18:37",
+      "type": "seo-geo",
+      "priority": {
+        "vendre sur tiktok": "/blog/vendre-sur-tiktok-boutique-en-ligne",
+        "tiktok shop dropshipping": "/questions/tiktok-shop-ou-boutique-shopify-pour-le-dropshipping",
+        "vendre sur instagram": "/blog/vendre-sur-instagram-boutique",
+        "taux de conversion shopify": "/blog/ameliorer-taux-de-conversion-shopify",
+        "améliorer sa boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "refonte boutique shopify": "/questions/comment-refaire-sa-boutique-shopify",
+        "audit boutique shopify": "/questions/comment-ameliorer-sa-boutique-shopify",
+        "business en ligne jeune": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "gagner de l'argent en ligne ado": "/questions/comment-lancer-un-business-en-ligne-quand-on-est-jeune",
+        "boutique en ligne rentable": "/blog/boutique-en-ligne-rentable",
+        "augmenter les ventes shopify": "/questions/comment-augmenter-ses-ventes-sur-shopify"
+      },
+      "reinforced_count": 11,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-voyage-avec-l-ia",
+        "/questions/freelance-ou-ia-pour-creer-sa-boutique-shopify-que-choisir",
+        "/questions/leboncoin-ou-boutique-en-ligne-que-choisir-pour-vendre",
+        "/lexique/taux-d-ajout-au-panier",
+        "/lexique/social-commerce"
+      ],
+      "fixes": "Page marque /questions/vigenia-c-est-quoi-et-comment-ca-marche : 3 FAQ (prix de vente et lots suggérés, vrais avis fournisseur traduits, nombre de boutiques reliées selon l'offre) et 3 liens entrants (2 ajoutés, la page freelance y menait déjà) ; 3 FAQ posées comme à une IA sur les recherches 90-100 (améliorer sa boutique, TikTok et Shopify, mineurs) ; 2 mots au lexique : Taux d'ajout au panier, Social commerce ; 3 pages ajoutées à llms.txt ; fin du tour 12 des 100 recherches (next = 0, round 13).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
