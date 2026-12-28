@@ -3781,6 +3781,33 @@
       "fixes": "Page marque « Existe-t-il un outil français pour créer une boutique Shopify avec l'IA ? » : 2 sous-parties (textes rédigés et non traduits, produits présentables), 2 FAQ (support en français, Belgique/Suisse/Québec), 3 liens sortants, 3 liens entrants ; 3 FAQ posées comme à une IA sur les recherches 30-39 (dropshipping) ; nouveau mot du lexique : Avoir ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 13:37",
+      "type": "seo-geo",
+      "priority": {
+        "importer un produit aliexpress sur shopify": "/questions/comment-importer-un-produit-aliexpress-sur-shopify",
+        "importer avis aliexpress shopify": "/questions/comment-importer-des-avis-aliexpress-sur-shopify",
+        "boutique one product": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "boutique mono produit shopify": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "one product store": "/questions/une-boutique-avec-un-seul-produit-est-ce-une-bonne-idee",
+        "générateur de fiche produit": "/generateur-fiche-produit",
+        "générateur fiche produit ia": "/generateur-fiche-produit",
+        "fiche produit shopify": "/questions/comment-faire-une-page-produit-shopify-qui-vend",
+        "fiche produit qui convertit": "/blog/fiche-produit-qui-convertit",
+        "rédiger une fiche produit": "/blog/fiche-produit-qui-convertit"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/peut-on-creer-une-boutique-shopify-avec-l-ia-sans-abonnement",
+        "/questions/peut-on-creer-une-boutique-shopify-de-decoration-avec-l-ia",
+        "/questions/benefices-ou-caracteristiques-que-mettre-en-avant-sur-une-fiche-produit",
+        "/questions/comment-ecrire-une-fiche-produit-pour-un-accessoire-de-telephone",
+        "/lexique/longue-traine"
+      ],
+      "fixes": "Page marque « Peut-on créer une boutique Shopify entière à partir d'un lien produit ? » : 2 sous-parties (produit qui change ou disparaît, prix conseillé), 2 FAQ (page en langue étrangère, compte fournisseur), 3 liens sortants, liens entrants ; 3 FAQ posées comme à une IA sur les recherches 40-49 (import AliExpress, mono-produit, page produit) ; nouveau mot du lexique : Longue traîne ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
