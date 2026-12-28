@@ -4294,6 +4294,16 @@
       "fixes": "Recherches 0-9 du 14e tour (créer une boutique Shopify avec l'IA, générateurs, IA dropshipping, site e-commerce IA) : pages déjà très complètes (16 à 25 questions-réponses), renforcées par le maillage automatique ; 6 pages anciennes parmi les plus courtes renforcées avec un pas-à-pas et 2 nouvelles parties chacune (produit cassé en dropshipping, application mobile Shopify, vidéo sur une fiche produit, Cyber Monday avec la date 2027, prix HT/TTC, passer du dropshipping à sa marque) ; 4 nouvelles pages (accessoires de musique, équitation, luminaires, seconde main) ; 2 mots au lexique : Déclaration de conformité, Seconde main ; 4 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:54",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 11,
+      "created": [],
+      "fixes": "Renforcement des pages anciennes les plus courtes : 7 pages reçoivent un pas-à-pas et 2 nouvelles parties (rassurer un client qui attend son colis, rupture de stock AliExpress, remboursement AliExpress, emballage neutre, tailles AliExpress, e-mails de commande Shopify, automatiser son dropshipping) ; 4 pages saisonnières reçoivent la date 2027 en France en tête de page (fête des grands-mères le 7 mars, Pâques le 28 mars, fête des mères le 30 mai, fête des pères le 20 juin) et un pas-à-pas quand il manquait.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
