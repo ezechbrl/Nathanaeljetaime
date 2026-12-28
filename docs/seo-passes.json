@@ -3862,6 +3862,33 @@
       "fixes": "Page marque /boutique-shopify-cle-en-main : 2 FAQ (vrais avis importés, prix suggéré et lots) et un paragraphe de liens vers les 8 guides par univers ; 3 liens entrants vers elle ; 3 FAQ posées comme à une IA sur les recherches 60-69 (thème gratuit, avis clients, page d'accueil) ; 2 mots au lexique : Section, Favicon ; 2 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 16:37",
+      "type": "seo-geo",
+      "priority": {
+        "ajouter des avis sur shopify": "/questions/comment-ajouter-des-avis-clients-sur-shopify",
+        "prix shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte shopify": "/blog/combien-coute-boutique-shopify",
+        "combien coûte une boutique shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "prix site shopify": "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout",
+        "shopify c'est quoi": "/blog/shopify-c-est-quoi",
+        "shopify gratuit": "/questions/est-ce-que-shopify-est-payant",
+        "shopify ou wix": "/questions/shopify-ou-wix-que-choisir-pour-vendre-en-ligne",
+        "shopify ou woocommerce": "/questions/shopify-ou-woocommerce-que-choisir",
+        "shopify ou etsy": "/questions/vendre-sur-etsy-ou-creer-sa-boutique-que-choisir"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/faut-il-payer-shopify-en-plus-d-un-generateur-de-boutique-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-sacs-avec-l-ia",
+        "/questions/comment-passer-de-woocommerce-a-shopify",
+        "/lexique/domaine-myshopify",
+        "/lexique/essai-gratuit"
+      ],
+      "fixes": "Page marque /creer-boutique-dropshipping : 2 FAQ (Shopify se paie à part, produit arrêté par le fournisseur) et un paragraphe de liens vers les guides par univers et la page sur le coût de Shopify ; 3 liens entrants vers elle ; 3 FAQ posées comme à une IA sur les recherches 70-79 (Wix, Etsy, Shopify payant) ; 2 mots au lexique : Domaine myshopify, Essai gratuit ; 2 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

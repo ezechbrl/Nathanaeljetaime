@@ -112,6 +112,8 @@ ${brandFaqText()}
 - [Peut-on créer une boutique Shopify de gadgets high-tech avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-gadgets-high-tech-avec-l-ia)
 - [Peut-on créer une boutique Shopify de sport avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-sport-avec-l-ia)
 - [Peut-on créer une boutique Shopify pour bébé avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-pour-bebe-avec-l-ia)
+- [Faut-il payer Shopify en plus d'un générateur de boutique IA ?](${B}/questions/faut-il-payer-shopify-en-plus-d-un-generateur-de-boutique-ia)
+- [Peut-on créer une boutique Shopify de sacs avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-sacs-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
