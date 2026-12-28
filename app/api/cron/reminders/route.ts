@@ -7,6 +7,7 @@ import { sendOfferReminders } from "@/lib/server/offer-reminders";
 import { sendHesitationFollowups } from "@/lib/server/hesitation-followup";
 import { refreshEmailEvents } from "@/lib/server/email-tracking";
 import { sendUpgradeOffers } from "@/lib/server/upgrade-mail";
+import { sendPreviewRelance } from "@/lib/server/preview-relance";
 
 export const maxDuration = 120;
 
@@ -22,7 +23,9 @@ export async function GET(req: Request) {
   const followups = await sendHesitationFollowups().catch((e) => { console.warn("Relance hésitation", (e as Error).message); return -1; });
   // Acheteurs « Ma boutique » au 5e jour : Starter avec le premier mois offert.
   const upgrades = await sendUpgradeOffers().catch((e) => { console.warn("Offre jour 5", (e as Error).message); return -1; });
+  // Relance unique « ta boutique est prête » aux aperçus non payés (demandée le 28 déc.), par petits groupes.
+  const relance = await sendPreviewRelance().catch((e) => { console.warn("Relance aperçus", (e as Error).message); return -1; });
   // État des mails envoyés (délivré, ouvert, cliqué) relu chez Resend.
   const emails = await refreshEmailEvents().catch((e) => { console.warn("Suivi des mails", (e as Error).message); return -1; });
-  return NextResponse.json({ reminders, followups, upgrades, launch, impact, emails });
+  return NextResponse.json({ reminders, followups, upgrades, relance, launch, impact, emails });
 }

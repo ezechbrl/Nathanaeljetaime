@@ -71,6 +71,10 @@ export default function AppHome() {
         </div>
         <div className="relative mt-10">
           <Suspense><Welcome /><CreateStore /></Suspense>
+          {/* Déplacé depuis la page d'accueil du site (demandé le 28 déc.) : pour ceux qui n'ont pas encore de produit. */}
+          <Link href="/app/quiz" className="mx-auto mt-4 block w-fit max-w-full rounded-2xl border border-[#3dff9a]/35 bg-[#3dff9a]/[0.08] px-3.5 py-2 text-center text-[13.5px] font-medium text-white/90 transition-colors hover:border-[#3dff9a]/60 hover:text-white sm:text-[14px]">
+            💡 Pas d&apos;idée ? <span className="font-semibold text-[#3dff9a]">Trouve quoi vendre en 2 min →</span>
+          </Link>
           {(user.single || user.lifetime || user.singleStoreId) && <SingleExtras compact />}
           <div className="mx-auto mt-14 max-w-[1100px]">
             <p className="mb-4 text-center text-[15px] font-medium text-fg-muted">Comment ça marche, en 15 secondes</p>

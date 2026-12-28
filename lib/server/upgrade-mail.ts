@@ -2,7 +2,7 @@ import "server-only";
 import { PAID_PLANS, UPGRADE } from "@/lib/content/pricing";
 import { sendEmail } from "./email";
 import { trackEmail } from "./email-tracking";
-import { env } from "./env";
+import { mailLink } from "./mail-link";
 import { isOwnerEmail } from "./owner";
 import { db, must } from "./supabase";
 
@@ -32,14 +32,14 @@ export async function sendUpgradeOffers() {
     const { error: dup } = await db().from("webhook_events").insert({ id: `upgrade-mail:${u.id}` });
     if (dup) continue;
     const ends = new Date(new Date(store.single_paid_at).getTime() + UPGRADE.untilDay * 86_400_000);
-    const ok = await sendEmail(email, `Ta boutique ${store.name} : ton premier mois de Starter est offert`, text(u.first_name, store.name, ends));
+    const ok = await sendEmail(email, `Ta boutique ${store.name} : ton premier mois de Starter est offert`, text(u.first_name, store.name, ends, mailLink("/app/abonnement", u.id, "upgrade")));
     if (ok) { sent++; await trackEmail(ok, "upgrade", email, u.id); }
     else await db().from("webhook_events").delete().eq("id", `upgrade-mail:${u.id}`); // nouvel essai au prochain passage
   }
   return sent;
 }
 
-function text(firstName: string | null, store: string, ends: Date) {
+function text(firstName: string | null, store: string, ends: Date, link: string) {
   const starter = PAID_PLANS[0];
   const day = (d: Date) => new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "long" }).format(d);
   return `Salut${firstName ? ` ${firstName}` : ""},
@@ -54,7 +54,7 @@ Tes jours de retouches avec l'IA se terminent bientôt. Si tu veux continuer à 
 Ce que ça t'apporte : boutiques illimitées, 100 photos et 150 messages à l'IA par mois, et toutes tes retouches.
 
 L'offre est valable jusqu'au ${day(ends)} :
-${env.appUrl()}/app/abonnement
+${link}
 
 Et si tu as juste besoin d'un peu plus de temps pour finir ta boutique, tu peux aussi ajouter 7 jours de retouches, sans abonnement, depuis la même page.
 

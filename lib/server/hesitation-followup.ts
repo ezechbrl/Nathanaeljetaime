@@ -1,7 +1,7 @@
 import "server-only";
 import { sendEmail } from "./email";
 import { trackEmail } from "./email-tracking";
-import { env } from "./env";
+import { mailLink } from "./mail-link";
 import { isOwnerEmail } from "./owner";
 import { discounted } from "./stripe-billing";
 import { PAID_PLANS, SINGLE } from "@/lib/content/pricing";
@@ -81,7 +81,7 @@ export async function sendHesitationFollowups() {
     const until = new Date(now + DAYS * 86_400_000);
     await db().from("users").update({ discount_percent: PERCENT, discount_until: until.toISOString() }).eq("id", u.id);
     const store = stores.find((s) => s.user_id === u.id)?.name as string | undefined;
-    const ok = await sendEmail(email, store ? `Ta boutique ${store} : un coup de pouce pour te lancer` : "Un coup de pouce pour lancer ta boutique", text(u.first_name, reasons.get(u.id)!, until));
+    const ok = await sendEmail(email, store ? `Ta boutique ${store} : un coup de pouce pour te lancer` : "Un coup de pouce pour lancer ta boutique", text(u.first_name, reasons.get(u.id)!, until, mailLink("/app/abonnement", u.id, "followup")));
     if (ok) { sent++; await trackEmail(ok, "followup", email, u.id); }
     else {
       // Échec d'envoi : on annule tout, nouvel essai au prochain passage.
@@ -92,7 +92,7 @@ export async function sendHesitationFollowups() {
   return sent;
 }
 
-function text(firstName: string | null, reason: string, until: Date) {
+function text(firstName: string | null, reason: string, until: Date, link: string) {
   const [starter, pro] = PAID_PLANS;
   const day = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long" }).format(until);
   return `Salut${firstName ? ` ${firstName}` : ""},
@@ -108,7 +108,7 @@ Pour t'aider à démarrer, je t'ai mis une réduction personnelle de −${PERCEN
 - ${starter.name} : ${discounted(starter.monthly, PERCENT)} € par mois au lieu de ${starter.monthly} € (ou ${discounted(starter.yearly, PERCENT)} € l'année au lieu de ${starter.yearly} €)
 - ${pro.name} : ${discounted(pro.monthly, PERCENT)} € par mois au lieu de ${pro.monthly} €
 Elle est déjà activée sur ton compte, valable jusqu'au ${day} inclus :
-${env.appUrl()}/app/abonnement
+${link}
 
 Et si tu veux juste ta boutique, sans abonnement, « Ma boutique » est à ${SINGLE.price} € une seule fois. C'est sans engagement.
 
@@ -132,14 +132,14 @@ async function sendReturn(u: Record<string, any>, opened: string, store: string 
   const until = active ? new Date(u.discount_until) : new Date(now + DAYS * 86_400_000);
   await db().from("users").update({ discount_percent: percent, discount_until: until.toISOString() }).eq("id", u.id);
   const email = String(u.email);
-  const ok = await sendEmail(email, store ? `Ta boutique ${store} : qu'est-ce qui t'a bloqué ?` : "Qu'est-ce qui t'a bloqué ?", returnText(u.first_name, store, percent, until));
+  const ok = await sendEmail(email, store ? `Ta boutique ${store} : qu'est-ce qui t'a bloqué ?` : "Qu'est-ce qui t'a bloqué ?", returnText(u.first_name, store, percent, until, mailLink("/app/abonnement", u.id, "followup-return")));
   if (ok) { await trackEmail(ok, "followup-return", email, u.id); return true; }
   await db().from("users").update(before).eq("id", u.id);
   await db().from("webhook_events").delete().eq("id", key);
   return false;
 }
 
-function returnText(firstName: string | null, store: string | undefined, percent: number, until: Date) {
+function returnText(firstName: string | null, store: string | undefined, percent: number, until: Date, link: string) {
   const [starter, pro] = PAID_PLANS;
   const day = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long" }).format(until);
   return `Salut${firstName ? ` ${firstName}` : ""},
@@ -151,7 +151,7 @@ Est-ce que quelque chose t'a bloqué ? Le prix, le moyen de paiement, une questi
 Ta réduction personnelle de −${percent} % à vie sur l'abonnement est active jusqu'au ${day} inclus :
 - ${starter.name} : ${discounted(starter.monthly, percent)} € par mois au lieu de ${starter.monthly} €
 - ${pro.name} : ${discounted(pro.monthly, percent)} € par mois au lieu de ${pro.monthly} €
-${env.appUrl()}/app/abonnement
+${link}
 
 Et si tu préfères payer une seule fois, sans abonnement, « Ma boutique » est à ${SINGLE.price} €.
 
