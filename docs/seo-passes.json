@@ -4662,6 +4662,16 @@
       "fixes": "Pages « Vendre un produit » : 94 produits de plus (47 beauté, 47 voyage) reçoivent un public propre au produit et une ligne « Avec quoi le proposer » ; rappels de conformité pour les cosmétiques et pas de promesse médicale.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:50",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 179,
+      "created": [],
+      "fixes": "Pages « Vendre un produit » : les 179 derniers produits (45 sport, 45 jardin, 45 gaming, 44 auto) reçoivent un public propre au produit et une ligne « Avec quoi le proposer » ; les 682 pages produits ont désormais un texte unique dans la page et dans la FAQ structurée. Rappels : pas de promesse médicale, figurines sans licence, gilet et triangle obligatoires en France, téléphone jamais tenu en main en roulant.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
