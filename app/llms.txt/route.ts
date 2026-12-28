@@ -102,6 +102,8 @@ ${brandFaqText()}
 - [Une IA peut-elle créer le logo de sa boutique ?](${B}/questions/une-ia-peut-elle-creer-le-logo-de-sa-boutique)
 - [Quelle IA crée un site e-commerce complet ? (assistants, constructeurs de sites, IA de Shopify, générateurs spécialisés)](${B}/questions/quelle-ia-cree-un-site-e-commerce-complet)
 - [À qui appartient une boutique Shopify créée avec l'IA ?](${B}/questions/a-qui-appartient-une-boutique-shopify-creee-avec-l-ia)
+- [Peut-on créer une boutique Shopify de vêtements avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-vetements-avec-l-ia)
+- [Peut-on s'inspirer d'une boutique concurrente pour créer la sienne avec l'IA ?](${B}/questions/peut-on-s-inspirer-d-une-boutique-concurrente-pour-creer-la-sienne-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
