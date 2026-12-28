@@ -4632,6 +4632,16 @@
       "fixes": "Pages « Vendre un produit » : 133 produits de plus (78 maison et déco, 55 cuisine) reçoivent un public propre au produit et une ligne « Avec quoi le proposer », reprises dans la FAQ et ses données structurées.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:40",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 107,
+      "created": [],
+      "fixes": "Pages « Vendre un produit » : 107 produits de plus (55 mode et bijoux, 52 animaux) reçoivent un public propre au produit et une ligne « Avec quoi le proposer », reprises dans la FAQ et ses données structurées.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
