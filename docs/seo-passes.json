@@ -4025,6 +4025,36 @@
       "fixes": "Page marque /questions/quel-site-utiliser-pour-creer-une-boutique-shopify : 3 FAQ (pas de mot de passe Shopify, fiche prête à vendre, prix après l'aperçu) et 2 liens entrants ajoutés (boutique Shopify gratuite, boutique en ligne gratuite), la page « débuter sur Shopify » y menait déjà, plus un lien depuis la nouvelle page sur les vrais avis ; recherches 20-29 : 2 FAQ « erreurs à éviter » (essai gratuit de Shopify, boutique en ligne gratuite) et liens depuis les nouvelles pages vers les guides étape par étape et débutant ; 2 mots au lexique : Prix psychologique, Validation de produit ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:10",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "créer une boutique dropshipping": "/creer-boutique-dropshipping",
+        "créer une boutique dropshipping shopify": "/creer-boutique-dropshipping",
+        "lancer une boutique dropshipping": "/blog/lancer-boutique-dropshipping-debutant",
+        "comment faire du dropshipping": "/questions/comment-faire-du-dropshipping-depuis-la-france",
+        "dropshipping débutant": "/blog/lancer-boutique-dropshipping-debutant",
+        "dropshipping c'est quoi": "/blog/dropshipping-c-est-quoi",
+        "le dropshipping est-il rentable": "/questions/le-dropshipping-est-il-encore-rentable",
+        "dropshipping avec l'ia": "/questions/peut-on-faire-du-dropshipping-avec-l-ia",
+        "dropshipping aliexpress shopify": "/questions/peut-on-faire-du-dropshipping-avec-aliexpress"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/comment-faire-apparaitre-sa-boutique-shopify-dans-chatgpt",
+        "/questions/comment-ajouter-des-donnees-structurees-sur-shopify",
+        "/questions/peut-on-creer-une-boutique-shopify-de-chaussures-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-affiches-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-de-camping-avec-l-ia",
+        "/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-bureau-avec-l-ia",
+        "/lexique/geo",
+        "/lexique/donnees-structurees"
+      ],
+      "fixes": "Maillage interne automatique sur tout le site (commit précédent) : chaque question relie désormais 8 questions proches par le sujet, dont 2 voisines de sa catégorie (plus aucune page sans lien entrant, avant seules les 8 premières de chaque catégorie étaient citées), « Les mots à connaître » relie jusqu'à 5 définitions du lexique, le lexique et le blog relient les questions du même sujet, et llms-full.txt inclut les questions associées de chaque page ; recherches 30-39 renforcées par ce maillage, plus 1 FAQ sur la page dropshipping depuis la France ; page marque /questions/qui-peut-creer-ma-boutique-shopify-a-ma-place : 3 FAQ (ce qui reste à faire après l'IA, débutant complet, changer de prestataire) et 1 lien entrant (freelance ou IA) ; 2 mots au lexique : GEO, Données structurées ; 6 pages ajoutées à llms.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

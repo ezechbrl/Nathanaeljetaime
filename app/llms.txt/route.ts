@@ -128,6 +128,12 @@ ${brandFaqText()}
 - [Une boutique Shopify créée par l'IA peut-elle afficher de vrais avis ?](${B}/questions/une-boutique-shopify-creee-par-l-ia-peut-elle-afficher-de-vrais-avis)
 - [Peut-on créer une boutique Shopify de rangement avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-rangement-avec-l-ia)
 - [Peut-on créer une boutique Shopify de cadeaux avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-cadeaux-avec-l-ia)
+- [Comment faire apparaître sa boutique Shopify dans ChatGPT ?](${B}/questions/comment-faire-apparaitre-sa-boutique-shopify-dans-chatgpt)
+- [Comment ajouter des données structurées sur Shopify ?](${B}/questions/comment-ajouter-des-donnees-structurees-sur-shopify)
+- [Peut-on créer une boutique Shopify de chaussures avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-chaussures-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'affiches avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-affiches-avec-l-ia)
+- [Peut-on créer une boutique Shopify de camping avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-de-camping-avec-l-ia)
+- [Peut-on créer une boutique Shopify d'accessoires de bureau avec l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-d-accessoires-de-bureau-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 
