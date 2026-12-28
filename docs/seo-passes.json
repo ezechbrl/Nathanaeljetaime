@@ -4552,6 +4552,16 @@
       "fixes": "AEO : 32 réponses réécrites en réponses autonomes de 40 à 60 mots : prix barré, ton, live TikTok (conditions d'âge et d'abonnés), page livraison, accroche vidéo, fête des mères (30 mai 2027), Vinted ou boutique, boutique luxe, politique de confidentialité, clients gratuits, titre produit, produits électriques (éco-participation), bouton d'achat immédiat, colis fragile, colis de marque, livraison gratuite, boutique professionnelle, suivi AliExpress, IA et service client, produit défectueux, compte bancaire séparé, Saint-Valentin, bonnes résolutions, temps par jour, Apple Pay, marge (exemple 25 %), influenceur (publicité à signaler), plusieurs boutiques Shopify (jusqu'à 3 avec l'offre Pro de Vigenia), police, CGV, frais de livraison, print on demand.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 00:06",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 22,
+      "created": [],
+      "fixes": "Lexique : 22 définitions qui n'avaient qu'une ligne reçoivent une description, un guide en 2 parties, une FAQ de 3 questions (données structurées FAQPage) et 2 liens internes : Application Shopify, Visiteur, Collaboration commerciale (mention obligatoire), Accroche, Vidéo courte, Marque (INPI), Boutique généraliste, Produit numérique (rétractation), Précommande, Service client, FAQ, Responsive, Saisonnalité, E-commerce, Catalogue, Collection, Variante produit, Frais de port (remboursement en cas de rétractation), Expédition, Logistique, Entrepôt, Délai de préparation.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
