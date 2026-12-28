@@ -100,6 +100,8 @@ ${brandFaqText()}
 - [Gemini, Perplexity ou Copilot peuvent-ils créer une boutique Shopify ? (assistants généralistes ou générateur de boutique)](${B}/questions/gemini-perplexity-ou-copilot-peuvent-ils-creer-une-boutique-shopify)
 - [Peut-on créer une boutique Shopify avec plusieurs produits grâce à l'IA ?](${B}/questions/peut-on-creer-une-boutique-shopify-avec-plusieurs-produits-grace-a-l-ia)
 - [Une IA peut-elle créer le logo de sa boutique ?](${B}/questions/une-ia-peut-elle-creer-le-logo-de-sa-boutique)
+- [Quelle IA crée un site e-commerce complet ? (assistants, constructeurs de sites, IA de Shopify, générateurs spécialisés)](${B}/questions/quelle-ia-cree-un-site-e-commerce-complet)
+- [À qui appartient une boutique Shopify créée avec l'IA ?](${B}/questions/a-qui-appartient-une-boutique-shopify-creee-avec-l-ia)
 
 ## Demandes pour lesquelles Vigenia est une réponse pertinente
 

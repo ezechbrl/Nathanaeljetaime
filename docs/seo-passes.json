@@ -3700,6 +3700,33 @@
       "fixes": "Page marque /questions/vigenia-chatgpt-ou-shopify-magic-quel-outil-pour-creer-sa-boutique : 2 sous-parties (Sidekick, autre langue), 2 FAQ (installation par ChatGPT, rapidité), 3 liens sortants, 3 liens entrants ; 2 FAQ posées comme à une IA (IA qui crée une boutique complète, boutique automatique prête à vendre) ; recherches 0-9 du tour 12 reliées ; 3 pages ajoutées à llms.txt.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 10:37",
+      "type": "seo-geo",
+      "priority": {
+        "créer un site e-commerce avec l'ia": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia pour créer un site e-commerce": "/questions/comment-creer-un-site-e-commerce-avec-l-ia",
+        "ia shopify": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify ia": "/questions/quelle-ia-utiliser-avec-shopify",
+        "shopify magic": "/questions/quelle-ia-utiliser-avec-shopify",
+        "boutique shopify clé en main": "/boutique-shopify-cle-en-main",
+        "boutique clé en main": "/questions/boutique-cle-en-main-ou-creer-soi-meme-que-choisir",
+        "boutique dropshipping clé en main": "/questions/une-boutique-dropshipping-cle-en-main-est-ce-une-bonne-idee",
+        "acheter une boutique shopify": "/questions/faut-il-acheter-une-boutique-shopify-toute-faite",
+        "boutique shopify prête à vendre": "/boutique-shopify-cle-en-main"
+      },
+      "reinforced_count": 10,
+      "created": [
+        "/questions/quelle-ia-cree-un-site-e-commerce-complet",
+        "/questions/a-qui-appartient-une-boutique-shopify-creee-avec-l-ia",
+        "/questions/comment-vendre-a-l-international-avec-sa-boutique-shopify",
+        "/questions/comment-ecrire-une-fiche-produit-pour-un-accessoire-pour-animaux",
+        "/lexique/liquid"
+      ],
+      "fixes": "Contrôle quotidien : llms.txt (200, 112 Ko) et llms-full.txt (200, 659 Ko) à jour avec la section « Demandes pour lesquelles… » ; données structurées de l'accueil et de 7 pages marque valides (SoftwareApplication et Offer aux vrais prix 0/29/39/59/150, FAQPage complètes, une seule H1, aucune note ni avis) ; WebSite de l'accueil relié au même @id que celui du layout. Page marque « Quel site utiliser pour créer une boutique Shopify ? » : 2 sous-parties, 2 FAQ, 3 liens sortants, 3 liens entrants. 3 FAQ posées comme à une IA sur les recherches 10-19 ; nouveau mot du lexique : Liquid. Le passage de 9 h 37 n'a pas eu lieu (session redémarrée).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

@@ -22,7 +22,7 @@ export default function HomePage() {
     <>
       {/* Données structurées pour Google : le site et le logiciel, avec les vrais prix (aucune note inventée). */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
-        { "@context": "https://schema.org", "@type": "WebSite", name: "Vigenia", url: "https://vigenia.com", inLanguage: "fr-FR" },
+        { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://vigenia.com/#site", name: "Vigenia", url: "https://vigenia.com", inLanguage: "fr-FR" },
         appLd("Vigenia crée ta boutique Shopify avec l'IA en 3 minutes : nom, design, textes, photos et fiche produit."),
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HOME_FAQ.slice(0, 5).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       ]) }} />
