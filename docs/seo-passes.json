@@ -4304,6 +4304,16 @@
       "fixes": "Renforcement des pages anciennes les plus courtes : 7 pages reçoivent un pas-à-pas et 2 nouvelles parties (rassurer un client qui attend son colis, rupture de stock AliExpress, remboursement AliExpress, emballage neutre, tailles AliExpress, e-mails de commande Shopify, automatiser son dropshipping) ; 4 pages saisonnières reçoivent la date 2027 en France en tête de page (fête des grands-mères le 7 mars, Pâques le 28 mars, fête des mères le 30 mai, fête des pères le 20 juin) et un pas-à-pas quand il manquait.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-28 22:56",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 8,
+      "created": [],
+      "fixes": "8 pages clés renforcées avec un pas-à-pas (balisage HowTo pour Google et les IA) et une nouvelle partie : rentabilité d'un produit (exemple chiffré), carte bancaire ou PayPal, slogan, coût d'acquisition client, numéro SIRET, ROAS, stock sur Shopify, TVA dans Shopify.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
