@@ -34,7 +34,7 @@ export function LpSteps() {
             <div className="flex items-center gap-2 text-[13px] text-fg-muted"><span className="h-2 w-2 animate-pulse rounded-full bg-[#3dff9a]" />Vigenia analyse ton marché, ta cible et tes concurrents…</div>
             <div className="flex max-w-[88%] items-center gap-3 rounded-[16px] rounded-bl-[4px] border border-[#3dff9a]/25 bg-black/40 p-2.5 pr-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/videos/lp-phone.jpg" alt="" className="h-14 w-14 rounded-[10px] object-cover object-top" />
+              <img src="/videos/lp-phone.jpg" alt="" width={56} height={56} loading="lazy" decoding="async" className="h-14 w-14 rounded-[10px] object-cover object-top" />
               <p className="text-[14px] text-white/90"><b>Pulpe</b> est prête : nom, couleurs, textes et photos ✓</p>
             </div>
           </Sequence>

@@ -19,6 +19,9 @@ const serif = localFont({
   ],
   variable: "--font-serif",
   display: "swap",
+  // Fraunces (270 Ko) ne sert qu'à quelques mots plus bas dans certaines pages : pas de préchargement,
+  // le navigateur la télécharge seulement quand un texte l'utilise. Les pages s'affichent plus vite sur mobile.
+  preload: false,
 });
 
 export const metadata: Metadata = {
