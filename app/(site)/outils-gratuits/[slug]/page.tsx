@@ -32,9 +32,24 @@ export default async function FreeToolPage({ params }: { params: Promise<{ slug:
   if (!t) notFound();
   const others = FREE_TOOL_PAGES.filter((x) => x.slug !== t.slug);
   const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
+  // L'outil lui-même : une application web gratuite, utilisable dans le navigateur (aucune note ni avis inventés).
+  const appLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: t.h1,
+    url: `https://vigenia.com/outils-gratuits/${t.slug}`,
+    description: t.description,
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Navigateur web",
+    inLanguage: "fr-FR",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+    publisher: { "@id": "https://vigenia.com/#org" },
+  };
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Outils gratuits", "/outils-gratuits"], [t.h1, `/outils-gratuits/${t.slug}`]])) }} />
       <PageHero eyebrow="Outil gratuit · sans inscription" title={t.h1} subtitle={t.intro} />
       <Container className="max-w-[1050px]">
