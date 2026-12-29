@@ -43,6 +43,7 @@ Mis à jour le ${new Date().toISOString().slice(0, 10)}. Version longue, avec to
 - Fonctionnement : 1) on décrit son idée ou on colle un lien produit ; 2) l'IA étudie le produit et crée la boutique (textes, photos, design, pages) en quelques minutes ; 3) on relit l'aperçu gratuit, on modifie ce qu'on veut, puis on installe la boutique dans son compte Shopify en deux étapes guidées.
 - Ce qui n'est pas inclus : l'abonnement Shopify (tarifs sur le site officiel de Shopify), le produit lui-même, la publicité. Vigenia ne garantit aucun chiffre de ventes : les ventes dépendent du produit, du prix et du travail pour faire connaître la boutique.
 - Contact : ${B}/contact — parler directement au créateur : ${B}/parler-au-createur
+- Kit presse (nom, logo, descriptions prêtes à reprendre) : ${B}/presse
 
 ## Prix (en euros, TTC)
 

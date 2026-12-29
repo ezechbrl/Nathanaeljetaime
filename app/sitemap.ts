@@ -18,7 +18,7 @@ const base = (process.env.NEXT_PUBLIC_APP_URL ?? "https://vigenia.com").replace(
 const UPDATED = { vendre: "2026-12-29", lexique: "2026-12-29", cadeaux: "2026-12-29", questions: "2026-12-28", classements: "2026-12-29" };
 
 // Dernière vraie modification du texte des pages principales (historique git du fichier de la page).
-const PAGE_UPDATED: Record<string, string> = { "": "2026-12-29", "/tarifs": "2026-12-29", "/produit": "2026-12-29", "/boutique-shopify-cle-en-main": "2026-12-29", "/generateur-boutique-shopify": "2026-12-29", "/creer-boutique-dropshipping": "2026-12-29", "/generateur-fiche-produit": "2026-12-29", "/creer-photos-produit-ia": "2026-12-29", "/exemples": "2026-12-29", "/demo": "2026-12-29", "/blog": "2026-12-29", "/outils-gratuits": "2026-12-29", "/idees-produits": "2026-12-29", "/lexique": "2026-12-29", "/idees-cadeaux": "2026-12-29", "/classements": "2026-12-29", "/questions": "2026-12-29", "/affiliation": "2026-12-29", "/quiz": "2026-12-29", "/fondateurs": "2026-12-09", "/parler-au-createur": "2026-12-29", "/nouveautes": "2026-12-09", "/contact": "2026-12-29" };
+const PAGE_UPDATED: Record<string, string> = { "": "2026-12-29", "/tarifs": "2026-12-29", "/produit": "2026-12-29", "/boutique-shopify-cle-en-main": "2026-12-29", "/generateur-boutique-shopify": "2026-12-29", "/creer-boutique-dropshipping": "2026-12-29", "/generateur-fiche-produit": "2026-12-29", "/creer-photos-produit-ia": "2026-12-29", "/exemples": "2026-12-29", "/demo": "2026-12-29", "/blog": "2026-12-29", "/outils-gratuits": "2026-12-29", "/idees-produits": "2026-12-29", "/lexique": "2026-12-29", "/idees-cadeaux": "2026-12-29", "/classements": "2026-12-29", "/questions": "2026-12-29", "/affiliation": "2026-12-29", "/quiz": "2026-12-29", "/fondateurs": "2026-12-09", "/presse": "2026-12-29", "/parler-au-createur": "2026-12-29", "/nouveautes": "2026-12-09", "/contact": "2026-12-29" };
 
 // Vidéo de la page /demo (la même que son VideoObject), pour Google Vidéos. Pas de « & » ni de « < » : Next n'échappe pas ces champs.
 const DEMO_VIDEO = {
@@ -34,7 +34,7 @@ const DEMO_VIDEO = {
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: [string, number][] = [
     ["", 1], ["/tarifs", 0.9], ["/produit", 0.9], ["/boutique-shopify-cle-en-main", 0.9], ["/generateur-boutique-shopify", 0.9], ["/creer-boutique-dropshipping", 0.9], ["/generateur-fiche-produit", 0.8], ["/creer-photos-produit-ia", 0.8],
-    ["/exemples", 0.8], ["/demo", 0.7], ["/blog", 0.7], ["/outils-gratuits", 0.7], ["/idees-produits", 0.8], ["/lexique", 0.6], ["/idees-cadeaux", 0.6], ["/classements", 0.7], ["/questions", 0.7], ["/quiz", 0.7], ["/affiliation", 0.5], ["/fondateurs", 0.5], ["/nouveautes", 0.5], ["/contact", 0.4], ["/parler-au-createur", 0.4],
+    ["/exemples", 0.8], ["/demo", 0.7], ["/blog", 0.7], ["/outils-gratuits", 0.7], ["/idees-produits", 0.8], ["/lexique", 0.6], ["/idees-cadeaux", 0.6], ["/classements", 0.7], ["/questions", 0.7], ["/quiz", 0.7], ["/affiliation", 0.5], ["/fondateurs", 0.5], ["/presse", 0.4], ["/nouveautes", 0.5], ["/contact", 0.4], ["/parler-au-createur", 0.4],
   ];
   return [
     ...pages.map(([path, priority]) => ({ url: `${base}${path}`, ...(PAGE_UPDATED[path] && { lastModified: PAGE_UPDATED[path] }), changeFrequency: "weekly" as const, priority, ...(path === "/demo" && { videos: [DEMO_VIDEO] }) })),

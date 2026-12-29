@@ -5543,6 +5543,20 @@
       "fixes": "Nouveau flux RSS 2.0 /rss.xml (38 articles du blog, titres, descriptions, catégories, dates), lien rel=alternate dans l'en-tête de toutes les pages pour la découverte automatique. XML validé. Utilisable comme plan du site dans Bing Webmaster Tools et Google Search Console.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 11:40",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "Kit presse (AEO, annuaires, journalistes)"
+      },
+      "reinforced_count": 1,
+      "created": [
+        "/presse"
+      ],
+      "fixes": "Nouvelle page /presse : orthographe du nom (Vigenia, pas « Virginia »), 3 descriptions prêtes à copier avec bouton Copier (150 caractères, 56 mots, 110 mots), fiche d'identité en tableau (catégorie, pays, plateforme, prix tirés de pricing.ts, indépendance vis-à-vis de Shopify), logos téléchargeables (PNG 512 transparent, PNG 1200 fond sombre), règles d'usage, FAQ. Données structurées AboutPage (about = #org), fil d'Ariane, FAQPage. Lien « Kit presse » dans le pied de page, entrée dans le sitemap et dans llms.txt. Doublons : 0. Vérifié mobile et ordinateur, copie testée, 0 erreur.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
