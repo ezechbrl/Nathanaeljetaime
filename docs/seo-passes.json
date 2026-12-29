@@ -5277,6 +5277,18 @@
       "fixes": "16 tableaux : nom de domaine (Shopify ou registraire), compte à rebours honnête ou trompeur, fermeture temporaire, chemin de l'argent d'une vente, redirections, stock, page livraison, politique de livraison claire, pied de page, onglets de fiche, titres de produit, caractéristiques techniques, adresse e-mail pro, une ou plusieurs boutiques, signaux AliExpress, contenu UGC. 167 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:27",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 10)"
+      },
+      "reinforced_count": 16,
+      "created": [],
+      "fixes": "16 tableaux : événements du pixel TikTok, export des commandes, conditions d'Apple Pay, identité visuelle selon le public, carte cadeau ou code promo, vidéo produit, e-mails de commande, personnel ou collaborateur, application mobile, check-list téléphone, e-mail de bienvenue, PayPal absent, formules de slogan, accessibilité, articles de blog, ce que le prix rémunère. 183 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
