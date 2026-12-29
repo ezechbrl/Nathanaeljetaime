@@ -8,6 +8,8 @@ import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { ALL_RANKINGS } from "@/lib/content/rankings";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
+import { IDEA_PAGES } from "@/lib/content/product-ideas";
+import { SHOWCASE } from "@/lib/content/showcase";
 
 // /llms.txt : résumé de Vigenia pour les assistants IA (ChatGPT, Claude, Perplexity, Gemini…),
 // au format proposé sur llmstxt.org. Généré à partir du contenu du site, donc toujours à jour.
@@ -240,6 +242,14 @@ ${questions}
 ## Lexique de l'e-commerce
 
 ${GLOSSARY.map((t) => `- [${t.term}](${B}/lexique/${termSlug(t.term)})`).join("\n")}
+
+## Idées de produits par univers
+
+${IDEA_PAGES.map((p) => `- [${p.h1}](${B}/idees-produits/${p.slug})`).join("\n")}
+
+## Exemples de boutiques créées avec l'IA de Vigenia
+
+${SHOWCASE.map((x) => `- [${x.name} (${x.category.toLowerCase()})](${B}/exemples/${x.slug})`).join("\n")}
 
 ## Classements
 

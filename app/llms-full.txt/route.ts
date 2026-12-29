@@ -7,6 +7,8 @@ import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { NICHES } from "@/lib/niches";
+import { ALL_RANKINGS } from "@/lib/content/rankings";
+import { IDEA_PAGES } from "@/lib/content/product-ideas";
 
 // /llms-full.txt : version longue de /llms.txt pour les assistants IA. Chaque page y figure avec sa réponse
 // directe, ses étapes, ses conseils et ses questions associées, pour qu'une IA puisse citer la bonne page sans tout parcourir.
@@ -36,6 +38,13 @@ export function GET() {
     return [`### ${p.name} : le vendre en ligne`, `Source : ${B}/vendre/${productSlug(p.name)}`, "", ...(brief ? [`${brief}.`] : []), `Pourquoi il plaît : ${p.why}`, ...(p.who ? [`À qui le vendre : ${p.who}`] : []), ...(p.pair ? [`Avec quoi le proposer : ${p.pair}`] : []), `Idée de vidéo : ${p.video}`, `À vérifier : ${p.watch}`].join("\n");
   }).join("\n\n");
 
+  // Classements (tier lists S, A, B, C) : produits rangés par niveau, avec la raison de chaque place, et pages des univers.
+  const tiers = ["S", "A", "B", "C"] as const;
+  const rankings = ALL_RANKINGS.map((r) => [`### ${r.h1}`, `Source : ${B}/classements/${r.slug}`, "", r.intro, "", `Critères : ${r.criteria.join(" ; ")}.`,
+    ...tiers.flatMap((t) => { const its = r.items.filter((i) => i.tier === t); return its.length ? ["", `Niveau ${t} :`, ...its.map((i) => `- ${i.name}${i.product ? ` (${B}/vendre/${productSlug(i.product)})` : ""} : ${i.why}`)] : []; }),
+    ...(r.note ? ["", `À savoir : ${r.note}`] : []), ...(r.faq?.length ? ["", "Questions associées :", ...r.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
+  const ideas = IDEA_PAGES.map((p) => [`### ${p.h1}`, `Source : ${B}/idees-produits/${p.slug}`, "", p.intro, `À qui les vendre : ${p.buyers}`, `À quel prix : ${p.price}`, `Où trouver des clients : ${p.channels}`, `Erreur à éviter : ${p.avoid}`].join("\n")).join("\n\n");
+
   const body = `# Vigenia — contenu complet
 
 > ${BRAND_SUMMARY} Prix : Ma boutique ${SINGLE.price} € une fois, ${plans}, À vie ${LIFETIME.price} € une fois. L'abonnement Shopify n'est pas inclus et aucun chiffre de ventes n'est garanti.
@@ -57,6 +66,14 @@ ${blog}
 ## Lexique
 
 ${lex}
+
+## Classements de produits à vendre (tier lists)
+
+${rankings}
+
+## Idées de produits par univers
+
+${ideas}
 
 ## Idées cadeaux à vendre
 

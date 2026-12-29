@@ -4793,6 +4793,16 @@
       "fixes": "3 classements de saison 2027 avec dates vérifiées (Pâques dimanche 28 mars, lundi 29 férié ; Halloween dimanche 31 octobre ; Black Friday vendredi 26 novembre, Cyber Monday 29) : 14 à 15 produits chacun, critères, 3 questions fréquentes, pièges honnêtes (aliments, licences, cosmétiques, prix de référence des réductions sur 30 jours). 5 questions de saison reliées à ces classements.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:31",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 0,
+      "created": [],
+      "fixes": "Fichiers pour les IA : llms-full.txt contient maintenant les 24 classements (critères, produits par niveau S/A/B/C avec la raison, à savoir, questions) et les 13 pages d'idées par univers (à qui vendre, prix, clients, erreur à éviter) ; llms.txt liste aussi les pages par univers et les exemples de boutiques.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
