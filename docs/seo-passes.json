@@ -5241,6 +5241,18 @@
       "fixes": "14 tableaux : vendeur AliExpress, cycle d'une vente, fournisseur français ou lointain, démarrer sans argent, risques des produits de marque, canaux gratuits, douane et TVA selon la destination, documents pour les jouets, exemple de lots, Shopify Email ou outil spécialisé, repères de confiance, accord avec un créateur, automatisation, étude de marché. Dates du plan du site mises à jour pour Contact et Affiliation. 120 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:20",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 7) + vitesse mobile"
+      },
+      "reinforced_count": 15,
+      "created": [],
+      "fixes": "15 tableaux : types de réduction, collection manuelle ou automatique, traduction en anglais, calcul d'un 2 achetés 1 offert, photo sur fond blanc, sources de lumière, fiches produit par type (cadeau, vêtement, bijou, beauté, déco, animaux, cuisine, jouet, accessoire de téléphone). Vitesse : police Fraunces (270 Ko) plus préchargée, vignette de l'accueil en différé. 135 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
