@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GLOSSARY.map((t) => ({ url: `${base}/lexique/${termSlug(t.term)}`, lastModified: UPDATED.lexique, changeFrequency: "monthly" as const, priority: 0.5 })),
     ...GIFT_GUIDES.map((g) => ({ url: `${base}/idees-cadeaux/${g.slug}`, lastModified: UPDATED.cadeaux, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...RANKINGS.map((r) => ({ url: `${base}/classements/${r.slug}`, lastModified: UPDATED.classements, changeFrequency: "weekly" as const, priority: 0.8 })),
-    ...QUESTIONS.map((q) => ({ url: `${base}/questions/${questionSlug(q.q)}`, lastModified: UPDATED.questions, changeFrequency: "monthly" as const, priority: 0.7 })),
+    ...QUESTIONS.map((q) => ({ url: `${base}/questions/${questionSlug(q.q)}`, lastModified: q.updated ?? UPDATED.questions, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...SHOWCASE.map((s) => ({ url: `${base}/exemples/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.5 })),
     ...LEGAL.map((d) => ({ url: `${base}/legal/${d.slug}`, changeFrequency: "yearly" as const, priority: 0.2 })),
   ];

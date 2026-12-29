@@ -9,6 +9,7 @@ import { GLOSSARY, termSlug } from "@/lib/content/glossary";
 import { questionSlug } from "@/lib/content/questions";
 import { questionsForTerm } from "@/lib/content/related";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 const find = (slug: string) => GLOSSARY.find((t) => termSlug(t.term) === slug);
 
@@ -42,6 +43,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Lexique", "/lexique"], [t.term, `/lexique/${slug}`]])) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <PageHero eyebrow="Lexique de l'e-commerce" title={<>{t.term} : définition</>} subtitle={t.def} />
       <Container className="max-w-[760px]">

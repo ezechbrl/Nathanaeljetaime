@@ -12,6 +12,7 @@ import { ALL_RANKINGS } from "@/lib/content/rankings";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { NICHES } from "@/lib/niches";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 // Une page par produit du quiz : pourquoi il plaît, l'idée de vidéo, le point de vigilance (propres au produit),
 // puis à qui le vendre, à quel prix et où trouver ses clients (conseils de son univers).
@@ -72,6 +73,7 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Idées de produits", "/idees-produits"], [`Idées ${niche.label.toLowerCase()}`, `/idees-produits/${idea.slug}`], [p.name, `/vendre/${slug}`]])) }} />
       <PageHero eyebrow={`Idée de produit · ${niche.label}`} title={<>{p.name} : le vendre en ligne</>} subtitle={`${brief}.`}>
         <Link href={quiz} className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] glow-hover px-6 py-3.5 text-[15px] font-semibold text-white">Créer ma boutique avec ce produit <ArrowRight className="h-4 w-4" /></Link>
         <p className="mt-2 text-xs text-fg-faint">Aperçu gratuit · 2 minutes · sans carte bancaire</p>

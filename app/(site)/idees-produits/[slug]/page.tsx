@@ -10,6 +10,7 @@ import { productSlug } from "@/lib/content/product-pages";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export function generateStaticParams() {
   return IDEA_PAGES.map((p) => ({ slug: p.slug }));
@@ -43,6 +44,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Idées de produits", "/idees-produits"], [p.h1, `/idees-produits/${p.slug}`]])) }} />
       <PageHero eyebrow={`Idées de produits · ${n.label}`} title={p.h1} subtitle={p.intro} />
       <Container className="max-w-[1000px]">
         <section>

@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { FreeTools } from "@/components/site/FreeTools";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export function generateStaticParams() {
   return FREE_TOOL_PAGES.map((t) => ({ slug: t.slug }));
@@ -28,6 +29,7 @@ export default async function FreeToolPage({ params }: { params: Promise<{ slug:
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Outils gratuits", "/outils-gratuits"], [t.h1, `/outils-gratuits/${t.slug}`]])) }} />
       <PageHero eyebrow="Outil gratuit · sans inscription" title={t.h1} subtitle={t.intro} />
       <Container className="max-w-[1050px]">
         <FreeTools only={t.tool} />

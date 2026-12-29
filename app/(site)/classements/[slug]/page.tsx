@@ -12,6 +12,7 @@ import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 const ALL_PRODUCTS = [...PRODUCT_PAGES, ...EXTRA_PRODUCTS];
 // Raison affichée : celle du classement, ou à défaut celle de la page du produit.
@@ -44,6 +45,7 @@ export default async function RankingPage({ params }: { params: Promise<{ slug: 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Classements", "/classements"], [r.h1, `/classements/${r.slug}`]])) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <PageHero eyebrow="Classement" title={r.h1} subtitle={r.intro} />
       <Container className="max-w-[980px]">

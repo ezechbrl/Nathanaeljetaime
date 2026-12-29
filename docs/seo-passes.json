@@ -4720,6 +4720,16 @@
       "fixes": "10 nouvelles idées cadeaux (8 produits reliés à leur fiche, 2 sections « Bien choisir », 3 questions fréquentes chacune). Pages produits : liens vers les classements et idées cadeaux qui contiennent le produit. Classement Saint-Valentin relié à l'idée cadeau Saint-Valentin. Dates lastmod mises à jour (pages produits, idées cadeaux).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:11",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 994,
+      "created": [],
+      "fixes": "Fil d'Ariane structuré (BreadcrumbList) ajouté sur les fiches produits (Accueil › Idées de produits › univers › produit), le lexique, les idées cadeaux, les classements, les idées de produits, les outils gratuits et les exemples. 9 questions de saison reliées aux nouveaux classements et idées cadeaux, avec une date de mise à jour propre à chaque question dans le plan du site.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

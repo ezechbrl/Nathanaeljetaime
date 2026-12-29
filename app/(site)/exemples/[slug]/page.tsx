@@ -8,6 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Container } from "@/components/ui/Section";
 import { StoreFrame } from "@/components/site/StoreFrame";
 import { SHOWCASE } from "@/lib/content/showcase";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export function generateStaticParams() {
   return SHOWCASE.map((s) => ({ slug: s.slug }));
@@ -31,6 +32,7 @@ export default async function ExamplePage({ params }: { params: Promise<{ slug: 
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Exemples", "/exemples"], [s.name, `/exemples/${s.slug}`]])) }} />
       <section className="relative pb-10 pt-32 sm:pt-40">
         <LightRays />
         <Container className="relative">

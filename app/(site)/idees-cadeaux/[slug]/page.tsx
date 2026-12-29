@@ -8,6 +8,7 @@ import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 const ALL = [...PRODUCT_PAGES, ...EXTRA_PRODUCTS];
 
@@ -38,6 +39,7 @@ export default async function GiftPage({ params }: { params: Promise<{ slug: str
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(listLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Idées cadeaux", "/idees-cadeaux"], [`Pour ${g.who}`, `/idees-cadeaux/${g.slug}`]])) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <PageHero eyebrow="Idées cadeaux" title={<>Idée cadeau pour {g.who}</>} subtitle={g.intro} />
       <Container className="max-w-[900px]">
