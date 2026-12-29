@@ -5265,6 +5265,18 @@
       "fixes": "16 tableaux : application d'avis, photos du fournisseur ou à soi, offres gratuites, signes d'un simple revendeur, référencement Shopify (automatique ou à faire), zones de livraison, produit cassé, passer à sa marque, fiches écrites par l'IA, photos IA, formats publicitaires, statistiques, sections de l'accueil, réglages Belgique, Suisse et Québec. 151 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:25",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 9)"
+      },
+      "reinforced_count": 16,
+      "created": [],
+      "fixes": "16 tableaux : nom de domaine (Shopify ou registraire), compte à rebours honnête ou trompeur, fermeture temporaire, chemin de l'argent d'une vente, redirections, stock, page livraison, politique de livraison claire, pied de page, onglets de fiche, titres de produit, caractéristiques techniques, adresse e-mail pro, une ou plusieurs boutiques, signaux AliExpress, contenu UGC. 167 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
