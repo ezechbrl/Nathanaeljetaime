@@ -13,6 +13,7 @@ import { KeyGuides } from "@/components/site/KeyGuides";
 import { NICHES } from "@/lib/niches";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { sellGuides } from "@/lib/content/sell-guides";
 
 // Une page par produit du quiz : pourquoi il plaît, l'idée de vidéo, le point de vigilance (propres au produit),
 // puis à qui le vendre, à quel prix et où trouver ses clients (conseils de son univers).
@@ -65,6 +66,8 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   // Les idées cadeaux et les classements où figure ce produit (liens entre pages proches).
   const inGifts = GIFT_GUIDES.filter((g) => g.picks.includes(p.name)).slice(0, 3);
   const inRankings = ALL_RANKINGS.filter((r) => r.items.some((i) => i.product === p.name)).slice(0, 3);
+  // Guides pour se lancer (rotation sur toutes les fiches, plus un guide propre à l'univers).
+  const guides = sellGuides([...PRODUCT_PAGES, ...EXTRA_PRODUCTS].findIndex((x) => x.name === p.name), niche.id);
   const faq = [
     { q: `Pourquoi vendre ce produit ?`, a: p.why },
     { q: "Quelle vidéo faire pour le montrer ?", a: p.video },
@@ -97,6 +100,20 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
             ))}
           </div>
           <p className="mt-4 text-sm text-fg-faint">Ce sont des pistes, pas une garantie : aucun produit n&apos;est sûr de se vendre. Commande un échantillon et teste avant d&apos;investir plus.</p>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="text-xl font-semibold">Pour te lancer avec ce produit</h2>
+          <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+            {guides.map((g) => (
+              <li key={g.href}>
+                <Link href={g.href} className="flex h-full items-center justify-between gap-3 rounded-[14px] border border-white/10 bg-white/[0.03] px-4 py-3 text-[15px] text-fg transition-colors hover:border-white/25">
+                  <span>{g.label.replace(/ ([?!:;])/g, "\u00a0$1") /* espace insécable : le « ? » ne passe pas seul à la ligne */}</span>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-fg-muted" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
