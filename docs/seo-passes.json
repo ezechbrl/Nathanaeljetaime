@@ -5325,6 +5325,18 @@
       "fixes": "11 tableaux : description bloc par bloc (exemple fictif), produit de dropshipping de l'observation au test, vérifications d'un nom de boutique, matériel photo maison, calendrier de Noël, médiateur de la consommation en six questions, petit budget, méthode « et alors ? », boutique à un produit avec l'IA, idée vague → produit précis, réglages d'un article de blog Shopify. 225 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:41",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 14, dernier)"
+      },
+      "reinforced_count": 10,
+      "created": [],
+      "fixes": "10 tableaux : week-end (indispensable ou plus tard), soirée heure par heure, création au téléphone, bijoux faits main ou fournisseur, les 4 styles de design Vigenia (vérifiés dans le code), demande vague ou précise à l'IA, diagnostic d'une boutique clé en main qui ne vend pas, débutant qui fait quoi, accueil d'une boutique à un produit, vendre sans site. Toutes les questions du top 300 ont maintenant un tableau, sauf celle des informations légales (volontairement). 235 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
