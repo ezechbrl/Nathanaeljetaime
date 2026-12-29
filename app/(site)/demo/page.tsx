@@ -20,15 +20,30 @@ const TIMELINE = [
 // Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
 const HUB_FAQ = [
   { q: "Que montre la vidéo de démo ?", a: "L'application Vigenia réelle, filmée du brief jusqu'à la publication : on donne le produit, l'IA prépare la stratégie puis la boutique, on relit le résultat, et le thème arrive dans Shopify en brouillon." },
-  { q: "Combien de temps prend la création d'une boutique ?", a: "Quelques minutes pour que l'IA prépare tout. Ajoute le temps de tout relire, de faire tes retouches et de relier Shopify : dans la vidéo, la publication commence vers 4 min 30." },
+  { q: "Combien de temps prend la création d'une boutique ?", a: "Quelques minutes pour que l'IA prépare tout. Ajoute ensuite le temps de tout relire, de faire tes retouches et de relier Shopify. Les vidéos de cette page sont accélérées pour aller à l'essentiel." },
   { q: "La boutique est-elle publiée tout de suite ?", a: "Non : le thème, les produits, les pages et les menus arrivent en brouillon dans ta boutique Shopify. Tu vérifies les prix, la livraison et les informations obligatoires, puis tu publies quand tu es prêt." },
   { q: "Peut-on essayer avec son propre produit ?", a: "Oui : l'aperçu se crée gratuitement, sans carte bancaire, à partir d'une idée ou du lien d'un produit. Le paiement n'intervient qu'au moment d'installer la version complète dans Shopify." },
 ];
+
+// Vidéo affichée par défaut (« Décrire ») : données structurées VideoObject pour Google Vidéos, Bing et les assistants IA.
+const VIDEO_LD = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: "Démo Vigenia : une phrase, une boutique Shopify",
+  description: "Enregistrement réel de l'application Vigenia, accéléré : on décrit son projet en une phrase, l'IA analyse le marché, crée l'identité, la page d'accueil, la FAQ et les pages, puis la boutique est prête à être débloquée et installée dans Shopify.",
+  thumbnailUrl: ["https://vigenia.com/videos/demo-start.jpg"],
+  uploadDate: "2026-12-08",
+  duration: "PT25S",
+  contentUrl: "https://vigenia.com/videos/demo-start.mp4",
+  inLanguage: "fr",
+  publisher: { "@id": "https://vigenia.com/#org" },
+};
 
 export default function DemoPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Démo vidéo", "/demo"]])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(VIDEO_LD) }} />
       <PageHero eyebrow="Comment ça marche" title={<>De ta phrase à ta boutique, <span className="serif-accent">écran par écran</span>.</>} subtitle="La vraie application, filmée du début à la fin : voici ce qui se passe quand tu cliques sur « Générer »." />
       <Container>
         <Reveal><DemoVideos /></Reveal>
