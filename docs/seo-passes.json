@@ -4909,6 +4909,20 @@
       "fixes": "8 nouvelles idées cadeaux à forte demande (homme, femme, motard avec rappel des protections homologuées, jeunes parents, yoga sans promesse santé, départ à la retraite, 18 ans, fête des grands-mères du dimanche 7 mars 2027), 46 au total ; description de la page des idées cadeaux mise à jour ; 2 questions reliées.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:51",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 5,
+      "created": [
+        "/classements/meilleurs-produits-a-vendre-petit-budget",
+        "/classements/produits-faciles-a-vendre-en-video",
+        "/classements/meilleurs-produits-personnalises-a-vendre"
+      ],
+      "fixes": "3 classements utiles toute l'année (petit budget, produits faciles à vendre en vidéo, produits personnalisés avec le rappel rétractation / garantie légale), 27 classements au total ; 5 questions reliées (TikTok, produits personnalisés, peu d'argent).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
