@@ -4749,6 +4749,16 @@
       "fixes": "8 nouvelles idées cadeaux (ski, camping, musique, thé, détente sans promesse de soin, déco, enfant avec âge et normes jouets, premier anniversaire de bébé), chacune avec 8 produits reliés, 2 sections et 3 questions fréquentes.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:15",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 682,
+      "created": [],
+      "fixes": "Maillage interne des fiches produits : le bloc « D'autres idées » montre 2 idées phares de l'univers puis les fiches voisines (en boucle) au lieu des 6 mêmes produits partout. Avant : 610 fiches ne recevaient aucun lien depuis les autres fiches ; après : 682/682 en reçoivent (4 au minimum).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

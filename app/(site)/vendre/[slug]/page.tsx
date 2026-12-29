@@ -52,7 +52,11 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   const f = find(slug);
   if (!f) notFound();
   const { p, niche, brief, idea } = f;
-  const others = [...niche.products.map(([name]) => name), ...EXTRA_PRODUCTS.filter((x) => x.niche === niche.id).map((x) => x.name)].filter((name) => name !== p.name).slice(0, 6);
+  const names = [...niche.products.map(([name]) => name), ...EXTRA_PRODUCTS.filter((x) => x.niche === niche.id).map((x) => x.name)];
+  // 2 idées phares de l'univers, puis les fiches voisines dans la liste (en boucle) : chaque fiche reçoit des liens de ses voisines.
+  const at = names.indexOf(p.name);
+  const neighbours = Array.from({ length: names.length - 1 }, (_, k) => names[(at + 1 + k) % names.length]);
+  const others = [...new Set([...names.slice(0, 3).filter((name) => name !== p.name).slice(0, 2), ...neighbours])].filter((name) => name !== p.name).slice(0, 6);
   // Pour chaque idée : une phrase qui donne envie (le besoin qu'elle règle).
   const hook = (name: string) => [...PRODUCT_PAGES, ...EXTRA_PRODUCTS].find((x) => x.name === name)?.why ?? niche.products.find(([n]) => n === name)?.[1] ?? "";
   const quiz = `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;
@@ -105,7 +109,7 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
 
         <section className="mt-14">
           <h2 className="text-h2">D&apos;autres idées : {niche.label.toLowerCase()}</h2>
-          {/* 3 idées tout de suite, les autres (10 au total) derrière « Voir plus ». */}
+          {/* 3 idées tout de suite, les autres (6 au total) derrière « Voir plus ». */}
           <div className="mt-6 grid gap-3 sm:grid-cols-3">
             {others.slice(0, 3).map((name) => <IdeaCard key={name} name={name} hook={hook(name)} />)}
           </div>
