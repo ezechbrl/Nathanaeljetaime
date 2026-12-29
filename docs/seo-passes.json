@@ -5169,6 +5169,18 @@
       "fixes": "FAQ visibles + FAQPage sur /contact (délai de réponse, parler avant de payer, aucun mot de passe Shopify demandé) et /parler-au-createur (gratuit, sujets, pas besoin d'aperçu). FAQPage ajouté à la FAQ déjà visible de /affiliation.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29T06:50:00+01:00",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux blog (lot 3)"
+      },
+      "reinforced_count": 6,
+      "created": [],
+      "fixes": "7 tableaux sur 6 articles : Shopify/Shopify Payments/Shop Pay/Shop, rentabilité selon le modèle de vente, fournisseur Asie ou Europe, trame d'une vidéo TikTok de 15 s, premier mois sur TikTok, parcours d'achat étape par étape, où et quand demander un avis.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
