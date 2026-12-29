@@ -837,7 +837,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "idees-produits-noel-boutique-en-ligne",
-    title: "Idées de produits à vendre pour Noël sur sa boutique en ligne (2026)",
+    title: "Idées de produits à vendre pour Noël sur sa boutique en ligne (2027)",
     excerpt: "Quels produits vendre pour Noël sur ta boutique en ligne ? Les critères d'un bon produit de fêtes, des idées par univers (cadeaux pour elle, pour lui, cocooning, animaux), le calendrier pour ne rater aucune commande et comment présenter ton produit comme un cadeau.",
     seoTitle: "Quoi vendre pour Noël en ligne ? Idées de produits",
     seoDescription: "Idées de produits à vendre pour Noël sur ta boutique en ligne : décoration, cadeaux, petits prix, comment choisir et quand lancer pour être prêt à temps.",
@@ -1739,7 +1739,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "dropshipping-c-est-quoi",
-    title: "Le dropshipping, c'est quoi ? Définition simple, fonctionnement et règles (2026)",
+    title: "Le dropshipping, c'est quoi ? Définition simple, fonctionnement et règles (2027)",
     excerpt: "Le dropshipping, c'est vendre en ligne sans stock : ton fournisseur expédie directement à ton client. Définition simple, fonctionnement étape par étape, exemple concret, ce que ça coûte, avantages, inconvénients, différence avec le e-commerce classique et règles à respecter en France.",
     seoTitle: "Le dropshipping, c'est quoi ? Définition simple",
     seoDescription: "Le dropshipping, c'est quoi ? Vendre sans stock, ton fournisseur expédie au client : fonctionnement, exemple, coûts, avantages, limites et règles en France.",
@@ -1872,7 +1872,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "preparer-boutique-en-ligne-noel",
-    title: "Préparer sa boutique en ligne pour Noël : la checklist complète (2026)",
+    title: "Préparer sa boutique en ligne pour Noël : la checklist complète (2027)",
     excerpt: "Comment préparer sa boutique en ligne pour Noël ? La checklist complète : délais et date limite de commande, produit présenté comme un cadeau, offre honnête, fiche produit pour téléphone, service client, faire connaître la boutique et préparer l'après-Noël.",
     seoTitle: "Préparer sa boutique en ligne pour Noël : checklist",
     seoDescription: "Préparer ta boutique en ligne pour Noël : la checklist complète, dates limites, produits, offres, pages, stocks et service client pour les fêtes.",
@@ -2797,7 +2797,7 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "combien-coute-boutique-shopify",
-    title: "Prix Shopify 2026 : combien coûte vraiment une boutique Shopify ? Tous les frais",
+    title: "Prix Shopify 2027 : combien coûte vraiment une boutique Shopify ? Tous les frais",
     excerpt: "Shopify prix : combien coûte une boutique Shopify au total ? Abonnement mensuel ou annuel, frais de paiement, thème, applications, domaine, publicité et création de la boutique : la liste complète des frais, un budget type pour débuter et les erreurs qui font exploser la facture.",
     seoTitle: "Prix Shopify : combien coûte Shopify ? Tous les frais",
     seoDescription: "Prix Shopify et tarifs : abonnement, frais sur chaque vente, thème, applications, domaine, pub. Combien coûte Shopify en vrai, et comment payer moins.",

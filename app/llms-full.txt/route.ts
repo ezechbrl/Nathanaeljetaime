@@ -16,10 +16,17 @@ export const dynamic = "force-static";
 
 const B = "https://vigenia.com";
 
+// Tableau comparatif en Markdown (lu tel quel par les assistants IA).
+function mdTable(t: { caption: string; head: string[]; rows: string[][] }) {
+  const line = (cells: string[]) => `| ${cells.map((c) => c.replace(/\|/g, "/")).join(" | ")} |`;
+  return [`${t.caption} :`, "", line(t.head), line(t.head.map(() => "---")), ...t.rows.map(line)].join("\n");
+}
+
 export function GET() {
   const plans = PAID_PLANS.map((p) => `${p.name} ${p.monthly} € par mois`).join(", ");
   const q = QUESTIONS.map((x) => {
     const parts = [`### ${x.q}`, `Source : ${B}/questions/${questionSlug(x.q)}`, "", x.a];
+    if (x.table) parts.push("", mdTable(x.table));
     if (x.steps?.length) parts.push("", "Étapes :", ...x.steps.map((s, i) => `${i + 1}. ${s}`));
     if (x.tips?.length) parts.push("", "Conseils :", ...x.tips.map((t) => `- ${t}`));
     if (x.faq?.length) parts.push("", "Questions associées :", ...x.faq.map((f) => `- ${f.q} ${f.a}`));
@@ -27,7 +34,8 @@ export function GET() {
   }).join("\n\n");
   const blog = POSTS.map((p) => {
     const faq = postFaq(p);
-    return [`### ${p.title}`, `Source : ${B}/blog/${p.slug}`, "", p.excerpt, ...(faq.length ? ["", ...faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n");
+    const tables = p.sections.flatMap((x) => (x.table ? ["", mdTable(x.table)] : []));
+    return [`### ${p.title}`, `Source : ${B}/blog/${p.slug}`, "", p.excerpt, ...tables, ...(faq.length ? ["", ...faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n");
   }).join("\n\n");
   const lex = GLOSSARY.map((t) => [`### ${t.term}`, `Source : ${B}/lexique/${termSlug(t.term)}`, "", t.def, ...(t.faq?.length ? ["", "Questions associées :", ...t.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
   const gifts = GIFT_GUIDES.map((g) => [`### Idées cadeaux pour ${g.who}`, `Source : ${B}/idees-cadeaux/${g.slug}`, "", g.intro, "", "Idées :", ...g.picks.map((name) => `- ${name} : ${B}/vendre/${productSlug(name)}`), "", `Conseil : ${g.tip}`, ...(g.faq?.length ? ["", "Questions associées :", ...g.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
