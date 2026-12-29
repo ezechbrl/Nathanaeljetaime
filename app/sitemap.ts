@@ -46,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GIFT_GUIDES.map((g) => ({ url: `${base}/idees-cadeaux/${g.slug}`, lastModified: UPDATED.cadeaux, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...RANKINGS.map((r) => ({ url: `${base}/classements/${r.slug}`, lastModified: UPDATED.classements, changeFrequency: "weekly" as const, priority: 0.8 })),
     ...QUESTIONS.map((q) => ({ url: `${base}/questions/${questionSlug(q.q)}`, lastModified: q.updated ?? UPDATED.questions, changeFrequency: "monthly" as const, priority: 0.7 })),
-    ...SHOWCASE.map((s) => ({ url: `${base}/exemples/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.5, ...(s.image && { images: [`${base}${s.image}`] }) })),
+    ...SHOWCASE.map((s) => ({ url: `${base}/exemples/${s.slug}`, lastModified: "2026-12-29", changeFrequency: "monthly" as const, priority: 0.5, ...(s.image && { images: [`${base}${s.image}`] }) })),
     ...LEGAL.map((d) => ({ url: `${base}/legal/${d.slug}`, changeFrequency: "yearly" as const, priority: 0.2 })),
   ];
 }

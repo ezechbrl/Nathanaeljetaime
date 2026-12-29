@@ -5505,6 +5505,18 @@
       "fixes": "Page /classements : tableau « Ce qui est classé S (à lancer en priorité) dans chaque classement » (27 classements, produits classés S tirés des données), lisible par Google et les assistants IA. Vérifié mobile et ordinateur : 27 lignes, pas de débordement, 0 erreur.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 11:22",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "12 pages d'exemples de boutiques (pages trop courtes)"
+      },
+      "reinforced_count": 13,
+      "created": [],
+      "fixes": "Chaque page /exemples/<slug> reçoit un texte propre à son produit : « Pourquoi ce produit convient à une boutique en ligne » et « À vérifier avant de vendre un produit comme celui-ci » (3 points concrets : compatibilités, mentions obligatoires, tests à faire). Pages passées d'environ 190 à 260-290 mots, 2 titres H2. Section « Exemples de boutiques créées avec Vigenia » ajoutée à llms-full.txt (prix des exemples marqués fictifs). Sitemap : date de mise à jour des 12 pages. Contrôle de doublons : 0. Vérifié mobile et ordinateur, 0 erreur.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

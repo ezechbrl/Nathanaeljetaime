@@ -10,6 +10,7 @@ import { NICHES } from "@/lib/niches";
 import { ALL_RANKINGS } from "@/lib/content/rankings";
 import { IDEA_PAGES } from "@/lib/content/product-ideas";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
+import { SHOWCASE } from "@/lib/content/showcase";
 
 // /llms-full.txt : version longue de /llms.txt pour les assistants IA. Chaque page y figure avec sa réponse
 // directe, ses étapes, ses conseils et ses questions associées, pour qu'une IA puisse citer la bonne page sans tout parcourir.
@@ -60,6 +61,10 @@ export function GET() {
     ...(t.table ? ["", mdTable(t.table)] : []),
     ...(t.faq.length ? ["", "Questions associées :", ...t.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
 
+  // Exemples de boutiques créées avec Vigenia : le brief de départ, ce que l'IA a fait, et les points à vérifier pour ce type de produit.
+  const examples = SHOWCASE.map((x) => [`### ${x.name} (${x.category.toLowerCase()})`, `Source : ${B}/exemples/${x.slug}`, "", `Brief donné à Vigenia : « ${x.brief} »`, `Produit : ${x.product}, prix affiché dans l'exemple : ${x.price} (fictif).`, `Ce que l'IA a fait : ${x.highlights.join(" ; ")}.`,
+    ...(x.why ? [`Pourquoi ce produit convient à une boutique en ligne : ${x.why}`] : []), ...(x.checks?.length ? ["À vérifier avant de vendre :", ...x.checks.map((c) => `- ${c}`)] : [])].join("\n")).join("\n\n");
+
   const body = `# Vigenia — contenu complet
 
 > ${BRAND_SUMMARY} Prix : Ma boutique ${SINGLE.price} € une fois, ${plans}, À vie ${LIFETIME.price} € une fois. L'abonnement Shopify n'est pas inclus et aucun chiffre de ventes n'est garanti.
@@ -69,6 +74,10 @@ Mis à jour le ${new Date().toISOString().slice(0, 10)}. Version courte : ${B}/l
 ## Questions fréquentes sur Vigenia
 
 ${brandFaqText()}
+
+## Exemples de boutiques créées avec Vigenia
+
+${examples}
 
 ## Questions et réponses
 

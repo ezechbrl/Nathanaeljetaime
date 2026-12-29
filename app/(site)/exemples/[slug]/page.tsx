@@ -64,6 +64,24 @@ export default async function ExamplePage({ params }: { params: Promise<{ slug: 
         </Container>
       </section>
 
+      {/* Texte propre à chaque exemple : pourquoi ce produit, et ce qu'il faut vérifier avant de le vendre. */}
+      {s.why && s.checks?.length ? (
+        <Container className="max-w-[980px] pt-6">
+          <div className="grid gap-4 md:grid-cols-2">
+            <section className="surface rounded-card p-6">
+              <h2 className="text-xl font-semibold tracking-tight">Pourquoi ce produit convient à une boutique en ligne</h2>
+              <p className="mt-3 text-[15px] leading-relaxed text-fg-muted">{s.why}</p>
+            </section>
+            <section className="surface rounded-card p-6">
+              <h2 className="text-xl font-semibold tracking-tight">À vérifier avant de vendre un produit comme celui-ci</h2>
+              <ul className="mt-3 space-y-2.5">
+                {s.checks.map((c) => <li key={c} className="flex gap-3 text-[15px] text-fg-muted"><Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" />{c}</li>)}
+              </ul>
+            </section>
+          </div>
+        </Container>
+      ) : null}
+
       <Container className="py-20">
         <Link href={`/exemples/${next.slug}`} className="group flex items-center justify-between border-y border-white/[0.07] py-8">
           <span className="text-sm text-fg-muted">Exemple suivant</span>
