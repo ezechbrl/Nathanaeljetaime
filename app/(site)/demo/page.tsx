@@ -6,6 +6,7 @@ import { DemoVideos } from "@/components/site/DemoVideos";
 import { PageHero } from "@/components/site/PageHero";
 import { FinalCta } from "@/components/site/FinalCta";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = { title: { absolute: "Démo vidéo : une boutique Shopify créée par l'IA · Vigenia" }, alternates: { canonical: "/demo" }, description: "La vraie app Vigenia filmée du début à la fin : un brief de deux lignes devient une boutique Shopify complète, avec textes, photos, design et fiche produit." };
 
@@ -14,6 +15,14 @@ const TIMELINE = [
   { t: "0:40", title: "La stratégie", text: "Marché, persona, promesse, trois offres et les objections d'achat avec leurs réponses." },
   { t: "2:00", title: "La boutique", text: "Identité, page d'accueil, fiche produit, FAQ, pages, visuels. Tu relis et tu ajustes en discutant." },
   { t: "4:30", title: "La publication", text: "Thème, produits, pages et menus arrivent dans ta boutique Shopify, en brouillon." },
+];
+
+// Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
+const HUB_FAQ = [
+  { q: "Que montre la vidéo de démo ?", a: "L'application Vigenia réelle, filmée du brief jusqu'à la publication : on donne le produit, l'IA prépare la stratégie puis la boutique, on relit le résultat, et le thème arrive dans Shopify en brouillon." },
+  { q: "Combien de temps prend la création d'une boutique ?", a: "Quelques minutes pour que l'IA prépare tout. Ajoute le temps de tout relire, de faire tes retouches et de relier Shopify : dans la vidéo, la publication commence vers 4 min 30." },
+  { q: "La boutique est-elle publiée tout de suite ?", a: "Non : le thème, les produits, les pages et les menus arrivent en brouillon dans ta boutique Shopify. Tu vérifies les prix, la livraison et les informations obligatoires, puis tu publies quand tu es prêt." },
+  { q: "Peut-on essayer avec son propre produit ?", a: "Oui : l'aperçu se crée gratuitement, sans carte bancaire, à partir d'une idée ou du lien d'un produit. Le paiement n'intervient qu'au moment d'installer la version complète dans Shopify." },
 ];
 
 export default function DemoPage() {
@@ -34,6 +43,8 @@ export default function DemoPage() {
         </ol>
         <Reveal className="mt-14 text-center"><ButtonLink href="/inscription" size="lg">Essayer avec mon produit</ButtonLink></Reveal>
       </Container>
+      <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <FinalCta />
     </>
   );

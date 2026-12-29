@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 import { hubLd } from "@/lib/seo/hub";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = {
   title: "Outils gratuits pour créer ta boutique en ligne",
@@ -17,6 +18,13 @@ const CALCULATORS = new Set<string>(["margin", "price", "breakeven", "roas", "co
 const GROUPS = [
   { title: "Les générateurs IA", text: "Nom, slogan, textes et idées de contenu, écrits par l'IA en quelques secondes et prêts à copier.", calc: false },
   { title: "Les calculateurs pour vendeurs", text: "Marge, prix de vente, remise, rentabilité, publicité et conversion : entre tes chiffres, le résultat s'affiche tout de suite.", calc: true },
+];
+
+// Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
+const HUB_FAQ = [
+  { q: "Les outils sont-ils vraiment gratuits ?", a: "Oui : ils s'utilisent sans inscription et sans carte bancaire, directement sur la page. Aucun abonnement n'est demandé pour obtenir le résultat." },
+  { q: "Mes chiffres sont-ils enregistrés ?", a: "Pas avec les calculateurs : le calcul se fait dans ton navigateur et tes chiffres ne sont envoyés nulle part. Les générateurs IA, eux, transmettent ta description à l'IA pour rédiger le résultat." },
+  { q: "Quelle différence entre ces outils et Vigenia ?", a: "Chaque outil règle une petite tâche : une description, un nom, une marge. Vigenia assemble tout cela en une boutique Shopify complète, prête à installer sur ton compte." },
 ];
 
 export default function FreeToolsHub() {
@@ -41,6 +49,8 @@ export default function FreeToolsHub() {
           </section>
         ))}
       </Container>
+      <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     </>
   );
 }

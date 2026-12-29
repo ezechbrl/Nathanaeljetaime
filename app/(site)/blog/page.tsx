@@ -6,8 +6,16 @@ import { PageHero } from "@/components/site/PageHero";
 import { POSTS } from "@/lib/content/blog";
 import { formatDate } from "@/lib/format";
 import { hubLd } from "@/lib/seo/hub";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = { title: "Blog e-commerce : guides pour lancer ta boutique en ligne", description: "Guides simples pour débutants : trouver quoi vendre, créer ta boutique Shopify, fixer tes prix, trouver un fournisseur et tes premiers clients.", alternates: { canonical: "/blog" } };
+
+// Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
+const HUB_FAQ = [
+  { q: "Par quel guide commencer quand on débute ?", a: "Par le guide pour créer une boutique en ligne quand on débute, puis ceux sur le choix d'une niche et sur le prix d'une boutique Shopify. Ils posent les bases avant de parler de publicité ou de fournisseurs." },
+  { q: "Les guides du blog sont-ils gratuits ?", a: "Oui : tous les articles se lisent librement, sans inscription ni adresse e-mail. Pour faire tes propres calculs, les calculateurs gratuits (marge, prix de vente, seuil de rentabilité) complètent les guides." },
+  { q: "Les articles sont-ils mis à jour ?", a: "Oui, quand une règle, un prix ou une méthode change. La date de mise à jour apparaît sous le titre de l'article lorsqu'il a été révisé." },
+];
 
 export default function BlogPage() {
   const [first, ...rest] = POSTS;
@@ -45,6 +53,8 @@ export default function BlogPage() {
           ))}
         </div>
       </Container>
+      <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     </>
   );
 }

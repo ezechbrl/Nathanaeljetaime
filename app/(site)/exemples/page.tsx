@@ -8,8 +8,16 @@ import { PageHero } from "@/components/site/PageHero";
 import { StoreFrame } from "@/components/site/StoreFrame";
 import { SHOWCASE } from "@/lib/content/showcase";
 import { hubLd } from "@/lib/seo/hub";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = { title: "Exemples de boutiques Shopify créées avec l'IA", description: "De vraies boutiques Shopify créées par l'IA de Vigenia à partir de deux lignes : design, textes, photos et fiche produit, montrés tels quels.", alternates: { canonical: "/exemples" } };
+
+// Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
+const HUB_FAQ = [
+  { q: "Ces boutiques ont-elles vraiment été créées avec Vigenia ?", a: "Oui : ce sont de vraies boutiques générées par Vigenia, avec leurs photos et leurs textes d'origine. Seule leur présentation sur cette page reprend les couleurs de chaque marque." },
+  { q: "Puis-je obtenir une boutique dans le même style ?", a: "Tu choisis l'ambiance au moment de la création, et l'IA adapte le design, les couleurs et le ton à ton produit. Chaque boutique reste unique, car elle est construite autour de ton produit et de ton public." },
+  { q: "Quels univers montrent ces exemples ?", a: "Auto, cuisine, gaming, gourmandise, maison connectée, maroquinerie, sport et tech : le design et le ton changent d'une boutique à l'autre selon le produit et les clients visés." },
+];
 
 export default function ExamplesPage() {
   return (
@@ -37,6 +45,8 @@ export default function ExamplesPage() {
           ))}
         </div>
       </Container>
+      <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <FinalCta />
     </>
   );

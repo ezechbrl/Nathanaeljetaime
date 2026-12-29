@@ -8,6 +8,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Globe2, Languages, Layers, Lock, Search, Smartphone } from "lucide-react";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = { title: { absolute: "IA pour Shopify : ce que Vigenia fait pour ta boutique" }, alternates: { canonical: "/produit" }, description: "Stratégie, textes, photos, design, modifications en une phrase et idées pour vendre plus : tout ce que l'IA de Vigenia fait pour ta boutique Shopify." };
 
@@ -18,6 +19,14 @@ const SMALL = [
   { icon: Layers, title: "Historique des versions", text: "Chaque modification est réversible en un clic." },
   { icon: Lock, title: "Ta boutique t'appartient", text: "Tout reste sur ton compte Shopify, même si tu arrêtes." },
   { icon: Globe2, title: "Thème Shopify standard", text: "Compatible avec les apps Shopify que tu utilises déjà." },
+];
+
+// Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
+const HUB_FAQ = [
+  { q: "Qu'est-ce que l'IA de Vigenia crée concrètement ?", a: "Toute la boutique : le nom et l'identité, le design, la page d'accueil, la fiche produit avec ses textes de vente, les photos et les pages pratiques. Elle commence par une stratégie (public visé, promesse, objections d'achat) pour que chaque texte serve à vendre." },
+  { q: "Faut-il savoir coder ou connaître Shopify ?", a: "Non. Tu décris ton produit en quelques mots ou tu colles un lien, et l'installation sur Shopify se fait en étapes guidées. Connaître Shopify aide seulement pour les derniers réglages, comme la livraison et les moyens de paiement." },
+  { q: "Dans quelle langue la boutique est-elle écrite ?", a: "Dans celle de tes clients : l'IA écrit nativement pour le pays visé, sans passer par une traduction du français, ce qui donne des phrases naturelles et des formulations locales." },
+  { q: "Que se passe-t-il si j'arrête Vigenia ?", a: "Rien n'est supprimé : thème, textes et photos restent en place dans ton Shopify, car la boutique t'appartient. Tu perds seulement l'accès aux outils de Vigenia, comme les retouches par l'IA et la création de nouvelles boutiques." },
 ];
 
 export default function ProductPage() {
@@ -83,6 +92,8 @@ export default function ProductPage() {
         </Container>
       </section>
 
+      <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
       <FinalCta />
     </>
   );
