@@ -8,6 +8,7 @@ import { KeyGuides } from "@/components/site/KeyGuides";
 import { QUESTIONS, questionSlug } from "@/lib/content/questions";
 import { termSlug } from "@/lib/content/glossary";
 import { relatedQuestions, termsInQuestion } from "@/lib/content/related";
+import { DataTable } from "@/components/site/DataTable";
 
 const find = (slug: string) => QUESTIONS.find((x) => questionSlug(x.q) === slug);
 
@@ -60,6 +61,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
       <Container className="max-w-[760px]">
         <div className="reponse-courte rounded-[18px] border border-[#3dff9a]/30 bg-[#3dff9a]/[0.05] p-5 text-[17px] leading-relaxed"><b>La réponse : </b>{x.a}</div>
         {x.updated && <p className="mt-3 text-[13px] text-fg-muted">Mis à jour le <time dateTime={x.updated}>{new Date(`${x.updated}T12:00:00Z`).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" })}</time></p>}
+        {x.table && <DataTable table={x.table} />}
         {x.details && x.details.length > 0 && (
           <section className="mt-8 space-y-6 text-[16px] leading-relaxed text-fg-muted">
             {x.details.map((d) => (

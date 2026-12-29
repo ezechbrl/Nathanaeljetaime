@@ -11,6 +11,7 @@ import { questionSlug } from "@/lib/content/questions";
 import { questionsForPost, relatedPosts } from "@/lib/content/related";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { formatDate } from "@/lib/format";
+import { DataTable } from "@/components/site/DataTable";
 
 // Ancre d'un intertitre (pour le sommaire et les liens « aller à la section » de Google).
 const anchor = (h: string) => h.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -82,6 +83,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 {s.heading && <h2 id={anchor(s.heading)} className="mb-4 scroll-mt-28 text-2xl tracking-tight text-fg">{s.heading}</h2>}
                 {s.paragraphs.map((p, j) => <p key={j} className="mb-4">{p}</p>)}
                 {s.list && <ul className="mt-2 space-y-2 border-l border-accent/30 pl-5">{s.list.map((l) => <li key={l}>{l}</li>)}</ul>}
+                {s.table && <DataTable table={s.table} titleAs="h3" />}
               </section>
             ))}
           </div>
