@@ -1338,6 +1338,7 @@ export const POSTS: BlogPost[] = [
     readingMinutes: 10,
     updated: "2026-12-17",
     links: [
+      { href: "/outils-gratuits/calculateur-seuil-de-rentabilite", label: "Calculateur de seuil de rentabilité gratuit" },
       { href: "/blog/calculer-prix-de-vente-dropshipping", label: "Calculer son prix de vente en dropshipping" },
       { href: "/questions/le-dropshipping-est-il-encore-rentable", label: "Le dropshipping est-il encore rentable ?" },
       { href: "/questions/comment-fixer-son-prix-en-dropshipping", label: "Comment fixer son prix en dropshipping ?" },
