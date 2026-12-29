@@ -5349,6 +5349,18 @@
       "fixes": "Nouveau champ table sur les pages outils, affiché avec DataTable. 12 tableaux : calculs ligne par ligne avec les chiffres d'exemple des calculateurs de marge et de prix (vérifiés sur leurs formules), seuil de rentabilité (4 cas), ROAS (3 campagnes), taux de conversion, remise et marge restante, critères d'un nom, slogan faible / fort, texte fournisseur / description relue, sujets d'une FAQ produit, 6 formats de vidéo, légende Instagram en 4 parties. 247 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:49",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO blog top 300 (dernier article sans tableau)"
+      },
+      "reinforced_count": 1,
+      "created": [],
+      "fixes": "Tableau « Ta semaine sur téléphone, en un coup d'œil » sur gerer-boutique-shopify-telephone : les 38 articles de blog ont maintenant au moins un tableau. 248 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

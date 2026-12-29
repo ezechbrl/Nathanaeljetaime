@@ -116,7 +116,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Gérer sa boutique Shopify depuis son téléphone",
     seoDescription: "Gérer ta boutique Shopify sur téléphone : l'application, la routine de chaque jour, commandes, messages, produits et statistiques, en quelques minutes.",
     category: "Shopify",
-    date: "2026-11-29",
+    date: "2026-11-29", updated: "2026-12-29",
     readingMinutes: 7,
     sections: [
       { paragraphs: [
@@ -166,7 +166,7 @@ export const POSTS: BlogPost[] = [
         "Vérifier le stock ou la disponibilité chez le fournisseur.",
         "Relire tes pages livraison et retours si quelque chose a changé.",
         "Préparer les vidéos de la semaine suivante.",
-      ] },
+      ], table: { caption: "Ta semaine sur téléphone, en un coup d'œil", head: ["Moment", "Durée", "L'essentiel"], rows: [["Le matin", "10 minutes", "Commandes de la nuit, commandes fournisseur, messages"], ["Dans la journée", "Une minute par message", "Réponses toutes faites, avec le prénom du client"], ["Le soir", "10 minutes", "Ventes du jour, numéros de suivi, vidéo publiée"], ["Une fois par semaine", "Une heure", "Chiffres de la semaine, un seul changement, stock"]] } },
       { heading: "Comment modifier un produit Shopify sur téléphone ?", paragraphs: [
         "Dans l'application, ouvre Produits, choisis le produit, puis modifie le titre, la description, le prix ou les photos. Pour ajouter une photo, tu peux la prendre directement avec l'appareil photo du téléphone : pratique pour montrer un détail ou une nouvelle couleur. Enregistre, puis ouvre la fiche dans ton navigateur pour vérifier le rendu comme un client.",
       ] },
