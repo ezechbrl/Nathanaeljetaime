@@ -5032,6 +5032,23 @@
       "fixes": "Nouvel outil gratuit sans IA : calculateur de remise (prix après remise ou pourcentage entre deux prix, marge pendant la promo, ventes en plus pour gagner autant, remise maximale avant de vendre à perte, TVA, badge arrondi vers le bas) ; testé sur téléphone et ordinateur ; relié depuis 4 questions, 3 mots du lexique (Prix barré, Code promo, Soldes) et le calculateur de marge.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:55",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 16,
+      "created": [
+        "/questions/comment-calculer-un-pourcentage-de-reduction",
+        "/questions/taux-de-marge-ou-taux-de-marque-quelle-difference",
+        "/questions/comment-calculer-le-cout-de-revient-d-un-produit-vendu-en-ligne",
+        "/questions/comment-savoir-si-une-promotion-est-rentable",
+        "/questions/quel-coefficient-multiplicateur-appliquer-en-e-commerce",
+        "/questions/comment-calculer-le-prix-de-vente-d-un-produit-fait-main"
+      ],
+      "fixes": "6 nouvelles questions « Chiffres et rentabilité » (formules, exemples fictifs vérifiés, étapes, FAQ, données structurées) ; reliées depuis 3 calculateurs, 5 mots du lexique et 6 questions existantes (9 à 21 liens entrants chacune).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
