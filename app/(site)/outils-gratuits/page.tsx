@@ -8,7 +8,7 @@ import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = {
   title: "Outils gratuits pour créer ta boutique en ligne",
-  description: "Générateurs de nom, de slogan, de description et de FAQ, idées TikTok, légendes Instagram, calculateurs de marge, de prix et de rentabilité, sans inscription.",
+  description: "Générateurs de nom, de slogan, de description et de FAQ, idées TikTok, légendes Instagram et calculateurs (marge, prix, ROAS, conversion), sans inscription.",
   alternates: { canonical: "/outils-gratuits" },
 };
 

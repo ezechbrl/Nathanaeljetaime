@@ -4997,6 +4997,19 @@
       "fixes": "Nouvel outil gratuit sans IA : calculateur de seuil de rentabilité (ventes par mois pour couvrir les frais fixes, puis pour un bénéfice visé, par jour, avec la mention « un calcul, pas une prévision »), testé sur téléphone et ordinateur ; relié depuis le calculateur de marge, 2 questions, le mot « Seuil de rentabilité » et l'article sur la rentabilité d'une boutique.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:25",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 11,
+      "created": [
+        "/outils-gratuits/calculateur-roas",
+        "/outils-gratuits/calculateur-taux-de-conversion"
+      ],
+      "fixes": "2 nouveaux outils gratuits sans IA : calculateur de ROAS (coût par vente, panier moyen, ACoS, ROAS minimum selon la marge, bénéfice après pub, verdict rentable ou non) et calculateur de taux de conversion (visites par commande, visites nécessaires pour un objectif, panier moyen, valeur d'une visite), sans moyenne inventée ; testés sur téléphone et ordinateur ; reliés depuis 7 questions et 4 mots du lexique.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
