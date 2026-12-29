@@ -2,6 +2,7 @@
 
 import { Check, Link2, PenLine } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 import { cn } from "@/lib/cn";
 
 // Démo de l'accueil : deux vrais enregistrements de l'app. Les deux onglets sont sous la vidéo, une ligne verte avance dessous pendant
@@ -13,6 +14,8 @@ const DEMOS = [
 const SECONDS = 12;
 
 export function LpDemo() {
+  // L'image de la démo est le plus grand élément du haut de l'accueil : chargée en premier, en WebP (plus légère que le JPEG).
+  preload("/videos/demo-start-end.webp", { as: "image", fetchPriority: "high" });
   const [i, setI] = useState(0);
   const [p, setP] = useState(0);
   const ref = useRef<HTMLVideoElement>(null);
@@ -53,7 +56,7 @@ export function LpDemo() {
           muted
           playsInline
           preload={near ? "auto" : "none"}
-          poster={`/videos/demo-${d.id}-end.jpg`}
+          poster={`/videos/demo-${d.id}-end.webp`}
           onTimeUpdate={(e) => { const v = e.currentTarget; if (v.duration) setP(v.currentTime / v.duration); }}
           onEnded={() => setI((k) => (k + 1) % DEMOS.length)}
           className="block aspect-video w-full rounded-[18px] bg-black object-cover"

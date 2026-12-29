@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { Children, isValidElement, useEffect, useLayoutEffect, useRef } from "react";
 
 // Fait apparaître son contenu (fondu + légère montée + net) quand il entre dans l'écran.
-// Le style est dans app/globals.css ([data-reveal]).
+// Le style est dans app/globals.css ([data-reveal] et [data-words]).
 // Sans latence : tout est rendu visible (« auto », animation CSS jouée dès le premier affichage, sans attendre
 // le JavaScript). Seuls les blocs encore sous l'écran sont masqués, puis révélés quand on y arrive.
 const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -20,16 +20,18 @@ export function Reveal({
   className?: string;
 }) {
   const ref = useRef<HTMLElement>(null);
+  // Titres : les mots montent un par un (comme dans les boutiques). Ils sont découpés dès le rendu serveur,
+  // donc l'animation part au premier affichage, sans attendre le JavaScript, et ne se rejoue pas ensuite.
+  const words = Tag === "h1" || Tag === "h2";
+  const base = Math.min(delay, MAX_DELAY);
 
   useIsoLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
-    // Titres : les mots montent un par un (comme dans les boutiques), dès qu'on arrive dessus.
-    if ((Tag === "h1" || Tag === "h2") && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !el.dataset.words) {
-      splitWords(el, Math.min(delay, MAX_DELAY));
-      const show = () => { el.dataset.words = "in"; };
-      if (el.getBoundingClientRect().top < window.innerHeight * 0.95) { requestAnimationFrame(() => requestAnimationFrame(show)); return; }
-      const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { show(); io.disconnect(); } }, { rootMargin: "0px 0px 6% 0px", threshold: 0 });
+    if (words) {
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.95) return; // déjà à l'écran : l'animation CSS suffit
+      el.dataset.words = ""; // titre plus bas : il attend qu'on arrive dessus
+      const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { el.dataset.words = "in"; io.disconnect(); } }, { rootMargin: "0px 0px 6% 0px", threshold: 0 });
       io.observe(el);
       return () => io.disconnect();
     }
@@ -52,51 +54,46 @@ export function Reveal({
     <Tag
       // @ts-expect-error ref générique selon la balise
       ref={ref}
-      data-reveal="auto"
+      {...(words ? { "data-words": "auto" } : { "data-reveal": "auto" })}
       className={className}
-      style={{ "--reveal-delay": `${Math.min(delay, MAX_DELAY)}ms` } as React.CSSProperties}
+      style={{ "--reveal-delay": `${base}ms` } as React.CSSProperties}
     >
-      {children}
+      {words ? splitWords(children, base) : children}
     </Tag>
   );
 }
 
 // Découpe le titre en mots (les mots mis en avant restent d'un seul bloc) pour les faire monter un par un.
-function splitWords(el: HTMLElement, base: number) {
-  el.dataset.words = "";
-  el.removeAttribute("data-reveal");
-  let i = 0;
-  const wrap = (node: Node): HTMLSpanElement => {
-    const outer = document.createElement("span");
-    outer.className = "rw";
-    const inner = document.createElement("span");
-    inner.style.transitionDelay = `${base + Math.min(i++, 12) * 45}ms`;
-    inner.appendChild(node);
-    outer.appendChild(inner);
-    return outer;
-  };
-  let last: HTMLSpanElement | null = null; // dernier mot posé (pour y coller « , » ou « ? » sans retour à la ligne)
-  [...el.childNodes].forEach((n) => {
-    if (n.nodeType === Node.TEXT_NODE) {
-      const parts = (n.textContent ?? "").split(/(\s+)/);
-      const frag = document.createDocumentFragment();
-      parts.forEach((p, k) => {
+// Rendu identique côté serveur et navigateur. « , » ou « ? » collés à un mot mis en avant restent avec lui.
+function splitWords(children: React.ReactNode, base: number): React.ReactNode[] {
+  type Word = { word: React.ReactNode[] };
+  const items: (Word | { space: string } | { raw: React.ReactNode })[] = [];
+  let last: Word | null = null;
+  Children.toArray(children).forEach((n) => {
+    if (typeof n === "string" || typeof n === "number") {
+      String(n).split(/(\s+)/).forEach((p, k) => {
         if (!p) return;
-        if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); last = null; return; }
-        if (k === 0 && last) { last.firstElementChild!.appendChild(document.createTextNode(p)); return; } // collé au mot d'avant
-        const w = wrap(document.createTextNode(p));
-        frag.appendChild(w);
-        last = w;
+        if (/^\s+$/.test(p)) { items.push({ space: p }); last = null; return; }
+        if (k === 0 && last) { last.word.push(p); return; } // collé au mot d'avant
+        last = { word: [p] };
+        items.push(last);
       });
-      el.replaceChild(frag, n);
-    } else if (n.nodeType === Node.ELEMENT_NODE && (n as HTMLElement).tagName !== "BR") {
-      const ph = document.createComment("");
-      el.replaceChild(ph, n);
-      const w = wrap(n);
-      el.replaceChild(w, ph);
-      last = w;
-    } else last = null;
+    } else if (isValidElement(n) && n.type !== "br") {
+      last = { word: [n] };
+      items.push(last);
+    } else {
+      items.push({ raw: n });
+      last = null;
+    }
   });
+  let i = 0;
+  return items.map((it, k) =>
+    "space" in it ? it.space : "raw" in it ? it.raw : (
+      <span key={k} className="rw">
+        <span style={{ "--wd": `${base + Math.min(i++, 12) * 45}ms` } as React.CSSProperties}>{it.word}</span>
+      </span>
+    ),
+  );
 }
 
 // Titre qui apparaît mot par mot.

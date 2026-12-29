@@ -5010,6 +5010,16 @@
       "fixes": "2 nouveaux outils gratuits sans IA : calculateur de ROAS (coût par vente, panier moyen, ACoS, ROAS minimum selon la marge, bénéfice après pub, verdict rentable ou non) et calculateur de taux de conversion (visites par commande, visites nécessaires pour un objectif, panier moyen, valeur d'une visite), sans moyenne inventée ; testés sur téléphone et ordinateur ; reliés depuis 7 questions et 4 mots du lexique.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:40",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 0,
+      "created": [],
+      "fixes": "Vitesse : titres animés mot par mot découpés dès le rendu serveur (animation CSS dès le premier affichage, plus de seconde animation au chargement du JavaScript sur les téléphones lents, moins de travail au démarrage) ; image de la démo de l'accueil en WebP (55 Ko au lieu de 88 Ko) chargée en priorité. Mesure Lighthouse : le plus grand élément s'affiche dès la première peinture ; les 4,4 s affichées viennent de la simulation qui compte tout le JavaScript.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

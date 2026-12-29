@@ -108,14 +108,17 @@
 @media (prefers-reduced-motion: reduce) { [class*="swipe-heart"], [class*="swipe-float"], [class*="swipe-nope"] { animation: none !important; opacity: 0 !important; } }
 @keyframes cta-glow { 0%, 100% { box-shadow: 0 0 0 0 rgb(61 255 154 / 0); } 50% { box-shadow: 0 0 0 2px rgb(61 255 154 / 0.55), 0 0 22px -4px rgb(61 255 154 / 0.45); } }
 @keyframes quiz-glow { 0%, 100% { opacity: .55; transform: scale(.98); } 50% { opacity: 1; transform: scale(1.02); } }
-/* Titres mot par mot (voir splitWords dans Reveal.tsx). */
+/* Titres mot par mot (voir splitWords dans Reveal.tsx) : mots découpés au rendu, animation CSS dès le premier affichage. */
+@keyframes words-in { from { transform: translateY(110%); } to { transform: none; } }
 [data-words] .rw { display: inline-block; overflow: hidden; vertical-align: bottom; padding: 0.06em 0.02em 0.12em; margin: -0.06em -0.02em -0.12em; }
-[data-words] .rw > span { display: inline-block; transform: translateY(110%); transition: transform .55s cubic-bezier(.2,.8,.2,1); }
-[data-words="in"] .rw > span { transform: none; }
+[data-words] .rw > span { display: inline-block; }
+[data-words="auto"] .rw > span { animation: words-in .55s cubic-bezier(.2,.8,.2,1) both; animation-delay: var(--wd, 0ms); }
+[data-words=""] .rw > span { transform: translateY(110%); }
+[data-words="in"] .rw > span { transform: none; transition: transform .55s cubic-bezier(.2,.8,.2,1); transition-delay: var(--wd, 0ms); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  [data-words] .rw > span { transform: none; }
+  [data-words] .rw > span { transform: none; animation: none; transition: none; }
   [data-reveal] { opacity: 1; transform: none; filter: none; transition: none; animation: none; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
 }
