@@ -3,7 +3,7 @@ import type { ToolId } from "@/components/site/FreeTools";
 // Pages publiques des outils gratuits (référencement Google) : une page par outil, sans inscription.
 export type FreeToolPage = {
   slug: string;
-  tool: ToolId;
+  tool: ToolId | "margin"; // "margin" : calculateur de marge, sans IA
   title: string; // titre de la page (Google)
   h1: string;
   description: string; // méta description
@@ -164,5 +164,16 @@ export const FREE_TOOL_PAGES: FreeToolPage[] = [
       { q: "Je peux les utiliser sur TikTok ?", a: "Oui, en les raccourcissant un peu si besoin." },
       { q: "C'est gratuit ?", a: "Oui, quelques générations par jour, sans compte." },
     ],
+  },
+  {
+    slug: "calculateur-de-marge", tool: "margin",
+    title: "Calculateur de marge e-commerce et dropshipping gratuit",
+    h1: "Calculateur de marge e-commerce gratuit",
+    description: "Calcule ta marge par vente, ton taux de marque, ton coefficient et ton ROAS minimum : prix de vente, coût du produit, livraison, frais et publicité.",
+    intro: "Une fois le fournisseur, l'envoi, les frais de paiement et la publicité payés, on peut vendre à perte sans s'en rendre compte. Entre tes chiffres : le calculateur montre ce qu'il te reste vraiment sur chaque vente.",
+    steps: ["Entre ton prix de vente et le coût du produit chez ton fournisseur.", "Ajoute l'envoi, les frais de paiement et la publicité par vente si tu en fais.", "Lis ta marge, ton taux de marque et le ROAS minimum à viser."],
+    faq: [{"q": "Comment calculer sa marge en dropshipping ?", "a": "Pars du prix payé par le client (hors TVA si tu la factures), puis retire le coût du produit, les frais d'envoi du fournisseur, les frais de paiement et la publicité par vente. Ce qui reste est ta marge sur cette vente."}, {"q": "Quelle est la différence entre taux de marge et taux de marque ?", "a": "Le taux de marque divise la marge par le prix de vente hors taxes ; le taux de marge la divise par le coût d'achat. Pour une vente rentable, le second est donc toujours plus élevé que le premier."}, {"q": "C'est quoi un bon ROAS ?", "a": "Il n'existe pas de chiffre valable pour tout le monde : un ROAS est bon quand il dépasse ton ROAS minimum, calculé avec ta propre marge. Avec une petite marge, il faut un ROAS élevé pour gagner de l'argent."}, {"q": "Faut-il compter la TVA dans le calcul ?", "a": "Si tu factures la TVA, elle ne t'appartient pas : coche la case et le calculateur la retire du prix de vente. En micro-entreprise sous le seuil de franchise, on ne facture pas de TVA ; vérifie ta situation sur service-public.fr."}, {"q": "Mes chiffres sont-ils enregistrés ?", "a": "Non : le calcul se fait directement dans ton navigateur, rien n'est envoyé ni conservé."}, {"q": "Le calculateur de marge est-il gratuit ?", "a": "Oui, sans inscription et sans limite : tu peux refaire le calcul pour chaque produit que tu envisages de vendre."}],
+    guide: [{"h": "Taux de marge ou taux de marque : la différence", "p": "Le taux de marque compare ta marge à ton prix de vente hors taxes ; le taux de marge la compare à ton coût d'achat. Pour un produit acheté 10 € et vendu 25 € hors taxes, la marge est de 15 € : le taux de marque est de 60 % et le taux de marge de 150 %. Les deux chiffres décrivent la même vente, vue de deux côtés."}, {"h": "Le ROAS minimum, ou seuil de rentabilité de ta pub", "p": "Le ROAS est le montant de ventes rapporté par 1 € de publicité. Le ROAS minimum est le point où la pub ne fait ni gagner ni perdre d'argent : en dessous, chaque vente obtenue grâce à la pub coûte plus qu'elle ne rapporte. On le calcule en divisant le prix payé par le client par la marge avant publicité."}, {"h": "Ce que ce calcul ne compte pas", "p": "Le calculateur donne une marge par vente simplifiée. Garde aussi de la place pour les retours et remboursements, les colis perdus, les abonnements de tes outils et tes cotisations sociales, qui dépendent de ton statut : les règles sont expliquées sur service-public.fr."}],
+    links: [{"href": "/blog/calculer-prix-de-vente-dropshipping", "label": "Calculer son prix de vente en dropshipping"}, {"href": "/questions/comment-calculer-son-roas", "label": "Comment calculer son ROAS"}, {"href": "/questions/comment-calculer-son-seuil-de-rentabilite", "label": "Comment calculer son seuil de rentabilité"}, {"href": "/lexique/taux-de-marge", "label": "Taux de marge : la définition"}],
   },
 ];

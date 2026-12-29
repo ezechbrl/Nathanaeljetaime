@@ -4961,6 +4961,18 @@
       "fixes": "8 idées cadeaux (plantes, 40 ans, 50 ans, parrain, mariage avec rappel de la liste, témoin, nounou / assistante maternelle, remerciement), 62 au total ; 2 articles toujours valables passés en 2027 dans le titre (idée de business en ligne, quoi vendre en ligne), sans changer leurs adresses ; les articles de Noël 2026 et le prix Shopify 2026 restent datés 2026.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:10",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 11,
+      "created": [
+        "/outils-gratuits/calculateur-de-marge"
+      ],
+      "fixes": "Nouvel outil gratuit sans IA : calculateur de marge (marge par vente, taux de marque, taux de marge, coefficient, publicité maximum, ROAS minimum, option TVA 20 % avec renvoi vers service-public.fr), calcul fait dans le navigateur, testé sur téléphone et ordinateur sans erreur ; relié depuis 5 questions (marge, ROAS, seuil de rentabilité, prix, rentabilité), l'article sur le prix de vente en dropshipping et 5 mots du lexique ; description de la page des outils mise à jour.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
