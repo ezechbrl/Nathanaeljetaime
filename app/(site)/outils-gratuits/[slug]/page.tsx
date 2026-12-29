@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
+import { DataTable } from "@/components/site/DataTable";
 import { FreeTools } from "@/components/site/FreeTools";
 import { MarginCalculator } from "@/components/site/MarginCalculator";
 import { PriceCalculator } from "@/components/site/PriceCalculator";
@@ -82,6 +83,9 @@ export default async function FreeToolPage({ params }: { params: Promise<{ slug:
             ))}
           </section>
         )}
+
+        {/* Exemple en tableau : facile à lire sur téléphone et à reprendre pour Google et les assistants IA. */}
+        {t.table && <div className="mt-6 max-w-[760px]"><DataTable table={t.table} /></div>}
 
         <section className="mt-14">
           <h2 className="text-h2">Questions fréquentes</h2>

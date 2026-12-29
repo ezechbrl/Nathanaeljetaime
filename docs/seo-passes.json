@@ -5337,6 +5337,18 @@
       "fixes": "10 tableaux : week-end (indispensable ou plus tard), soirée heure par heure, création au téléphone, bijoux faits main ou fournisseur, les 4 styles de design Vigenia (vérifiés dans le code), demande vague ou précise à l'IA, diagnostic d'une boutique clé en main qui ne vend pas, débutant qui fait quoi, accueil d'une boutique à un produit, vendre sans site. Toutes les questions du top 300 ont maintenant un tableau, sauf celle des informations légales (volontairement). 235 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:47",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO outils gratuits (12 pages du top 300)"
+      },
+      "reinforced_count": 12,
+      "created": [],
+      "fixes": "Nouveau champ table sur les pages outils, affiché avec DataTable. 12 tableaux : calculs ligne par ligne avec les chiffres d'exemple des calculateurs de marge et de prix (vérifiés sur leurs formules), seuil de rentabilité (4 cas), ROAS (3 campagnes), taux de conversion, remise et marge restante, critères d'un nom, slogan faible / fort, texte fournisseur / description relue, sujets d'une FAQ produit, 6 formats de vidéo, légende Instagram en 4 parties. 247 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
