@@ -5193,6 +5193,18 @@
       "fixes": "6 tableaux sur 5 articles : planning d'un week-end pour créer sa boutique, 4 façons de vendre en ligne, quoi vendre selon la saison, budget de départ en dropshipping, créer sans coder (seul, freelance, IA), 8 exemples de niches avec leur public.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:03",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux blog (lot 5)"
+      },
+      "reinforced_count": 8,
+      "created": [],
+      "fixes": "9 tableaux sur 8 articles : ce qui bloque la première vente selon les chiffres, étapes avec temps et résultat, fiche produit selon le prix et selon le type de produit, calendrier des fêtes, idées de Noël par univers, trouver un nom en une soirée, premier mois sur Instagram, photos selon le produit. Contrôle : aucune clé de ligne en double dans les 85 tableaux.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
