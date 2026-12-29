@@ -5445,6 +5445,18 @@
       "fixes": "Tableau « quel produit selon ton objectif » (petit budget, vidéo, panier plus élevé, lots, point d'attention) sur les 12 univers, écrit à la main à partir des 6 produits de chaque page ; tableau « un produit pour débuter » par univers sur /idees-produits ; repris dans llms-full.txt ; lastmod des 12 pages au 2026-12-29. 0 doublon.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 05:17",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO page /produit : fiche d'identité de Vigenia"
+      },
+      "reinforced_count": 1,
+      "created": [],
+      "fixes": "Tableau « Vigenia en bref » avant la FAQ de /produit : ce que c'est, point de départ, ce qui est créé, Shopify uniquement, langue, pas besoin de coder, propriété, prix (tirés de pricing.ts), ce qui n'est pas compris. lastmod /produit au 2026-12-29.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

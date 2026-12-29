@@ -9,6 +9,8 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Globe2, Languages, Layers, Lock, Search, Smartphone } from "lucide-react";
 import { crumbLd } from "@/lib/seo/crumbs";
 import { FaqSection } from "@/components/site/Faq";
+import { DataTable } from "@/components/site/DataTable";
+import { LIFETIME, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 
 export const metadata: Metadata = { title: { absolute: "IA pour Shopify : ce que Vigenia fait pour ta boutique" }, alternates: { canonical: "/produit" }, description: "Stratégie, textes, photos, design, modifications en une phrase et idées pour vendre plus : tout ce que l'IA de Vigenia fait pour ta boutique Shopify." };
 
@@ -28,6 +30,27 @@ const HUB_FAQ = [
   { q: "Dans quelle langue la boutique est-elle écrite ?", a: "Dans celle de tes clients : l'IA écrit nativement pour le pays visé, sans passer par une traduction du français, ce qui donne des phrases naturelles et des formulations locales." },
   { q: "Que se passe-t-il si j'arrête Vigenia ?", a: "Rien n'est supprimé : thème, textes et photos restent en place dans ton Shopify, car la boutique t'appartient. Tu perds seulement l'accès aux outils de Vigenia, comme les retouches par l'IA et la création de nouvelles boutiques." },
 ];
+
+// Vigenia en bref : les faits clés en tableau, faciles à reprendre pour Google et les assistants IA.
+// Les prix viennent de lib/content/pricing.ts, comme sur la page Tarifs.
+const eur = (n: number) => `${n}\u00a0€`;
+const STARTER = PAID_PLANS.find((x) => x.id === "pro")!;
+const PRO = PAID_PLANS.find((x) => x.id === "agency")!;
+const FACTS = {
+  caption: "Vigenia en bref",
+  head: ["Question", "Réponse"],
+  rows: [
+    ["Ce que c'est", "Un service français qui crée ta boutique Shopify avec l'IA"],
+    ["Point de départ", "Une idée en quelques mots, ou le lien d'un produit"],
+    ["Ce qui est créé", "Nom, design, textes, photos, fiche produit, FAQ et pages pratiques"],
+    ["Plateforme", "Shopify uniquement : la boutique s'installe sur ton propre compte"],
+    ["Langue des textes", "Celle de tes clients, écrite directement pour le pays visé"],
+    ["Savoir coder", "Pas nécessaire : l'installation se fait en deux étapes guidées"],
+    ["Propriété", "Elle reste à toi, même si tu arrêtes Vigenia"],
+    ["Prix", `Aperçu gratuit ; Ma boutique ${eur(SINGLE.price)} une fois ; ${STARTER.name} ${eur(STARTER.monthly)}/mois ; ${PRO.name} ${eur(PRO.monthly)}/mois ; À\u00a0vie ${eur(LIFETIME.price)} une fois`],
+    ["Non compris", "L'abonnement Shopify, le produit et la publicité"],
+  ],
+};
 
 export default function ProductPage() {
   return (
@@ -90,6 +113,10 @@ export default function ProductPage() {
             ))}
           </div>
         </Container>
+      </section>
+
+      <section className="pb-12">
+        <Container className="max-w-[860px]"><DataTable table={FACTS} /></Container>
       </section>
 
       <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
