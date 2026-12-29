@@ -4923,6 +4923,25 @@
       "fixes": "3 classements utiles toute l'année (petit budget, produits faciles à vendre en vidéo, produits personnalisés avec le rappel rétractation / garantie légale), 27 classements au total ; 5 questions reliées (TikTok, produits personnalisés, peu d'argent).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:58",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 1,
+      "created": [
+        "/idees-cadeaux/cadeau-pour-son-copain",
+        "/idees-cadeaux/cadeau-pour-sa-copine",
+        "/idees-cadeaux/cadeau-pour-sa-soeur",
+        "/idees-cadeaux/cadeau-pour-son-frere",
+        "/idees-cadeaux/cadeau-pour-belle-mere",
+        "/idees-cadeaux/cadeau-future-maman",
+        "/idees-cadeaux/cadeau-anniversaire-30-ans",
+        "/idees-cadeaux/cadeau-pour-marraine"
+      ],
+      "fixes": "8 idées cadeaux très recherchées (son copain, sa copine, sa sœur, son frère, sa belle-mère, future maman sans promesse santé, 30 ans, marraine avec la demande « veux-tu être ma marraine »), 54 au total ; la page des idées de produits relie ses 4 cartes « selon ta situation » aux classements petit budget, vidéo, général et aux idées cadeaux.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

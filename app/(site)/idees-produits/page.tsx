@@ -39,11 +39,11 @@ const FAQ = [
 ];
 
 // Sélections transversales : les mêmes 72 idées, regroupées selon le profil de la personne qui débute.
-const PICKS: { title: string; why: string; items: string[] }[] = [
-  { title: "Pour démarrer avec un petit budget", why: "Petits, légers et peu fragiles : l'échantillon coûte peu, l'envoi aussi, et une erreur de choix ne te ruine pas.", items: ["Patchs anti-boutons", "Pinces à cheveux", "Bavoirs en silicone", "Organisateur de câbles", "Pochette anti-RFID", "Bagues ajustables"] },
-  { title: "Les plus faciles à montrer en vidéo", why: "Le résultat se voit en moins de cinq secondes : idéal pour TikTok, les Reels et les vidéos sans visage.", items: ["Lampe coucher de soleil", "Ruban LED musical", "Robot lave-vitres", "Brosse vapeur anti-poils", "Mini imprimante photo", "Hachoir électrique"] },
-  { title: "Les meilleures idées cadeaux", why: "Faciles à offrir, sans question de taille, avec un effet « waouh » à l'ouverture : parfaits pour Noël et les fêtes.", items: ["Veilleuse étoilée", "Mini projecteur", "Montre minimaliste", "Coussin de voyage", "Pistolet de massage", "Diffuseur effet flamme"] },
-  { title: "Ceux qui règlent un problème précis", why: "Le client sait exactement pourquoi il en a besoin : la fiche produit est plus simple à écrire et l'achat plus rapide.", items: ["Fontaine à eau chat", "Harnais anti-traction", "Rangement sous l'évier", "Organisateur de coffre", "Repose-poignet ergonomique", "Balance à bagages"] },
+const PICKS: { title: string; why: string; items: string[]; more: [string, string] }[] = [
+  { title: "Pour démarrer avec un petit budget", why: "Petits, légers et peu fragiles : l'échantillon coûte peu, l'envoi aussi, et une erreur de choix ne te ruine pas.", items: ["Patchs anti-boutons", "Pinces à cheveux", "Bavoirs en silicone", "Organisateur de câbles", "Pochette anti-RFID", "Bagues ajustables"], more: ["/classements/meilleurs-produits-a-vendre-petit-budget", "Le classement des produits pour petit budget"] },
+  { title: "Les plus faciles à montrer en vidéo", why: "Le résultat se voit en moins de cinq secondes : idéal pour TikTok, les Reels et les vidéos sans visage.", items: ["Lampe coucher de soleil", "Ruban LED musical", "Robot lave-vitres", "Brosse vapeur anti-poils", "Mini imprimante photo", "Hachoir électrique"], more: ["/classements/produits-faciles-a-vendre-en-video", "Le classement des produits faciles à filmer"] },
+  { title: "Les meilleures idées cadeaux", why: "Faciles à offrir, sans question de taille, avec un effet « waouh » à l'ouverture : parfaits pour Noël et les fêtes.", items: ["Veilleuse étoilée", "Mini projecteur", "Montre minimaliste", "Coussin de voyage", "Pistolet de massage", "Diffuseur effet flamme"], more: ["/idees-cadeaux", "Toutes les idées cadeaux, personne par personne"] },
+  { title: "Ceux qui règlent un problème précis", why: "Le client sait exactement pourquoi il en a besoin : la fiche produit est plus simple à écrire et l'achat plus rapide.", items: ["Fontaine à eau chat", "Harnais anti-traction", "Rangement sous l'évier", "Organisateur de coffre", "Repose-poignet ergonomique", "Balance à bagages"], more: ["/classements/meilleurs-produits-a-vendre-en-ligne", "Le classement général des produits à vendre"] },
 ];
 
 const WAYS: { title: string; text: string; href: string; link: string }[] = [
@@ -119,6 +119,7 @@ export default function IdeasIndex() {
                 <ul className="mt-3 space-y-1 text-[15px]">
                   {k.items.map((name) => <li key={name}><Link href={`/vendre/${productSlug(name)}`} className="text-accent hover:underline">{name}</Link></li>)}
                 </ul>
+                <p className="mt-3 text-[14px]"><Link href={k.more[0]} className="text-fg-muted underline-offset-2 hover:text-fg hover:underline">{k.more[1]} →</Link></p>
               </div>
             ))}
           </div>
