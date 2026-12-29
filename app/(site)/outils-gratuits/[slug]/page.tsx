@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { FreeTools } from "@/components/site/FreeTools";
 import { MarginCalculator } from "@/components/site/MarginCalculator";
+import { PriceCalculator } from "@/components/site/PriceCalculator";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 import { crumbLd } from "@/lib/seo/crumbs";
 
@@ -33,7 +34,7 @@ export default async function FreeToolPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Outils gratuits", "/outils-gratuits"], [t.h1, `/outils-gratuits/${t.slug}`]])) }} />
       <PageHero eyebrow="Outil gratuit · sans inscription" title={t.h1} subtitle={t.intro} />
       <Container className="max-w-[1050px]">
-        {t.tool === "margin" ? <MarginCalculator /> : <FreeTools only={t.tool} />}
+        {t.tool === "margin" ? <MarginCalculator /> : t.tool === "price" ? <PriceCalculator /> : <FreeTools only={t.tool} />}
 
         <div className="mt-6 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>

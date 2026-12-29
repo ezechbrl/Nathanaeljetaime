@@ -4973,6 +4973,18 @@
       "fixes": "Nouvel outil gratuit sans IA : calculateur de marge (marge par vente, taux de marque, taux de marge, coefficient, publicité maximum, ROAS minimum, option TVA 20 % avec renvoi vers service-public.fr), calcul fait dans le navigateur, testé sur téléphone et ordinateur sans erreur ; relié depuis 5 questions (marge, ROAS, seuil de rentabilité, prix, rentabilité), l'article sur le prix de vente en dropshipping et 5 mots du lexique ; description de la page des outils mise à jour.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:17",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 6,
+      "created": [
+        "/outils-gratuits/calculateur-prix-de-vente"
+      ],
+      "fixes": "Nouvel outil gratuit sans IA : calculateur de prix de vente (prix minimum pour garder une marge en euros ou un taux de marque, prix arrondi en ,90 vers le haut, marge et coefficient à ce prix, option TVA), testé sur téléphone et ordinateur (cas impossible géré) ; relié depuis le calculateur de marge, 2 questions sur le prix, l'article sur le prix de vente et le mot « Coefficient multiplicateur » ; fonctions de calcul partagées dans lib/calc-format.ts.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

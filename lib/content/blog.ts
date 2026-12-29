@@ -2082,6 +2082,7 @@ export const POSTS: BlogPost[] = [
     updated: "2026-12-03",
     links: [
       { href: "/outils-gratuits/calculateur-de-marge", label: "Calculateur de marge gratuit" },
+      { href: "/outils-gratuits/calculateur-prix-de-vente", label: "Calculateur de prix de vente gratuit" },
       { href: "/questions/comment-calculer-sa-marge-sur-un-produit", label: "Comment calculer sa marge sur un produit" },
       { href: "/questions/comment-fixer-un-prix-a-partir-de-la-marge-voulue", label: "Fixer un prix à partir de la marge voulue" },
       { href: "/questions/doit-on-facturer-la-tva-quand-on-vend-en-micro-entreprise", label: "TVA et micro-entreprise" },

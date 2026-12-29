@@ -3,6 +3,7 @@
 import { Calculator, RotateCcw } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/cn";
+import { eur, fr, num, pct } from "@/lib/calc-format";
 
 // Calculateur de marge (outil gratuit) : tout se calcule dans le navigateur, rien n'est envoyé ni enregistré.
 type Key = "price" | "cost" | "shipping" | "feePct" | "feeFixed" | "ads";
@@ -19,13 +20,6 @@ const FIELDS: { key: Key; label: string; hint?: string; suffix: string }[] = [
 // Chiffres d'exemple, à remplacer par les tiens.
 const EXAMPLE: Record<Key, string> = { price: "29,90", cost: "8,50", shipping: "3,20", feePct: "2", feeFixed: "0,25", ads: "6" };
 
-const num = (v: string) => {
-  const n = Number.parseFloat(v.replace(/\s/g, "").replace(",", "."));
-  return Number.isFinite(n) && n > 0 ? n : 0;
-};
-const fr = (n: number, digits = 2) => n.toLocaleString("fr-FR", { minimumFractionDigits: digits, maximumFractionDigits: digits });
-const eur = (n: number) => `${fr(n)} €`;
-const pct = (n: number) => `${fr(n, 1)} %`;
 
 export function MarginCalculator() {
   const [v, setV] = useState<Record<Key, string>>(EXAMPLE);
