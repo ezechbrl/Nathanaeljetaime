@@ -5,8 +5,17 @@ import { PageHero } from "@/components/site/PageHero";
 import { ALL_RANKINGS as RANKINGS } from "@/lib/content/rankings";
 import { hubLd } from "@/lib/seo/hub";
 import { FaqSection } from "@/components/site/Faq";
+import { DataTable, type TableData } from "@/components/site/DataTable";
 
 export const metadata: Metadata = { title: "Classements : les meilleurs produits et boutiques à lancer", description: "Nos tier lists des meilleurs produits à vendre (débutant, saisons, fêtes, univers) et des meilleures boutiques à lancer, avec nos critères.", alternates: { canonical: "/classements" } };
+
+// Les produits classés S de chaque classement, en un tableau (lisible par Google et les assistants IA).
+const shortLabel = (h1: string) => h1.replace(/ \(tier list[^)]*\)$/, "").replace(/^Les meilleurs produits /, "Produits ").replace(/^Les meilleures boutiques en ligne /, "Boutiques ").replace(/^Les produits les plus /, "Produits les plus ");
+const S_TABLE: TableData = {
+  caption: "Ce qui est classé S (à lancer en priorité) dans chaque classement",
+  head: ["Classement", "Classés S"],
+  rows: RANKINGS.map((r) => [shortLabel(r.h1), r.items.filter((i) => i.tier === "S").map((i) => i.name).join(", ")]),
+};
 
 // Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
 const HUB_FAQ = [
@@ -24,6 +33,7 @@ export default function RankingsIndex() {
         <div className="grid gap-3 sm:grid-cols-2">
           {RANKINGS.map((r) => <Link key={r.slug} href={`/classements/${r.slug}`} className="surface rounded-card p-5 hover:text-accent"><p className="font-semibold">{r.h1}</p><p className="mt-1 text-sm text-fg-muted">{r.items.length} éléments classés S, A, B, C</p></Link>)}
         </div>
+        <DataTable table={S_TABLE} />
       </Container>
       <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
