@@ -8,15 +8,15 @@ import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = {
   title: "Outils gratuits pour créer ta boutique en ligne",
-  description: "Générateurs de nom, de slogan, de description et de FAQ, idées TikTok, légendes Instagram et calculateurs (marge, prix, ROAS, conversion), sans inscription.",
+  description: "Générateurs de nom, de slogan, de description et de FAQ, idées TikTok, légendes Instagram et calculateurs (marge, prix, remise, ROAS…), sans inscription.",
   alternates: { canonical: "/outils-gratuits" },
 };
 
 // Deux familles d'outils : les générateurs (IA) et les calculateurs (sans IA, calcul dans le navigateur).
-const CALCULATORS = new Set<string>(["margin", "price", "breakeven", "roas", "conversion"]);
+const CALCULATORS = new Set<string>(["margin", "price", "breakeven", "roas", "conversion", "discount"]);
 const GROUPS = [
   { title: "Les générateurs IA", text: "Nom, slogan, textes et idées de contenu, écrits par l'IA en quelques secondes et prêts à copier.", calc: false },
-  { title: "Les calculateurs pour vendeurs", text: "Marge, prix de vente, rentabilité, publicité et conversion : entre tes chiffres, le résultat s'affiche tout de suite.", calc: true },
+  { title: "Les calculateurs pour vendeurs", text: "Marge, prix de vente, remise, rentabilité, publicité et conversion : entre tes chiffres, le résultat s'affiche tout de suite.", calc: true },
 ];
 
 export default function FreeToolsHub() {

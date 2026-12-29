@@ -5020,6 +5020,18 @@
       "fixes": "Vitesse : titres animés mot par mot découpés dès le rendu serveur (animation CSS dès le premier affichage, plus de seconde animation au chargement du JavaScript sur les téléphones lents, moins de travail au démarrage) ; image de la démo de l'accueil en WebP (55 Ko au lieu de 88 Ko) chargée en priorité. Mesure Lighthouse : le plus grand élément s'affiche dès la première peinture ; les 4,4 s affichées viennent de la simulation qui compte tout le JavaScript.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:43",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 9,
+      "created": [
+        "/outils-gratuits/calculateur-de-remise"
+      ],
+      "fixes": "Nouvel outil gratuit sans IA : calculateur de remise (prix après remise ou pourcentage entre deux prix, marge pendant la promo, ventes en plus pour gagner autant, remise maximale avant de vendre à perte, TVA, badge arrondi vers le bas) ; testé sur téléphone et ordinateur ; relié depuis 4 questions, 3 mots du lexique (Prix barré, Code promo, Soldes) et le calculateur de marge.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
