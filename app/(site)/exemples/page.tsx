@@ -7,12 +7,14 @@ import { FinalCta } from "@/components/site/FinalCta";
 import { PageHero } from "@/components/site/PageHero";
 import { StoreFrame } from "@/components/site/StoreFrame";
 import { SHOWCASE } from "@/lib/content/showcase";
+import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = { title: "Exemples de boutiques Shopify créées avec l'IA", description: "De vraies boutiques Shopify créées par l'IA de Vigenia à partir de deux lignes : design, textes, photos et fiche produit, montrés tels quels.", alternates: { canonical: "/exemples" } };
 
 export default function ExamplesPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubLd("Exemples", "/exemples", metadata, SHOWCASE.map((x) => [x.name, `/exemples/${x.slug}`] as [string, string]))) }} />
       <PageHero eyebrow="Exemples" title={<>De vraies <span className="serif-accent">boutiques</span></>} subtitle="Des boutiques réellement créées avec Vigenia, avec de vrais produits. Clique pour voir le brief et ce que l'IA a construit." />
       <Container>
         <div className="grid gap-x-6 gap-y-14 md:grid-cols-2">

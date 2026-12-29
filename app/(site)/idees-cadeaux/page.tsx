@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { GIFT_GUIDES } from "@/lib/content/gift-guides";
+import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = {
   title: "Idées cadeaux : trouve le bon cadeau pour chaque personne",
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
 export default function GiftsIndex() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubLd("Idées cadeaux", "/idees-cadeaux", metadata, GIFT_GUIDES.map((g) => [`Idées cadeaux pour ${g.who}`, `/idees-cadeaux/${g.slug}`] as [string, string]))) }} />
       <PageHero eyebrow="Idées cadeaux" title="Trouve le bon cadeau" subtitle="Des sélections d'idées pour chaque personne et chaque budget." />
       <Container className="max-w-[1000px]">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

@@ -6,6 +6,7 @@ import { IDEA_PAGES } from "@/lib/content/product-ideas";
 import { NICHES } from "@/lib/niches";
 import { productSlug } from "@/lib/content/product-pages";
 import { KeyGuides } from "@/components/site/KeyGuides";
+import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = {
   title: "Idées de produits à vendre en ligne : 72 idées pour débuter",
@@ -72,6 +73,7 @@ const AVOID = [
 export default function IdeasIndex() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubLd("Idées de produits", "/idees-produits", metadata, IDEA_PAGES.map((p) => [p.h1, `/idees-produits/${p.slug}`] as [string, string]))) }} />
       <PageHero eyebrow="Quoi vendre en ligne ?" title="Idées de produits à vendre : 72 idées pour se lancer en ligne" subtitle="72 idées de produits, rangées en 12 univers. Pour chacun : à qui vendre, à quel prix, comment trouver tes clients et l'erreur à éviter." />
       <Container className="max-w-[1000px]">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

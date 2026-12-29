@@ -4803,6 +4803,16 @@
       "fixes": "Fichiers pour les IA : llms-full.txt contient maintenant les 24 classements (critères, produits par niveau S/A/B/C avec la raison, à savoir, questions) et les 13 pages d'idées par univers (à qui vendre, prix, clients, erreur à éviter) ; llms.txt liste aussi les pages par univers et les exemples de boutiques.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:33",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 9,
+      "created": [],
+      "fixes": "Pages d'accueil des rubriques (classements, idées cadeaux, questions, exemples, outils gratuits, blog, idées de produits) : données structurées CollectionPage avec la liste de leurs pages et fil d'Ariane. Lexique : ensemble de définitions (DefinedTermSet, 239 mots) relié aux pages des mots. Accueil : doublon WebSite retiré (déjà décrit une fois pour tout le site).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

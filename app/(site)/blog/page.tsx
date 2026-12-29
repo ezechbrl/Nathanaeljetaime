@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { PageHero } from "@/components/site/PageHero";
 import { POSTS } from "@/lib/content/blog";
 import { formatDate } from "@/lib/format";
+import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = { title: "Blog e-commerce : guides pour lancer ta boutique en ligne", description: "Guides simples pour débutants : trouver quoi vendre, créer ta boutique Shopify, fixer tes prix, trouver un fournisseur et tes premiers clients.", alternates: { canonical: "/blog" } };
 
@@ -12,6 +13,7 @@ export default function BlogPage() {
   const [first, ...rest] = POSTS;
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubLd("Blog", "/blog", metadata, POSTS.map((p) => [p.title, `/blog/${p.slug}`] as [string, string]))) }} />
       <PageHero eyebrow="Blog" title={<>Vendre sur Shopify, <span className="serif-accent">concrètement</span></>} subtitle="Des guides courts et actionnables, sans jargon.">
         <a href="/classements/meilleurs-produits-a-vendre-noel" className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-black/20 px-4 py-2 text-sm hover:border-white/35">🎄 Tier list : les meilleurs produits à vendre pour Noël →</a>
       </PageHero>

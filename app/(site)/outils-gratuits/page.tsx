@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
+import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = {
   title: "Outils gratuits pour créer ta boutique en ligne",
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 export default function FreeToolsHub() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubLd("Outils gratuits", "/outils-gratuits", metadata, FREE_TOOL_PAGES.map((t) => [t.h1, `/outils-gratuits/${t.slug}`] as [string, string]))) }} />
       <PageHero eyebrow="Outils gratuits" title={<>Des outils IA <span className="serif-accent">gratuits</span> pour ta boutique</>} subtitle="Sans inscription, sans carte bancaire. Un résultat en quelques secondes, prêt à copier." />
       <Container className="max-w-[1050px]">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

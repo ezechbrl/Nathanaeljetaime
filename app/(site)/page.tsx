@@ -20,9 +20,9 @@ export const revalidate = 600;
 export default function HomePage() {
   return (
     <>
-      {/* Données structurées pour Google : le site et le logiciel, avec les vrais prix (aucune note inventée). */}
+      {/* Données structurées pour Google : le logiciel, avec les vrais prix (aucune note inventée), et la FAQ.
+          Le site (WebSite) et l'organisation sont déjà décrits dans app/layout.tsx, une seule fois pour tout le site. */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
-        { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://vigenia.com/#site", name: "Vigenia", url: "https://vigenia.com", inLanguage: "fr-FR" },
         appLd("Vigenia crée ta boutique Shopify avec l'IA en 3 minutes : nom, design, textes, photos et fiche produit."),
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HOME_FAQ.slice(0, 5).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       ]) }} />
