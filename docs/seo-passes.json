@@ -5529,6 +5529,20 @@
       "fixes": "Diagnostic : un moteur utilisé par des assistants IA (index de type Brave) ne connaissait que 4 pages du site (lexique Shopify, moyen de paiement, un article, une question), sans l'accueil ni les tarifs ; il ne trouvait donc pas les prix. Correction : ligne discrète sous le slogan du pied de page, sur toutes les pages : « Aperçu gratuit · Ma boutique 39 € une fois · Starter 29 €/mois · Pro 59 €/mois · À vie 150 € une fois. Abonnement Shopify non compris. » (tirée de lib/content/pricing.ts). Vérifié mobile et ordinateur, 0 erreur. À faire par Ezechiel : soumettre vigenia.com sur search.brave.com/submit-url.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 11:32",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "Flux RSS du blog"
+      },
+      "reinforced_count": 38,
+      "created": [
+        "/rss.xml"
+      ],
+      "fixes": "Nouveau flux RSS 2.0 /rss.xml (38 articles du blog, titres, descriptions, catégories, dates), lien rel=alternate dans l'en-tête de toutes les pages pour la découverte automatique. XML validé. Utilisable comme plan du site dans Bing Webmaster Tools et Google Search Console.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

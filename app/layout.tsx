@@ -47,6 +47,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="impact-site-verification" value="c74c98d0-75c9-4b7f-ba43-fd910cf5cbb8" content="c74c98d0-75c9-4b7f-ba43-fd910cf5cbb8" />
         {/* Icône à l'adresse simple, sans « ?… » : c'est celle que Bing lit pour le logo à côté du résultat. */}
         <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+        {/* Flux RSS du blog, repéré automatiquement par les lecteurs de flux et les moteurs. */}
+        <link rel="alternate" type="application/rss+xml" title="Le blog de Vigenia" href="https://vigenia.com/rss.xml" />
         {/* Fiche « organisation » pour Google et Bing : nom, site et logo affichés dans les résultats. */}
         <script
           type="application/ld+json"
