@@ -4759,6 +4759,16 @@
       "fixes": "Maillage interne des fiches produits : le bloc « D'autres idées » montre 2 idées phares de l'univers puis les fiches voisines (en boucle) au lieu des 6 mêmes produits partout. Avant : 610 fiches ne recevaient aucun lien depuis les autres fiches ; après : 682/682 en reçoivent (4 au minimum).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:17",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 36,
+      "created": [],
+      "fixes": "Lexique : 22 définitions peu reliées (dont 4 sans aucun lien entrant : Fulfillment, Merchandising, Audience similaire, API) ajoutées aux « mots proches » de 36 définitions voisines ; chaque définition reçoit maintenant au moins 2 liens depuis d'autres pages.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
