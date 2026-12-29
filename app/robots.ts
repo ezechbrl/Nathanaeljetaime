@@ -13,7 +13,8 @@ export default function robots(): MetadataRoute.Robots {
       // Robots des moteurs et assistants IA (ChatGPT, Claude, Perplexity, Gemini, Copilot, Apple/Siri, Meta AI, Alexa, Mistral) : bienvenus sur les pages publiques.
       { userAgent: AI_BOTS, allow: ["/", "/llms.txt", "/llms-full.txt"], disallow: PRIVATE },
     ],
-    sitemap: `${base}/sitemap.xml`,
+    // Le flux RSS du blog est aussi un plan du site valable pour Google et Bing.
+    sitemap: [`${base}/sitemap.xml`, `${base}/rss.xml`],
     host: base,
   };
 }
