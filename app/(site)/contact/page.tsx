@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { ContactForm } from "@/components/site/ContactForm";
 import { PageHero } from "@/components/site/PageHero";
 import { site } from "@/lib/site";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = { title: { absolute: "Contacter Vigenia : une question sur ta boutique Shopify ?" }, alternates: { canonical: "/contact" }, description: "Une question sur Vigenia, sur la création de ta boutique Shopify ou sur un partenariat ? Écris-nous par e-mail, on te répond sous 24 h ouvrées." };
 
@@ -18,6 +19,7 @@ export default function ContactPage() {
   ];
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Contact", "/contact"]])) }} />
       <PageHero eyebrow="Contact" title={<>Parlons de ta <span className="serif-accent">boutique</span></>} subtitle="Une question sur le produit, ta boutique ou un partenariat ? On répond sous 24 h ouvrées." />
       <Container className="grid max-w-[1050px] gap-8 lg:grid-cols-[0.8fr_1.4fr]">
         <div className="space-y-3">

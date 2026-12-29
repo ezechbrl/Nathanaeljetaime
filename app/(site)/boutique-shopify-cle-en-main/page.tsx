@@ -10,6 +10,7 @@ import { NumberedList } from "@/components/site/NumberedList";
 import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = {
   title: { absolute: "Boutique Shopify clé en main : prix et que choisir · Vigenia" },
@@ -75,6 +76,7 @@ const COMPARE = [
 export default function TurnkeyPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Boutique Shopify clé en main", "/boutique-shopify-cle-en-main"]])) }} />
       <PageHero eyebrow="Boutique prête à vendre" title={<>Boutique Shopify clé en main, <span className="serif-accent">prête à vendre</span> en 3 minutes</>} subtitle="Stratégie, textes, visuels, pages et SEO : ce qui prend trois semaines à la main est prêt en quelques minutes, à importer dans ta boutique Shopify.">
         <PromptBox />
       </PageHero>

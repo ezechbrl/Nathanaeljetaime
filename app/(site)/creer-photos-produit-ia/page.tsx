@@ -10,6 +10,7 @@ import { NumberedList } from "@/components/site/NumberedList";
 import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 // Page outil pour les recherches « photos produit IA » et « shooting produit IA ».
 // La méthode générale (tous outils, version gratuite) reste sur /questions/comment-faire-des-photos-produit-avec-l-ia.
@@ -49,6 +50,7 @@ const FAQ = [
 export default function ProductPhotosAiPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Photos produit IA", "/creer-photos-produit-ia"]])) }} />
       <PageHero eyebrow="Photos produit IA" title={<>Un shooting produit par l&apos;IA, à partir <span className="serif-accent">de la vraie photo</span></>} subtitle="Colle le lien de ton produit : l'IA nettoie la photo du fournisseur, puis crée les fonds blancs, les détails et les mises en situation de ta boutique.">
         <PromptBox />
       </PageHero>

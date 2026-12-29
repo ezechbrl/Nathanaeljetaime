@@ -6,6 +6,7 @@ import { FinalCta } from "@/components/site/FinalCta";
 import { PageHero } from "@/components/site/PageHero";
 import { FOUNDERS } from "@/lib/content/team";
 import { site } from "@/lib/site";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = { title: { absolute: `Notre histoire : pourquoi et comment on construit ${site.name}` }, alternates: { canonical: "/fondateurs" }, description: `Pourquoi on construit ${site.name}, nos principes (la vente avant le design, jamais de faux avis ni de faux chiffres) et notre façon de travailler.` };
 
@@ -19,6 +20,7 @@ const PRINCIPLES = [
 export default function StoryPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Notre histoire", "/fondateurs"]])) }} />
       <PageHero eyebrow="Notre histoire" title={<>On construit l'outil qu'on aurait <span className="serif-accent">voulu</span> avoir</>} />
       <Container className="max-w-[760px]">
         <div className="space-y-6 text-[18px] leading-[1.75] text-fg-muted">

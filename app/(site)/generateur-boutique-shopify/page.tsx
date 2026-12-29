@@ -10,6 +10,7 @@ import { NumberedList } from "@/components/site/NumberedList";
 import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 // Page outil pour les recherches « générateur boutique shopify » et « générateur de boutique e-commerce ».
 // Le guide pour choisir un générateur reste sur /blog/generateur-boutique-shopify-ia (autre intention).
@@ -58,6 +59,7 @@ const FAQ = [
 export default function ShopifyStoreGeneratorPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Générateur de boutique Shopify", "/generateur-boutique-shopify"]])) }} />
       <PageHero eyebrow="Générateur de boutique Shopify" title={<>Le générateur de boutique Shopify qui part <span className="serif-accent">de ton produit</span></>} subtitle="Colle un lien ou décris ton idée : l'IA génère une boutique Shopify complète, que tu vois gratuitement avant de décider.">
         <PromptBox />
       </PageHero>

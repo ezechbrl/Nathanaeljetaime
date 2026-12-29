@@ -10,6 +10,7 @@ import { NumberedList } from "@/components/site/NumberedList";
 import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 // Page outil pour les recherches « générateur de fiche produit » et « générateur fiche produit IA ».
 // La méthode pour écrire soi-même reste sur /blog/fiche-produit-qui-convertit et /questions/comment-ecrire-une-fiche-produit-avec-l-ia.
@@ -49,6 +50,7 @@ const FAQ = [
 export default function ProductPageGeneratorPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Générateur de fiche produit", "/generateur-fiche-produit"]])) }} />
       <PageHero eyebrow="Générateur de fiche produit" title={<>Le générateur de fiche produit IA qui part <span className="serif-accent">de ton lien produit</span></>} subtitle="Colle le lien de ton produit : l'IA rédige la fiche complète, avec photos, lots et FAQ, et l'installe sur Shopify avec ta boutique.">
         <PromptBox />
       </PageHero>

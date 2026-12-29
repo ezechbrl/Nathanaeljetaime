@@ -5,6 +5,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { DemoVideos } from "@/components/site/DemoVideos";
 import { PageHero } from "@/components/site/PageHero";
 import { FinalCta } from "@/components/site/FinalCta";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = { title: { absolute: "Démo vidéo : une boutique Shopify créée par l'IA · Vigenia" }, alternates: { canonical: "/demo" }, description: "La vraie app Vigenia filmée du début à la fin : un brief de deux lignes devient une boutique Shopify complète, avec textes, photos, design et fiche produit." };
 
@@ -18,6 +19,7 @@ const TIMELINE = [
 export default function DemoPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Démo vidéo", "/demo"]])) }} />
       <PageHero eyebrow="Comment ça marche" title={<>De ta phrase à ta boutique, <span className="serif-accent">écran par écran</span>.</>} subtitle="La vraie application, filmée du début à la fin : voici ce qui se passe quand tu cliques sur « Générer »." />
       <Container>
         <Reveal><DemoVideos /></Reveal>

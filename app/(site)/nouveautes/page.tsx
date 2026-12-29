@@ -4,6 +4,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { PageHero } from "@/components/site/PageHero";
 import { CHANGELOG } from "@/lib/content/changelog";
 import { cn } from "@/lib/cn";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = { title: { absolute: "Nouveautés Vigenia : ce qui sort et ce qui arrive bientôt" }, alternates: { canonical: "/nouveautes" }, description: "La feuille de route de Vigenia : ce qui est déjà disponible pour créer ta boutique Shopify avec l'IA, ce qu'on construit en ce moment et ce qui arrive ensuite." };
 
@@ -16,6 +17,7 @@ const STYLE = {
 export default function ChangelogPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Nouveautés", "/nouveautes"]])) }} />
       <PageHero eyebrow="Feuille de route" title={<>Ce qui sort, ce qui <span className="serif-accent">arrive</span></>} subtitle="Le produit évolue chaque semaine. Voici où on en est." />
       <Container className="max-w-[820px]">
         <ol className="relative border-l border-white/[0.08] pl-8">

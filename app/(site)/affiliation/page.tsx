@@ -8,6 +8,7 @@ import { NumberedList } from "@/components/site/NumberedList";
 import { PageHero } from "@/components/site/PageHero";
 import { AFFILIATE } from "@/lib/content/affiliate";
 import { site } from "@/lib/site";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = { title: { absolute: `Programme d'affiliation Vigenia : ${AFFILIATE.rate * 100} % de commission récurrente` }, alternates: { canonical: "/affiliation" }, description: `${AFFILIATE.rate * 100} % de commission récurrente pendant ${AFFILIATE.months} mois sur chaque client que tu recommandes. Chaque inscription faite dans les ${AFFILIATE.cookieDays} jours via ton lien t'est attribuée.` };
 
@@ -21,6 +22,7 @@ const FAQ = [
 export default function AffiliatePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Affiliation", "/affiliation"]])) }} />
       <PageHero eyebrow="Devenir partenaire" title={<><span className="serif-accent">{AFFILIATE.rate * 100} %</span> sur chaque client que tu recommandes</>} subtitle={`Une commission récurrente pendant ${AFFILIATE.months} mois. Un lien, un tableau de bord, des paiements mensuels.`}>
         <ButtonLink href="/inscription?next=/app/affiliation" size="lg">Devenir affilié</ButtonLink>
       </PageHero>

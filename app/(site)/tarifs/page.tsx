@@ -9,6 +9,7 @@ import { PricingCards } from "@/components/site/Pricing";
 import { PhoneDemo } from "@/components/site/PhoneDemo";
 import { FounderTalkCta } from "@/components/site/FounderTalk";
 import { appLd, BRAND_SUMMARY } from "@/lib/seo/brand";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = { title: { absolute: "Vigenia : tarifs et aperçu gratuit de ta boutique Shopify IA" }, alternates: { canonical: "/tarifs" }, description: "Tarifs Vigenia : l'aperçu de ta boutique Shopify est gratuit. Ensuite, une boutique unique ou un abonnement sans engagement, au choix." };
 
@@ -36,6 +37,7 @@ const PRICING_FAQ = [
 export default function PricingPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Tarifs", "/tarifs"]])) }} />
       <PageHero eyebrow="Tarifs" title={<>Un prix <span className="serif-accent">clair</span>, sans engagement</>} subtitle="Commence gratuitement : tu vois l'aperçu de ta boutique avant de payer quoi que ce soit.">
         {/* Beaucoup arrivent directement ici et repartent : on leur montre d'abord l'aperçu gratuit. */}
         <div className="flex flex-col items-center gap-2">

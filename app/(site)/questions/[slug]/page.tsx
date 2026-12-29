@@ -46,7 +46,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
   ] };
   // Page et réponse courte repérables par les assistants vocaux et IA ; étapes en HowTo pour les questions « Comment… ».
   const url = `https://vigenia.com/questions/${slug}`;
-  const pageLd = { "@context": "https://schema.org", "@type": "WebPage", "@id": url, url, name: x.q, description: x.a, inLanguage: "fr-FR", isPartOf: { "@id": "https://vigenia.com/#site" }, publisher: { "@id": "https://vigenia.com/#org" }, speakable: { "@type": "SpeakableSpecification", cssSelector: [".reponse-courte"] } };
+  const pageLd = { "@context": "https://schema.org", "@type": "WebPage", "@id": url, url, name: x.q, description: x.a, inLanguage: "fr-FR", isPartOf: { "@id": "https://vigenia.com/#site" }, publisher: { "@id": "https://vigenia.com/#org" }, ...(x.updated && { dateModified: x.updated }), speakable: { "@type": "SpeakableSpecification", cssSelector: [".reponse-courte"] } };
   const howLd = x.steps && x.steps.length > 1 && /^Comment /.test(x.q)
     ? { "@context": "https://schema.org", "@type": "HowTo", name: x.q, description: x.a, inLanguage: "fr-FR", step: x.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s, text: s })) }
     : null;
@@ -59,6 +59,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
       <PageHero eyebrow={`Questions · ${x.cat}`} title={x.q} />
       <Container className="max-w-[760px]">
         <div className="reponse-courte rounded-[18px] border border-[#3dff9a]/30 bg-[#3dff9a]/[0.05] p-5 text-[17px] leading-relaxed"><b>La réponse : </b>{x.a}</div>
+        {x.updated && <p className="mt-3 text-[13px] text-fg-muted">Mis à jour le <time dateTime={x.updated}>{new Date(`${x.updated}T12:00:00Z`).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" })}</time></p>}
         {x.details && x.details.length > 0 && (
           <section className="mt-8 space-y-6 text-[16px] leading-relaxed text-fg-muted">
             {x.details.map((d) => (

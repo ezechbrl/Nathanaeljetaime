@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { FounderTalk } from "@/components/site/FounderTalk";
 import { PageHero } from "@/components/site/PageHero";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 export const metadata: Metadata = {
   title: { absolute: "Parler au créateur de Vigenia : une question avant de te lancer ?" },
@@ -20,6 +21,7 @@ const POINTS = [
 export default function FounderTalkPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Parler au créateur", "/parler-au-createur"]])) }} />
       <PageHero eyebrow="Parler au créateur" title={<><span className="whitespace-nowrap">Tu hésites ?</span> <span className="serif-accent">Parlons-en</span></>}
         subtitle="Le prix, ton idée de produit, ce que tu vas recevoir : pose-moi tes questions, je suis le créateur de Vigenia et je te réponds moi-même." />
       <Container className="grid max-w-[1050px] grid-cols-1 gap-8 lg:grid-cols-[0.8fr_1.4fr] [&>*]:min-w-0">

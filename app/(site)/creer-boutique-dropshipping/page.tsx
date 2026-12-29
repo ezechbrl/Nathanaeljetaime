@@ -10,6 +10,7 @@ import { NumberedList } from "@/components/site/NumberedList";
 import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
+import { crumbLd } from "@/lib/seo/crumbs";
 
 // Page outil pour « créer une boutique dropshipping » et « créer une boutique dropshipping shopify ».
 // Le plan de lancement complet (semaine par semaine) reste sur /blog/lancer-boutique-dropshipping-debutant.
@@ -53,6 +54,7 @@ const FAQ = [
 export default function DropshippingStorePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Créer une boutique dropshipping", "/creer-boutique-dropshipping"]])) }} />
       <PageHero eyebrow="Boutique dropshipping" title={<>Créer une boutique dropshipping Shopify <span className="serif-accent">à partir d&apos;un lien produit</span></>} subtitle="Colle le lien de ton produit chez le fournisseur : l'IA prépare une boutique pensée pour la vente sans stock, que tu vois gratuitement.">
         <PromptBox />
       </PageHero>
