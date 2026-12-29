@@ -9,10 +9,18 @@ import { StoreFrame } from "@/components/site/StoreFrame";
 import { SHOWCASE } from "@/lib/content/showcase";
 import { hubLd } from "@/lib/seo/hub";
 import { FaqSection } from "@/components/site/Faq";
+import { DataTable } from "@/components/site/DataTable";
 
 export const metadata: Metadata = { title: "Exemples de boutiques Shopify créées avec l'IA", description: "De vraies boutiques Shopify créées par l'IA de Vigenia à partir de deux lignes : design, textes, photos et fiche produit, montrés tels quels.", alternates: { canonical: "/exemples" } };
 
 // Questions fréquentes de la page (visibles, et en données structurées FAQPage pour Google et les assistants IA).
+// Les boutiques en tableau (tirées de SHOWCASE) : un résumé lisible par Google et les assistants IA.
+const STORES_TABLE = {
+  caption: `Les ${SHOWCASE.length} boutiques en un coup d'œil`,
+  head: ["Boutique", "Univers", "Produit vendu"],
+  rows: SHOWCASE.map((s) => [s.name, s.category, s.product]),
+};
+
 const HUB_FAQ = [
   { q: "Ces boutiques ont-elles vraiment été créées avec Vigenia ?", a: "Oui : ce sont de vraies boutiques générées par Vigenia, avec leurs photos et leurs textes d'origine. Seule leur présentation sur cette page reprend les couleurs de chaque marque." },
   { q: "Puis-je obtenir une boutique dans le même style ?", a: "Tu choisis l'ambiance au moment de la création, et l'IA adapte le design, les couleurs et le ton à ton produit. Chaque boutique reste unique, car elle est construite autour de ton produit et de ton public." },
@@ -44,6 +52,7 @@ export default function ExamplesPage() {
             </Reveal>
           ))}
         </div>
+        <div className="mx-auto mt-16 max-w-[860px]"><DataTable table={STORES_TABLE} /></div>
       </Container>
       <FaqSection title="Questions fréquentes" items={HUB_FAQ} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />

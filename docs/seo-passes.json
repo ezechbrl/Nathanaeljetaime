@@ -5469,6 +5469,18 @@
       "fixes": "Les 2 vidéos de démo (enregistrées le 8 déc., aussi lues sur l'accueil) montraient l'ancienne offre « 39 € au lieu de 49 € » avec compte à rebours et « 49 € barré · encore 47 h 11 min » : zones effacées (fond reconstruit, mp4 + webm + aperçu demo-link.jpg), le reste intact. FAQ /demo corrigée (plus de « 4 min 30 dans la vidéo », vidéos signalées comme accélérées). VideoObject pour la vidéo visible par défaut.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 05:34",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO page /exemples"
+      },
+      "reinforced_count": 2,
+      "created": [],
+      "fixes": "Tableau « Les 12 boutiques en un coup d'œil » (boutique, univers, produit vendu) tiré de SHOWCASE sur /exemples ; lastmod /demo au 2026-12-29 (vidéos corrigées).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
