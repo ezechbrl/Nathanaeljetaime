@@ -410,7 +410,7 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
           </div>
         )}
         {eta && <Eta min={Math.min(eta.min, eta.max)} max={eta.max} accent={accent} primary={primary} background={background} anim={animate} />}
-        <button type="button" onClick={(e) => {
+        <button type="button" data-sp-add onClick={(e) => {
           const b = bundles[bundle];
           setCart({ qty: b?.quantity ?? 1, unit: b ? price * (1 - b.discountPercent / 100) : price, label: b ? b.label : prod.title });
           setAdded(true); setTimeout(() => setAdded(false), 1600);

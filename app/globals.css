@@ -107,6 +107,7 @@
 @keyframes swipe-nope { 0% { transform: scale(.2) rotate(0); opacity: 0; } 30% { transform: scale(1.1) rotate(-8deg); opacity: 1; } 45% { transform: scale(1) rotate(8deg); } 60% { transform: scale(1) rotate(-6deg) translateX(0); opacity: 1; } 100% { transform: scale(.8) rotate(-25deg) translateX(-220px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { [class*="swipe-heart"], [class*="swipe-float"], [class*="swipe-nope"] { animation: none !important; opacity: 0 !important; } }
 @keyframes cta-glow { 0%, 100% { box-shadow: 0 0 0 0 rgb(61 255 154 / 0); } 50% { box-shadow: 0 0 0 2px rgb(61 255 154 / 0.55), 0 0 22px -4px rgb(61 255 154 / 0.45); } }
+@keyframes demo-pick { from { opacity: 0; transform: translate(60px, -60px) rotate(25deg); } 60% { opacity: 1; } to { opacity: 1; transform: none; } }
 @keyframes quiz-glow { 0%, 100% { opacity: .55; transform: scale(.98); } 50% { opacity: 1; transform: scale(1.02); } }
 /* Titres mot par mot (voir splitWords dans Reveal.tsx) : mots découpés au rendu, animation CSS dès le premier affichage. */
 @keyframes words-in { from { transform: translateY(110%); } to { transform: none; } }
