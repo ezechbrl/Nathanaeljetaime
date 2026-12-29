@@ -7,7 +7,7 @@ import { hubLd } from "@/lib/seo/hub";
 
 export const metadata: Metadata = {
   title: "Idées cadeaux : trouve le bon cadeau pour chaque personne",
-  description: "Idées cadeaux pour maman, papa, ado, couple, collègue, Saint-Valentin, amoureux des animaux, naissance et petits budgets, avec un conseil pour chacun.",
+  description: "Idées cadeaux pour homme, femme, maman, papa, ado, couple, 18 ans, retraite, Saint-Valentin ou naissance, avec un conseil et des produits pour chaque idée.",
   alternates: { canonical: "/idees-cadeaux" },
 };
 
