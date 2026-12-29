@@ -4779,6 +4779,20 @@
       "fixes": "Quiz (/quiz) rendu dès le serveur : avant, la page arrivait vide sans JavaScript (rien à lire pour les robots des IA et Bing) ; maintenant le titre, la question et les univers sont dans la page, avec la bonne 1re question si une idée est déjà donnée. Testé dans un navigateur (mobile et ordinateur) : aucune erreur, on peut choisir et continuer. Titre du classement de janvier raccourci (75 → 56 caractères), description de /parler-au-createur ramenée à 159 caractères, URL canonique ajoutée sur les 5 pages légales.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:29",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 5,
+      "created": [
+        "/classements/meilleurs-produits-a-vendre-paques",
+        "/classements/meilleurs-produits-a-vendre-halloween",
+        "/classements/meilleurs-produits-a-vendre-black-friday"
+      ],
+      "fixes": "3 classements de saison 2027 avec dates vérifiées (Pâques dimanche 28 mars, lundi 29 férié ; Halloween dimanche 31 octobre ; Black Friday vendredi 26 novembre, Cyber Monday 29) : 14 à 15 produits chacun, critères, 3 questions fréquentes, pièges honnêtes (aliments, licences, cosmétiques, prix de référence des réductions sur 30 jours). 5 questions de saison reliées à ces classements.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
