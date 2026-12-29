@@ -26,7 +26,7 @@ export async function sendOfferReminders() {
     // il reste valable de 12 h à 23 h après l'inscription, la tâche repasse chaque heure.
     const parisHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "numeric", hourCycle: "h23" }).format(new Date(now))) // « fr-FR » donnait « 05 h » (pas un nombre) : les mails partaient la nuit;
     if (r.key === "offer-reminder" && (parisHour >= 22 || parisHour < 8)) continue;
-    const due = must(await db().from("users").select("id, email, first_name, created_at").eq("plan", "free")
+    const due = must(await db().from("users").select("id, email, first_name, created_at").eq("plan", "free").or("emails_off.is.null,emails_off.eq.false")
       .lte("created_at", new Date(now - r.after * 3_600_000).toISOString()).gt("created_at", new Date(now - until * 3_600_000).toISOString())) as { id: string; email: string; first_name: string; created_at: string }[];
     for (const u of due) {
       const { error: dup } = await db().from("webhook_events").insert({ id: `${r.key}:${u.id}` });

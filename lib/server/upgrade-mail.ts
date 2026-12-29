@@ -20,14 +20,14 @@ export async function sendUpgradeOffers() {
   if (!stores.length) return 0;
   const ids = [...new Set(stores.map((s) => s.user_id))];
   const [users, subs] = await Promise.all([
-    db().from("users").select("id, email, first_name, lifetime_since, single_store_id").in("id", ids),
+    db().from("users").select("id, email, first_name, lifetime_since, single_store_id, emails_off").in("id", ids),
     db().from("subscriptions").select("user_id, plan, status").in("user_id", ids),
   ]).then((rs) => rs.map((r) => must(r) as Record<string, any>[]));
   const subscribed = new Set(subs.filter((s) => s.plan !== "free" && s.status !== "canceled").map((s) => s.user_id));
   let sent = 0;
   for (const u of users) {
     const email = String(u.email ?? "");
-    if (!email || subscribed.has(u.id) || u.lifetime_since || isOwnerEmail(email) || TEST.test(email) || /@shopify\.com$/i.test(email)) continue;
+    if (!email || u.emails_off || subscribed.has(u.id) || u.lifetime_since || isOwnerEmail(email) || TEST.test(email) || /@shopify\.com$/i.test(email)) continue;
     const store = stores.find((s) => s.id === u.single_store_id) ?? stores.find((s) => s.user_id === u.id)!;
     const { error: dup } = await db().from("webhook_events").insert({ id: `upgrade-mail:${u.id}` });
     if (dup) continue;

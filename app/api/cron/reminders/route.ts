@@ -23,7 +23,7 @@ export async function GET(req: Request) {
   const followups = await sendHesitationFollowups().catch((e) => { console.warn("Relance hésitation", (e as Error).message); return -1; });
   // Acheteurs « Ma boutique » au 5e jour : Starter avec le premier mois offert.
   const upgrades = await sendUpgradeOffers().catch((e) => { console.warn("Offre jour 5", (e as Error).message); return -1; });
-  // Relance unique « ta boutique est prête » aux aperçus non payés (demandée le 28 déc.), par petits groupes.
+  // Relances des aperçus non payés (28 et 29 déc.) : 3 mails au plus par personne, 90 par jour au plus, jamais la nuit.
   const relance = await sendPreviewRelance().catch((e) => { console.warn("Relance aperçus", (e as Error).message); return -1; });
   // État des mails envoyés (délivré, ouvert, cliqué) relu chez Resend.
   const emails = await refreshEmailEvents().catch((e) => { console.warn("Suivi des mails", (e as Error).message); return -1; });
