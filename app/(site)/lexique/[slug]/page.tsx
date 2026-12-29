@@ -10,6 +10,7 @@ import { questionSlug } from "@/lib/content/questions";
 import { questionsForTerm } from "@/lib/content/related";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 const find = (slug: string) => GLOSSARY.find((t) => termSlug(t.term) === slug);
 
@@ -61,6 +62,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
             ))}
           </section>
         )}
+        {t.table && <DataTable table={t.table} />}
         {t.faq && t.faq.length > 0 && (
           <section className="mt-12">
             <h2 className="text-2xl tracking-tight">Questions fréquentes</h2>

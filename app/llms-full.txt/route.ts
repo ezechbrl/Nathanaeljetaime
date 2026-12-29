@@ -38,7 +38,7 @@ export function GET() {
     const tables = p.sections.flatMap((x) => (x.table ? ["", mdTable(x.table)] : []));
     return [`### ${p.title}`, `Source : ${B}/blog/${p.slug}`, "", p.excerpt, ...tables, ...(faq.length ? ["", ...faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n");
   }).join("\n\n");
-  const lex = GLOSSARY.map((t) => [`### ${t.term}`, `Source : ${B}/lexique/${termSlug(t.term)}`, "", t.def, ...(t.faq?.length ? ["", "Questions associées :", ...t.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
+  const lex = GLOSSARY.map((t) => [`### ${t.term}`, `Source : ${B}/lexique/${termSlug(t.term)}`, "", t.def, ...(t.table ? ["", mdTable(t.table)] : []), ...(t.faq?.length ? ["", "Questions associées :", ...t.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
   const gifts = GIFT_GUIDES.map((g) => [`### Idées cadeaux pour ${g.who}`, `Source : ${B}/idees-cadeaux/${g.slug}`, "", g.intro, "", "Idées :", ...g.picks.map((name) => `- ${name} : ${B}/vendre/${productSlug(name)}`), "", `Conseil : ${g.tip}`, ...(g.faq?.length ? ["", "Questions associées :", ...g.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
   // Fiches produits : description courte (celle du produit, ou celle de son univers pour les produits du quiz) et textes propres au produit.
   const nicheBrief = new Map<string, string>(NICHES.flatMap((n) => n.products.map(([name, brief]) => [name, brief] as [string, string])));

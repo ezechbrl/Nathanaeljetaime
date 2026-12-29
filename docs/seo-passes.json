@@ -5421,6 +5421,18 @@
       "fixes": "lastmod au 2026-12-29 pour /tarifs, les 5 pages d'atterrissage et les 12 outils gratuits, modifiés aujourd'hui (tableaux).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 05:04",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO lexique : mots les plus recherchés"
+      },
+      "reinforced_count": 19,
+      "created": [],
+      "fixes": "Champ table dans le lexique, affiché après le guide et repris dans llms-full.txt. 19 mots : thème Shopify (où cliquer), coefficient, prix de revient, prix psychologique, longue traîne, GEO (SEO/AEO/GEO), données structurées, session, remise automatique, taux d'ouverture, section, domaine myshopify, zone d'expédition, veille, avoir, ancre de lien, taux d'ajout au panier, validation de produit, pop-up. Exemples marqués fictifs ; 0 doublon.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
