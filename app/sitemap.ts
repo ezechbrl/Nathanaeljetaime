@@ -15,7 +15,7 @@ const base = (process.env.NEXT_PUBLIC_APP_URL ?? "https://vigenia.com").replace(
 
 // Date de la dernière vraie mise à jour du texte de chaque section (balise lastmod lue par Google et Bing).
 // À changer seulement quand le contenu des pages de la section change vraiment, jamais pour un simple déploiement.
-const UPDATED = { vendre: "2026-12-28", lexique: "2026-12-28", cadeaux: "2026-12-28", questions: "2026-12-28", classements: "2026-12-29" };
+const UPDATED = { vendre: "2026-12-29", lexique: "2026-12-28", cadeaux: "2026-12-29", questions: "2026-12-28", classements: "2026-12-29" };
 
 // Plan du site lu par Google : toutes les pages publiques du site vitrine.
 export default function sitemap(): MetadataRoute.Sitemap {

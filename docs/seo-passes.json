@@ -4699,6 +4699,27 @@
       "fixes": "6 classements de saison 2027 (janvier et bonnes résolutions, Saint-Valentin du 14 février, fête des mères du 30 mai, fête des pères du 20 juin, été, rentrée), chacun avec raisons propres, critères, 3 questions fréquentes (FAQ structurée) et lien vers l'idée cadeau proche. Page classement : liste structurée avec lien vers chaque fiche produit, bouton final adapté hors Noël, « autres classements » en rotation pour relier tous les classements.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:06",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 682,
+      "created": [
+        "/idees-cadeaux/cadeau-saint-valentin-pour-elle",
+        "/idees-cadeaux/cadeau-saint-valentin-pour-lui",
+        "/idees-cadeaux/cadeau-pour-collegue",
+        "/idees-cadeaux/cadeau-pour-maitresse",
+        "/idees-cadeaux/cadeau-de-cremaillere",
+        "/idees-cadeaux/cadeau-pour-couple",
+        "/idees-cadeaux/cadeau-pour-lecteur",
+        "/idees-cadeaux/cadeau-pour-createur-de-contenu",
+        "/idees-cadeaux/cadeau-pour-frileux",
+        "/idees-cadeaux/cadeau-pour-cycliste"
+      ],
+      "fixes": "10 nouvelles idées cadeaux (8 produits reliés à leur fiche, 2 sections « Bien choisir », 3 questions fréquentes chacune). Pages produits : liens vers les classements et idées cadeaux qui contiennent le produit. Classement Saint-Valentin relié à l'idée cadeau Saint-Valentin. Dates lastmod mises à jour (pages produits, idées cadeaux).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

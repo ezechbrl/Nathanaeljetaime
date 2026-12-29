@@ -148,6 +148,7 @@ export const RANKINGS: Ranking[] = [
     ],
     note: "Pour un bijou gravé ou un objet personnalisé, compte le délai de fabrication en plus de la livraison et affiche une date limite de commande réaliste.",
     faq: [{ q: "Quand lancer sa boutique pour la Saint-Valentin ?", a: "Le plus tôt possible en janvier : il faut le temps de tester le produit, de publier des vidéos et de livrer avant le dimanche 14 février 2027. Pour un objet personnalisé, ajoute le délai de fabrication au délai de livraison." }, { q: "Quels produits de Saint-Valentin se vendent bien en ligne ?", a: "Les bijoux personnalisés, les cadeaux à porter à deux, les lampes avec photo et les petits coffrets. Ils sont légers, se montrent bien en vidéo et font un vrai cadeau sans coûter trop cher." }, { q: "Un produit personnalisé peut-il être retourné ?", a: "En France, un bien nettement personnalisé à la demande du client fait partie des exceptions au droit de rétractation. Préviens-le clairement avant l'achat ; la garantie légale de conformité s'applique toujours. Tout est expliqué sur le site service-public.fr, à lire avant de lancer ton offre." }],
+    gift: "cadeau-saint-valentin-pour-elle",
   },
   {
     slug: "meilleurs-produits-a-vendre-fete-des-meres",

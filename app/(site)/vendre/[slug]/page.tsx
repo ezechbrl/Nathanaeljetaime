@@ -7,6 +7,8 @@ import { PageHero } from "@/components/site/PageHero";
 import { IDEA_PAGES } from "@/lib/content/product-ideas";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
+import { GIFT_GUIDES } from "@/lib/content/gift-guides";
+import { ALL_RANKINGS } from "@/lib/content/rankings";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { NICHES } from "@/lib/niches";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
@@ -55,6 +57,9 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
   const quiz = `/quiz?${new URLSearchParams({ mode: "describe", brief })}`;
   // Public propre au produit quand il est écrit, sinon celui de son univers.
   const who = p.who ?? idea.buyers;
+  // Les idées cadeaux et les classements où figure ce produit (liens entre pages proches).
+  const inGifts = GIFT_GUIDES.filter((g) => g.picks.includes(p.name)).slice(0, 3);
+  const inRankings = ALL_RANKINGS.filter((r) => r.items.some((i) => i.product === p.name)).slice(0, 3);
   const faq = [
     { q: `Pourquoi vendre ce produit ?`, a: p.why },
     { q: "Quelle vidéo faire pour le montrer ?", a: p.video },
@@ -114,6 +119,8 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
             <Link href={`/idees-produits/${idea.slug}`} className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Toutes les idées {niche.label.toLowerCase()} →</Link>
             <Link href="/idees-produits" className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Plus de niches →</Link>
             <Link href="/classements" className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Nos tier lists →</Link>
+            {inRankings.map((r) => <Link key={r.slug} href={`/classements/${r.slug}`} className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">{r.h1} →</Link>)}
+            {inGifts.map((g) => <Link key={g.slug} href={`/idees-cadeaux/${g.slug}`} className="rounded-full bg-white/[0.06] px-4 py-2 font-medium hover:bg-white/[0.1]">Idées cadeaux pour {g.who} →</Link>)}
           </div>
           <Link href="/app/idees" className="mt-4 flex items-center gap-3 rounded-card border border-[#3dff9a]/25 bg-[#3dff9a]/[0.06] p-4 hover:border-[#3dff9a]/50">
             <span className="text-2xl" aria-hidden>🎄</span>
