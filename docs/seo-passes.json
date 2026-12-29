@@ -5229,6 +5229,18 @@
       "fixes": "6 tableaux sur 5 articles : droits sur les éléments d'un logo, premiers clients selon le produit, 8 idées de business comparées, idée selon le profil, où chercher des idées de produits, structure de la page À propos.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:12",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 6)"
+      },
+      "reinforced_count": 14,
+      "created": [],
+      "fixes": "14 tableaux : vendeur AliExpress, cycle d'une vente, fournisseur français ou lointain, démarrer sans argent, risques des produits de marque, canaux gratuits, douane et TVA selon la destination, documents pour les jouets, exemple de lots, Shopify Email ou outil spécialisé, repères de confiance, accord avec un créateur, automatisation, étude de marché. Dates du plan du site mises à jour pour Contact et Affiliation. 120 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
