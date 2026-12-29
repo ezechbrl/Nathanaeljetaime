@@ -1253,9 +1253,9 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "idee-business-en-ligne",
-    title: "Idée de business en ligne : 8 idées réalistes pour débuter en 2026 (et comment choisir)",
+    title: "Idée de business en ligne : 8 idées réalistes pour débuter en 2027 (et comment choisir)",
     excerpt: "Quelle idée de business en ligne choisir quand on débute ? 8 idées réalistes (boutique, dropshipping, créations, impression à la demande, produits numériques, seconde main, services, contenu), ce qu'elles demandent vraiment, un comparatif et une méthode pour choisir.",
-    seoTitle: "Idée de business en ligne : 8 idées réalistes",
+    seoTitle: "Idée de business en ligne 2027 : 8 idées réalistes",
     seoDescription: "8 idées de business en ligne réalistes pour débuter : boutique, produits numériques, services, contenu. Ce qu'il faut pour chacune et comment choisir.",
     category: "Guide",
     date: "2026-11-26",
@@ -1645,9 +1645,9 @@ export const POSTS: BlogPost[] = [
   },
   {
     slug: "quoi-vendre-en-ligne",
-    title: "Quoi vendre en ligne quand on débute ? La méthode simple pour trouver ton produit (2026)",
+    title: "Quoi vendre en ligne quand on débute ? La méthode simple pour trouver ton produit (2027)",
     excerpt: "Quoi vendre en ligne quand on débute ? Les critères d'un bon premier produit, ceux à éviter, des idées par univers, une méthode en 4 étapes pour te décider en une semaine et comment tester ton produit avant d'investir.",
-    seoTitle: "Quoi vendre en ligne ? Idées et méthode pour débuter",
+    seoTitle: "Quoi vendre en ligne en 2027 ? Idées pour débuter",
     seoDescription: "Quoi vendre en ligne quand on débute : idées par univers, vendre sans stock, fait main ou numérique, critères d'un bon produit, erreurs et test rapide.",
     category: "Guide",
     date: "2026-11-26",

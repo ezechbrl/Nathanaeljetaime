@@ -4942,6 +4942,25 @@
       "fixes": "8 idées cadeaux très recherchées (son copain, sa copine, sa sœur, son frère, sa belle-mère, future maman sans promesse santé, 30 ans, marraine avec la demande « veux-tu être ma marraine »), 54 au total ; la page des idées de produits relie ses 4 cartes « selon ta situation » aux classements petit budget, vidéo, général et aux idées cadeaux.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 02:03",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 2,
+      "created": [
+        "/idees-cadeaux/cadeau-pour-amoureux-des-plantes",
+        "/idees-cadeaux/cadeau-anniversaire-40-ans",
+        "/idees-cadeaux/cadeau-anniversaire-50-ans",
+        "/idees-cadeaux/cadeau-pour-parrain",
+        "/idees-cadeaux/cadeau-de-mariage",
+        "/idees-cadeaux/cadeau-pour-temoin",
+        "/idees-cadeaux/cadeau-pour-nounou",
+        "/idees-cadeaux/cadeau-de-remerciement"
+      ],
+      "fixes": "8 idées cadeaux (plantes, 40 ans, 50 ans, parrain, mariage avec rappel de la liste, témoin, nounou / assistante maternelle, remerciement), 62 au total ; 2 articles toujours valables passés en 2027 dans le titre (idée de business en ligne, quoi vendre en ligne), sans changer leurs adresses ; les articles de Noël 2026 et le prix Shopify 2026 restent datés 2026.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
