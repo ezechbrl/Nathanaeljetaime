@@ -4730,6 +4730,25 @@
       "fixes": "Fil d'Ariane structuré (BreadcrumbList) ajouté sur les fiches produits (Accueil › Idées de produits › univers › produit), le lexique, les idées cadeaux, les classements, les idées de produits, les outils gratuits et les exemples. 9 questions de saison reliées aux nouveaux classements et idées cadeaux, avec une date de mise à jour propre à chaque question dans le plan du site.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:13",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 0,
+      "created": [
+        "/idees-cadeaux/cadeau-pour-skieur",
+        "/idees-cadeaux/cadeau-pour-campeur",
+        "/idees-cadeaux/cadeau-pour-melomane",
+        "/idees-cadeaux/cadeau-pour-amateur-de-the",
+        "/idees-cadeaux/cadeau-detente-bien-etre",
+        "/idees-cadeaux/cadeau-pour-fan-de-deco",
+        "/idees-cadeaux/cadeau-pour-enfant",
+        "/idees-cadeaux/cadeau-premier-anniversaire-bebe"
+      ],
+      "fixes": "8 nouvelles idées cadeaux (ski, camping, musique, thé, détente sans promesse de soin, déco, enfant avec âge et normes jouets, premier anniversaire de bébé), chacune avec 8 produits reliés, 2 sections et 3 questions fréquentes.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
