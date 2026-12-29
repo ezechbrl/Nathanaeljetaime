@@ -5373,6 +5373,18 @@
       "fixes": "Tableau « Ce que tu paies, formule par formule » sur /tarifs, calculé depuis lib/content/pricing.ts : aperçu gratuit, Ma boutique 39 € une fois, Starter 29 €/mois, Pro 59 €/mois, À vie 150 € une fois, et l'abonnement Shopify payé à part (sans prix Shopify). Les IA peuvent citer les bons prix.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:53",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO llms-full.txt"
+      },
+      "reinforced_count": 12,
+      "created": [],
+      "fixes": "Nouvelle section « Outils gratuits » dans /llms-full.txt : les 12 outils avec leur intro, leur méthode (formules), leur tableau d'exemple en Markdown et leurs questions. Les assistants IA peuvent citer les calculateurs et leurs formules.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

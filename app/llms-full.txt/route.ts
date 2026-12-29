@@ -9,6 +9,7 @@ import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { NICHES } from "@/lib/niches";
 import { ALL_RANKINGS } from "@/lib/content/rankings";
 import { IDEA_PAGES } from "@/lib/content/product-ideas";
+import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 
 // /llms-full.txt : version longue de /llms.txt pour les assistants IA. Chaque page y figure avec sa réponse
 // directe, ses étapes, ses conseils et ses questions associées, pour qu'une IA puisse citer la bonne page sans tout parcourir.
@@ -53,6 +54,12 @@ export function GET() {
     ...(r.note ? ["", `À savoir : ${r.note}`] : []), ...(r.faq?.length ? ["", "Questions associées :", ...r.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
   const ideas = IDEA_PAGES.map((p) => [`### ${p.h1}`, `Source : ${B}/idees-produits/${p.slug}`, "", p.intro, `À qui les vendre : ${p.buyers}`, `À quel prix : ${p.price}`, `Où trouver des clients : ${p.channels}`, `Erreur à éviter : ${p.avoid}`].join("\n")).join("\n\n");
 
+  // Outils gratuits : à quoi sert chaque outil, sa méthode (formule ou conseils), son exemple en tableau et ses questions.
+  const tools = FREE_TOOL_PAGES.map((t) => [`### ${t.h1}`, `Source : ${B}/outils-gratuits/${t.slug}`, "", t.intro,
+    ...(t.guide?.length ? ["", ...t.guide.map((g) => `${g.h} : ${g.p}`)] : []),
+    ...(t.table ? ["", mdTable(t.table)] : []),
+    ...(t.faq.length ? ["", "Questions associées :", ...t.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
+
   const body = `# Vigenia — contenu complet
 
 > ${BRAND_SUMMARY} Prix : Ma boutique ${SINGLE.price} € une fois, ${plans}, À vie ${LIFETIME.price} € une fois. L'abonnement Shopify n'est pas inclus et aucun chiffre de ventes n'est garanti.
@@ -70,6 +77,10 @@ ${q}
 ## Guides
 
 ${blog}
+
+## Outils gratuits (sans inscription)
+
+${tools}
 
 ## Lexique
 
