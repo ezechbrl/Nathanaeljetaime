@@ -5301,6 +5301,18 @@
       "fixes": "16 tableaux : changement de thème, personnalisation du thème, import AliExpress, avis importés à garder, menus, page de remerciement, bouton WhatsApp, formats Instagram, boutique professionnelle, commande AliExpress pour un client, page contact, formulaire de contact, checklist d'ouverture, compte Shopify, vérification d'une boutique IA, ce qu'il faut pour créer une boutique. 199 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:35",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 12) + lisibilité mobile"
+      },
+      "reinforced_count": 15,
+      "created": [],
+      "fixes": "15 tableaux : débuter sur Shopify, champs d'une fiche produit, améliorer sa boutique, amélioration ou refonte, site e-commerce avec l'IA, semaine des premières ventes, formule des ventes (exemple fictif), TikTok Shop, devise, page À propos, mention Optimisé par Shopify, business jeune (mineur), grille produit gagnant, relier Vigenia à Shopify, marque à partir du dropshipping. Espaces insécables avant %, € et unités dans les 214 tableaux (plus de « % » seul en début de ligne sur téléphone).",
+      "ok": true,
+      "error": ""
     }
   ]
 }
