@@ -549,7 +549,7 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-27",
     readingMinutes: 9,
-    updated: "2026-12-18",
+    updated: "2026-12-29",
     links: [
       { href: "/questions/comment-creer-une-identite-visuelle-pour-sa-boutique", label: "Créer une identité visuelle pour sa boutique" },
       { href: "/questions/comment-choisir-les-couleurs-de-sa-boutique-en-ligne", label: "Choisir les couleurs de sa boutique" },
@@ -607,7 +607,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Créer un logo de boutique avec l'IA", paragraphs: ["Un générateur d'images peut proposer des pistes de symboles ou de lettrages. Décris l'univers, la forme et la simplicité voulue, par exemple : « logo minimaliste, une seule couleur, lettre M arrondie, style doux pour une marque de linge de lit ». Garde la meilleure piste comme inspiration et redessine-la proprement dans un outil de design : les images produites par une IA sont souvent trop détaillées, mal centrées et pas au format vectoriel.", "Avant d'adopter un logo né d'une IA, lis les conditions de l'outil sur l'usage commercial et vérifie qu'il ne ressemble pas au logo d'une marque existante."] },
       { heading: "Exemple : le logo d'une boutique de bougies, de l'idée au fichier", paragraphs: ["Le nom est choisi : cinq lettres, un univers calme et chaleureux. Premier essai dans une police manuscrite très fine : jolie en grand, illisible dans l'onglet du navigateur. Deuxième essai dans une police à empattements plus épaisse, en brun chaud sur fond crème : lisible partout.", "L'icône carrée garde seulement l'initiale dans un cercle. Résultat : trois fichiers (horizontal, version blanche, icône carrée) prêts pour Shopify et les réseaux, sans rien dépenser."] },
       { heading: "Un logo qui reste lisible sur fond clair et sur fond sombre", paragraphs: ["Ton logo ne s'affichera pas toujours sur du blanc : bannière photo, pied de page foncé, profil sur les réseaux en mode sombre. Prépare au moins deux versions de la même forme : une foncée pour les fonds clairs, une claire pour les fonds sombres.", "Pour vérifier, pose chaque version sur une photo de ton produit et sur un aplat noir. Si un détail disparaît, épaissis les traits ou retire-le. Garde aussi une version d'une seule couleur, utile pour un tampon, une étiquette ou une impression en noir et blanc."] },
-      { heading: "Les droits sur les éléments de ton logo", paragraphs: ["Un logo est souvent fait de pièces venues d'ailleurs. Avant de le publier, vérifie chacune :"], list: ["La police : sa licence doit autoriser un usage commercial dans un logo, ce qui n'est pas le cas de toutes les polices gratuites", "Les icônes et formes : certaines banques gratuites exigent de citer l'auteur ou interdisent l'usage dans une marque", "Les images créées par IA : lis les conditions de l'outil, et vérifie que le résultat ne ressemble pas au logo d'une marque existante", "Garde une trace de chaque source (lien, capture de la licence) dans le dossier de ton logo"] },
+      { heading: "Les droits sur les éléments de ton logo", paragraphs: ["Un logo est souvent fait de pièces venues d'ailleurs. Avant de le publier, vérifie chacune :", "Garde une trace de chaque source (lien, capture de la licence) dans le dossier de ton logo."], table: { caption: "Les droits à vérifier, élément par élément", head: ["Élément", "À vérifier"], rows: [["La police", "Une licence qui autorise l'usage commercial dans un logo"], ["Les icônes et formes", "Faut-il citer l'auteur ? L'usage dans une marque est-il permis ?"], ["Les images créées par IA", "Les conditions de l'outil, et aucune ressemblance avec une marque existante"]] } },
       { heading: "Faire son logo soi-même ou le confier à un graphiste", paragraphs: ["Pour une boutique qui démarre, un logo texte fait toi-même suffit souvent : il est lisible, gratuit et tu peux le changer quand ta marque sera installée. Un graphiste devient intéressant quand tu veux un symbole vraiment unique ou une identité complète, avec règles d'utilisation et déclinaisons.", "Ses tarifs varient beaucoup selon l'expérience et ce qui est livré : demande plusieurs devis et vérifie que les droits d'utilisation du logo te sont bien cédés."] },
       { heading: "Le brief à donner si tu fais créer ton logo", paragraphs: ["Un graphiste ou une IA fait un meilleur travail avec des consignes claires. Prépare quelques lignes :"], list: ["Le nom exact de la boutique et ce que tu vends", "Les clients que tu vises et l'ambiance voulue, en trois mots", "Deux ou trois logos que tu trouves réussis, et pourquoi", "Ce que tu ne veux surtout pas : couleur, style, symbole", "Les formats dont tu as besoin : en-tête de boutique, favicon, réseaux"] },
       { heading: "La version carrée de ton logo, pour l'icône et les réseaux", paragraphs: ["Un logo en longueur devient illisible dans un petit carré ou un cercle : photo de profil, icône d'onglet du navigateur, application. Prévois une seconde version réduite à l'essentiel, par exemple l'initiale de ta boutique ou ton symbole seul, sur un fond uni.", "Pour la tester, affiche-la en tout petit sur ton téléphone : si on ne la reconnaît plus, simplifie encore. Dans Shopify, cette version carrée sert notamment d'icône de site, que tu règles dans les paramètres du thème."] },
@@ -901,7 +901,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-27",
     readingMinutes: 10,
-    updated: "2026-12-17",
+    updated: "2026-12-29",
     links: [
       { href: "/blog/vendre-sur-tiktok-boutique-en-ligne", label: "Vendre sur TikTok avec sa boutique" },
       { href: "/questions/comment-avoir-ses-premieres-ventes-sur-shopify", label: "Avoir ses premières ventes sur Shopify" },
@@ -962,7 +962,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Ce qu'il ne faut pas faire pour trouver ses premiers clients", paragraphs: [], list: ["Envoyer le même message privé à des centaines d'inconnus", "Acheter des abonnés, des vues ou des avis", "Poster ton lien dans tous les groupes sans rien apporter", "Annoncer de fausses réductions ou des stocks qui s'épuisent faussement", "Abandonner après trois vidéos qui n'ont pas marché"] },
       { heading: "Transformer un premier client en ambassadeur", paragraphs: ["Un client content parle de toi bien mieux que n'importe quelle publicité. Glisse un mot personnel dans ta réponse, demande-lui s'il accepte de partager une photo du produit, et propose-lui un lien de parrainage honnête qui offre un petit avantage à ses proches. Surtout, réponds vite à ses messages : c'est souvent ce dont il parlera."] },
       { heading: "Mesurer ce qui marche vraiment", paragraphs: ["Pour savoir où mettre ton énergie :"], list: ["Utilise un lien différent pour chaque réseau ou chaque type de publication", "Note chaque semaine les vues, les visites et les ventes de chaque canal", "Garde les deux canaux qui t'amènent des clients, et laisse tomber les autres"] },
-      { heading: "Trouver ses premiers clients selon ce que tu vends", paragraphs: ["Le bon canal dépend beaucoup de ton produit :"], list: ["Une création faite main : marchés de créateurs, Instagram et Pinterest pour montrer ton travail, dépôts dans des boutiques locales", "Un objet utile au quotidien : vidéos de démonstration et articles qui répondent aux questions posées sur Google", "Un produit lié à une passion (animaux, sport, jeux) : groupes et forums de passionnés", "Un produit numérique : contenu gratuit qui montre un extrait de ce que tu vends", "Une idée cadeau : publications dans les semaines avant les fêtes et collaborations avec de petits créateurs"] },
+      { heading: "Trouver ses premiers clients selon ce que tu vends", paragraphs: ["Le bon canal dépend beaucoup de ton produit :"], table: { caption: "Où trouver tes premiers clients, selon ton produit", head: ["Ce que tu vends", "Où trouver tes premiers clients"], rows: [["Une création faite main", "Marchés de créateurs, Instagram, Pinterest, dépôts dans des boutiques locales"], ["Un objet utile au quotidien", "Vidéos de démonstration, articles qui répondent aux questions posées sur Google"], ["Un produit lié à une passion", "Groupes et forums de passionnés : animaux, sport, jeux"], ["Un produit numérique", "Du contenu gratuit qui montre un extrait"], ["Une idée cadeau", "Publications avant les fêtes, collaborations avec de petits créateurs"]] } },
       { heading: "Le message à envoyer à ton entourage", paragraphs: ["Un message court et honnête marche mieux qu'une publicité : « Je viens de lancer ma boutique, [nom], qui vend [produit] pour [public]. Tu pourrais y jeter un œil et me dire ce qui te ferait hésiter à acheter ? Et si tu connais quelqu'un que ça pourrait intéresser, n'hésite pas à lui transférer. » Tu récoltes des remarques utiles, et parfois tes premières commandes."] },
       { heading: "Trouver ses premiers clients près de chez toi", paragraphs: ["Une boutique en ligne peut aussi démarrer en local. Un commerce de ton quartier qui vend des produits proches du tien acceptera parfois quelques pièces en dépôt, ou un présentoir avec un lien vers ta boutique. Un club de sport, une association ou un salon de coiffure peuvent devenir des relais si ton produit sert leurs membres ou leurs clients.", "Prépare un petit carton avec l'adresse de ta boutique et un code de réduction réservé à ce lieu : tu sauras exactement combien de commandes il t'apporte."] },
       { heading: "Répondre vite aux premiers messages", paragraphs: ["Les premiers visiteurs posent souvent la même question avant d'acheter : le délai, la taille, la matière, la compatibilité. Une réponse rapide et précise transforme une hésitation en commande."], list: ["Active les notifications des messages sur ton téléphone", "Prépare des réponses types pour les cinq questions les plus courantes, puis personnalise-les", "Ajoute chaque question reçue dans la FAQ de ta fiche produit", "Termine ta réponse par le lien direct vers le produit"] },
@@ -1060,7 +1060,7 @@ export const POSTS: BlogPost[] = [
     category: "Conversion",
     date: "2026-11-27",
     readingMinutes: 8,
-    updated: "2026-12-03",
+    updated: "2026-12-29",
     links: [
       { href: "/questions/comment-ajouter-une-page-a-propos-sur-shopify", label: "Ajouter une page À propos sur Shopify" },
       { href: "/questions/comment-rendre-sa-boutique-en-ligne-digne-de-confiance", label: "Rendre sa boutique en ligne digne de confiance" },
@@ -1076,13 +1076,7 @@ export const POSTS: BlogPost[] = [
       { heading: "À quoi sert la page « À propos »", paragraphs: [
         "Elle montre qu'il y a une vraie personne ou une vraie équipe derrière la boutique, explique pourquoi elle existe, et rassure sur le sérieux. Pas besoin d'un roman : quelques paragraphes sincères suffisent.",
       ] },
-      { heading: "La structure simple à suivre", paragraphs: [], list: [
-        "Qui tu es, en une ou deux phrases (tu n'es pas obligé de donner ton nom complet ni ton adresse)",
-        "Pourquoi tu as lancé cette boutique : le problème que tu as voulu régler",
-        "Ce que tu proposes et ce qui te distingue",
-        "Tes engagements concrets : délais annoncés honnêtement, service client qui répond, produits vérifiés",
-        "Comment te contacter",
-      ] },
+      { heading: "La structure simple à suivre", paragraphs: [], table: { caption: "La structure de la page, bloc par bloc", head: ["Bloc", "Ce qu'il contient"], rows: [["Qui tu es", "Une ou deux phrases, sans obligation de donner ton nom complet ni ton adresse"], ["Pourquoi cette boutique", "Le problème que tu as voulu régler"], ["Ce que tu proposes", "Ton offre, et ce qui te distingue"], ["Tes engagements", "Délais honnêtes, service client qui répond, produits vérifiés"], ["Contact", "Comment te joindre"]] } },
       { heading: "Un exemple", paragraphs: [
         "« Lueur Douce est née d'un constat simple : trouver une veilleuse douce pour la chambre d'un enfant, sans lumière agressive, était plus compliqué qu'il n'y paraît. On a testé plusieurs modèles avant de choisir celui qu'on propose aujourd'hui. On répond à chaque message sous 24 h, et on t'indique toujours le délai de livraison réel avant ta commande. »",
         "Cet exemple (inventé pour l'article) est court, concret, et ne promet rien d'impossible.",
@@ -1239,7 +1233,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-03",
+    updated: "2026-12-29",
     links: [
       { href: "/blog/vendre-en-ligne-sans-stock", label: "Vendre en ligne sans stock" },
       { href: "/blog/creer-boutique-en-ligne-debutant", label: "Créer sa boutique en ligne : le guide débutant" },
@@ -1288,9 +1282,9 @@ export const POSTS: BlogPost[] = [
       { heading: "Avant de te lancer", paragraphs: [
         "Quel que soit ton choix, renseigne-toi sur le statut à prendre pour vendre régulièrement (souvent la micro-entreprise en France) et sur les règles de ton activité. Si tu es mineur, parles-en avec tes parents : certaines démarches demandent leur accord.",
       ] },
-      { heading: "Comparatif rapide des 8 idées", paragraphs: ["Pour t'aider à comparer d'un coup d'œil :"], list: ["Boutique avec stock : plus de contrôle, mais il faut avancer l'argent du stock", "Dropshipping : peu d'argent au départ, marges plus fines, délais à surveiller", "Tes créations : une vraie différence, mais ton temps de fabrication limite les ventes", "Impression à la demande : tes designs sans stock, marge par article plus faible", "Produits numériques : aucun envoi, mais il faut une vraie expertise à transmettre", "Seconde main : démarrage facile, beaucoup de temps passé à trouver et photographier", "Services en ligne : des clients vite si tu as une compétence, mais c'est ton temps que tu vends", "Contenu : très long à démarrer, puis il soutient tous les autres modèles"] },
+      { heading: "Comparatif rapide des 8 idées", paragraphs: ["Pour t'aider à comparer d'un coup d'œil :"], table: { caption: "Les 8 idées comparées", head: ["Idée", "Point fort", "Limite"], rows: [["Boutique avec stock", "Plus de contrôle", "L'argent du stock à avancer"], ["Dropshipping", "Peu d'argent au départ", "Marges plus fines, délais à surveiller"], ["Tes créations", "Une vraie différence", "Ton temps de fabrication limite les ventes"], ["Impression à la demande", "Tes designs, sans stock", "Marge par article plus faible"], ["Produits numériques", "Aucun envoi", "Une vraie expertise à transmettre"], ["Seconde main", "Démarrage facile", "Beaucoup de temps pour trouver et photographier"], ["Services en ligne", "Des clients vite, avec une compétence", "C'est ton temps que tu vends"], ["Contenu", "Il soutient tous les autres modèles", "Très long à démarrer"]] } },
       { heading: "Les erreurs quand on choisit son business en ligne", paragraphs: ["Elles font perdre des mois :"], list: ["Choisir l'idée qui promet le plus de gains sur les réseaux, plutôt que celle qui te correspond", "Changer d'idée toutes les deux semaines sans en tester aucune jusqu'au bout", "Payer une formation chère avant d'avoir fait un premier test", "Oublier le statut et les règles de la vente en ligne"] },
-      { heading: "Quelle idée choisir selon ton profil", paragraphs: ["La meilleure idée est souvent celle qui colle à ce que tu aimes déjà faire :"], list: ["Tu aimes créer de tes mains : vends tes créations, ou tes dessins en impression à la demande", "Tu aimes parler ou filmer : le contenu, ou les vidéos pour vendre un produit", "Tu as une compétence précise : propose-la comme service en ligne", "Tu aimes chiner et trier : la revente de seconde main", "Tu veux tester vite un produit : une boutique en ligne, avec ou sans stock", "Tu aimes organiser et écrire : les produits numériques (guides, modèles, plannings)"] },
+      { heading: "Quelle idée choisir selon ton profil", paragraphs: ["La meilleure idée est souvent celle qui colle à ce que tu aimes déjà faire :"], table: { caption: "Quelle idée selon ton profil", head: ["Ton profil", "L'idée qui colle"], rows: [["Tu aimes créer de tes mains", "Tes créations, ou tes dessins en impression à la demande"], ["Tu aimes parler ou filmer", "Le contenu, ou des vidéos pour vendre un produit"], ["Tu as une compétence précise", "Un service en ligne"], ["Tu aimes chiner et trier", "La revente de seconde main"], ["Tu veux tester vite un produit", "Une boutique en ligne, avec ou sans stock"], ["Tu aimes organiser et écrire", "Des produits numériques : guides, modèles, plannings"]] } },
       { heading: "Les démarches de base, quelle que soit l'idée", paragraphs: ["Dès que tu vends régulièrement, il faut un cadre : beaucoup de débutants choisissent la micro-entreprise, et les revenus doivent être déclarés. Si tu es mineur, l'accord de tes parents est nécessaire, et certaines démarches se font avec eux. Les règles officielles et à jour sont sur service-public.fr : lis-les avant ta première vente, pas après."] },
       { heading: "Tester ton idée en une semaine", paragraphs: ["Avant d'y passer des mois, vérifie que ton idée intéresse quelqu'un :"], list: ["Décris ton idée en une phrase : pour qui, quel problème, quelle solution", "Trouve où sont tes futurs clients : groupes, réseaux, forums", "Propose une première version simple : une vidéo, une page, une offre", "Note les réactions : questions, partages, demandes de prix", "Décide : continuer, ajuster l'idée ou en tester une autre"] },
       { heading: "Questions fréquentes sur les idées de business en ligne", paragraphs: [
@@ -2332,7 +2326,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-20",
     readingMinutes: 10,
-    updated: "2026-12-03",
+    updated: "2026-12-29",
     links: [
       { href: "/questions/comment-trouver-un-produit-sur-tiktok", label: "Trouver un produit sur TikTok" },
       { href: "/questions/quels-produits-eviter-quand-on-debute", label: "Les produits à éviter quand on débute" },
@@ -2352,12 +2346,7 @@ export const POSTS: BlogPost[] = [
         "Tu peux le revendre au moins 2,5 à 3 fois son prix d'achat, pour couvrir la livraison et la publicité",
         "Il n'est ni fragile, ni encombrant, ni réglementé (pas de médicaments, pas d'électronique dangereuse, pas de marque connue)",
       ] },
-      { heading: "Où chercher des idées", paragraphs: ["Les meilleures idées viennent de ce que les gens regardent déjà :"], list: [
-        "TikTok et Instagram Reels : cherche « tiktok made me buy it », « gadget maison », « astuce cuisine » et repère les vidéos où les commentaires demandent « où l'acheter ? »",
-        "AliExpress et CJ Dropshipping : regarde les produits avec beaucoup de commandes et de bons avis (4,5 étoiles et plus)",
-        "Amazon : les catégories « Meilleures ventes » et « Envies du moment » montrent ce qui se vend en ce moment",
-        "Ton quotidien : un problème que tu as, tes amis ou ta famille, c'est souvent un bon point de départ",
-      ] },
+      { heading: "Où chercher des idées", paragraphs: ["Les meilleures idées viennent de ce que les gens regardent déjà :"], table: { caption: "Où chercher des idées de produits", head: ["Source", "Ce qu'il faut regarder"], rows: [["TikTok et Instagram Reels", "Recherches « tiktok made me buy it », « gadget maison », « astuce cuisine » ; commentaires qui demandent où l'acheter"], ["AliExpress et CJ Dropshipping", "Beaucoup de commandes et de bons avis, 4,5 étoiles et plus"], ["Amazon", "Les catégories « Meilleures ventes » et « Envies du moment »"], ["Ton quotidien", "Un problème que toi, tes amis ou ta famille rencontrez"]] } },
       { heading: "Vérifier avant de se lancer", paragraphs: ["Une fois que tu as 3 ou 4 idées, compare-les. Regarde si d'autres boutiques le vendent déjà (c'est plutôt bon signe : il y a une demande), à quel prix, et ce que disent les avis clients. Les avis négatifs sont une mine d'or : ils te disent quoi améliorer ou quoi promettre dans ta propre boutique.", "Commande aussi un échantillon chez ton fournisseur. Tu verras la qualité réelle, le délai de livraison, et tu pourras faire tes propres photos et vidéos."] },
       { heading: "Les pièges à éviter", paragraphs: ["Ne vends pas de produits de marque (contrefaçon), de produits médicaux ou de cosmétiques sans vérifier les règles, ni de produits qui promettent des résultats miracles. Méfie-toi aussi des listes de « produits gagnants » vendues en ligne : si tout le monde vend le même produit au même moment, la concurrence fait vite baisser tes marges."] },
       { heading: "Exemple : analyser un produit avant de le choisir", paragraphs: [
