@@ -30,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...pages.map(([path, priority]) => ({ url: `${base}${path}`, ...(PAGE_UPDATED[path] && { lastModified: PAGE_UPDATED[path] }), changeFrequency: "weekly" as const, priority })),
     ...POSTS.map((p) => ({ url: `${base}/blog/${p.slug}`, lastModified: p.updated ?? p.date, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...FREE_TOOL_PAGES.map((t) => ({ url: `${base}/outils-gratuits/${t.slug}`, lastModified: "2026-12-29", changeFrequency: "monthly" as const, priority: 0.6 })),
-    ...IDEA_PAGES.map((p) => ({ url: `${base}/idees-produits/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
+    ...IDEA_PAGES.map((p) => ({ url: `${base}/idees-produits/${p.slug}`, lastModified: "2026-12-29", changeFrequency: "monthly" as const, priority: 0.7 })),
     ...[...PRODUCT_PAGES, ...EXTRA_PRODUCTS].map((p) => ({ url: `${base}/vendre/${productSlug(p.name)}`, lastModified: UPDATED.vendre, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...GLOSSARY.map((t) => ({ url: `${base}/lexique/${termSlug(t.term)}`, lastModified: UPDATED.lexique, changeFrequency: "monthly" as const, priority: 0.5 })),
     ...GIFT_GUIDES.map((g) => ({ url: `${base}/idees-cadeaux/${g.slug}`, lastModified: UPDATED.cadeaux, changeFrequency: "monthly" as const, priority: 0.6 })),

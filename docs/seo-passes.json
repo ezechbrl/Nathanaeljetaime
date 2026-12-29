@@ -5433,6 +5433,18 @@
       "fixes": "Champ table dans le lexique, affiché après le guide et repris dans llms-full.txt. 19 mots : thème Shopify (où cliquer), coefficient, prix de revient, prix psychologique, longue traîne, GEO (SEO/AEO/GEO), données structurées, session, remise automatique, taux d'ouverture, section, domaine myshopify, zone d'expédition, veille, avoir, ancre de lien, taux d'ajout au panier, validation de produit, pop-up. Exemples marqués fictifs ; 0 doublon.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 05:12",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO idées de produits (13 pages du top 300)"
+      },
+      "reinforced_count": 13,
+      "created": [],
+      "fixes": "Tableau « quel produit selon ton objectif » (petit budget, vidéo, panier plus élevé, lots, point d'attention) sur les 12 univers, écrit à la main à partir des 6 produits de chaque page ; tableau « un produit pour débuter » par univers sur /idees-produits ; repris dans llms-full.txt ; lastmod des 12 pages au 2026-12-29. 0 doublon.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

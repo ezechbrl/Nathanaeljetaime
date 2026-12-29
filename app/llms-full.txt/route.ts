@@ -52,7 +52,7 @@ export function GET() {
   const rankings = ALL_RANKINGS.map((r) => [`### ${r.h1}`, `Source : ${B}/classements/${r.slug}`, "", r.intro, "", `Critères : ${r.criteria.join(" ; ")}.`,
     ...tiers.flatMap((t) => { const its = r.items.filter((i) => i.tier === t); return its.length ? ["", `Niveau ${t} :`, ...its.map((i) => `- ${i.name}${i.product ? ` (${B}/vendre/${productSlug(i.product)})` : ""} : ${i.why}`)] : []; }),
     ...(r.note ? ["", `À savoir : ${r.note}`] : []), ...(r.faq?.length ? ["", "Questions associées :", ...r.faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
-  const ideas = IDEA_PAGES.map((p) => [`### ${p.h1}`, `Source : ${B}/idees-produits/${p.slug}`, "", p.intro, `À qui les vendre : ${p.buyers}`, `À quel prix : ${p.price}`, `Où trouver des clients : ${p.channels}`, `Erreur à éviter : ${p.avoid}`].join("\n")).join("\n\n");
+  const ideas = IDEA_PAGES.map((p) => [`### ${p.h1}`, `Source : ${B}/idees-produits/${p.slug}`, "", p.intro, `À qui les vendre : ${p.buyers}`, `À quel prix : ${p.price}`, `Où trouver des clients : ${p.channels}`, `Erreur à éviter : ${p.avoid}`, ...(p.table ? ["", mdTable(p.table)] : [])].join("\n")).join("\n\n");
 
   // Outils gratuits : à quoi sert chaque outil, sa méthode (formule ou conseils), son exemple en tableau et ses questions.
   const tools = FREE_TOOL_PAGES.map((t) => [`### ${t.h1}`, `Source : ${B}/outils-gratuits/${t.slug}`, "", t.intro,

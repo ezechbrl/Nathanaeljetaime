@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
-import { IDEA_PAGES } from "@/lib/content/product-ideas";
+import { IDEAS_HUB_TABLE, IDEA_PAGES } from "@/lib/content/product-ideas";
+import { DataTable } from "@/components/site/DataTable";
 import { NICHES } from "@/lib/niches";
 import { productSlug } from "@/lib/content/product-pages";
 import { KeyGuides } from "@/components/site/KeyGuides";
@@ -123,6 +124,7 @@ export default function IdeasIndex() {
               </div>
             ))}
           </div>
+          <div className="max-w-[640px]"><DataTable table={IDEAS_HUB_TABLE} titleAs="h3" /></div>
         </section>
         <section className="mt-14">
           <h2 className="text-2xl font-semibold">Idées de produits à vendre selon ta façon de vendre</h2>

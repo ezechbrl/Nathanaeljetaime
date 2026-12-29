@@ -11,6 +11,7 @@ import { KeyGuides } from "@/components/site/KeyGuides";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 export function generateStaticParams() {
   return IDEA_PAGES.map((p) => ({ slug: p.slug }));
@@ -59,6 +60,8 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
               </li>
             ))}
           </ul>
+          {/* Quel produit selon ton objectif : un tableau court, lisible sur téléphone et repris par les assistants IA. */}
+          {p.table && <DataTable table={p.table} titleAs="h3" />}
         </section>
 
         <section className="mt-10">
