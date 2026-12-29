@@ -5397,6 +5397,18 @@
       "fixes": "Un tableau comparatif (h3) après la section de comparaison de chaque page : générateur de boutique (thème vide / fait main / générateur), boutique clé en main (inclus avec Vigenia / à ta charge), dropshipping (seul / avec Vigenia), fiche produit (à la main / générée), photos produit (photographe / téléphone / IA). Cohérent avec le texte des pages, sans prix de concurrents ni de Shopify.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:58",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "Données structurées des classements"
+      },
+      "reinforced_count": 28,
+      "created": [],
+      "fixes": "ItemList des classements : chaque élément porte maintenant une description « Niveau S/A/B/C : raison », pour que moteurs et assistants IA lisent le niveau et la raison, pas seulement le nom.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

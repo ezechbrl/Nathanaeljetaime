@@ -29,12 +29,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 // Tier list : une rangée par niveau (S, A, B, C), puis le détail de chaque élément avec sa raison.
+// Données structurées : chaque élément porte son niveau et sa raison, pour les moteurs et les assistants IA.
 export default async function RankingPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const r = RANKINGS.find((x) => x.slug === slug);
   if (!r) notFound();
   const board = boardItems(r);
-  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: r.h1, url: `https://vigenia.com/classements/${r.slug}`, itemListElement: r.items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name, ...(i.product ? { url: `https://vigenia.com/vendre/${productSlug(i.product)}` } : {}) })) };
+  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: r.h1, url: `https://vigenia.com/classements/${r.slug}`, itemListElement: r.items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name, description: `Niveau ${i.tier} : ${i.why}`, ...(i.product ? { url: `https://vigenia.com/vendre/${productSlug(i.product)}` } : {}) })) };
   const faqLd = r.faq?.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: r.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
   // Les autres classements : 9 liens, décalés selon la page pour que chaque classement reçoive des liens.
   const others = RANKINGS.filter((x) => x.slug !== r.slug);
