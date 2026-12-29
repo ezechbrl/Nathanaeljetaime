@@ -20,6 +20,7 @@ export type UserRow = {
   single_until?: string | null;
   discount_percent?: number | null; // réduction personnelle sur les abonnements
   discount_until?: string | null;
+  single_discount_until?: string | null; // réduction personnelle −10 % sur « Ma boutique » et « À vie »
   single_store_id?: string | null;
   single?: boolean; // calculé : achat « Ma boutique » encore valable (et pas d'abonnement)
   lifetime_since?: string | null; // achat « À vie »

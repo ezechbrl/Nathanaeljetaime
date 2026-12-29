@@ -46,6 +46,11 @@ export const activeDiscount = (user: Pick<UserRow, "discount_percent" | "discoun
   user.discount_percent && user.discount_until && new Date(user.discount_until).getTime() > Date.now() ? user.discount_percent : 0;
 // Prix avec la réduction personnelle (arrondi à l'euro), pour le site et pour Stripe.
 export const discounted = (base: number, percent: number) => Math.round(base * (1 - percent / 100));
+// Réduction personnelle sur les paiements uniques (« Ma boutique », « À vie ») : −10 %, envoyée par e-mail à ceux qui
+// ont hésité au paiement (demandé par Ezechiel le 29 déc. 2026), jusqu'à users.single_discount_until.
+export const ONE_TIME_PERCENT = 10;
+export const oneTimeDiscount = (user: Pick<UserRow, "single_discount_until">) =>
+  user.single_discount_until && new Date(user.single_discount_until).getTime() > Date.now() ? ONE_TIME_PERCENT : 0;
 
 export function priceFor(plan: PaidPlan, interval: BillingInterval, offer: "waitlist" | "launch" | null) {
   const info = PLANS.find((p) => p.id === plan)!;
@@ -140,13 +145,17 @@ const line = (name: string, description: string, euros: number) => ({
 
 // Paiements uniques : « Ma boutique » (39 €, option 5 visuels pub à 9 €), « À vie » (150 €), +7 jours de retouches (15 €).
 export async function singleCheckoutUrl(user: UserRow, storeId: string | null, kind: OneTime = "single", adPack = false) {
-  const meta: Record<string, string> = { kind, user_id: user.id, ...(storeId ? { store_id: storeId } : {}), ...(adPack ? { ad_pack: "1" } : {}) };
+  // Réduction personnelle −10 % : sur « Ma boutique » et « À vie » seulement (pas sur les options).
+  const off = kind === "extend" ? 0 : oneTimeDiscount(user);
+  const pay = (euros: number) => (off ? discounted(euros, off) : euros);
+  const note = off ? ` Réduction personnelle −${off} %.` : "";
+  const meta: Record<string, string> = { kind, user_id: user.id, ...(storeId ? { store_id: storeId } : {}), ...(adPack ? { ad_pack: "1" } : {}), ...(off ? { discount: String(off) } : {}) };
   const lines = kind === "lifetime"
-    ? [line("Vigenia · À vie", `Un seul paiement, aucun abonnement. Les ${LIFETIME.fullMonths} premiers mois : tout le Starter. Ensuite, à vie : 1 boutique, 30 photos et 50 messages à l'IA par mois, et un crédit IA réduit.`, LIFETIME.price)]
+    ? [line("Vigenia · À vie", `Un seul paiement, aucun abonnement. Les ${LIFETIME.fullMonths} premiers mois : tout le Starter. Ensuite, à vie : 1 boutique, 30 photos et 50 messages à l'IA par mois, et un crédit IA réduit.${note}`, pay(LIFETIME.price))]
     : kind === "extend"
       ? [line(`Vigenia · +${EXTEND.days} jours de retouches`, `${EXTEND.days} jours de plus pour modifier ta boutique avec l'IA. Paiement unique.`, EXTEND.price)]
       : [
-          line("Vigenia · Ma boutique", `Ta boutique complète (textes, photos, design, thème Shopify) et ${SINGLE.days} jours de retouches avec l'IA. Paiement unique, sans abonnement.`, SINGLE.price),
+          line("Vigenia · Ma boutique", `Ta boutique complète (textes, photos, design, thème Shopify) et ${SINGLE.days} jours de retouches avec l'IA. Paiement unique, sans abonnement.${note}`, pay(SINGLE.price)),
           ...(adPack ? [line(`Vigenia · ${ADPACK.count} visuels pub`, `${ADPACK.count} images verticales de ton produit avec une accroche, prêtes pour TikTok et Instagram.`, ADPACK.price)] : []),
         ];
   const message = kind === "lifetime"

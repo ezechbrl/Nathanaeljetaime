@@ -61,7 +61,9 @@ export async function sendPreviewRelance() {
 
   const users = must(await db().from("users").select("id, email, first_name, created_at, single_store_id, lifetime_since, emails_off")
     .eq("plan", "free").is("single_store_id", null).lte("created_at", new Date(now - MIN_AGE_H * 3_600_000).toISOString())) as Record<string, any>[];
-  const todo = users.filter((u) => u.email && !u.emails_off && !u.lifetime_since && !sentAt[2].has(u.id)
+  // Ceux qui ont hésité au paiement ont leurs propres relances, plus concrètes (hesitation-followup.ts).
+  const hesitant = new Set((must(await db().from("webhook_events").select("id").like("id", "followup%")) as { id: string }[]).map((w) => w.id.split(":")[1]));
+  const todo = users.filter((u) => u.email && !u.emails_off && !u.lifetime_since && !sentAt[2].has(u.id) && !hesitant.has(u.id)
     && !isOwnerEmail(u.email) && !TEST.test(u.email) && !/@shopify\.com$/i.test(u.email));
   if (!todo.length) return 0;
   const ids = todo.map((u) => u.id);

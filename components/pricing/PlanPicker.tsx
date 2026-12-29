@@ -47,8 +47,9 @@ const IV_LABEL: Record<Interval, string> = { month: "Mois", quarter: "3 mois", y
 
 // Choix de l'offre : 1) l'abonnement (Starter en grand, Pro en petit dessous ; mois, 3 mois ou année),
 // 2) « Ma boutique » (paiement unique, option visuels pub), 3) « À vie ». Barre en bas avec le prix et « Continuer ».
-export function PlanPicker({ interval, onInterval, left, offer = false, waitlist = false, withSingle = false, withLifetime = withSingle, percent = 0, adPack, onAdPack, cta }: {
+export function PlanPicker({ interval, onInterval, left, offer = false, waitlist = false, withSingle = false, withLifetime = withSingle, percent = 0, oneTime = 0, adPack, onAdPack, cta }: {
   interval: Interval; onInterval?: (v: Interval) => void; left?: Left | null; offer?: boolean; waitlist?: boolean; withSingle?: boolean; withLifetime?: boolean; percent?: number;
+  oneTime?: number; // réduction personnelle sur « Ma boutique » et « À vie », en % (même arrondi que le paiement Stripe)
   adPack?: boolean; onAdPack?: (v: boolean) => void;
   cta: (choice: Choice, interval: Interval) => ReactNode;
 }) {
@@ -64,6 +65,9 @@ export function PlanPicker({ interval, onInterval, left, offer = false, waitlist
     return percent ? { billed: Math.min(std.billed, Math.round(base * (1 - percent / 100))), was: base, name: plan.name } : { ...std, name: plan.name };
   };
   const main = priceOf("pro");
+  const singlePrice = oneTime ? Math.round(SINGLE.price * (1 - oneTime / 100)) : SINGLE.price;
+  const lifePrice = oneTime ? Math.round(LIFETIME.price * (1 - oneTime / 100)) : LIFETIME.price;
+  const barred = (euros: number) => <span className="ml-1.5 text-fg-faint line-through decoration-[#ef4444] decoration-2">{euro(euros)}</span>;
   const pro = priceOf("agency");
   const save = (b: number, w: number | null) => (w ? Math.round((1 - b / w) * 100) : 0);
   const pick = (c: Choice) => setChoice(c);
@@ -79,8 +83,8 @@ export function PlanPicker({ interval, onInterval, left, offer = false, waitlist
   );
   const sel = current === "agency" ? pro : main;
   const barPrice: ReactNode = current === "single"
-    ? <><span className="font-semibold text-white">{euro(SINGLE.price + (adPack ? ADPACK.price : 0))}</span> une fois</>
-    : current === "lifetime" ? <><span className="font-semibold text-white">{euro(LIFETIME.price)}</span> une fois</>
+    ? <><span className="font-semibold text-white">{euro(singlePrice + (adPack ? ADPACK.price : 0))}</span> une fois{oneTime > 0 && barred(SINGLE.price + (adPack ? ADPACK.price : 0))}</>
+    : current === "lifetime" ? <><span className="font-semibold text-white">{euro(lifePrice)}</span> une fois{oneTime > 0 && barred(LIFETIME.price)}</>
       : <><span className="font-semibold text-white">{euro(sel.billed)}</span> {per(iv)}{sel.was !== null && <span className="ml-1.5 text-fg-faint line-through decoration-[#ef4444] decoration-2">{euro(sel.was)}</span>}</>;
   const track = useRef<HTMLDivElement>(null);
   // Onglet ou point touché : on fait glisser jusqu'à l'offre et on la choisit.
@@ -189,7 +193,7 @@ export function PlanPicker({ interval, onInterval, left, offer = false, waitlist
               {dot(choice === "single", "border-[#facc15] bg-[#ca8a04]")}
               <span className="min-w-0 flex-1">
                 <span className="block text-[1.25rem] font-semibold tracking-[-0.02em] text-white">Ma boutique</span>
-                <span className="mt-1 block text-[15px] text-fg-muted"><span className="font-semibold text-white">{euro(SINGLE.price)}</span> une fois{showBarred() && <span className="ml-1.5 text-fg-faint line-through decoration-[#ef4444] decoration-2">{euro(SINGLE.was)}</span>}</span>
+                <span className="mt-1 block text-[15px] text-fg-muted"><span className="font-semibold text-white">{euro(singlePrice)}</span> une fois{oneTime > 0 ? barred(SINGLE.price) : showBarred() && barred(SINGLE.was)}</span>
               </span>
               <span className="shrink-0 text-right"><span className="block text-[1.35rem] font-semibold leading-none tracking-[-0.03em] text-white">Une fois</span><span className="mt-1 block text-[13px] text-fg-muted">sans abonnement</span></span>
             </span>
@@ -213,7 +217,7 @@ export function PlanPicker({ interval, onInterval, left, offer = false, waitlist
               {dot(choice === "lifetime", "border-[#a78bfa] bg-[#7c3aed]")}
               <span className="min-w-0 flex-1">
                 <span className="block text-[1.25rem] font-semibold tracking-[-0.02em] text-white">À vie</span>
-                <span className="mt-1 block text-[15px] text-fg-muted"><span className="font-semibold text-white">{euro(LIFETIME.price)}</span> une fois</span>
+                <span className="mt-1 block text-[15px] text-fg-muted"><span className="font-semibold text-white">{euro(lifePrice)}</span> une fois{oneTime > 0 && barred(LIFETIME.price)}</span>
               </span>
               <span className="shrink-0 text-right"><span className="block text-[1.35rem] font-semibold leading-none tracking-[-0.03em] text-white">0 €</span><span className="mt-1 block text-[13px] text-fg-muted">par mois</span></span>
             </span>

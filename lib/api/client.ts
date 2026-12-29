@@ -135,7 +135,7 @@ export type BillingExtras = {
   canExtend: boolean; // +7 jours de retouches possibles
   extendDays: number;
 };
-export type Billing = { subscription: Subscription; usage: Usage; invoices: Invoice[]; offerEndsAt: string | null; offerKind?: "waitlist" | "launch" | null; discountPercent?: number; discountUntil?: string | null; extras?: BillingExtras };
+export type Billing = { subscription: Subscription; usage: Usage; invoices: Invoice[]; offerEndsAt: string | null; offerKind?: "waitlist" | "launch" | null; discountPercent?: number; discountUntil?: string | null; oneTimePercent?: number; oneTimeUntil?: string | null; extras?: BillingExtras };
 export const getBilling = (sync = false): Promise<Billing> =>
   live ? request<Billing>(`/api/billing${sync ? "?sync=1" : ""}`) : mock.getBilling();
 // Paiement unique « Ma boutique » pour une boutique d'aperçu.
