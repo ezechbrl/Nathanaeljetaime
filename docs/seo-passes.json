@@ -5253,6 +5253,18 @@
       "fixes": "15 tableaux : types de réduction, collection manuelle ou automatique, traduction en anglais, calcul d'un 2 achetés 1 offert, photo sur fond blanc, sources de lumière, fiches produit par type (cadeau, vêtement, bijou, beauté, déco, animaux, cuisine, jouet, accessoire de téléphone). Vitesse : police Fraunces (270 Ko) plus préchargée, vignette de l'accueil en différé. 135 tableaux au total.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:22",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux top 300 (lot 8)"
+      },
+      "reinforced_count": 16,
+      "created": [],
+      "fixes": "16 tableaux : application d'avis, photos du fournisseur ou à soi, offres gratuites, signes d'un simple revendeur, référencement Shopify (automatique ou à faire), zones de livraison, produit cassé, passer à sa marque, fiches écrites par l'IA, photos IA, formats publicitaires, statistiques, sections de l'accueil, réglages Belgique, Suisse et Québec. 151 tableaux au total.",
+      "ok": true,
+      "error": ""
     }
   ]
 }
