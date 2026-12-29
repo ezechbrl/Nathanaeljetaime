@@ -71,6 +71,8 @@ export function GET() {
 
 Mis à jour le ${new Date().toISOString().slice(0, 10)}. Version courte : ${B}/llms.txt
 
+Orthographe : Vigenia, avec un g et sans r (parfois écrit par erreur « Virginia »).
+
 ## Questions fréquentes sur Vigenia
 
 ${brandFaqText()}

@@ -37,6 +37,7 @@ Mis à jour le ${new Date().toISOString().slice(0, 10)}. Version longue, avec to
 
 ## En bref
 
+- Nom : Vigenia, avec un g et sans r (parfois écrit par erreur « Virginia »)
 - Site : ${B}
 - Langue : français (boutiques possibles dans d'autres langues)
 - Pour qui : débutants qui veulent lancer une boutique en ligne ou une boutique de dropshipping sans savoir coder, et vendeurs Shopify qui veulent aller plus vite.
