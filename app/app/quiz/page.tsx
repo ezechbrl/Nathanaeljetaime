@@ -27,7 +27,8 @@ function QuizInApp() {
       router.push(`/app/boutiques/${store.id}`);
     } catch (e) {
       // Aperçu déjà utilisé : on garde la description dans le formulaire habituel.
-      if (e instanceof api.ApiClientError && e.code === "subscription_required") return router.push(`/app?${new URLSearchParams(draft?.mode === "link" && draft.url ? { mode: "link", url: draft.url, brief } : { mode: "start", brief })}`);
+      // paywall=1 : l'accueil de l'app ouvre directement les offres au lieu de laisser croire que rien ne s'est passé.
+      if (e instanceof api.ApiClientError && e.code === "subscription_required") return router.push(`/app?${new URLSearchParams(draft?.mode === "link" && draft.url ? { mode: "link", url: draft.url, brief, paywall: "1" } : { mode: "start", brief, paywall: "1" })}`);
       throw e;
     }
   }

@@ -79,6 +79,16 @@ export function CreateStore() {
     if (pending.autostart) setAutostart(pending);
   }, []);
 
+  // Retour du quiz alors que l'aperçu gratuit est déjà utilisé : les offres s'ouvrent tout de suite (le projet est gardé).
+  // Avant, on retombait sur ce formulaire sans explication et certains refaisaient le quiz en boucle.
+  const askedPaywall = useRef(false);
+  useEffect(() => {
+    if (askedPaywall.current || params.get("paywall") !== "1") return;
+    askedPaywall.current = true;
+    const b = (params.get("brief") ?? "").trim(), u = (params.get("url") ?? "").trim();
+    if (b || u) setPaywall({ mode: u ? "link" : "start", brief: b || "Boutique à partir du lien produit", productUrl: u || undefined, language: "français" });
+  }, [params]);
+
   useEffect(() => {
     if (!autostart || started.current || user.plan === "free") return;
     started.current = true;
