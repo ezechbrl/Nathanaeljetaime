@@ -6,6 +6,8 @@ import { PageHero } from "@/components/site/PageHero";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PricingCards } from "@/components/site/Pricing";
+import { DataTable } from "@/components/site/DataTable";
+import { LIFETIME, LITE, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 import { PhoneDemo } from "@/components/site/PhoneDemo";
 import { FounderTalkCta } from "@/components/site/FounderTalk";
 import { appLd, BRAND_SUMMARY } from "@/lib/seo/brand";
@@ -34,6 +36,25 @@ const PRICING_FAQ = [
   { q: "Faut-il une carte bancaire pour voir l'aperçu gratuit ?", a: "Non. L'aperçu de ta boutique se génère sans paiement ni carte bancaire ; tu ne paies que si tu décides de prendre la boutique complète, avec l'offre de ton choix." },
 ];
 
+// Les formules en un tableau, calculé depuis lib/content/pricing.ts : lisible d'un coup d'œil, et repris tel quel par Google
+// et les assistants IA quand on leur demande combien coûte Vigenia. Pas d'options ni de paiement trimestriel ici.
+const eur = (n: number) => `${n}\u00a0€`;
+const STARTER = PAID_PLANS.find((p) => p.id === "pro")!;
+const PRO = PAID_PLANS.find((p) => p.id === "agency")!;
+const n = (s: string) => parseInt(s, 10);
+const PLAN_TABLE = {
+  caption: "Ce que tu paies, formule par formule",
+  head: ["Formule", "Prix", "Ce que tu obtiens"],
+  rows: [
+    ["Aperçu", "Gratuit, sans carte bancaire", "Un aperçu de ta boutique, pour voir le résultat avant de payer"],
+    ["Ma boutique", `${eur(SINGLE.price)} une fois`, `Une boutique complète et ${SINGLE.days} jours de retouches avec l'IA, sans abonnement`],
+    [STARTER.name, `${eur(STARTER.monthly)} par mois`, `Boutiques sans limite, ${n(STARTER.limits.conversations)} messages et ${n(STARTER.limits.images)} photos par mois, ${STARTER.limits.shops} boutique Shopify connectée, sans engagement`],
+    [PRO.name, `${eur(PRO.monthly)} par mois`, `${PRO.limits.shops} boutiques Shopify connectées, ${n(PRO.limits.conversations)} messages et ${n(PRO.limits.images)} photos par mois, support prioritaire`],
+    ["À vie", `${eur(LIFETIME.price)} une fois`, `Le Starter complet les ${LIFETIME.fullMonths} premiers mois ; ensuite, chaque mois : ${LITE.stores} boutique, ${LITE.images} photos, ${LITE.conversations} messages à l'IA`],
+    ["Abonnement Shopify", "À part, payé à Shopify", "L'hébergement de ta boutique ; tarifs sur le site officiel de Shopify"],
+  ],
+};
+
 export default function PricingPage() {
   return (
     <>
@@ -48,6 +69,7 @@ export default function PricingPage() {
       {/* 14 sur 14 des visiteurs arrivés directement ici repartaient : on montre d'abord ce qu'on obtient. */}
       <div className="mb-10 px-4 sm:hidden"><PhoneDemo /></div>
       <Container><PricingCards /></Container>
+      <Container className="max-w-[860px]"><DataTable table={PLAN_TABLE} /></Container>
       {/* Pour ceux qui hésitent ou trouvent ça cher : un échange avec le créateur (demandé par Ezechiel). */}
       <Container className="mt-14"><FounderTalkCta from="tarifs" /></Container>
       <FaqSection title="Questions sur les tarifs" items={PRICING_FAQ} />
