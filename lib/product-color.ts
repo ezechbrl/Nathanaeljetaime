@@ -1,9 +1,7 @@
-import { contrast, mixHex } from "@/lib/store-style";
-
 // Couleurs d'une boutique tirées de la couleur de son produit (méthode « pipette ») :
-// - le bouton prend la couleur du produit ;
-// - les textes, la même teinte très foncée (luminosité divisée par 4) ;
-// - le fond, la même teinte très claire (luminosité 100 − L/10).
+// - les textes : la même teinte très foncée (luminosité divisée par 4) ;
+// - le fond : la même teinte très claire (luminosité 100 − L/10) ;
+// - les boutons d'achat, badges et encadrés gardent la couleur d'accent de la marque, bien visible.
 // Ex. un produit rose vif #DA0385 (luminosité 43) → textes à 11, fond à 96.
 // Un produit noir, blanc, gris, argenté ou transparent ne donne pas de palette : la boutique garde celle de l'IA.
 
@@ -45,19 +43,17 @@ const CHROMA = 0.05; // en dessous : noir, blanc, gris, beige très pâle
 
 export const isNeutral = (hex: string) => { const [, a, b] = oklab(toRgb(hex)); return Math.hypot(a, b) < CHROMA; };
 
-// Palette de la boutique à partir de la couleur du produit, ou null si le produit est neutre.
-export function productPalette(hex: string): Palette | null {
+// Palette de la boutique à partir de la couleur du produit (fond et textes) et de la couleur d'accent de la
+// marque (boutons), ou null si le produit est neutre. Les teintes presque blanches ou presque noires sont bornées.
+export function productPalette(hex: string, accent: string): Palette | null {
   if (!/^#[0-9a-f]{6}$/i.test(hex) || isNeutral(hex)) return null;
   const [h, s, l] = rgbToHsl(toRgb(hex));
-  // Bouton : la couleur exacte du produit, sauf un pastel presque blanc ou un ton presque noir.
   const L = Math.min(78, Math.max(16, l));
-  const primary = hslToHex(h, Math.min(s, 65), Math.min(16, Math.max(7, L / 4)));
-  const background = hslToHex(h, Math.min(s, 70), Math.min(98, Math.max(92, 100 - L / 10)));
-  // Produit pâle (saumon, pêche, moutarde…) : bouton un ton plus profond, dans la même teinte, pour qu'il se
-  // détache du fond et que les petits textes de cette couleur (« Économise… ») restent lisibles.
-  let accent = L === l ? hex.toLowerCase() : hslToHex(h, s, L);
-  for (let i = 0; i < 10 && contrast(accent, background) < 3; i++) accent = mixHex(accent, primary, 0.12);
-  return { accent, primary, background };
+  return {
+    accent,
+    primary: hslToHex(h, Math.min(s, 65), Math.min(16, Math.max(7, L / 4))),
+    background: hslToHex(h, Math.min(s, 70), Math.min(98, Math.max(92, 100 - L / 10))),
+  };
 }
 
 // Couleur principale d'un produit photographié seul sur un fond uni (packshot), à partir de ses pixels

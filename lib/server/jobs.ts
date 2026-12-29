@@ -191,8 +191,9 @@ export async function runGeneration(job: Record<string, any>, store: StoreRow) {
     ]);
     if (reviews) plan.reviews = reviews;
     if (video) plan.productVideo = video;
-    // Couleurs tirées du produit (bouton de sa couleur, textes et fond de la même teinte), quand il en a une.
-    const fromProduct = productColor ? productPalette(productColor) : null;
+    // Fond et textes tirés de la couleur du produit, quand il en a une ; les boutons d'achat, badges et encadrés
+    // gardent la couleur d'accent de la marque (bien visible).
+    const fromProduct = productColor ? productPalette(productColor, theme.colors.accent) : null;
     if (fromProduct) {
       theme.colors = fixPalette(fromProduct, theme.style);
       theme.productColor = productColor!;
@@ -398,7 +399,7 @@ export async function generateStoreImages(storeId: string, plan: StorePlan, onPr
     return null;
   }
   const productColor = opts.readColor && packshot ? await readProductColor(packshot) : null;
-  const fromProduct = productColor ? productPalette(productColor) : null;
+  const fromProduct = productColor ? productPalette(productColor, c.accent) : null;
   if (fromProduct) c = fixPalette(fromProduct, opts.style);
 
   // 2. Mises en scène du même produit (aucune personne).

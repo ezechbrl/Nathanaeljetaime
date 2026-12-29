@@ -28,14 +28,11 @@ const rgb = (hex: string) => {
 const toHex = (c: number[]) => `#${c.map((v) => Math.round(Math.min(255, Math.max(0, v))).toString(16).padStart(2, "0")).join("")}`;
 const mix = (a: string, b: string, t: number) => { const [x, y] = [rgb(a), rgb(b)]; return toHex(x.map((v, i) => v + (y[i] - v) * t)); };
 
-// Texte lisible sur une couleur donnée : blanc ou presque noir, celui qui contraste le plus
-// (même règle que l'aperçu de l'app ; un bouton saumon ou moutarde prend un texte foncé).
+// Texte lisible (blanc ou presque noir) sur une couleur donnée.
 function onColor(hex: string) {
-  const lum = (h: string) => 0.2126 * lin(rgb(h)[0]) + 0.7152 * lin(rgb(h)[1]) + 0.0722 * lin(rgb(h)[2]);
-  const l = lum(hex);
-  return 1.05 / (l + 0.05) >= (l + 0.05) / (lum("#141414") + 0.05) ? "#ffffff" : "#141414";
+  const [r, g, b] = rgb(hex).map((v) => { const c = v / 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.45 ? "#141414" : "#ffffff";
 }
-function lin(v: number) { const c = v / 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; }
 
 // Nom d'une offre par quantité : le même côté variantes Shopify et côté thème.
 export const bundleLabel = (b: { label: string; quantity: number }) => b.label.trim() || String(b.quantity);
