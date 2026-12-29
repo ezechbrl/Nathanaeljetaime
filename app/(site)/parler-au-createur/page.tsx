@@ -8,7 +8,7 @@ import { PageHero } from "@/components/site/PageHero";
 export const metadata: Metadata = {
   title: { absolute: "Parler au créateur de Vigenia : une question avant de te lancer ?" },
   alternates: { canonical: "/parler-au-createur" },
-  description: "Tu hésites à créer ta boutique Shopify avec Vigenia ? Écris au créateur : il te répond lui-même par message WhatsApp, par e-mail ou lors d'un appel de 10 à 15 minutes.",
+  description: "Tu hésites à créer ta boutique Shopify avec Vigenia ? Écris au créateur : il te répond lui-même par WhatsApp, par e-mail ou lors d'un appel de 10 à 15 minutes.",
 };
 
 const POINTS = [

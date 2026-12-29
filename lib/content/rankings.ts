@@ -96,7 +96,7 @@ export const RANKINGS: Ranking[] = [
   },
   {
     slug: "meilleurs-produits-a-vendre-en-janvier",
-    title: "Tier list : les meilleurs produits à vendre en janvier (bonnes résolutions)",
+    title: "Tier list : les meilleurs produits à vendre en janvier",
     h1: "Les meilleurs produits à vendre en janvier, le mois des bonnes résolutions",
     description: "Sport à la maison, rangement, repas préparés, sommeil : les produits à vendre en janvier, classés S, A, B, C selon nos critères, au mois des bonnes résolutions.",
     intro: "En janvier, beaucoup de gens veulent bouger plus, mieux s'organiser, ranger leur maison ou cuisiner davantage. Les produits qui aident à tenir une résolution, sans promesse miracle, ont alors un argument tout trouvé. Voici notre classement.",

@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const d = LEGAL.find((x) => x.slug === slug);
   const m = LEGAL_META[slug];
-  return d ? { title: m ? { absolute: m.title } : d.title, description: m?.description, robots: { index: true } } : {};
+  return d ? { title: m ? { absolute: m.title } : d.title, description: m?.description, robots: { index: true }, alternates: { canonical: `/legal/${slug}` } } : {};
 }
 
 export default async function LegalPage({ params }: { params: Promise<{ slug: string }> }) {
