@@ -5145,6 +5145,18 @@
       "fixes": "Tableaux sur les 6 pages qui décrivent Vigenia (les 4 offres comparées, ChatGPT/Shopify Magic/Vigenia, ce que fait Vigenia et ce qui reste à toi, plateformes compatibles, gratuit/payant, ce qu'on peut vérifier soi-même) et sur 7 pages du top 300 (accueil d'une boutique à un produit, palettes de couleurs, questions de FAQ, polices, prix barré correct ou trompeur, photo principale, erreurs et solutions).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29T06:05:00+01:00",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO tableaux blog (lot 2)"
+      },
+      "reinforced_count": 5,
+      "created": [],
+      "fixes": "6 tableaux sur 5 articles : causes d'abandon de panier et solutions, rythme des relances, extensions de nom de domaine, 4 façons de vendre sans stock, ce que coûte Shopify (quand et à qui, sans montant), ce qui passe de Wix à Shopify. Repris aussi dans /llms-full.txt.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

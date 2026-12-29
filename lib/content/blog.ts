@@ -31,7 +31,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Passer de Wix à Shopify sans rien perdre : la méthode",
     seoDescription: "Passer de Wix à Shopify : quoi exporter, comment transférer produits, pages et domaine, garder ton référencement et éviter les erreurs pendant le changement.",
     category: "Shopify",
-    date: "2026-11-29",
+    date: "2026-11-29", updated: "2026-12-29",
     readingMinutes: 8,
     sections: [
       { paragraphs: [
@@ -82,7 +82,7 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Et mes clients et anciennes commandes ?", paragraphs: [
         "Tes clients peuvent souvent être exportés puis importés en fichier CSV, mais leurs mots de passe ne suivent pas : ils devront recréer un mot de passe sur la nouvelle boutique. Garde un export de tes anciennes commandes pour ta comptabilité. Pour l'envoi d'e-mails à ta liste, vérifie que tu respectes leur consentement, comme expliqué sur le site de la CNIL.",
-      ] },
+      ], table: { caption: "Ce qui passe de Wix à Shopify", head: ["Élément", "Comment le transférer", "À savoir"], rows: [["Produits", "À la main, ou par fichier CSV", "Vérifier variantes, prix, photos et poids"], ["Pages et contenus", "À recréer dans Shopify", "L'occasion de les améliorer"], ["Clients", "Export puis import en CSV, souvent possible", "Les mots de passe ne suivent pas"], ["Anciennes commandes", "Un export à conserver", "Utile pour ta comptabilité"], ["Référencement", "Redirection des anciennes adresses", "Surtout les pages les mieux placées"], ["Nom de domaine", "Relié à Shopify le jour de la bascule", "Éviter une période de forte vente"]] } },
       { heading: "La checklist du jour de la bascule", paragraphs: [
         "Garde cette liste sous les yeux le jour où tu changes le nom de domaine. Elle tient en une heure si tout a été préparé avant.",
       ], list: [
@@ -207,7 +207,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Paniers abandonnés : relancer ses clients (exemples)",
     seoDescription: "Relancer les paniers abandonnés sur ta boutique : quand envoyer l'e-mail, quoi écrire, exemples de messages, réglages Shopify et erreurs qui font fuir.",
     category: "Conversion",
-    date: "2026-11-28",
+    date: "2026-11-28", updated: "2026-12-29",
     readingMinutes: 7,
     sections: [
       { paragraphs: [
@@ -216,11 +216,11 @@ export const POSTS: BlogPost[] = [
       ] },
       { heading: "Pourquoi les clients abandonnent leur panier ?", paragraphs: [
         "Les raisons sont souvent les mêmes. Le plus souvent, ce n'est pas un refus du produit, mais un doute ou un obstacle au moment de payer.",
-      ], list: ["Des frais de livraison découverts au dernier moment", "Un délai de livraison trop long ou pas clair", "Un doute sur la boutique (pas de contact, pas d'avis, site peu clair)", "Un moyen de paiement préféré absent", "Une distraction : le client voulait juste réfléchir ou comparer", "Un paiement trop long sur téléphone"] },
+      ], table: { caption: "Les causes d'abandon et leur solution", head: ["Cause", "Solution"], rows: [["Frais de livraison découverts au dernier moment", "Les afficher dès la fiche produit"], ["Délai de livraison trop long ou flou", "Annoncer le délai réel avant le paiement"], ["Doute sur la boutique", "Un contact, de vrais avis et une FAQ visibles"], ["Moyen de paiement préféré absent", "Proposer carte, Apple Pay, PayPal…"], ["Besoin de réfléchir ou de comparer", "Un e-mail de relance quelques heures après"], ["Paiement trop long sur téléphone", "Un paiement court, testé sur mobile"]] } },
       { heading: "Quand envoyer un e-mail de panier abandonné ?", paragraphs: [
         "Un bon rythme pour débuter : un premier e-mail quelques heures après l'abandon, quand le produit est encore en tête, puis éventuellement un deuxième le lendemain ou le surlendemain. Au-delà de deux ou trois e-mails, tu risques d'agacer plus que de convaincre.",
         "Sur Shopify, les relances de paniers abandonnés s'activent dans les paramètres des notifications et du checkout. Tu peux régler le délai d'envoi et personnaliser le texte.",
-      ] },
+      ], table: { caption: "Le rythme des relances", head: ["Relance", "Quand", "Contenu"], rows: [["Premier e-mail", "Quelques heures après l'abandon", "Le produit, une phrase rassurante, un bouton vers le panier"], ["Deuxième e-mail, facultatif", "Le lendemain ou le surlendemain", "Les réponses aux doutes fréquents et un contact"], ["Au-delà", "À éviter", "Trop de relances agacent plus qu'elles ne convainquent"]] } },
       { heading: "Que mettre dans un e-mail de relance ?", paragraphs: [
         "Un bon e-mail de relance est court et rassurant. Il rappelle le produit, répond aux doutes les plus fréquents et donne un lien direct vers le panier.",
       ], list: ["Un objet simple et personnel (« Tu as oublié quelque chose ? »)", "Une photo et le nom du produit", "Une phrase qui rassure : livraison, retours, paiement sécurisé", "Un bouton qui ramène directement au panier", "Une façon de te contacter si la personne a une question"] },
@@ -1005,7 +1005,7 @@ export const POSTS: BlogPost[] = [
     category: "Marque",
     date: "2026-11-27",
     readingMinutes: 9,
-    updated: "2026-12-03",
+    updated: "2026-12-29",
     links: [
       { href: "/questions/comment-connecter-un-nom-de-domaine-a-shopify", label: "Connecter un nom de domaine à Shopify" },
       { href: "/blog/trouver-nom-boutique-en-ligne", label: "Trouver un nom de boutique en ligne" },
@@ -1022,12 +1022,7 @@ export const POSTS: BlogPost[] = [
       { heading: "Est-ce vraiment nécessaire ?", paragraphs: [
         "Quand tu crées une boutique sur Shopify, tu reçois une adresse gratuite qui se termine par « myshopify.com ». Elle fonctionne, mais elle fait moins professionnel. Pour une boutique sérieuse, un nom de domaine à toi vaut le petit coût annuel qu'il représente.",
       ] },
-      { heading: ".com, .fr ou autre ?", paragraphs: ["Quelques repères simples :"], list: [
-        ".fr : rassurant pour une clientèle française",
-        ".com : le plus connu, idéal si tu vends dans plusieurs pays",
-        "Les extensions originales (.shop, .store…) : possibles, mais parfois moins faciles à retenir",
-        "Si tu peux, réserve le .fr et le .com pour éviter qu'un autre les prenne",
-      ] },
+      { heading: ".com, .fr ou autre ?", paragraphs: ["Si tu peux, réserve à la fois le .fr et le .com : personne ne pourra les prendre à ta place. Pour choisir l'adresse principale, quelques repères simples :"], table: { caption: "Quelle extension choisir ?", head: ["Extension", "Pour qui", "À savoir"], rows: [[".fr", "Une clientèle française", "Rassure les acheteurs en France"], [".com", "Vendre dans plusieurs pays", "Le plus connu, souvent déjà pris"], [".shop, .store…", "Un nom déjà pris en .fr et en .com", "Parfois moins facile à retenir"]] } },
       { heading: "Les règles d'un bon nom de domaine", paragraphs: [], list: [
         "Le même nom que ta boutique, pour ne pas embrouiller tes clients",
         "Court et facile à taper sur un téléphone",
@@ -1431,7 +1426,7 @@ export const POSTS: BlogPost[] = [
     category: "Guide",
     date: "2026-11-26",
     readingMinutes: 10,
-    updated: "2026-12-03",
+    updated: "2026-12-29",
     links: [
       { href: "/blog/dropshipping-c-est-quoi", label: "Le dropshipping, c'est quoi ?" },
       { href: "/questions/dropshipping-ou-print-on-demand-que-choisir", label: "Dropshipping ou print on demand ?" },
@@ -1461,12 +1456,7 @@ export const POSTS: BlogPost[] = [
         "Tu présentes ton produit, tu prends les commandes, puis tu fais fabriquer ou tu achètes la quantité vendue. C'est utile pour tester une idée avant de commander un gros stock.",
         "Il faut être très clair avec tes clients sur la date de livraison prévue. Une précommande qui arrive en retard sans explication, c'est des remboursements et de mauvais avis.",
       ] },
-      { heading: "Laquelle choisir ?", paragraphs: ["Pour t'aider à décider :"], list: [
-        "Tu veux tester des produits rapidement : le dropshipping",
-        "Tu as une communauté ou un univers créatif : l'impression à la demande",
-        "Tu as une compétence à partager : les produits numériques",
-        "Tu as un produit à toi mais pas le budget pour un stock : la précommande",
-      ] },
+      { heading: "Laquelle choisir ?", paragraphs: ["Pour t'aider à décider :"], table: { caption: "Les 4 façons de vendre sans stock", head: ["Méthode", "Pour qui", "Point de vigilance"], rows: [["Dropshipping", "Tester des produits rapidement", "La fiabilité et les délais du fournisseur"], ["Impression à la demande", "Une communauté ou un univers créatif", "Des marges serrées, des designs originaux"], ["Produits numériques", "Une compétence à partager", "Du temps pour créer un produit de qualité"], ["Précommande", "Un produit à toi, sans budget de stock", "Une date de livraison claire"]] } },
       { heading: "Ce qui ne change pas, quelle que soit la méthode", paragraphs: [
         "Sans stock ou pas, tu restes un vendeur : il te faut une boutique qui inspire confiance, des prix qui te laissent une marge, des délais annoncés honnêtement, et un statut pour vendre régulièrement. Et surtout, il faut faire connaître ton produit : vidéos, réseaux sociaux, bouche-à-oreille.",
         "Tu cherches encore quoi vendre ? Jette un œil aux 72 idées de produits classées par univers sur vigenia.com/idees-produits.",
@@ -2803,7 +2793,7 @@ export const POSTS: BlogPost[] = [
     seoDescription: "Prix Shopify et tarifs : abonnement, frais sur chaque vente, thème, applications, domaine, pub. Combien coûte Shopify en vrai, et comment payer moins.",
     category: "Shopify",
     date: "2026-11-28",
-    updated: "2026-12-17",
+    updated: "2026-12-29",
     readingMinutes: 10,
     links: [
       { href: "/questions/combien-coute-une-boutique-shopify-par-mois-en-tout", label: "Combien coûte une boutique Shopify par mois, en tout ?" },
@@ -2832,14 +2822,7 @@ export const POSTS: BlogPost[] = [
         ] },
       { heading: "Shopify prix : le résumé en 30 secondes", paragraphs: [
           "Si tu ne lis qu'une partie, lis celle-ci. Voici ce que tu paies, et à qui :",
-        ], list: [
-          "À Shopify, chaque mois ou chaque année : l'abonnement (la formule choisie)",
-          "À chaque vente : des frais de paiement, pris automatiquement sur le montant encaissé",
-          "Une fois par an : ton nom de domaine, si tu en prends un",
-          "Selon tes choix : applications payantes, thème payant",
-          "En dehors de Shopify : tes produits, tes échantillons, la livraison et ta publicité",
-          "Et si tu ne la fais pas seul : la création de la boutique (agence, freelance ou outil d'IA)",
-        ] },
+        ], table: { caption: "Ce que tu paies, quand et à qui", head: ["Dépense", "Quand", "À qui"], rows: [["Abonnement", "Chaque mois ou chaque année", "Shopify"], ["Frais de paiement", "À chaque vente, sur le montant encaissé", "Shopify, ou ton prestataire de paiement"], ["Nom de domaine", "Une fois par an", "Shopify ou un registraire"], ["Thème et applications payants", "Selon tes choix", "Via ta facture Shopify"], ["Produits, livraison, publicité", "Selon ton activité", "Fournisseurs, transporteurs, réseaux sociaux"], ["Création de la boutique", "Une fois, si tu ne la fais pas seul", "Agence, freelance ou outil d'IA"]] } },
       { heading: "1. L'abonnement Shopify : au mois ou à l'année ?", paragraphs: [
           "Shopify fonctionne avec un abonnement, avec plusieurs formules. Plus la formule est haute, plus tu as de fonctions avancées et de comptes pour tes collaborateurs. Pour débuter seul avec un ou quelques produits, la formule de base suffit presque toujours : tu pourras monter de formule plus tard, en quelques clics, sans refaire ta boutique.",
           "Tu peux en général payer au mois ou à l'année. Le paiement annuel revient moins cher par mois, mais il t'engage sur douze mois : attends d'avoir testé ta boutique et ton produit avant de le choisir. Shopify propose aussi souvent une période d'essai ou des premiers mois à prix réduit : regarde l'offre du moment au moment de t'inscrire.",
