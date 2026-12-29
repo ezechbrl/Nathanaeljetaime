@@ -11,6 +11,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 // Page outil pour « créer une boutique dropshipping » et « créer une boutique dropshipping shopify ».
 // Le plan de lancement complet (semaine par semaine) reste sur /blog/lancer-boutique-dropshipping-debutant.
@@ -50,6 +51,9 @@ const FAQ = [
   { q: "Faut-il payer Shopify en plus de Vigenia pour une boutique dropshipping ?", a: "Oui : l'abonnement Shopify se règle à part, directement auprès de Shopify, selon ses tarifs du moment. Vigenia ne facture que la création et les retouches de ta boutique, avec un aperçu gratuit avant tout paiement." },
   { q: "Que faire si le fournisseur arrête le produit de ma boutique dropshipping ?", a: "Ta boutique reste en ligne : remplace le produit par un modèle équivalent chez un autre fournisseur, ou, avec Starter ou Pro, génère une nouvelle boutique autour d'un autre produit." },
 ];
+
+// Comparatif en tableau : lisible sur téléphone et repris tel quel par Google et les assistants IA.
+const COMPARE_TABLE = {"caption": "Seul ou avec Vigenia : qui fait quoi", "head": ["Tâche", "Seul sur Shopify", "Avec Vigenia"], "rows": [["Thème et mise en page", "Toi", "L'IA"], ["Fiche produit, pages livraison et retours", "Toi", "L'IA, puis ta relecture"], ["Visuels", "Toi", "Préparés à partir de la vraie photo"], ["Délais et prix", "Toi", "Toi, à corriger avant l'installation"], ["Produit, échantillon, commandes fournisseur", "Toi", "Toi"], ["Recherche de clients", "Toi", "Toi"]]};
 
 export default function DropshippingStorePage() {
   return (
@@ -131,6 +135,7 @@ export default function DropshippingStorePage() {
             <li><strong className="text-fg">Avec Vigenia</strong> : tu colles le lien du produit, tu vois la boutique complète gratuitement en quelques minutes, puis tu corriges les délais et les prix avant de l&apos;installer sur ton compte.</li>
             <li><strong className="text-fg">Dans les deux cas</strong> : le choix du produit, l&apos;échantillon, le passage des commandes chez le fournisseur et la recherche de clients restent à toi.</li>
           </ul>
+          <DataTable table={COMPARE_TABLE} titleAs="h3" />
           <p>Pour le fonctionnement complet d&apos;une vente, de la commande au suivi du colis, lis <Link href="/questions/comment-faire-du-dropshipping-depuis-la-france" className="text-accent hover:underline">comment faire du dropshipping depuis la France</Link>.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Combien coûte la création d&apos;une boutique dropshipping ?</h2>
           <p>Côté Vigenia, l&apos;aperçu ne coûte rien. Tu débloques ta boutique pour 39 € une fois (« Ma boutique »), ou tu prends l&apos;abonnement Starter à 29 € par mois, ou Pro à 59 € par mois, si tu comptes tester plusieurs produits. Côté Shopify, l&apos;abonnement et les frais de paiement sont indiqués sur son site officiel. Ajoute l&apos;échantillon de ton produit, et la publicité si tu choisis d&apos;en faire.</p>

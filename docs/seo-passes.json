@@ -5385,6 +5385,18 @@
       "fixes": "Nouvelle section « Outils gratuits » dans /llms-full.txt : les 12 outils avec leur intro, leur méthode (formules), leur tableau d'exemple en Markdown et leurs questions. Les assistants IA peuvent citer les calculateurs et leurs formules.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:57",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "AEO pages d'atterrissage (top 300)"
+      },
+      "reinforced_count": 5,
+      "created": [],
+      "fixes": "Un tableau comparatif (h3) après la section de comparaison de chaque page : générateur de boutique (thème vide / fait main / générateur), boutique clé en main (inclus avec Vigenia / à ta charge), dropshipping (seul / avec Vigenia), fiche produit (à la main / générée), photos produit (photographe / téléphone / IA). Cohérent avec le texte des pages, sans prix de concurrents ni de Shopify.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

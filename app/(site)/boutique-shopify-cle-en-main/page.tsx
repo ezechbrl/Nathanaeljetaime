@@ -11,6 +11,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 export const metadata: Metadata = {
   title: { absolute: "Boutique Shopify clé en main : prix et que choisir · Vigenia" },
@@ -72,6 +73,9 @@ const COMPARE = [
   { t: "Une boutique toute faite", d: "Une boutique déjà construite autour d'un produit, vendue telle quelle. Rapide, mais souvent identique à beaucoup d'autres.", w: "que les textes sont uniques, que les produits ne sont pas des contrefaçons et qu'aucun chiffre de vente n'est promis." },
   { t: "Un outil d'IA comme Vigenia", d: "L'IA crée l'aperçu de ta boutique à partir de ton idée ou d'un lien produit, en quelques minutes. Tu le vois gratuitement avant de payer, et tu peux le retoucher.", w: "relis les textes, commande un échantillon et règle paiements et livraison dans Shopify avant de lancer." },
 ];
+
+// Comparatif en tableau : lisible sur téléphone et repris tel quel par Google et les assistants IA.
+const COMPARE_TABLE = {"caption": "Avec Vigenia : ce qui est inclus, ce qui reste à ta charge", "head": ["Élément", "Avec Vigenia"], "rows": [["Nom, design, textes et photos", "Inclus"], ["Fiche produit, offres par lot, FAQ", "Inclus"], ["Pages livraison, retours, contact", "Incluses, à adapter à ta situation"], ["Avis laissés chez le fournisseur", "Importés et traduits, avec leur source"], ["Abonnement Shopify", "À ta charge, payé à Shopify"], ["Produit et commandes fournisseur", "À ta charge"], ["Nom de domaine", "À ta charge, si tu en veux un"], ["Publicité et visiteurs", "À ta charge"], ["Statut et démarches", "À ta charge (règles sur service-public.fr)"]]};
 
 export default function TurnkeyPage() {
   return (
@@ -211,6 +215,7 @@ export default function TurnkeyPage() {
             <li>Les démarches pour vendre en règle (statut, déclaration des ventes) : le site service-public.fr donne les règles officielles.</li>
             <li>Le temps pour faire connaître ta boutique : vidéos, réseaux sociaux, réponses aux clients.</li>
           </ul>
+          <DataTable table={COMPARE_TABLE} titleAs="h3" />
           <p>Pour les démarches, commence par notre réponse : <Link href="/questions/faut-il-un-statut-pour-faire-du-dropshipping" className="text-accent hover:underline">faut-il un statut pour vendre en ligne ?</Link> Et pour le budget complet, lis <Link href="/blog/combien-coute-boutique-shopify" className="text-accent hover:underline">combien coûte vraiment une boutique Shopify</Link>.</p>
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Boutique Shopify clé en main : 4 questions à te poser avant</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">

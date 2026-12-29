@@ -11,6 +11,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 // Page outil pour les recherches « photos produit IA » et « shooting produit IA ».
 // La méthode générale (tous outils, version gratuite) reste sur /questions/comment-faire-des-photos-produit-avec-l-ia.
@@ -46,6 +47,9 @@ const FAQ = [
   { q: "Les photos du shooting produit IA ont-elles toutes le même style ?", a: "Oui, elles partagent une lumière et une ambiance communes pour que ta boutique paraisse cohérente. Tu peux ensuite ajouter tes propres photos en suivant le même fond et le même format." },
   { q: "Faut-il écrire un prompt pour utiliser le shooting produit IA ?", a: "Non. Le shooting part des photos de ton produit et prépare lui-même les scènes. Tu peux toujours retoucher ou remplacer une image qui ne te convient pas." },
 ];
+
+// Comparatif en tableau : lisible sur téléphone et repris tel quel par Google et les assistants IA.
+const COMPARE_TABLE = {"caption": "Photographe, téléphone ou IA : en bref", "head": ["Critère", "Photographe", "Téléphone", "IA"], "rows": [["Avoir le produit", "Indispensable", "Indispensable", "Pas obligatoire : la photo du fournisseur suffit"], ["Budget", "Sur devis", "Gratuit", "Compris quand tu débloques ta boutique Vigenia"], ["Temps", "Rendez-vous et retouches", "Une séance près d'une fenêtre", "Quelques minutes"], ["Fidélité au produit", "Parfaite", "Vraie, avec une bonne lumière", "À vérifier photo par photo"], ["Point fort", "Des images impeccables", "Gratuit et authentique", "Décors et bannières variés"]]};
 
 export default function ProductPhotosAiPage() {
   return (
@@ -105,6 +109,7 @@ export default function ProductPhotosAiPage() {
             <li><strong className="text-fg">Téléphone</strong> : gratuit et vrai, à condition d&apos;avoir une bonne lumière et un peu de pratique.</li>
             <li><strong className="text-fg">IA</strong> : rapide et varié, sans matériel ; parfait pour les décors et les bannières, à compléter par au moins une vraie photo.</li>
           </ul>
+          <DataTable table={COMPARE_TABLE} titleAs="h3" />
           <p>Pour réussir tes photos toi-même, suis <Link href="/blog/photos-produit-telephone-boutique" className="text-accent hover:underline">faire de belles photos produit au téléphone</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Photo produit IA gratuite : ce qui est possible</h2>

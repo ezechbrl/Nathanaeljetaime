@@ -11,6 +11,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 // Page outil pour les recherches « générateur boutique shopify » et « générateur de boutique e-commerce ».
 // Le guide pour choisir un générateur reste sur /blog/generateur-boutique-shopify-ia (autre intention).
@@ -55,6 +56,9 @@ const FAQ = [
   { q: "Le générateur propose-t-il un prix de vente ?", a: "Oui : il suggère un prix conseillé et jusqu'à trois offres groupées, à partir des informations du produit. C'est une base de départ : contrôle ta marge en comptant l'expédition, les frais de paiement et la publicité avant de la garder." },
   { q: "Le générateur fonctionne-t-il pour la mode, la beauté ou la décoration ?", a: "Oui, pour la plupart des produits physiques : il adapte le style, les textes et les visuels à l'univers du produit. Chaque univers demande ses propres vérifications, comme les tailles pour la mode ou la réglementation pour les cosmétiques." },
 ];
+
+// Comparatif en tableau : lisible sur téléphone et repris tel quel par Google et les assistants IA.
+const COMPARE_TABLE = {"caption": "Thème vide, fait main ou générateur : en bref", "head": ["Critère", "Thème vide", "À la main", "Générateur"], "rows": [["Point de départ", "Une mise en page", "Une page blanche", "Ton lien ou ton idée"], ["Premier résultat", "Immédiat, mais vide", "Après de longues soirées", "Complet en quelques minutes"], ["Ce qui reste à faire", "Textes, photos et pages", "Tout", "Relire, corriger, installer"], ["Ton rôle", "Remplir chaque bloc", "Tout écrire et tout régler", "Vérifier et ajuster"]]};
 
 export default function ShopifyStoreGeneratorPage() {
   return (
@@ -111,6 +115,7 @@ export default function ShopifyStoreGeneratorPage() {
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Générateur, thème vide ou boutique faite à la main</h2>
           <p>Avec un thème vide, tu as une mise en page, mais chaque texte, chaque photo et chaque page reste à produire. À la main, tu contrôles tout, au prix de longues soirées d&apos;écriture et de réglages. Le générateur te donne un premier jet complet en quelques minutes : ton travail se déplace de « tout écrire » à « relire et corriger », ce qui est beaucoup plus rapide quand on débute.</p>
+          <DataTable table={COMPARE_TABLE} titleAs="h3" />
           <p>Pour comparer les outils entre eux (aperçu avant paiement, textes propres à ton produit, installation, prix), suis nos 7 critères dans le guide <Link href="/blog/generateur-boutique-shopify-ia" className="text-accent hover:underline">bien choisir un générateur de boutique Shopify IA</Link>.</p>
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Exemple : ce que génère l&apos;outil pour une lampe d&apos;ambiance</h2>

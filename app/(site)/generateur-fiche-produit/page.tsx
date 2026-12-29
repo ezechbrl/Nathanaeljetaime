@@ -11,6 +11,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { PromptBox } from "@/components/site/PromptBox";
 import { KeyGuides } from "@/components/site/KeyGuides";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { DataTable } from "@/components/site/DataTable";
 
 // Page outil pour les recherches « générateur de fiche produit » et « générateur fiche produit IA ».
 // La méthode pour écrire soi-même reste sur /blog/fiche-produit-qui-convertit et /questions/comment-ecrire-une-fiche-produit-avec-l-ia.
@@ -46,6 +47,9 @@ const FAQ = [
   { q: "Le générateur de fiche produit met-il en avant les bénéfices ?", a: "Oui, il part des caractéristiques du produit pour écrire ce qu'elles apportent au client. Relis chaque bénéfice : il doit rester vrai pour ton produit et ton fournisseur." },
   { q: "Le générateur de fiche produit IA convient-il aux vêtements ?", a: "Il prépare la description et la structure, mais ajoute toi-même le tableau des tailles en centimètres, la composition exacte de l'étiquette et la taille portée par le mannequin." },
 ];
+
+// Comparatif en tableau : lisible sur téléphone et repris tel quel par Google et les assistants IA.
+const COMPARE_TABLE = {"caption": "Fiche à la main ou générée : ce qui change", "head": ["Élément", "À la main", "Avec le générateur"], "rows": [["Titre et description", "À écrire", "Rédigés pour ton produit"], ["Points forts et FAQ", "À imaginer", "Proposés, à vérifier"], ["Offres par lot", "À calculer et à présenter", "Préparées"], ["Photos", "À faire ou à retoucher", "Créées à partir de la vraie photo"], ["Vérification des faits", "Toi", "Toi aussi : mesures, matières, délais"]]};
 
 export default function ProductPageGeneratorPage() {
   return (
@@ -114,6 +118,7 @@ export default function ProductPageGeneratorPage() {
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Rédiger sa fiche produit soi-même ou la générer ?</h2>
           <p>À la main, une fiche complète demande du temps : recherche, écriture, photos, mise en page. Le générateur te donne un premier jet entier en quelques minutes, que tu améliores. Pour apprendre la méthode et l&apos;écrire toi-même, suis <Link href="/blog/fiche-produit-qui-convertit" className="text-accent hover:underline">rédiger une fiche produit qui convertit</Link> ; pour les réglages de la page dans l&apos;éditeur de thème, lis <Link href="/questions/comment-faire-une-page-produit-shopify-qui-vend" className="text-accent hover:underline">comment faire une page produit Shopify qui vend</Link>.</p>
+          <DataTable table={COMPARE_TABLE} titleAs="h3" />
 
           <h2 className="pt-6 text-2xl tracking-tight text-fg">Les erreurs à éviter avec une fiche produit générée par IA</h2>
           <ul className="space-y-2 border-l border-accent/30 pl-5">
