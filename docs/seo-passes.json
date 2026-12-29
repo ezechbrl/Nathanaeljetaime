@@ -5517,6 +5517,18 @@
       "fixes": "Chaque page /exemples/<slug> reçoit un texte propre à son produit : « Pourquoi ce produit convient à une boutique en ligne » et « À vérifier avant de vendre un produit comme celui-ci » (3 points concrets : compatibilités, mentions obligatoires, tests à faire). Pages passées d'environ 190 à 260-290 mots, 2 titres H2. Section « Exemples de boutiques créées avec Vigenia » ajoutée à llms-full.txt (prix des exemples marqués fictifs). Sitemap : date de mise à jour des 12 pages. Contrôle de doublons : 0. Vérifié mobile et ordinateur, 0 erreur.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 11:28",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "Prix de Vigenia sur toutes les pages (AEO)"
+      },
+      "reinforced_count": 1863,
+      "created": [],
+      "fixes": "Diagnostic : un moteur utilisé par des assistants IA (index de type Brave) ne connaissait que 4 pages du site (lexique Shopify, moyen de paiement, un article, une question), sans l'accueil ni les tarifs ; il ne trouvait donc pas les prix. Correction : ligne discrète sous le slogan du pied de page, sur toutes les pages : « Aperçu gratuit · Ma boutique 39 € une fois · Starter 29 €/mois · Pro 59 €/mois · À vie 150 € une fois. Abonnement Shopify non compris. » (tirée de lib/content/pricing.ts). Vérifié mobile et ordinateur, 0 erreur. À faire par Ezechiel : soumettre vigenia.com sur search.brave.com/submit-url.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

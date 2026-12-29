@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { site } from "@/lib/site";
+import { LIFETIME, PAID_PLANS, SINGLE } from "@/lib/content/pricing";
 
 // "d" = affiché seulement sur ordinateur, "m" = seulement sur mobile (le lien reste dans la page pour Google).
 type FooterLink = readonly [href: string, label: string, only?: "d" | "m"];
@@ -31,6 +32,16 @@ const LEGAL: FooterLink[] = [
 
 const visibility = (only?: "d" | "m") => (only === "d" ? "hidden sm:block" : only === "m" ? "sm:hidden" : undefined);
 
+// Les prix de Vigenia sur chaque page : un moteur ou une IA qui ne connaît qu'une page du site a quand même les bons tarifs.
+// Tirés de lib/content/pricing.ts, ils suivent tout changement de prix.
+const eur = (n: number) => `${n}\u00a0€`;
+const PRICE_LINE = [
+  "Aperçu gratuit",
+  `Ma boutique ${eur(SINGLE.price)} une fois`,
+  ...PAID_PLANS.map((p) => `${p.name} ${eur(p.monthly)}/mois`),
+  `À\u00a0vie ${eur(LIFETIME.price)} une fois`,
+].join(" · ");
+
 export function Footer() {
   return (
     <footer className="relative mt-12 border-t border-white/[0.06] sm:mt-24">
@@ -39,6 +50,7 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-3 max-w-xs text-[13px] leading-relaxed text-fg-muted">Ta boutique Shopify prête à vendre en 3 minutes.</p>
+            <p className="mt-2 max-w-xs text-[12px] leading-relaxed text-fg-faint">{PRICE_LINE}. Abonnement Shopify non compris.</p>
           </div>
 
           <nav aria-label="Pied de page" className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 sm:gap-x-16">
