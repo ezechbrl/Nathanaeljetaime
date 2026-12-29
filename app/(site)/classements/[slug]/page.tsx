@@ -10,6 +10,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { ALL_RANKINGS as RANKINGS } from "@/lib/content/rankings";
 import { PRODUCT_PAGES, productSlug } from "@/lib/content/product-pages";
 import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
+import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 
 const ALL_PRODUCTS = [...PRODUCT_PAGES, ...EXTRA_PRODUCTS];
@@ -32,10 +33,18 @@ export default async function RankingPage({ params }: { params: Promise<{ slug: 
   const r = RANKINGS.find((x) => x.slug === slug);
   if (!r) notFound();
   const board = boardItems(r);
-  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: r.h1, itemListElement: r.items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name })) };
+  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: r.h1, url: `https://vigenia.com/classements/${r.slug}`, itemListElement: r.items.map((i, n) => ({ "@type": "ListItem", position: n + 1, name: i.name, ...(i.product ? { url: `https://vigenia.com/vendre/${productSlug(i.product)}` } : {}) })) };
+  const faqLd = r.faq?.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: r.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
+  // Les autres classements : 9 liens, décalés selon la page pour que chaque classement reçoive des liens.
+  const others = RANKINGS.filter((x) => x.slug !== r.slug);
+  const start = RANKINGS.findIndex((x) => x.slug === r.slug);
+  const shown = Array.from({ length: Math.min(9, others.length) }, (_, k) => others[(start + k) % others.length]);
+  const gift = r.gift ? GIFT_GUIDES.find((g) => g.slug === r.gift) : undefined;
+  const ctaTitle = r.cta ?? (r.slug.includes("noel") ? "Lance ta boutique avant les fêtes" : "Lance ta boutique avec ton produit");
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <PageHero eyebrow="Classement" title={r.h1} subtitle={r.intro} />
       <Container className="max-w-[980px]">
         {r.slug.includes("noel") && <div className="mb-6"><ChristmasCountdown /></div>}
@@ -68,9 +77,23 @@ export default async function RankingPage({ params }: { params: Promise<{ slug: 
 
         {r.note && <p className="mt-6 rounded-[16px] border border-[#ffa94d]/40 bg-[#ffa94d]/10 p-4 text-[15px]"><b>Important :</b> {r.note}</p>}
 
+        {r.faq?.length ? (
+          <section className="mt-10">
+            <h2 className="text-h2">Questions fréquentes</h2>
+            <div className="mt-4 divide-y divide-white/10 rounded-[18px] border border-white/10">
+              {r.faq.map((f) => (
+                <div key={f.q} className="p-5">
+                  <h3 className="font-semibold">{f.q}</h3>
+                  <p className="mt-2 text-[15px] text-fg-muted">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>
-            <p className="text-lg font-semibold">Lance ta boutique avant les fêtes</p>
+            <p className="text-lg font-semibold">{ctaTitle}</p>
             <p className="mt-1 text-sm text-fg-muted">Choisis ton produit : Vigenia crée l&apos;aperçu de ta boutique Shopify gratuitement, en quelques minutes.</p>
           </div>
           <Link href="/quiz" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[linear-gradient(180deg,#14b886,#00876a)] glow-hover px-5 py-3 text-sm font-semibold text-white">Créer ma boutique <ArrowRight className="h-4 w-4" /></Link>
@@ -79,8 +102,8 @@ export default async function RankingPage({ params }: { params: Promise<{ slug: 
         <section className="mt-12">
           <h2 className="text-h2">Les autres classements</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            {RANKINGS.filter((x) => x.slug !== r.slug).slice(0, 9).map((x) => <Link key={x.slug} href={`/classements/${x.slug}`} className="surface rounded-card p-4 text-[15px] hover:text-accent">{x.h1} →</Link>)}
-            <Link href="/idees-cadeaux/cadeau-noel-original" className="surface rounded-card p-4 text-[15px] hover:text-accent">Idées cadeaux de Noël originales →</Link>
+            {shown.map((x) => <Link key={x.slug} href={`/classements/${x.slug}`} className="surface rounded-card p-4 text-[15px] hover:text-accent">{x.h1} →</Link>)}
+            {gift ? <Link href={`/idees-cadeaux/${gift.slug}`} className="surface rounded-card p-4 text-[15px] hover:text-accent">Idées cadeaux pour {gift.who} →</Link> : <Link href="/idees-cadeaux/cadeau-noel-original" className="surface rounded-card p-4 text-[15px] hover:text-accent">Idées cadeaux de Noël originales →</Link>}
           </div>
         </section>
       </Container>

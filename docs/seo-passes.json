@@ -4682,6 +4682,23 @@
       "fixes": "Plan du site : date de mise à jour (lastmod) ajoutée pour les sections réellement modifiées le 28/12 (682 pages produits, 239 définitions, 20 idées cadeaux, 679 questions). /llms.txt : retrait du lien vers la page « refonte » retirée (Vigenia ne fait pas de refonte), ajout des classements, des 20 idées cadeaux et des 682 fiches produits. /llms-full.txt : questions fréquentes du lexique, idées cadeaux complètes et fiches produits (public, produits complémentaires, idée de vidéo, point à vérifier).",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 01:02",
+      "type": "seo-geo",
+      "priority": {},
+      "reinforced_count": 17,
+      "created": [
+        "/classements/meilleurs-produits-a-vendre-en-janvier",
+        "/classements/meilleurs-produits-a-vendre-saint-valentin",
+        "/classements/meilleurs-produits-a-vendre-fete-des-meres",
+        "/classements/meilleurs-produits-a-vendre-fete-des-peres",
+        "/classements/meilleurs-produits-a-vendre-en-ete",
+        "/classements/meilleurs-produits-a-vendre-rentree"
+      ],
+      "fixes": "6 classements de saison 2027 (janvier et bonnes résolutions, Saint-Valentin du 14 février, fête des mères du 30 mai, fête des pères du 20 juin, été, rentrée), chacun avec raisons propres, critères, 3 questions fréquentes (FAQ structurée) et lien vers l'idée cadeau proche. Page classement : liste structurée avec lien vers chaque fiche produit, bouton final adapté hors Noël, « autres classements » en rotation pour relier tous les classements.",
+      "ok": true,
+      "error": ""
     }
   ]
 }

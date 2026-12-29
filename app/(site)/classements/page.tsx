@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Section";
 import { PageHero } from "@/components/site/PageHero";
 import { ALL_RANKINGS as RANKINGS } from "@/lib/content/rankings";
 
-export const metadata: Metadata = { title: "Classements : les meilleurs produits et boutiques à lancer", description: "Nos tier lists des meilleurs produits à vendre (Noël, débutant) et des meilleures boutiques à lancer, avec nos critères.", alternates: { canonical: "/classements" } };
+export const metadata: Metadata = { title: "Classements : les meilleurs produits et boutiques à lancer", description: "Nos tier lists des meilleurs produits à vendre (débutant, saisons, fêtes, univers) et des meilleures boutiques à lancer, avec nos critères.", alternates: { canonical: "/classements" } };
 
 export default function RankingsIndex() {
   return (
