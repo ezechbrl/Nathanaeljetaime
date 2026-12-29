@@ -6,8 +6,24 @@ import { ContactForm } from "@/components/site/ContactForm";
 import { PageHero } from "@/components/site/PageHero";
 import { site } from "@/lib/site";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = { title: { absolute: "Contacter Vigenia : une question sur ta boutique Shopify ?" }, alternates: { canonical: "/contact" }, description: "Une question sur Vigenia, sur la création de ta boutique Shopify ou sur un partenariat ? Écris-nous par e-mail, on te répond sous 24 h ouvrées." };
+
+const PAGE_FAQ = [
+  {
+    q: "Sous quel délai Vigenia répond-il ?",
+    a: "Sous 24 h ouvrées, que tu écrives par e-mail ou avec le formulaire de cette page. Pour une question avant d'acheter, tu peux aussi écrire directement au créateur."
+  },
+  {
+    q: "Peut-on parler à quelqu'un avant de payer ?",
+    a: "Oui. La page Parler au créateur permet d'envoyer un message ou de demander un appel de 10 à 15 minutes, gratuitement et sans engagement."
+  },
+  {
+    q: "Faut-il donner son mot de passe Shopify pour être aidé ?",
+    a: "Non, et personne chez Vigenia ne te le demandera. Pour installer ta boutique, tu te connectes toi-même à Shopify, qui te demande ton accord."
+  }
+];
 
 export default function ContactPage() {
   const channels = [
@@ -39,6 +55,8 @@ export default function ContactPage() {
         </div>
         <Reveal delay={100}><ContactForm /></Reveal>
       </Container>
+      <FaqSection title="Questions fréquentes" items={PAGE_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: PAGE_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     </>
   );
 }

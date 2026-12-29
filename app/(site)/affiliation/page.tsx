@@ -44,6 +44,7 @@ export default function AffiliatePage() {
         </Container>
       </section>
       <FaqSection title="Questions sur l'affiliation" items={FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     </>
   );
 }

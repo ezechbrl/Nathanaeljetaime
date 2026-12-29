@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { FounderTalk } from "@/components/site/FounderTalk";
 import { PageHero } from "@/components/site/PageHero";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { FaqSection } from "@/components/site/Faq";
 
 export const metadata: Metadata = {
   title: { absolute: "Parler au créateur de Vigenia : une question avant de te lancer ?" },
@@ -16,6 +17,21 @@ const POINTS = [
   { icon: MessageCircle, title: "Par message, à toute heure", text: "Je réponds moi-même, pas un robot. Tu lis et tu réponds quand tu veux." },
   { icon: Clock, title: "Ou un appel de 10-15 minutes", text: "Choisis un jour et une heure : je te confirme le créneau par message." },
   { icon: ShieldCheck, title: "Sans engagement", text: "C'est gratuit. On parle de ton projet, et tu décides ensuite, tranquillement." },
+];
+
+const PAGE_FAQ = [
+  {
+    q: "Est-ce payant de parler au créateur ?",
+    a: "Non. L'échange est gratuit et sans engagement : tu poses tes questions sur ton projet, puis tu décides à ton rythme."
+  },
+  {
+    q: "De quoi peut-on parler ?",
+    a: "Du prix, de ton idée de produit, de ce que contient la boutique créée par l'IA, de son installation sur Shopify ou de tes premières étapes pour vendre."
+  },
+  {
+    q: "Faut-il avoir déjà créé un aperçu ?",
+    a: "Non. Tu peux écrire avant même de lancer ton aperçu gratuit, ou après l'avoir vu, pour poser des questions précises sur ta boutique."
+  }
 ];
 
 export default function FounderTalkPage() {
@@ -36,6 +52,8 @@ export default function FounderTalkPage() {
         </div>
         <Reveal delay={100}><FounderTalk /></Reveal>
       </Container>
+      <FaqSection title="Questions fréquentes" items={PAGE_FAQ} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: PAGE_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }) }} />
     </>
   );
 }
