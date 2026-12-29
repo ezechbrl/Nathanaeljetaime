@@ -5409,6 +5409,18 @@
       "fixes": "ItemList des classements : chaque élément porte maintenant une description « Niveau S/A/B/C : raison », pour que moteurs et assistants IA lisent le niveau et la raison, pas seulement le nom.",
       "ok": true,
       "error": ""
+    },
+    {
+      "at": "2026-12-29 04:59",
+      "type": "seo-geo",
+      "priority": {
+        "focus": "Sitemap : dates de mise à jour"
+      },
+      "reinforced_count": 18,
+      "created": [],
+      "fixes": "lastmod au 2026-12-29 pour /tarifs, les 5 pages d'atterrissage et les 12 outils gratuits, modifiés aujourd'hui (tableaux).",
+      "ok": true,
+      "error": ""
     }
   ]
 }

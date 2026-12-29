@@ -18,7 +18,7 @@ const base = (process.env.NEXT_PUBLIC_APP_URL ?? "https://vigenia.com").replace(
 const UPDATED = { vendre: "2026-12-29", lexique: "2026-12-29", cadeaux: "2026-12-29", questions: "2026-12-28", classements: "2026-12-29" };
 
 // Dernière vraie modification du texte des pages principales (historique git du fichier de la page).
-const PAGE_UPDATED: Record<string, string> = { "": "2026-12-29", "/tarifs": "2026-12-28", "/produit": "2026-12-09", "/boutique-shopify-cle-en-main": "2026-12-28", "/generateur-boutique-shopify": "2026-12-28", "/creer-boutique-dropshipping": "2026-12-28", "/generateur-fiche-produit": "2026-12-18", "/creer-photos-produit-ia": "2026-12-18", "/exemples": "2026-12-29", "/demo": "2026-12-09", "/blog": "2026-12-29", "/outils-gratuits": "2026-12-29", "/idees-produits": "2026-12-29", "/lexique": "2026-12-29", "/idees-cadeaux": "2026-12-29", "/classements": "2026-12-29", "/questions": "2026-12-29", "/affiliation": "2026-12-29", "/quiz": "2026-12-29", "/fondateurs": "2026-12-09", "/parler-au-createur": "2026-12-29", "/nouveautes": "2026-12-09", "/contact": "2026-12-29" };
+const PAGE_UPDATED: Record<string, string> = { "": "2026-12-29", "/tarifs": "2026-12-29", "/produit": "2026-12-09", "/boutique-shopify-cle-en-main": "2026-12-29", "/generateur-boutique-shopify": "2026-12-29", "/creer-boutique-dropshipping": "2026-12-29", "/generateur-fiche-produit": "2026-12-29", "/creer-photos-produit-ia": "2026-12-29", "/exemples": "2026-12-29", "/demo": "2026-12-09", "/blog": "2026-12-29", "/outils-gratuits": "2026-12-29", "/idees-produits": "2026-12-29", "/lexique": "2026-12-29", "/idees-cadeaux": "2026-12-29", "/classements": "2026-12-29", "/questions": "2026-12-29", "/affiliation": "2026-12-29", "/quiz": "2026-12-29", "/fondateurs": "2026-12-09", "/parler-au-createur": "2026-12-29", "/nouveautes": "2026-12-09", "/contact": "2026-12-29" };
 
 // Plan du site lu par Google : toutes les pages publiques du site vitrine.
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map(([path, priority]) => ({ url: `${base}${path}`, ...(PAGE_UPDATED[path] && { lastModified: PAGE_UPDATED[path] }), changeFrequency: "weekly" as const, priority })),
     ...POSTS.map((p) => ({ url: `${base}/blog/${p.slug}`, lastModified: p.updated ?? p.date, changeFrequency: "monthly" as const, priority: 0.7 })),
-    ...FREE_TOOL_PAGES.map((t) => ({ url: `${base}/outils-gratuits/${t.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...FREE_TOOL_PAGES.map((t) => ({ url: `${base}/outils-gratuits/${t.slug}`, lastModified: "2026-12-29", changeFrequency: "monthly" as const, priority: 0.6 })),
     ...IDEA_PAGES.map((p) => ({ url: `${base}/idees-produits/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...[...PRODUCT_PAGES, ...EXTRA_PRODUCTS].map((p) => ({ url: `${base}/vendre/${productSlug(p.name)}`, lastModified: UPDATED.vendre, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...GLOSSARY.map((t) => ({ url: `${base}/lexique/${termSlug(t.term)}`, lastModified: UPDATED.lexique, changeFrequency: "monthly" as const, priority: 0.5 })),
