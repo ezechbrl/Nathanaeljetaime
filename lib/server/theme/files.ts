@@ -297,6 +297,7 @@ p{margin:0}
 .pays{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--c-primary) 8%,transparent)}
 .trustbox .pays:empty{display:none}
 .pays--center{justify-content:center;border:0;padding-top:14px}
+.pays--buy:empty{display:none}
 .pay{height:24px;width:auto}
 .acc{margin-top:22px}
 .acc details{border-bottom:1px solid color-mix(in srgb,var(--fgc,var(--c-primary)) 14%,transparent)}
@@ -722,15 +723,15 @@ const PRODUCT_CORE = `{%- assign current = product.selected_or_first_available_v
     </div>
     {%- endif -%}
     {% if section.settings.guarantee != blank %}<p class="guarantee">{% render 'icon', name: 'shield' %}<span>{{ section.settings.guarantee }}</span></p>{% endif %}
-    <div class="trustbox">
-      {% if section.settings.t1 != blank %}<div>{% render 'icon', name: 'truck' %}{{ section.settings.t1 }}</div>{% endif %}
-      {% if section.settings.t2 != blank %}<div>{% render 'icon', name: 'return' %}{{ section.settings.t2 }}</div>{% endif %}
-      {% if section.settings.t3 != blank %}<div>{% render 'icon', name: 'lock' %}{{ section.settings.t3 }}</div>{% endif %}
-      {% if section.settings.t4 != blank %}<div>{% render 'icon', name: 'clock' %}{{ section.settings.t4 }}</div>{% endif %}
-      <div class="pays">${PAYS}</div>
-    </div>
+    {%- capture trust -%}
+      {%- if section.settings.t1 != blank -%}<div>{% render 'icon', name: 'truck' %}{{ section.settings.t1 }}</div>{%- endif -%}
+      {%- if section.settings.t2 != blank -%}<div>{% render 'icon', name: 'return' %}{{ section.settings.t2 }}</div>{%- endif -%}
+      {%- if section.settings.t3 != blank -%}<div>{% render 'icon', name: 'lock' %}{{ section.settings.t3 }}</div>{%- endif -%}
+      {%- if section.settings.t4 != blank -%}<div>{% render 'icon', name: 'clock' %}{{ section.settings.t4 }}</div>{%- endif -%}
+    {%- endcapture -%}
+    {%- if trust != blank -%}<div class="trustbox">{{ trust }}<div class="pays">${PAYS}</div></div>{%- else -%}<div class="pays pays--center pays--buy">${PAYS}</div>{%- endif -%}
     <div class="acc">
-      {%- if section.settings.show_description -%}<details open><summary>{{ settings.label_description }}</summary><div class="rte">{{ product.description }}</div></details>{%- endif -%}
+      {%- if section.settings.show_description -%}<details><summary>{{ settings.label_description }}</summary><div class="rte">{{ product.description }}</div></details>{%- endif -%}
       {%- for block in section.blocks -%}{%- if block.type == 'detail' -%}<details {{ block.shopify_attributes }}><summary>{{ block.settings.title }}</summary><div class="rte">{{ block.settings.content }}</div></details>{%- endif -%}{%- endfor -%}
     </div>
   </div>

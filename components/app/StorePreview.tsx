@@ -379,24 +379,18 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
         {plan.productVideo && (
           <video src={plan.productVideo} className="aspect-square w-full rounded-[18px] bg-black object-cover" autoPlay muted loop playsInline controls preload="metadata" aria-label="Vidéo du produit" />
         )}
-        {prod.highlights?.length ? (
-          <div className="grid grid-cols-3 gap-2 rounded-[18px] p-4" style={{ background: mix(background, accent, 0.18) }}>
-            {prod.highlights.slice(0, 3).map((h) => { const I = ICON[h.icon as IconName] ?? Check; return <div key={h.title} className="grid justify-items-center gap-2 text-center text-[12px] font-semibold"><span className="grid h-9 w-9 place-items-center rounded-xl" style={{ background, color: accent }}><I className="h-4 w-4" /></span>{h.title}</div>; })}
-          </div>
-        ) : null}
       </div>
       <div>
         {/* Modèle « fiche produit qui vend » : note d'abord, petit nom de marque, puis le titre en grand. */}
         {reviews && reviews.average >= 1 && <p className="flex items-center gap-2 text-sm"><PopStars rating={reviews.average} anim={animate} /><span>Noté <strong><RatingCount value={reviews.average} suffix="/5" anim={animate} /></strong>{reviews.total > 0 && <span className="opacity-70"> · {reviews.total.toLocaleString("fr-FR")} avis</span>}</span></p>}
         <p className="mt-3 text-[12px] font-bold uppercase tracking-[0.14em]" style={{ color: accent }}>{plan.brand.name}</p>
         <h2 className={cn("mt-1 text-[2rem] leading-[1.05] tracking-[-0.02em]", H, mobile && "text-[1.7rem]")}>{prod.title}</h2>
-        <p className="mt-2 text-[15px] opacity-70">{prod.subtitle}</p>
         <p className="mt-4 flex items-center gap-3 text-2xl font-bold">
           {eur(bundles.length ? price * bundles[bundle].quantity * (1 - bundles[bundle].discountPercent / 100) : price)}
           {!bundles.length && cmp > price && <><s className="text-base font-normal opacity-50">{eur(cmp)}</s><span className="rounded-full px-2.5 py-1 text-[11px] font-bold" style={{ background: accent, color: onAccent }}>-{Math.round((1 - price / cmp) * 100)} %</span></>}
         </p>
         <hr className="my-5" style={{ borderColor: `${primary}24` }} />
-        <ul className="space-y-3 text-[15px]">{prod.bulletPoints.map((b) => <li key={b} className="flex gap-2.5"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full" style={{ background: accent, color: onAccent }}><Check className="h-3 w-3" strokeWidth={3.5} /></span>{b}</li>)}</ul>
+        <ul className="space-y-3 text-[15px]">{prod.bulletPoints.slice(0, 3).map((b) => <li key={b} className="flex gap-2.5"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full" style={{ background: accent, color: onAccent }}><Check className="h-3 w-3" strokeWidth={3.5} /></span>{b}</li>)}</ul>
         {bundles.length > 0 && (
           <div className="mt-6 space-y-3.5">
             <p className={cn("text-[1.15rem]", H)}>Choisis ton offre</p>
@@ -416,7 +410,6 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
           </div>
         )}
         {eta && <Eta min={Math.min(eta.min, eta.max)} max={eta.max} accent={accent} primary={primary} background={background} anim={animate} />}
-        {shipOffer && <p className="mt-5 flex items-center justify-center gap-2 text-[13px]"><span className="h-2 w-2 rounded-full bg-[#22c55e]" />{shipOffer}</p>}
         <button type="button" onClick={(e) => {
           const b = bundles[bundle];
           setCart({ qty: b?.quantity ?? 1, unit: b ? price * (1 - b.discountPercent / 100) : price, label: b ? b.label : prod.title });
@@ -427,14 +420,8 @@ export function StorePreview({ store, page: pageProp = "accueil", device = "auto
           {added ? "Ajouté au panier ✓" : <>Ajouter au panier{bundles.length ? ` — ${eur(price * bundles[bundle].quantity * (1 - bundles[bundle].discountPercent / 100))}` : ""}</>}
         </button>
         <PayBadges />
-        {/* Garantie en grand, comme une bannière (texte réel de la boutique). */}
-        {prod.guarantee && <div className="mt-5 flex items-center gap-3 rounded-[16px] p-4" style={{ background: accent, color: onAccent }}><ShieldCheck className="h-7 w-7 shrink-0" /><p className="text-[14px] font-semibold leading-snug">{prod.guarantee}</p></div>}
-        <div className="mt-4 space-y-2.5 rounded-[18px] border p-4 text-[13px]" style={{ borderColor: `${primary}14`, background: `${primary}08` }}>
-          {returnOffer && <p className="flex items-center gap-2.5"><RotateCcw className="h-4 w-4 opacity-70" />{returnOffer}</p>}
-          <p className="flex items-center gap-2.5"><Lock className="h-4 w-4 opacity-70" />Paiement sécurisé</p>
-        </div>
         <div className="mt-4">
-          {[{ title: "Description", html: prod.descriptionHtml }, ...(prod.details ?? [])].map((d, i) => (
+          {[{ title: "Description", html: prod.descriptionHtml }, ...(prod.details ?? []).slice(0, 4)].map((d, i) => (
             <div key={d.title} className="border-b" style={{ borderColor: `${primary}24` }}>
               <button type="button" onClick={() => setOpen(open === i ? -1 : i)} className="flex w-full items-center justify-between py-4 text-left text-[15px] font-semibold">{d.title}<span className={cn("text-xl font-light transition-transform", open === i && "rotate-45")}>+</span></button>
               {open === i && <div className="prose-store pb-4 text-sm opacity-80" dangerouslySetInnerHTML={{ __html: sanitizeHtml(d.html) }} />}

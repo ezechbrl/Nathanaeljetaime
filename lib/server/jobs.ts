@@ -15,6 +15,8 @@ import { db, must } from "./supabase";
 import type { StoreRow } from "./auth";
 import { env } from "./env";
 import { fixPalette, isStyle, luminance, mixHex, STYLE_FONTS, STYLE_LAYOUTS, type StoreStyle } from "@/lib/store-style";
+import { productPalette } from "@/lib/product-color";
+import { readProductColor } from "./product-color";
 
 type Step = { key: JobStepKey; label: string; status: "pending" | "running" | "done" | "failed" };
 
@@ -117,7 +119,7 @@ const errorMessage = (e: unknown) => {
 // Thème d'une boutique selon son style : polices, mise en page de l'accroche (tirée au hasard parmi
 // celles du style, pour que deux boutiques ne se ressemblent pas) et palette rendue lisible.
 type Layout = "left" | "right" | "center";
-function styledTheme(style: StoreStyle, colors: { primary: string; accent: string; background: string }, prevLayout?: unknown) {
+function styledTheme(style: StoreStyle, colors: { primary: string; accent: string; background: string }, prevLayout?: unknown): StoreTheme {
   const layouts = STYLE_LAYOUTS[style];
   const heroLayout: Layout = layouts.includes(prevLayout as Layout) ? (prevLayout as Layout) : layouts[Math.floor(Math.random() * layouts.length)];
   return { colors: fixPalette(colors, style), headingFont: STYLE_FONTS[style].heading, bodyFont: STYLE_FONTS[style].body, heroLayout, style };
@@ -179,16 +181,23 @@ export async function runGeneration(job: Record<string, any>, store: StoreRow) {
 
     await step("images");
     // Avis réels des acheteurs chez le fournisseur, lus pendant que les photos se font.
-    const [reviews, video] = await Promise.all([
+    const [reviews, video, productColor] = await Promise.all([
       page ? supplierReviews({ url: page.url, fromPage: page.reviews, storeId: store.id, language: store.language, userId: store.user_id }).catch((e) => {
         console.warn("Avis du fournisseur non récupérés :", errorMessage(e));
         return undefined;
       }) : undefined,
       page?.video ? storeSupplierVideo(store.id, page.video) : null,
-      generateStoreImages(store.id, plan, (d, t) => void step.sub(d / t), screenshots[0] ?? (store.teaser as { image?: string | null } | null)?.image ?? undefined, theme.heroLayout),
+      generateStoreImages(store.id, plan, (d, t) => void step.sub(d / t), screenshots[0] ?? (store.teaser as { image?: string | null } | null)?.image ?? undefined, theme.heroLayout, { readColor: true, style: theme.style }),
     ]);
     if (reviews) plan.reviews = reviews;
     if (video) plan.productVideo = video;
+    // Couleurs tirées du produit (bouton de sa couleur, textes et fond de la même teinte), quand il en a une.
+    const fromProduct = productColor ? productPalette(productColor) : null;
+    if (fromProduct) {
+      theme.colors = fixPalette(fromProduct, theme.style);
+      theme.productColor = productColor!;
+      plan.brand.colors = theme.colors;
+    }
 
     await step("theme");
     await db().from("stores").update({ plan, theme, name: plan.brand.name, status: "ready", updated_at: new Date().toISOString() }).eq("id", store.id);
@@ -339,15 +348,17 @@ export async function runAnonymousPreview(previewId: string, input: Parameters<t
 // que le produit reste strictement le même partout : le produit seul sous plusieurs angles et décors,
 // puis 3 scènes de vie où une personne de la cible l'utilise. Ce sont des illustrations IA : le marchand
 // peut les remplacer par ses vraies photos.
-export async function generateStoreImages(storeId: string, plan: StorePlan, onProgress?: (done: number, total: number) => void, screenshot?: string, heroLayout?: string) {
-  if (!env.falKey()) return;
-  const c = plan.brand.colors;
+// `readColor` : lit la couleur du produit sur le packshot (renvoyée) et s'en sert, avec le style de la boutique,
+// pour le décor de la photo du haut de page. Renvoie null si la couleur n'est pas lue (produit neutre, photo absente).
+export async function generateStoreImages(storeId: string, plan: StorePlan, onProgress?: (done: number, total: number) => void, screenshot?: string, heroLayout?: string, opts: { readColor?: boolean; style?: StoreStyle } = {}): Promise<string | null> {
+  if (!env.falKey()) return null;
+  let c = plan.brand.colors;
   // Objets de l'univers du produit (ex. des fruits pour un blender) : ils remplissent la photo du haut de page.
   const props = plan.visual?.props?.trim() || "a few small objects related to how the product is used";
   // Le produit se place du côté opposé au texte de l'accroche (sinon le texte le recouvre).
   const side = heroLayout === "right" ? "left" : heroLayout === "center" ? "center" : "right";
   const textSide = side === "left" ? "right" : "left";
-  const heroPrompt = side === "center"
+  const heroPrompt = () => side === "center"
     ? `Wide, rich product photo filling the whole frame: the product stands firmly in the lower center on a matte surface, with a clear realistic contact shadow, never floating. All around it, objects from its world, arranged naturally and filling the frame (the upper part slightly out of focus and darker, so a centered headline stays readable): ${props}. Background in a soft tone that goes well with ${c.background}, soft natural daylight, a small touch of ${c.accent} in one prop.`
     : `Wide, rich product photo filling the whole frame: the product stands firmly on the ${side} third of the frame on a matte surface, with a clear realistic contact shadow, never floating. Objects from its world are placed naturally around it and also spread across the ${textSide} side of the frame (softly out of focus there and slightly darker, so a headline stays readable): ${props}. A second, smaller one of the same product stands further back on the ${textSide} side, softly blurred. Rich but tidy composition, no large empty area. Background in a soft tone that goes well with ${c.background}, soft natural daylight from the side, a small touch of ${c.accent} in one prop.`;
   const look = plan.visual?.productLook || `${plan.product.title}, ${plan.product.subtitle}`;
@@ -358,7 +369,9 @@ export async function generateStoreImages(storeId: string, plan: StorePlan, onPr
   // Photos crédibles, comme prises par une vraie marque : lumière naturelle, vraies matières, pas d'effet « image IA »
   // (pas de rendu 3D, de paillettes, de produit qui flotte ni de rayons de lumière).
   const CLEAN = `${NATURAL}, the product is the only subject, no people, no hands, no faces`;
+  let packshot: Uint8Array | undefined;
   const save = async (slot: Slot, kind: string, img: { bytes: Uint8Array; contentType: string; width: number; height: number }, prompt: string) => {
+    if (slot === "packshot") packshot = img.bytes;
     const saved = await storeImage(storeId, img.bytes, img.contentType, slot);
     await db().from("assets").insert({ store_id: storeId, kind, storage_path: saved.path, url: saved.url, width: img.width, height: img.height, prompt });
     return saved.url;
@@ -382,8 +395,11 @@ export async function generateStoreImages(storeId: string, plan: StorePlan, onPr
     reference ??= await save("packshot", "product", await generateImage(packPrompt, "1:1"), packPrompt);
   } catch (e) {
     console.warn("Packshot non généré :", errorMessage(e));
-    return;
+    return null;
   }
+  const productColor = opts.readColor && packshot ? await readProductColor(packshot) : null;
+  const fromProduct = productColor ? productPalette(productColor) : null;
+  if (fromProduct) c = fixPalette(fromProduct, opts.style);
 
   // 2. Mises en scène du même produit (aucune personne).
   const keep = "It must be the exact same product as in the reference image: same design, shape, proportions, colors, materials and details, only the camera angle and the setting change. Do not add any logo or text. Do not add any person or hand.";
@@ -396,7 +412,7 @@ export async function generateStoreImages(storeId: string, plan: StorePlan, onPr
     ["studio", "product", "1:1", `Rotate the product to a side profile view. Place it in a real, lived-in setting where it is normally used (${scene}), on a real surface, with a few objects from its world around it (${props}), warm natural window light, gentle depth of field, colors that feel real and not overly beige. ${keep} ${NATURAL}, no people, no hands, no faces`],
     ["detail", "product", "1:1", `Extreme macro close-up on one characteristic part of this product, showing its materials, texture and finish, shallow depth of field, soft light. ${keep} ${CLEAN}`],
     ["inuse", "lifestyle", "4:5", `Top-down flat lay, camera directly above: the product lying flat on a neutral textured surface (linen, light stone or pale wood) with two or three objects from its world around it (${props}), tidy but natural composition, soft daylight. ${keep} ${CLEAN}`],
-    ["hero", "banner", "16:9", `${heroPrompt} ${keep} ${NATURAL}, no people, no hands, no faces`],
+    ["hero", "banner", "16:9", `${heroPrompt()} ${keep} ${NATURAL}, no people, no hands, no faces`],
     ["moment1", "product", "1:1", `Rotate the product to show it from behind (rear three-quarter view), on a pure bright white seamless background, clean studio product photo, soft even light, light natural shadow. ${keep} ${CLEAN}`],
     ["moment2", "product", "1:1", `The product seen from a high three-quarter angle, placed on a colorful real surface that fits its world (a bold-colored table, tiles, a textile with a pattern, or outdoor ground, depending on the product), with one or two objects from its world nearby (${props}), bright natural daylight, lively but tidy. ${keep} ${NATURAL}, no people, no hands, no faces`],
     ["moment3", "lifestyle", "16:9", `Wide natural photo, ${scene}: the product seen from a slightly high front three-quarter angle, placed in a real, tidy everyday setting with neutral colors that fits the brand, soft natural daylight, space around it. Only the product and objects, nobody in the scene. ${keep} ${CLEAN}`],
@@ -431,6 +447,7 @@ export async function generateStoreImages(storeId: string, plan: StorePlan, onPr
       onProgress?.(++done, shots.length + 1);
     }
   }));
+  return productColor;
 }
 
 // Refait toutes les photos générées d'une boutique (les photos importées par le marchand sont gardées).

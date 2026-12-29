@@ -28,11 +28,14 @@ const rgb = (hex: string) => {
 const toHex = (c: number[]) => `#${c.map((v) => Math.round(Math.min(255, Math.max(0, v))).toString(16).padStart(2, "0")).join("")}`;
 const mix = (a: string, b: string, t: number) => { const [x, y] = [rgb(a), rgb(b)]; return toHex(x.map((v, i) => v + (y[i] - v) * t)); };
 
-// Texte lisible (blanc ou presque noir) sur une couleur donnée.
+// Texte lisible sur une couleur donnée : blanc ou presque noir, celui qui contraste le plus
+// (même règle que l'aperçu de l'app ; un bouton saumon ou moutarde prend un texte foncé).
 function onColor(hex: string) {
-  const [r, g, b] = rgb(hex).map((v) => { const c = v / 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; });
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.45 ? "#141414" : "#ffffff";
+  const lum = (h: string) => 0.2126 * lin(rgb(h)[0]) + 0.7152 * lin(rgb(h)[1]) + 0.0722 * lin(rgb(h)[2]);
+  const l = lum(hex);
+  return 1.05 / (l + 0.05) >= (l + 0.05) / (lum("#141414") + 0.05) ? "#ffffff" : "#141414";
 }
+function lin(v: number) { const c = v / 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; }
 
 // Nom d'une offre par quantité : le même côté variantes Shopify et côté thème.
 export const bundleLabel = (b: { label: string; quantity: number }) => b.label.trim() || String(b.quantity);
@@ -122,23 +125,25 @@ export function themeContent(ctx: ThemeContext): Record<string, string> {
     ...blocks(home.comparison.rows.slice(0, 6).map((r) => ({ type: "row", settings: { us: r.us, them: r.them } }))),
   };
 
+  // Fiche produit épurée : titre, note, prix, 3 atouts, offres, bouton, moyens de paiement, délai de livraison.
+  // La livraison et les retours restent dans le bandeau du haut, la barre du panier et la rubrique dédiée ;
+  // le marchand peut remettre un sous-titre, une garantie ou des lignes de réassurance dans l'éditeur.
   const productSettings = {
-    subtitle: prod.subtitle,
+    subtitle: "",
     bundle_label: "",
     sticky: true,
     dynamic_checkout: false,
     show_description: true,
-    guarantee: prod.guarantee ?? "",
-    t1: shipOffer ? clip(shipOffer, 80) : "",
-    t2: returnOffer ? clip(returnOffer, 80) : "",
-    t3: L.secure,
+    guarantee: "",
+    t1: "",
+    t2: "",
+    t3: "",
     t4: "",
   };
   const productBlocks = blocks([
-    ...prod.bulletPoints.slice(0, 6).map((text) => ({ type: "bullet", settings: { text } })),
-    ...(prod.highlights ?? []).slice(0, 3).map((h) => ({ type: "highlight", settings: { icon: toIcon(h.icon), title: h.title } })),
+    ...prod.bulletPoints.slice(0, 3).map((text) => ({ type: "bullet", settings: { text } })),
     ...((prod.bundles?.length ?? 0) > 1 ? prod.bundles! : []).slice(0, 4).map((b) => ({ type: "bundle", settings: { label: bundleLabel(b), quantity: b.quantity, badge: b.badge } })),
-    ...(prod.details ?? []).slice(0, 5).map((d) => ({ type: "detail", settings: { title: d.title, content: richtext(d.html) } })),
+    ...(prod.details ?? []).slice(0, 4).map((d) => ({ type: "detail", settings: { title: d.title, content: richtext(d.html) } })),
   ]);
 
   const extras = Object.fromEntries((home.extraSections ?? []).slice(0, 4).map((x, i) => [`extra${i + 1}`, {

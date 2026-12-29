@@ -72,6 +72,7 @@ export type StoreTheme = {
   bodyFont: string;
   heroLayout?: "left" | "right" | "center"; // varie d'une boutique à l'autre
   style?: StoreStyle; // style choisi selon la niche (polices, ordre des sections, bandeaux)
+  productColor?: string; // couleur lue sur la photo du produit, d'où viennent les couleurs de la boutique
 };
 
 export type Store = {
