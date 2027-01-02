@@ -9,6 +9,7 @@ import { QUESTIONS, questionSlug } from "@/lib/content/questions";
 import { termSlug } from "@/lib/content/glossary";
 import { relatedQuestions, termsInQuestion } from "@/lib/content/related";
 import { DataTable } from "@/components/site/DataTable";
+import { ExampleStores } from "@/components/site/ExampleStores";
 
 const find = (slug: string) => QUESTIONS.find((x) => questionSlug(x.q) === slug);
 
@@ -109,6 +110,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
             <ul className="mt-3 space-y-1.5 text-[15px]">{x.links.map((l) => <li key={l.href}><Link href={l.href} className="text-accent hover:underline">{l.label}</Link></li>)}</ul>
           </nav>
         )}
+        <ExampleStores path={`/questions/${slug}`} className="mt-8" />
         <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>
             <p className="text-lg font-semibold">Crée ta boutique Shopify en 3 minutes</p>

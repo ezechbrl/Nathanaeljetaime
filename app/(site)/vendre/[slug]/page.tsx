@@ -14,6 +14,7 @@ import { NICHES } from "@/lib/niches";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 import { crumbLd } from "@/lib/seo/crumbs";
 import { sellGuides } from "@/lib/content/sell-guides";
+import { ExampleStores } from "@/components/site/ExampleStores";
 
 // Une page par produit du quiz : pourquoi il plaît, l'idée de vidéo, le point de vigilance (propres au produit),
 // puis à qui le vendre, à quel prix et où trouver ses clients (conseils de son univers).
@@ -115,6 +116,8 @@ export default async function SellProductPage({ params }: { params: Promise<{ sl
             ))}
           </ul>
         </section>
+
+        <ExampleStores path={`/vendre/${slug}`} />
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>

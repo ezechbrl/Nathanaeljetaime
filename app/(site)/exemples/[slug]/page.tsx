@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowLeft, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/ui/Button";
@@ -8,6 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Container } from "@/components/ui/Section";
 import { StoreFrame } from "@/components/site/StoreFrame";
 import { SHOWCASE } from "@/lib/content/showcase";
+import { SHOWCASE_EXTRA } from "@/lib/content/showcase-extra";
 import { crumbLd } from "@/lib/seo/crumbs";
 
 export function generateStaticParams() {
@@ -29,10 +30,14 @@ export default async function ExamplePage({ params }: { params: Promise<{ slug: 
   if (idx < 0) notFound();
   const s = SHOWCASE[idx];
   const next = SHOWCASE[(idx + 1) % SHOWCASE.length];
+  const extra = SHOWCASE_EXTRA[s.slug];
+  const twin = extra?.twin ? SHOWCASE.find((x) => x.slug === extra.twin) : undefined;
+  const faqLd = extra?.faq.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: extra.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) } : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Exemples", "/exemples"], [s.name, `/exemples/${s.slug}`]])) }} />
+      {faqLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} /> : null}
       <section className="relative pb-10 pt-32 sm:pt-40">
         <LightRays />
         <Container className="relative">
@@ -79,6 +84,48 @@ export default async function ExamplePage({ params }: { params: Promise<{ slug: 
               </ul>
             </section>
           </div>
+        </Container>
+      ) : null}
+
+      {/* Comment la boutique a été pensée, l'exemple du même univers, les questions propres au produit et les pages liées. */}
+      {extra ? (
+        <Container className="max-w-[980px] pt-14">
+          <section>
+            <h2 className="text-h2">Comment la boutique {s.name} a été pensée</h2>
+            <p className="mt-4 text-[16px] leading-relaxed text-fg-muted">{extra.story}</p>
+          </section>
+          {twin ? (
+            <Link href={`/exemples/${twin.slug}`} className="surface mt-8 flex items-center justify-between gap-4 rounded-card p-5 transition-colors hover:text-accent">
+              <span>
+                <span className="block text-xs uppercase tracking-[0.14em] text-fg-faint">Même univers, autre style</span>
+                <span className="mt-1 block text-lg font-semibold">{twin.name} : « {twin.headline} »</span>
+              </span>
+              <ArrowRight className="h-5 w-5 shrink-0" />
+            </Link>
+          ) : null}
+          {extra.faq.length ? (
+            <section className="mt-12">
+              <h2 className="text-h2">Questions fréquentes</h2>
+              <div className="mt-6 divide-y divide-white/[0.07] border-y border-white/[0.07]">
+                {extra.faq.map((f) => <div key={f.q} className="py-5"><h3 className="text-lg font-medium">{f.q}</h3><p className="mt-1.5 text-[15px] text-fg-muted">{f.a}</p></div>)}
+              </div>
+            </section>
+          ) : null}
+          {extra.related.length ? (
+            <nav className="mt-12" aria-label="Pour aller plus loin">
+              <h2 className="text-xl font-semibold">Pour aller plus loin</h2>
+              <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                {extra.related.map((r) => (
+                  <li key={r.href}>
+                    <Link href={r.href} className="flex h-full items-center justify-between gap-3 rounded-[14px] border border-white/10 bg-white/[0.03] px-4 py-3 text-[15px] text-fg transition-colors hover:border-white/25">
+                      <span>{r.label.replace(/ ([?!:;])/g, "\u00a0$1")}</span>
+                      <ArrowRight className="h-4 w-4 shrink-0 text-fg-muted" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
         </Container>
       ) : null}
 

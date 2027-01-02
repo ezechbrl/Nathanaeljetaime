@@ -12,6 +12,7 @@ import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 import { crumbLd } from "@/lib/seo/crumbs";
 import { DataTable } from "@/components/site/DataTable";
+import { ExampleStores } from "@/components/site/ExampleStores";
 
 export function generateStaticParams() {
   return IDEA_PAGES.map((p) => ({ slug: p.slug }));
@@ -70,6 +71,8 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
             {EXTRA_PRODUCTS.filter((x) => x.niche === n.id).map((x) => <Link key={x.name} href={`/vendre/${productSlug(x.name)}`} className="rounded-full border border-white/15 px-4 py-2 text-sm hover:border-white/40 hover:text-accent">{x.name}</Link>)}
           </div>
         </section>
+
+        <ExampleStores path={`/idees-produits/${slug}`} className="mt-10" />
 
         <section className="mt-14">
           <h2 className="text-h2">Bien vendre dans cet univers</h2>

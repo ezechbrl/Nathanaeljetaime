@@ -13,6 +13,7 @@ import { EXTRA_PRODUCTS } from "@/lib/content/product-pages-extra";
 import { GIFT_GUIDES } from "@/lib/content/gift-guides";
 import { fitDescription, fitTitle } from "@/lib/seo-fit";
 import { crumbLd } from "@/lib/seo/crumbs";
+import { ExampleStores } from "@/components/site/ExampleStores";
 
 const ALL_PRODUCTS = [...PRODUCT_PAGES, ...EXTRA_PRODUCTS];
 // Raison affichée : celle du classement, ou à défaut celle de la page du produit.
@@ -93,6 +94,8 @@ export default async function RankingPage({ params }: { params: Promise<{ slug: 
             </div>
           </section>
         ) : null}
+
+        <ExampleStores path={`/classements/${slug}`} />
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>

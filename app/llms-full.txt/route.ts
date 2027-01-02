@@ -11,6 +11,7 @@ import { ALL_RANKINGS } from "@/lib/content/rankings";
 import { IDEA_PAGES } from "@/lib/content/product-ideas";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 import { SHOWCASE } from "@/lib/content/showcase";
+import { SHOWCASE_EXTRA } from "@/lib/content/showcase-extra";
 
 // /llms-full.txt : version longue de /llms.txt pour les assistants IA. Chaque page y figure avec sa réponse
 // directe, ses étapes, ses conseils et ses questions associées, pour qu'une IA puisse citer la bonne page sans tout parcourir.
@@ -63,7 +64,8 @@ export function GET() {
 
   // Exemples de boutiques créées avec Vigenia : le brief de départ, ce que l'IA a fait, et les points à vérifier pour ce type de produit.
   const examples = SHOWCASE.map((x) => [`### ${x.name} (${x.category.toLowerCase()})`, `Source : ${B}/exemples/${x.slug}`, "", `Brief donné à Vigenia : « ${x.brief} »`, `Produit : ${x.product}, prix affiché dans l'exemple : ${x.price} (fictif).`, `Ce que l'IA a fait : ${x.highlights.join(" ; ")}.`,
-    ...(x.why ? [`Pourquoi ce produit convient à une boutique en ligne : ${x.why}`] : []), ...(x.checks?.length ? ["À vérifier avant de vendre :", ...x.checks.map((c) => `- ${c}`)] : [])].join("\n")).join("\n\n");
+    ...(x.why ? [`Pourquoi ce produit convient à une boutique en ligne : ${x.why}`] : []), ...(x.checks?.length ? ["À vérifier avant de vendre :", ...x.checks.map((c) => `- ${c}`)] : []),
+    ...(SHOWCASE_EXTRA[x.slug] ? [`Comment la boutique a été pensée : ${SHOWCASE_EXTRA[x.slug].story}`, "Questions associées :", ...SHOWCASE_EXTRA[x.slug].faq.map((f) => `- ${f.q} ${f.a}`)] : [])].join("\n")).join("\n\n");
 
   const body = `# Vigenia — contenu complet
 
