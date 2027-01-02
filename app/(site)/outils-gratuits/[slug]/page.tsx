@@ -12,6 +12,8 @@ import { BreakEvenCalculator } from "@/components/site/BreakEvenCalculator";
 import { RoasCalculator } from "@/components/site/RoasCalculator";
 import { ConversionCalculator } from "@/components/site/ConversionCalculator";
 import { DiscountCalculator } from "@/components/site/DiscountCalculator";
+import { UtmBuilder } from "@/components/site/UtmBuilder";
+import { SerpPreview } from "@/components/site/SerpPreview";
 import { FREE_TOOL_PAGES } from "@/lib/content/free-tools";
 import { crumbLd } from "@/lib/seo/crumbs";
 
@@ -54,7 +56,7 @@ export default async function FreeToolPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd([["Outils gratuits", "/outils-gratuits"], [t.h1, `/outils-gratuits/${t.slug}`]])) }} />
       <PageHero eyebrow="Outil gratuit · sans inscription" title={t.h1} subtitle={t.intro} />
       <Container className="max-w-[1050px]">
-        {t.tool === "margin" ? <MarginCalculator /> : t.tool === "price" ? <PriceCalculator /> : t.tool === "breakeven" ? <BreakEvenCalculator /> : t.tool === "roas" ? <RoasCalculator /> : t.tool === "conversion" ? <ConversionCalculator /> : t.tool === "discount" ? <DiscountCalculator /> : <FreeTools only={t.tool} />}
+        {t.tool === "margin" ? <MarginCalculator /> : t.tool === "price" ? <PriceCalculator /> : t.tool === "breakeven" ? <BreakEvenCalculator /> : t.tool === "roas" ? <RoasCalculator /> : t.tool === "conversion" ? <ConversionCalculator /> : t.tool === "discount" ? <DiscountCalculator /> : t.tool === "utm" ? <UtmBuilder /> : t.tool === "serp" ? <SerpPreview /> : <FreeTools only={t.tool} />}
 
         <div className="mt-6 flex flex-col items-center justify-between gap-4 rounded-[20px] border border-white/15 bg-white/[0.03] p-6 text-center sm:flex-row sm:text-left">
           <div>
