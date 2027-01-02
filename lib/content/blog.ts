@@ -25,6 +25,70 @@ export function postFaq(post: BlogPost): { q: string; a: string }[] {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "calendrier-e-commerce-2027",
+    title: "Calendrier e-commerce 2027 : toutes les dates clés pour ta boutique en ligne",
+    excerpt: "Des soldes d'hiver à Noël, en passant par la Saint-Valentin, la fête des mères et le Black Friday : toutes les dates commerciales de 2027, mois par mois, avec le bon moment pour préparer ta boutique en ligne.",
+    seoTitle: "Calendrier e-commerce 2027 : les dates clés mois par mois",
+    seoDescription: "Calendrier e-commerce 2027 : soldes, Saint-Valentin, fête des mères, Black Friday, Noël… les dates clés mois par mois et quand préparer ta boutique.",
+    category: "Guide",
+    date: "2027-01-02",
+    readingMinutes: 7,
+    links: [
+      { href: "/questions/quand-ont-lieu-les-soldes-d-hiver", label: "Dates des soldes d'hiver 2027" },
+      { href: "/questions/comment-preparer-sa-boutique-pour-la-saint-valentin", label: "Préparer sa boutique pour la Saint-Valentin" },
+      { href: "/questions/que-vendre-pour-la-fete-des-meres", label: "Que vendre pour la fête des mères ?" },
+      { href: "/questions/comment-faire-une-offre-black-friday-honnete", label: "Une offre Black Friday honnête" },
+      { href: "/blog/preparer-boutique-en-ligne-noel", label: "Préparer sa boutique pour Noël" },
+      { href: "/questions/comment-faire-un-calendrier-marketing-pour-sa-boutique-en-ligne", label: "Faire son calendrier marketing" },
+    ],
+    sections: [
+      { paragraphs: [
+        "En résumé : en 2027, les grands rendez-vous d'une boutique en ligne sont les soldes d'hiver (6 janvier – 9 février), la Saint-Valentin (dimanche 14 février), la fête des grands-mères (7 mars), Pâques (28 mars), la fête des mères (30 mai), la fête des pères (20 juin), les soldes d'été, la rentrée (2 septembre), Halloween, le Black Friday (26 novembre) et Noël. Commence à préparer chaque temps fort quatre à six semaines avant, et plus tôt encore si tes délais de livraison sont longs.",
+        "Ce calendrier rassemble les dates utiles pour vendre en ligne en France en 2027, mois par mois, avec pour chacune le moment où lancer la préparation. Les périodes fixées par la loi, comme les soldes, se vérifient toujours sur service-public.fr avant d'être annoncées.",
+      ] },
+      { heading: "Les dates clés de 2027 en un coup d'œil", paragraphs: [
+        "Le tableau ci-dessous reprend les principaux temps forts commerciaux de l'année en France métropolitaine, avec une date de départ conseillée pour t'y préparer.",
+      ], table: {"caption": "Calendrier e-commerce 2027 (France métropolitaine)", "head": ["Date", "Événement", "À préparer dès"], "rows": [["Mer. 6 janvier → mar. 9 février", "Soldes d'hiver (cinq semaines, à titre exceptionnel)", "Décembre"], ["Dim. 14 février", "Saint-Valentin", "Mi-janvier"], ["Dim. 7 mars", "Fête des grands-mères", "Début février"], ["Dim. 28 mars", "Pâques", "Fin février"], ["Dim. 30 mai", "Fête des mères", "Mi-avril"], ["Dim. 20 juin", "Fête des pères", "Début mai"], ["Mer. 23 juin (en principe)", "Début des soldes d'été", "Fin mai"], ["Jeu. 2 septembre", "Rentrée scolaire", "Fin juillet"], ["Dim. 3 octobre", "Fête des grands-pères", "Début septembre"], ["Dim. 31 octobre", "Halloween", "Fin septembre"], ["Ven. 26 novembre", "Black Friday, puis Cyber Monday le 29", "Début octobre"], ["Sam. 25 décembre", "Noël", "Octobre"]]} },
+      { heading: "Janvier et février : soldes, bonnes résolutions et Saint-Valentin", paragraphs: [
+        "L'année s'ouvre avec les soldes d'hiver : en 2027, ils démarrent le mercredi 6 janvier à 8 heures et s'achèvent le mardi 9 février inclus, une durée portée exceptionnellement à cinq semaines. Une boutique en ligne applique ces dates nationales, quel que soit le lieu de son siège, et ne peut solder que des articles proposés à la vente depuis au moins un mois.",
+        "Début janvier, beaucoup de clients cherchent aussi de quoi tenir leurs bonnes résolutions : sport, organisation, cuisine maison, bien-être. La Saint-Valentin tombe ensuite un dimanche en 2027 ; comme beaucoup de transporteurs ne livrent pas le dimanche, vise une réception le vendredi 12 ou le samedi 13 et annonce ta date limite de commande dès le début du mois.",
+        "Pour une boutique de cuisine, la Chandeleur (mardi 2 février) et Mardi gras (mardi 9 février) sont de petites occasions de mettre en avant crêpières, moules et ustensiles.",
+      ] },
+      { heading: "Mars à juin : fêtes de famille et beaux jours", paragraphs: [
+        "La fête des grands-mères, le dimanche 7 mars, ouvre la saison des cadeaux en famille. Pâques arrive tôt cette année, le dimanche 28 mars : chocolats, décoration de table et activités pour enfants se préparent dès la fin février.",
+        "Côté famille, les mamans seront fêtées le dimanche 30 mai 2027 et les papas le dimanche 20 juin. Ce sont deux occasions de cadeaux très attendues : prépare ta sélection environ six semaines avant, avec une date limite de commande bien visible.",
+        "Le printemps lance aussi le jardinage, les sorties et les premiers achats d'été, comme les accessoires de plage ou les ventilateurs. Les jours fériés de mai, avec l'Ascension le jeudi 6 et le lundi de Pentecôte le 17, peuvent ralentir les livraisons : garde une marge dans tes délais.",
+        "Les soldes d'été devraient débuter le mercredi 23 juin 2027, d'après la règle de calcul habituelle, pour une durée de quatre semaines. Attends la confirmation officielle avant de les annoncer sur ta boutique.",
+      ] },
+      { heading: "Juillet à octobre : été, rentrée et Halloween", paragraphs: [
+        "L'été profite aux produits de voyage, de plein air et de fraîcheur. Beaucoup de fournisseurs et de transporteurs tournent toutefois au ralenti en août : demande leurs dates de congés avant de lancer une promotion.",
+        "La rentrée des élèves est fixée au jeudi 2 septembre 2027 en métropole, selon le calendrier scolaire officiel. Fournitures, sacs, organisation et déco de chambre se préparent dès la fin juillet, puisque de nombreuses familles font leurs achats en août.",
+        "En octobre, la fête des grands-pères (dimanche 3 octobre) puis Halloween (dimanche 31 octobre) lancent la fin d'année. Pour Halloween, les achats de déguisements et de décoration se concentrent en général sur la fin du mois : publie tes vidéos dès la fin septembre.",
+      ] },
+      { heading: "Novembre et décembre : Black Friday et Noël", paragraphs: [
+        "Cette année, le Black Friday se déroule le vendredi 26 novembre et le Cyber Monday le lundi 29. Si tu y participes, garde une offre honnête : la réduction se calcule à partir du prix le plus bas des 30 derniers jours, jamais d'un ancien prix gonflé.",
+        "Noël tombe un samedi en 2027. Les transporteurs publient leurs dates limites d'envoi au fil de l'automne : calcule la tienne à partir de ton délai réel et affiche-la partout sur la boutique. Pour les retardataires, une carte cadeau reste la solution la plus simple.",
+        "La Saint-Nicolas, le lundi 6 décembre, compte surtout dans le Nord et l'Est de la France, et le réveillon du vendredi 31 décembre attire les achats de dernière minute : tenues, décoration de table, accessoires de fête.",
+      ] },
+      { heading: "Comment utiliser ce calendrier pour ta boutique", paragraphs: [
+        "Un calendrier n'aide que s'il est suivi. Voici une méthode simple pour en tirer parti toute l'année :",
+      ], list: [
+        "Choisis trois ou quatre temps forts qui parlent vraiment à tes clients, plutôt que de tous les suivre",
+        "Pour chacun, note trois dates : début de la préparation, premières vidéos et date limite de commande",
+        "Calcule cette date limite à partir du délai réel de ton fournisseur, pas de celui qu'il annonce",
+        "Prépare à l'avance une bannière, une collection dédiée et le texte de ta barre d'annonce",
+        "Après chaque temps fort, note ce qui s'est vendu : c'est ta meilleure base pour l'année suivante",
+      ] },
+      { heading: "Questions fréquentes sur le calendrier e-commerce 2027", paragraphs: [
+        "Quand ont lieu les soldes d'hiver 2027 ? Ils commencent le mercredi 6 janvier 2027 à 8 heures et finissent le mardi 9 février inclus, soit cinq semaines à titre exceptionnel, sauf dans quelques territoires comme la Moselle ou la Guadeloupe, où ils débutent plus tôt.",
+        "Quelle est la date de la fête des mères en 2027 ? Le dimanche 30 mai 2027 en France, puisqu'elle est fixée au dernier dimanche de mai, sauf quand ce jour coïncide avec la Pentecôte.",
+        "Quand a lieu le Black Friday 2027 ? Il tombe le vendredi 26 novembre 2027, le jour qui suit Thanksgiving aux États-Unis, et le Cyber Monday a lieu le lundi 29 novembre.",
+        "Combien de temps avant une fête faut-il préparer sa boutique ? Compte quatre à six semaines pour choisir les produits, faire les visuels et publier, et davantage en dropshipping quand la livraison prend plus d'une semaine.",
+        "Une boutique en ligne doit-elle suivre toutes ces fêtes ? Non : garde celles qui comptent pour tes clients. Une boutique de jardinage peut ignorer Halloween, alors que le printemps et la fête des pères pèsent beaucoup pour elle.",
+      ] },
+    ],
+  },
+  {
     slug: "passer-de-wix-a-shopify",
     title: "Passer de Wix à Shopify : comment déplacer sa boutique sans rien perdre",
     excerpt: "Tu veux passer de Wix à Shopify ? Voici les étapes concrètes pour déplacer tes produits, tes pages, ton nom de domaine et ton référencement, sans perdre tes clients ni tes visites Google.",
