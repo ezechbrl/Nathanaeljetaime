@@ -29,6 +29,8 @@ const SOURCES: Record<string, { label: string; tone: string }> = {
   bing: { label: "Bing", tone: "bg-[#e0f2fe] text-[#0369a1]" },
   x: { label: "X (Twitter)", tone: "bg-[#f1f1f1] text-[#111]" },
   linkedin: { label: "LinkedIn", tone: "bg-[#dbeafe] text-[#1e40af]" },
+  email: { label: "E-mail (clic dans un mail)", tone: "bg-[#fef3c7] text-[#92400e]" },
+  "chatgpt.com": { label: "ChatGPT", tone: "bg-[#dcfce7] text-[#166534]" },
   direct: { label: "Direct (lien tapé)", tone: "bg-[#f1f1f1] text-[#555]" },
 };
 const sourceOf = (name: string) => SOURCES[name] ?? (name.startsWith("tiktok-") ? { label: `TikTok (compte ${name.slice(7)})`, tone: SOURCES.tiktok.tone } : null) ?? { label: name, tone: "bg-[#efe7ff] text-[#6d28d9]" };

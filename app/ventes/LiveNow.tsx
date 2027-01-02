@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import * as api from "@/lib/api/client";
 
-const SOURCE: Record<string, string> = { direct: "Direct", google: "Google", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook", bing: "Bing", youtube: "YouTube", snapchat: "Snapchat" };
+const SOURCE: Record<string, string> = { direct: "Direct", google: "Google", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook", bing: "Bing", youtube: "YouTube", snapchat: "Snapchat", email: "E-mail", "chatgpt.com": "ChatGPT" };
 const sourceName = (s: string | null) => (!s ? "Direct" : SOURCE[s] ?? (s.startsWith("tiktok-") ? `TikTok (compte ${s.slice(7)})` : s));
 const PARIS = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit" });
 const ago = (iso: string) => { const s = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 1000)); return s < 60 ? `il y a ${s} s` : `il y a ${Math.round(s / 60)} min`; };

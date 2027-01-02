@@ -17,7 +17,9 @@ function sourceOf(src: string) {
   let host = src;
   try { host = new URL(src).hostname; } catch { return src.toLowerCase().slice(0, 40); }
   host = host.replace(/^www\.|^m\.|^l\.|^lm\./, "");
-  const known: [RegExp, string][] = [[/tiktok/, "tiktok"], [/instagram/, "instagram"], [/facebook|fb\./, "facebook"], [/youtube|youtu\.be/, "youtube"], [/google/, "google"], [/bing/, "bing"], [/snapchat/, "snapchat"], [/(^|\.)t\.co$|twitter|x\.com/, "x"], [/linkedin/, "linkedin"], [/shopify/, "shopify"], [/vigenia/, "direct"]];
+  // Webmails et applis de messagerie avant « google » : un clic dans Gmail (mail.google.com, appli Android
+  // com.google.android.gm) n'est pas une visite venue de la recherche Google.
+  const known: [RegExp, string][] = [[/^mail\.google\.|^com\.google\.android\.gm$|^outlook\.|\.outlook\.|^com\.microsoft\.office\.outlook$|mail\.yahoo\.|^webmail\.|^mail\.|^messagerie\./, "email"], [/tiktok/, "tiktok"], [/instagram/, "instagram"], [/facebook|fb\./, "facebook"], [/youtube|youtu\.be/, "youtube"], [/google/, "google"], [/bing/, "bing"], [/snapchat/, "snapchat"], [/(^|\.)t\.co$|twitter|x\.com/, "x"], [/linkedin/, "linkedin"], [/shopify/, "shopify"], [/vigenia/, "direct"]];
   return known.find(([r]) => r.test(host))?.[1] ?? host.slice(0, 40);
 }
 
